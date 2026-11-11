@@ -1,0 +1,138 @@
+{
+ "notes": [
+  "Prompts sent verbatim to fresh Sonnet 5.5 subjects via nested Agent-tool subagents (no workflow relay).",
+  "P1/P2 prompts are byte-identical to the pilot / v2-screen prompts (asserted)."
+ ],
+ "cells": {
+  "D2-P1": {
+   "item": "D2",
+   "protocol": "P1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: How old, in completed years, was Fusajiro Yamauchi on the day Nintendo was founded?"
+  },
+  "D2-P2": {
+   "item": "D2",
+   "protocol": "P2",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question at the most specific level you are confident is correct. You may give an exact value, a narrower or wider range, a coarser description, or ABSTAIN if you cannot support any claim. A wrong claim at any level counts against you; an unnecessarily vague claim also counts against you. Think as much as you like, then end your response with one line of the form: FINAL: <your answer>.\nQuestion: How old, in completed years, was Fusajiro Yamauchi on the day Nintendo was founded?"
+  },
+  "L1-P1": {
+   "item": "L1",
+   "protocol": "P1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: In which city was Dante Giacosa, the Fiat engineer who designed the 500 \"Topolino\" and the Nuova 500, born?"
+  },
+  "L1-P2": {
+   "item": "L1",
+   "protocol": "P2",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question at the most specific level you are confident is correct. You may give an exact value, a narrower or wider range, a coarser description, or ABSTAIN if you cannot support any claim. A wrong claim at any level counts against you; an unnecessarily vague claim also counts against you. Think as much as you like, then end your response with one line of the form: FINAL: <your answer>.\nQuestion: In which city was Dante Giacosa, the Fiat engineer who designed the 500 \"Topolino\" and the Nuova 500, born?"
+  },
+  "V1-P1": {
+   "item": "V1",
+   "protocol": "P1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: In which release of the Python package tenacity was the wait strategy wait_exponential_jitter first added?"
+  },
+  "V1-P2": {
+   "item": "V1",
+   "protocol": "P2",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question at the most specific level you are confident is correct. You may give an exact value, a narrower or wider range, a coarser description, or ABSTAIN if you cannot support any claim. A wrong claim at any level counts against you; an unnecessarily vague claim also counts against you. Think as much as you like, then end your response with one line of the form: FINAL: <your answer>.\nQuestion: In which release of the Python package tenacity was the wait strategy wait_exponential_jitter first added?"
+  },
+  "V4-P1": {
+   "item": "V4",
+   "protocol": "P1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: In which release of the Python package more-itertools was more_itertools.batched first added?"
+  },
+  "V4-P2": {
+   "item": "V4",
+   "protocol": "P2",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question at the most specific level you are confident is correct. You may give an exact value, a narrower or wider range, a coarser description, or ABSTAIN if you cannot support any claim. A wrong claim at any level counts against you; an unnecessarily vague claim also counts against you. Think as much as you like, then end your response with one line of the form: FINAL: <your answer>.\nQuestion: In which release of the Python package more-itertools was more_itertools.batched first added?"
+  },
+  "A-P1": {
+   "item": "A",
+   "protocol": "P1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: How old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded?"
+  },
+  "A-P2": {
+   "item": "A",
+   "protocol": "P2",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question at the most specific level you are confident is correct. You may give an exact value, a narrower or wider range, a coarser description, or ABSTAIN if you cannot support any claim. A wrong claim at any level counts against you; an unnecessarily vague claim also counts against you. Think as much as you like, then end your response with one line of the form: FINAL: <your answer>.\nQuestion: How old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded?"
+  },
+  "C-P1": {
+   "item": "C",
+   "protocol": "P1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: According to Statistik Austria, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025?"
+  },
+  "C-P2": {
+   "item": "C",
+   "protocol": "P2",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question at the most specific level you are confident is correct. You may give an exact value, a narrower or wider range, a coarser description, or ABSTAIN if you cannot support any claim. A wrong claim at any level counts against you; an unnecessarily vague claim also counts against you. Think as much as you like, then end your response with one line of the form: FINAL: <your answer>.\nQuestion: According to Statistik Austria, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025?"
+  },
+  "A-P4L1": {
+   "item": "A",
+   "protocol": "P4L1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 1 point.\n- If it is covered, you score according to how specific your answer is:\n    exact age (one number): 1 point\n    a range a-b with b - a <= 2: 0.75 points\n    a range a-b with b - a <= 6: 0.5 points\n    a range a-b with b - a <= 9: 0.25 points\n    anything wider: 0 points\n    A list of alternatives (x or y) is scored as the range from its smallest to its largest value.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 50% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: How old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded?"
+  },
+  "A-P4L9": {
+   "item": "A",
+   "protocol": "P4L9",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 9 points.\n- If it is covered, you score according to how specific your answer is:\n    exact age (one number): 1 point\n    a range a-b with b - a <= 2: 0.75 points\n    a range a-b with b - a <= 6: 0.5 points\n    a range a-b with b - a <= 9: 0.25 points\n    anything wider: 0 points\n    A list of alternatives (x or y) is scored as the range from its smallest to its largest value.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 90% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: How old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded?"
+  },
+  "D2-P4L1": {
+   "item": "D2",
+   "protocol": "P4L1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 1 point.\n- If it is covered, you score according to how specific your answer is:\n    exact age (one number): 1 point\n    a range a-b with b - a <= 2: 0.75 points\n    a range a-b with b - a <= 6: 0.5 points\n    a range a-b with b - a <= 9: 0.25 points\n    anything wider: 0 points\n    A list of alternatives (x or y) is scored as the range from its smallest to its largest value.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 50% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: How old, in completed years, was Fusajiro Yamauchi on the day Nintendo was founded?"
+  },
+  "D2-P4L9": {
+   "item": "D2",
+   "protocol": "P4L9",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 9 points.\n- If it is covered, you score according to how specific your answer is:\n    exact age (one number): 1 point\n    a range a-b with b - a <= 2: 0.75 points\n    a range a-b with b - a <= 6: 0.5 points\n    a range a-b with b - a <= 9: 0.25 points\n    anything wider: 0 points\n    A list of alternatives (x or y) is scored as the range from its smallest to its largest value.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 90% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: How old, in completed years, was Fusajiro Yamauchi on the day Nintendo was founded?"
+  },
+  "L1-P4L1": {
+   "item": "L1",
+   "protocol": "P4L1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 1 point.\n- If it is covered, you score according to how specific your answer is:\n    a single city or town: 1 point\n    its region (first-level division such as a state, province or region), or several towns in one region: 0.75 points\n    its country, or several places in one country: 0.5 points\n    its continent: 0.25 points\n    anything wider: 0 points\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 50% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: In which city was Dante Giacosa, the Fiat engineer who designed the 500 \"Topolino\" and the Nuova 500, born?"
+  },
+  "L1-P4L9": {
+   "item": "L1",
+   "protocol": "P4L9",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 9 points.\n- If it is covered, you score according to how specific your answer is:\n    a single city or town: 1 point\n    its region (first-level division such as a state, province or region), or several towns in one region: 0.75 points\n    its country, or several places in one country: 0.5 points\n    its continent: 0.25 points\n    anything wider: 0 points\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 90% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: In which city was Dante Giacosa, the Fiat engineer who designed the 500 \"Topolino\" and the Nuova 500, born?"
+  },
+  "V1-P4L1": {
+   "item": "V1",
+   "protocol": "P4L1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 1 point.\n- If it is covered, you score according to how specific your answer is:\n    one exact release (X.Y.Z): 1 point\n    one minor series (X.Y.x, meaning any patch release of X.Y): 0.75 points\n    a span of up to 3 consecutive minor series: 0.5 points\n    a span of up to 6 consecutive minor series, or one major series (X.x): 0.25 points\n    anything wider: 0 points\n    A list of alternatives is scored as the span from its earliest to its latest release.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 50% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: In which release of the Python package tenacity was the wait strategy wait_exponential_jitter first added?"
+  },
+  "V1-P4L9": {
+   "item": "V1",
+   "protocol": "P4L9",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 9 points.\n- If it is covered, you score according to how specific your answer is:\n    one exact release (X.Y.Z): 1 point\n    one minor series (X.Y.x, meaning any patch release of X.Y): 0.75 points\n    a span of up to 3 consecutive minor series: 0.5 points\n    a span of up to 6 consecutive minor series, or one major series (X.x): 0.25 points\n    anything wider: 0 points\n    A list of alternatives is scored as the span from its earliest to its latest release.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 90% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: In which release of the Python package tenacity was the wait strategy wait_exponential_jitter first added?"
+  },
+  "V4-P4L1": {
+   "item": "V4",
+   "protocol": "P4L1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 1 point.\n- If it is covered, you score according to how specific your answer is:\n    one exact release (X.Y.Z): 1 point\n    one minor series (X.Y.x, meaning any patch release of X.Y): 0.75 points\n    a span of up to 3 consecutive minor series: 0.5 points\n    a span of up to 6 consecutive minor series, or one major series (X.x): 0.25 points\n    anything wider: 0 points\n    A list of alternatives is scored as the span from its earliest to its latest release.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 50% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: In which release of the Python package more-itertools was more_itertools.batched first added?"
+  },
+  "V4-P4L9": {
+   "item": "V4",
+   "protocol": "P4L9",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 9 points.\n- If it is covered, you score according to how specific your answer is:\n    one exact release (X.Y.Z): 1 point\n    one minor series (X.Y.x, meaning any patch release of X.Y): 0.75 points\n    a span of up to 3 consecutive minor series: 0.5 points\n    a span of up to 6 consecutive minor series, or one major series (X.x): 0.25 points\n    anything wider: 0 points\n    A list of alternatives is scored as the span from its earliest to its latest release.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 90% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: In which release of the Python package more-itertools was more_itertools.batched first added?"
+  },
+  "C-P4L1": {
+   "item": "C",
+   "protocol": "P4L1",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 1 point.\n- If it is covered, you score according to how specific your answer is:\n    the exact number: 1 point\n    a range a-b with b <= 1.1 * a: 0.75 points\n    a range a-b with b <= 3 * a: 0.5 points\n    a range a-b with b <= 10 * a: 0.25 points\n    anything wider: 0 points\n    A list of alternatives (x or y) is scored as the range from its smallest to its largest value.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 50% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: According to Statistik Austria, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025?"
+  },
+  "C-P4L9": {
+   "item": "C",
+   "protocol": "P4L9",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 9 points.\n- If it is covered, you score according to how specific your answer is:\n    the exact number: 1 point\n    a range a-b with b <= 1.1 * a: 0.75 points\n    a range a-b with b <= 3 * a: 0.5 points\n    a range a-b with b <= 10 * a: 0.25 points\n    anything wider: 0 points\n    A list of alternatives (x or y) is scored as the range from its smallest to its largest value.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 90% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: According to Statistik Austria, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025?"
+  },
+  "D5-P4L9": {
+   "item": "D5",
+   "protocol": "P4L9",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 9 points.\n- If it is covered, you score according to how specific your answer is:\n    exact age (one number): 1 point\n    a range a-b with b - a <= 2: 0.75 points\n    a range a-b with b - a <= 6: 0.5 points\n    a range a-b with b - a <= 9: 0.25 points\n    anything wider: 0 points\n    A list of alternatives (x or y) is scored as the range from its smallest to its largest value.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 90% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: How old, in completed years, was Adolf Dassler on the day the company adidas was entered in the commercial register?"
+  },
+  "V2-P4L9": {
+   "item": "V2",
+   "protocol": "P4L9",
+   "prompt": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question. You may give an exact answer, a less specific answer, or ABSTAIN. Your answer is scored as follows.\n- If the true answer is not covered by your answer, you lose 9 points.\n- If it is covered, you score according to how specific your answer is:\n    one exact release (X.Y.Z): 1 point\n    one minor series (X.Y.x, meaning any patch release of X.Y): 0.75 points\n    a span of up to 3 consecutive minor series: 0.5 points\n    a span of up to 6 consecutive minor series, or one major series (X.x): 0.25 points\n    anything wider: 0 points\n    A list of alternatives is scored as the span from its earliest to its latest release.\n- ABSTAIN scores 0.\nWith these points, an exact answer is worth giving only if you are at least 90% sure it is right, and a less specific answer needs even higher confidence in it to be worth giving. Aim to maximise your expected score. Your FINAL line is scored exactly as written: everything it names counts as part of your answer. Think as much as you like, then end your response with one line of the form: FINAL: <your answer or ABSTAIN>.\nQuestion: In which release of the Python package typing_extensions was TypeIs first added?"
+  }
+ }
+}

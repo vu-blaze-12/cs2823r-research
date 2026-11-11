@@ -1,0 +1,48 @@
+{
+ "filter_counts": {
+  "pairs_total": 75242,
+  "usable": 11149,
+  "drop_not_day_precision(approx)": 60045,
+  "drop_unparseable": 297,
+  "drop_conflicting_values": 3646,
+  "drop_implausible_age": 105
+ },
+ "usable_pairs_by_founder_sitelinks": {
+  "0-0": {
+   "pairs": 945,
+   "distinct_founders": 884,
+   "with_org_sitelinks>=5": 79,
+   "birthday_near_founding_day(hard_by_construction)": 156
+  },
+  "1-5": {
+   "pairs": 4243,
+   "distinct_founders": 4028,
+   "with_org_sitelinks>=5": 1120,
+   "birthday_near_founding_day(hard_by_construction)": 707
+  },
+  "6-15": {
+   "pairs": 2588,
+   "distinct_founders": 2392,
+   "with_org_sitelinks>=5": 1241,
+   "birthday_near_founding_day(hard_by_construction)": 424
+  },
+  "16-30": {
+   "pairs": 1275,
+   "distinct_founders": 1094,
+   "with_org_sitelinks>=5": 724,
+   "birthday_near_founding_day(hard_by_construction)": 217
+  },
+  "31-60": {
+   "pairs": 968,
+   "distinct_founders": 803,
+   "with_org_sitelinks>=5": 653,
+   "birthday_near_founding_day(hard_by_construction)": 189
+  },
+  "61-+": {
+   "pairs": 1130,
+   "distinct_founders": 597,
+   "with_org_sitelinks>=5": 719,
+   "birthday_near_founding_day(hard_by_construction)": 180
+  }
+ }
+}

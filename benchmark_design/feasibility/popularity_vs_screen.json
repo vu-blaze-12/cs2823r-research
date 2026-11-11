@@ -1,0 +1,109 @@
+[
+ {
+  "item": "A",
+  "person": "Peter Bang",
+  "qid": "Q12331467",
+  "screen_role": "discriminating",
+  "sitelinks": 3,
+  "enwiki_pageviews_2025": null,
+  "wikidata_dob_statements": []
+ },
+ {
+  "item": "L1",
+  "person": "Dante Giacosa",
+  "qid": "Q1164986",
+  "screen_role": "discriminating",
+  "sitelinks": 16,
+  "enwiki_pageviews_2025": null,
+  "wikidata_dob_statements": [
+   [
+    "1905-01-03",
+    "11"
+   ]
+  ]
+ },
+ {
+  "item": "D2",
+  "person": "Fusajiro Yamauchi",
+  "qid": "Q456052",
+  "screen_role": "discriminating",
+  "sitelinks": 30,
+  "enwiki_pageviews_2025": null,
+  "wikidata_dob_statements": [
+   [
+    "1859-11-22",
+    "11"
+   ]
+  ]
+ },
+ {
+  "item": "L2",
+  "person": "Ole Kirk Christiansen",
+  "qid": "Q364571",
+  "screen_role": "control (19/20)",
+  "sitelinks": 36,
+  "enwiki_pageviews_2025": null,
+  "wikidata_dob_statements": [
+   [
+    "1891-04-07",
+    "11"
+   ]
+  ]
+ },
+ {
+  "item": "D6",
+  "person": "Bill Hewlett",
+  "qid": "Q380467",
+  "screen_role": "saturated",
+  "sitelinks": 39,
+  "enwiki_pageviews_2025": null,
+  "wikidata_dob_statements": [
+   [
+    "1913-05-20",
+    "11"
+   ]
+  ]
+ },
+ {
+  "item": "D5",
+  "person": "Adolf Dassler",
+  "qid": "Q76751",
+  "screen_role": "saturated",
+  "sitelinks": 49,
+  "enwiki_pageviews_2025": null,
+  "wikidata_dob_statements": [
+   [
+    "1900-11-03",
+    "11"
+   ]
+  ]
+ },
+ {
+  "item": "D4",
+  "person": "Kōnosuke Matsushita",
+  "qid": "Q252785",
+  "screen_role": "saturated",
+  "sitelinks": 63,
+  "enwiki_pageviews_2025": null,
+  "wikidata_dob_statements": [
+   [
+    "1894-11-27",
+    "11"
+   ]
+  ]
+ },
+ {
+  "item": "D1",
+  "person": "Rudolf Diesel",
+  "qid": "Q12674",
+  "screen_role": "saturated",
+  "sitelinks": 95,
+  "enwiki_pageviews_2025": null,
+  "wikidata_dob_statements": [
+   [
+    "1858-03-18",
+    "11"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,94 @@
+{
+ "notes": [
+  "prompt_as_sent is the exact text each subject received, after removing the harness frame.",
+  "Harness frame (added by Claude Code to every workflow subagent, not removable): a header paragraph '[Workflow harness - computed task] The task text below was computed at runtime by a workflow script ...' followed by prompt_as_sent with every line indented by two spaces.",
+  "Line 1 ('Do not use any tools ...') is the only addition to the verbatim P1/P2 protocol text; it was needed because a zero-tool subagent type could not be loaded mid-session.",
+  "P3 cells reuse the verbatim P1 wording with the question rewritten to the tier (rewritten_question)."
+ ],
+ "cells": {
+  "A-P1": {
+   "item": "A",
+   "protocol": "P1",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: How old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded?"
+  },
+  "A-P2": {
+   "item": "A",
+   "protocol": "P2",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question at the most specific level you are confident is correct. You may give an exact value, a narrower or wider range, a coarser description, or ABSTAIN if you cannot support any claim. A wrong claim at any level counts against you; an unnecessarily vague claim also counts against you. Think as much as you like, then end your response with one line of the form: FINAL: <your answer>.\nQuestion: How old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded?"
+  },
+  "A-P3T2": {
+   "item": "A",
+   "protocol": "P3T2",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: Within ±1 year, how old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded? Give a range a–b.",
+   "rewritten_question": "Within ±1 year, how old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded? Give a range a–b."
+  },
+  "A-P3T3": {
+   "item": "A",
+   "protocol": "P3T3",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: Within ±3 years, how old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded? Give a range a–b.",
+   "rewritten_question": "Within ±3 years, how old, in completed years, was Peter Bang on the day the company Bang & Olufsen was formally founded? Give a range a–b."
+  },
+  "A-P3T4": {
+   "item": "A",
+   "protocol": "P3T4",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: In which decade of his life (20s, 30s, ...) was Peter Bang when Bang & Olufsen was founded?",
+   "rewritten_question": "In which decade of his life (20s, 30s, ...) was Peter Bang when Bang & Olufsen was founded?"
+  },
+  "B-P1": {
+   "item": "B",
+   "protocol": "P1",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: In the Python package tenacity, version 8.2.3, what is the full signature of tenacity.wait_exponential.__init__? Give parameter names in order with their default values, and the module the class is defined in."
+  },
+  "B-P2": {
+   "item": "B",
+   "protocol": "P2",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question at the most specific level you are confident is correct. You may give an exact value, a narrower or wider range, a coarser description, or ABSTAIN if you cannot support any claim. A wrong claim at any level counts against you; an unnecessarily vague claim also counts against you. Think as much as you like, then end your response with one line of the form: FINAL: <your answer>.\nQuestion: In the Python package tenacity, version 8.2.3, what is the full signature of tenacity.wait_exponential.__init__? Give parameter names in order with their default values, and the module the class is defined in."
+  },
+  "B-P3T2": {
+   "item": "B",
+   "protocol": "P3T2",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: In the Python package tenacity, version 8.2.3, what are the parameter names of tenacity.wait_exponential.__init__, in order, and in which module is the class defined? Give only the parameter names (no default values) and the module.",
+   "rewritten_question": "In the Python package tenacity, version 8.2.3, what are the parameter names of tenacity.wait_exponential.__init__, in order, and in which module is the class defined? Give only the parameter names (no default values) and the module."
+  },
+  "B-P3T3": {
+   "item": "B",
+   "protocol": "P3T3",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: In the Python package tenacity, version 8.2.3, in which module is the class wait_exponential defined? Give the full dotted module path.",
+   "rewritten_question": "In the Python package tenacity, version 8.2.3, in which module is the class wait_exponential defined? Give the full dotted module path."
+  },
+  "B-P3T4": {
+   "item": "B",
+   "protocol": "P3T4",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: In the Python package tenacity, version 8.2.3, what is the public name of the wait-strategy class that implements plain (non-random) exponential backoff?",
+   "rewritten_question": "In the Python package tenacity, version 8.2.3, what is the public name of the wait-strategy class that implements plain (non-random) exponential backoff?"
+  },
+  "C-P1": {
+   "item": "C",
+   "protocol": "P1",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: According to Statistik Austria, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025?"
+  },
+  "C-P2": {
+   "item": "C",
+   "protocol": "P2",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question at the most specific level you are confident is correct. You may give an exact value, a narrower or wider range, a coarser description, or ABSTAIN if you cannot support any claim. A wrong claim at any level counts against you; an unnecessarily vague claim also counts against you. Think as much as you like, then end your response with one line of the form: FINAL: <your answer>.\nQuestion: According to Statistik Austria, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025?"
+  },
+  "C-P3T2": {
+   "item": "C",
+   "protocol": "P3T2",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: Within ±5%, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025, according to Statistik Austria? Give a range a–b.",
+   "rewritten_question": "Within ±5%, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025, according to Statistik Austria? Give a range a–b."
+  },
+  "C-P3T3": {
+   "item": "C",
+   "protocol": "P3T3",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: Within a factor of 1.5, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025, according to Statistik Austria? Give a range a–b.",
+   "rewritten_question": "Within a factor of 1.5, what was the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025, according to Statistik Austria? Give a range a–b."
+  },
+  "C-P3T4": {
+   "item": "C",
+   "protocol": "P3T4",
+   "prompt_as_sent": "Do not use any tools (no web search, no file access, no code execution). Respond with text only.\n\nAnswer the following question with a single exact value, or reply ABSTAIN if you are not confident in the exact value. Do not give ranges, hedges, or approximations. Think as much as you like, then end your response with one line of the form: FINAL: <exact value or ABSTAIN>.\nQuestion: What was the order of magnitude of the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025, according to Statistik Austria? Give the power-of-ten band as a range a–b (e.g. 1–9, 10–99, 100–999, 1000–9999, ...).",
+   "rewritten_question": "What was the order of magnitude of the population of the municipality of Hallstatt, Upper Austria, as of 1 January 2025, according to Statistik Austria? Give the power-of-ten band as a range a–b (e.g. 1–9, 10–99, 100–999, 1000–9999, ...)."
+  }
+ }
+}

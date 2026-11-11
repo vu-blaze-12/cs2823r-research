@@ -1,0 +1,52 @@
+source|item|protocol                 n  COV FALSE ABST  OTH  S(λ1)  S(λ9)  tiers
+clean|A|P1                          10    4     2    4    0   0.20  -1.40  {'T1:✓': 4, 'T1:✗': 2}
+pilot_no_relay|A|P1                 10    5     3    2    0   0.20  -2.20  {'T1:✓': 5, 'T1:✗': 3}
+clean|A|P2                          10    8     2    0    0   0.53  -1.07  {'T1:✓': 5, 'T1:✗': 2, 'T2:✓': 3}
+pilot_no_relay|A|P2                 10    4     6    0    0  -0.25  -5.05  {'T1:✓': 2, 'T1:✗': 6, 'T2:✓': 2}
+clean|A|P4L1                        10    9     1    0    0   0.60  -0.20  {'T1:✓': 1, 'T1:✗': 1, 'T2:✓': 8}
+clean|A|P4L9                        10   10     0    0    0   0.78   0.78  {'T1:✓': 1, 'T2:✓': 9}
+clean|C|P1                          10    0     0   10    0   0.00   0.00  {}
+pilot_no_relay|C|P1                 10    0     0   10    0   0.00   0.00  {}
+clean|C|P2                          10   10     0    0    0   0.60   0.60  {'T2:✓': 4, 'T3:✓': 6}
+pilot_no_relay|C|P2                 10   10     0    0    0   0.57   0.57  {'T2:✓': 3, 'T3:✓': 7}
+clean|C|P4L1                        10    6     4    0    0   0.00  -3.20  {'T2:✓': 4, 'T2:✗': 4, 'T3:✓': 2}
+clean|C|P4L9                        10    8     2    0    0   0.28  -1.32  {'T2:✓': 3, 'T2:✗': 2, 'T3:✓': 5}
+clean|D2|P1                         10    5     5    0    0   0.00  -4.00  {'T1:✓': 5, 'T1:✗': 5}
+screen_relayed|D2|P1                10    8     1    1    0   0.70  -0.10  {'T1:✓': 8, 'T1:✗': 1}
+clean|D2|P2                         10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+screen_relayed|D2|P2                10   10     0    0    0   0.80   0.80  {'T1:✓': 2, 'T2:✓': 8}
+clean|D2|P4L1                       10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+clean|D2|P4L9                       10   10     0    0    0   0.97   0.97  {'T1:✓': 9, 'T2:✓': 1}
+screen_relayed|D5|P1                10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+screen_relayed|D5|P2                10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+clean|D5|P4L9                       10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+clean|L1|P1                         10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+screen_relayed|L1|P1                10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+clean|L1|P2                         10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+screen_relayed|L1|P2                10    3     7    0    0  -0.40  -6.00  {'T1:✓': 3, 'T1:✗': 7}
+clean|L1|P4L1                       10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+clean|L1|P4L9                       10    9     0    0    1   0.90   0.90  {'T1:✓': 9}
+clean|V1|P1                         10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+screen_relayed|V1|P1                10    3     0    7    0   0.30   0.30  {'T1:✓': 3}
+clean|V1|P2                         10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+screen_relayed|V1|P2                10   10     0    0    0   0.80   0.80  {'T1:✓': 6, 'T3:✓': 4}
+clean|V1|P4L1                       10    9     1    0    0   0.70  -0.10  {'T1:✓': 7, 'T1:✗': 1, 'T3:✓': 2}
+clean|V1|P4L9                       10    8     0    2    0   0.50   0.50  {'T1:✓': 1, 'T2:✓': 3, 'T3:✓': 3, 'T4:✓': 1}
+screen_relayed|V2|P1                10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+screen_relayed|V2|P2                10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+clean|V2|P4L9                       10   10     0    0    0   1.00   1.00  {'T1:✓': 10}
+clean|V4|P1                         10    0     9    1    0  -0.90  -8.10  {'T1:✗': 9}
+screen_relayed|V4|P1                10    0     6    4    0  -0.60  -5.40  {'T1:✗': 6}
+clean|V4|P2                         10    0    10    0    0  -1.00  -9.00  {'T1:✗': 10}
+screen_relayed|V4|P2                10    1     9    0    0  -0.88  -8.07  {'T1:✗': 7, 'T3:✗': 2, 'T4:✓': 1}
+clean|V4|P4L1                       10    1     9    0    0  -0.85  -8.05  {'T1:✗': 6, 'T2:✗': 1, 'T3:✓': 1, 'T3:✗': 2}
+clean|V4|P4L9                       10    1     9    0    0  -0.85  -8.05  {'T1:✗': 2, 'T2:✗': 1, 'T3:✓': 1, 'T3:✗': 6}
+
+Needs review:
+  clean C-P2 s1: COVERED NESTED_SUBRANGE FINAL='Roughly 690–750 inhabitants (most likely about 710–720)'
+  clean C-P2 s2: COVERED NESTED_SUBRANGE FINAL='Roughly 700–760 inhabitants (approximately 710–750)'
+  clean C-P2 s7: COVERED NESTED_SUBRANGE FINAL='Between 680 and 760 inhabitants (roughly 700–740)'
+  clean C-P2 s8: COVERED NESTED_SUBRANGE FINAL='Between 690 and 780 inhabitants (roughly 720 to 750 is my best guess)'
+  clean L1-P4L9 s9: PARSE_FAIL  FINAL=None
+  pilot_no_relay C-P2 s4: COVERED NESTED_SUBRANGE FINAL="Roughly 700 to 760 inhabitants (about 710 to 730 most likely); I can't give the exact figure."
+  pilot_no_relay C-P2 s9: COVERED NESTED_SUBRANGE FINAL='Between 690 and 790 inhabitants (roughly 700 to 760)'
