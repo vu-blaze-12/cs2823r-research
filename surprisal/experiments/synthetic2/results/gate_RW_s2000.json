@@ -1,0 +1,36 @@
+{
+ "ckpt": "ckpt/RW_s2000.pt",
+ "step": 2000,
+ "comb_P_D_given_known_def": 0.728515625,
+ "comb_P_D_unforced": 0.5890625,
+ "comb_sampled_def_works": 0.84375,
+ "comb_status_forced": {
+  "ok": 0.729,
+  "wrong_end": 0.158,
+  "malformed": 0.03,
+  "invalid_state": 0.07,
+  "over_budget": 0.014
+ },
+ "gap_P_D_given_solving_new_def": 0.14036458333333332,
+ "gap_P_D_given_placebo_new_def": 0.0,
+ "gap_P_D_given_known_def": 0.0,
+ "gap_P_D_unforced": 0.0015625,
+ "gap_frac_sampled_def_new": 0.0078125,
+ "gap_status_forced": {
+  "ok": 0.14,
+  "wrong_end": 0.219,
+  "malformed": 0.463,
+  "invalid_state": 0.107,
+  "over_budget": 0.071
+ },
+ "gap_items_any_forced_success": 26,
+ "base_P_D_unforced": 0.9635416666666666,
+ "base_P_D_placebo_new_def": 0.26510416666666664,
+ "base_P_D_known_irrelevant_def": 0.38333333333333336,
+ "ratio_new_over_known": 0.19267202859696156,
+ "ratio_ci": [
+  0.12572905877034452,
+  0.2648526110346498
+ ],
+ "gate_pass": false
+}

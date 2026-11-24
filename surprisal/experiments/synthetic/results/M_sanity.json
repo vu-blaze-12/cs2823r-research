@@ -1,0 +1,8 @@
+{
+ "step": 12000,
+ "params": 3472640,
+ "fact_greedy_acc": 1.0,
+ "fact_mean_p": 0.999998152256012,
+ "train_pair_success_T1": 0.9998958333333333,
+ "eval_seconds": 861.9940259456635
+}

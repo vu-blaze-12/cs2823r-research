@@ -1,0 +1,53 @@
+\newpage
+\section*{NeurIPS Paper Checklist}
+\small
+
+\begin{enumerate}
+\item \textbf{Claims.} Do the main claims made in the abstract and introduction accurately reflect the paper's contributions and scope?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} The abstract states the theorem for log-linear policies under interpolating training, says that the transformers do not show the theorem's mechanism (so the link is phenomenological), reports that part of the synthetic rise is shared with a counting imitator (whose rate Prop.~\ref{prop:rational} derives), states that the Pythia experiment tests whether imitation closes the distance to absent findings but not the recession mechanism, and describes Countdown and ChronoGPT as validating measurement tools. Negative results are listed in \S\ref{sec:synthetic}, \S\ref{sec:real} and \S\ref{sec:limits}.
+
+\item \textbf{Limitations.} Does the paper discuss the limitations of the work?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} \S\ref{sec:limits} covers: the gap between the theorem's assumptions and the transformer experiments (no norm growth, AdamW, LayerNorm); the counting-baseline and label-smoothing caveats; censoring of the exploitation term; model scale ($\le$12M parameters from scratch, 0.5B fine-tuned) and the many-epoch regime; seeds; the failed exploitation gate; the unconfirmed saturation conjecture; for Pythia, LLM-written items and alternatives, exact-string zero counts, the token-length explanation of the COMB late fall, and one model family; Countdown's early stop (24/40) and screening; and ChronoGPT's continued-training chain and partly data-defined guessable split.
+
+\item \textbf{Theory assumptions and proofs.} For each theoretical result, does the paper provide the full set of assumptions and a complete and correct proof?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} Assumptions (separability, realisability, directional convergence, and for homogeneous networks a Lipschitz condition on the normalised logits) are stated with each result, and proofs are in the appendix. Statements are limited to what is proved: the off-support KL is eventually increasing (the U-shape is only observed), the learner-agnostic corollary gives $\log_2K$ bits and divergence only for hardening learners, and the unification is restricted to log-linear policies under GD, where part (d) holds. The $\Theta(\log t)$ rate for soft labels is an explicit assumption, and the transformer case is labelled a conjecture. Known results (Bayes/PMI, implicit bias, sum-versus-product search cost) are marked as such.
+
+\item \textbf{Experimental result reproducibility.} Does the paper fully disclose all the information needed to reproduce the main experimental results?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} The appendices give world generation (App.~\ref{app:synthetic} for the graph world, App.~\ref{app:world2} for the reaction world, including its failed v1), model sizes, optimiser settings (including the label-smoothing control), training steps, sample counts, the weighted estimator and its one-sided censoring bounds, the counting baseline, and bootstrap procedures. For Pythia, App.~\ref{app:pythia} gives the models and revisions, the fp16-storage/fp32-compute numerics, the safetensors rescoring with a weight-fingerprint check, the infini-gram inclusion rule, and every pre-registered contrast. Each experiment directory has a one-line rerun script.
+
+\item \textbf{Open access to data and code.} Does the paper provide open access to the data and code?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} All code, generated worlds, per-item results and figure scripts will be released. The synthetic worlds are generated from seeds. All models used (Qwen2.5, ChronoGPT, Pythia) are open-weight. The Pythia items, all infini-gram counts (cached) and per-checkpoint scores will be released.
+
+\item \textbf{Experimental setting/details.} Does the paper specify all the training and test details necessary to understand the results?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} See \S\ref{sec:synthetic}, \S\ref{sec:real} and the appendices. Test items (gap, macro and base queries; Countdown instances; ChronoGPT items with matched alternatives) are held out from training by construction, and the unseen Pythia items are verified to have zero counts in the Pile by infini-gram (App.~\ref{app:pythia}).
+
+\item \textbf{Experiment statistical significance.} Does the paper report error bars or other appropriate information about statistical significance?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} The paper reports Clopper--Pearson intervals for success probabilities, paired item-bootstrap 95\% CIs for changes in distance, censored one-sided bounds when there are zero successes, and Cochran--Mantel--Haenszel tests stratified by item. Pre-registered comparisons are marked; the ChronoGPT guessable split is partly data-defined, and we report it with a-priori flags only and on all items as well (App.~\ref{app:chrono}). Sample sizes are given with each statistic. There is one model seed per configuration, so seed variance is not estimated.
+
+\item \textbf{Experiments compute resources.} Does the paper provide sufficient information on the computer resources needed to reproduce the experiments?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} Everything ran on one Apple M5 laptop (24\,GB unified memory, MPS/MLX). Each synthetic run takes about 1--1.5\,h of training plus about 15\,min of evaluation. The ChronoGPT sweep is about 26 forward-only passes of a 1.5B model. The Qwen-0.5B fine-tune takes about 30\,min, with about 3\,h of evaluation. The Pythia sweep is 35 forward-only scoring passes of 1{,}110 sequences each on MPS (models up to 2.8B parameters, peak memory $\le$7\,GB with fp16 storage and fp32 compute; the 2.8B final checkpoint scores in about 2\,min, excluding download), plus about 2.5k infini-gram API queries at no more than 1 request per 2\,s.
+
+\item \textbf{Code of ethics.} Does the research conform with the NeurIPS Code of Ethics?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} No human subjects, personal data or deployment.
+
+\item \textbf{Broader impacts.} Does the paper discuss both potential positive and negative societal impacts?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} The work measures limits of imitation-trained models for scientific discovery. Positive: better-calibrated claims about AI-driven science, and diagnosing when search or verification is needed. Negative: distance measures could be misread as measures of a model's scientific ability in general; we caution against this in \S\ref{sec:limits}.
+
+\item \textbf{Safeguards.} Does the paper describe safeguards for responsible release of data or models that have a high risk for misuse?\\
+\textbf{Answer:} [NA]. \textbf{Justification:} We release only small synthetic-world models and analysis code. These carry no meaningful misuse risk.
+
+\item \textbf{Licenses for existing assets.} Are the creators of existing assets properly credited, and are the licenses respected?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} Qwen2.5 (Apache-2.0), Pythia \citep{biderman2023pythia} (Apache-2.0) and ChronoGPT are cited and used under their model-card licenses. Pile counts come from the public infini-gram API \citep{liu2024infinigram}, which we cite; we use only counts, not Pile text. Countdown instances are generated by us.
+
+\item \textbf{New assets.} Are new assets introduced in the paper well documented, and is the documentation provided alongside the assets?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} The synthetic world generator, the item sets, the Pythia items with their infini-gram counts, and the ChronoGPT discovery items (true statements with matched false alternatives) are documented in the appendices and code.
+
+\item \textbf{Crowdsourcing and research with human subjects.}\\
+\textbf{Answer:} [NA]. \textbf{Justification:} None.
+
+\item \textbf{IRB approvals.}\\
+\textbf{Answer:} [NA]. \textbf{Justification:} No human subjects.
+
+\item \textbf{Declaration of LLM usage.} Does the paper describe the usage of LLMs if it is an important, original, or non-standard component of the core methods?\\
+\textbf{Answer:} [Yes]. \textbf{Justification:} LLMs are the objects of study (Qwen2.5, ChronoGPT, Pythia), and their use is fully described. An AI coding assistant was used to write experiment code and draft text, and an LLM wrote the Pythia items (truths and matched alternatives); App.~\ref{app:pythia} discusses the resulting construction dependence. All numbers were checked against the logged results.
+\end{enumerate}
