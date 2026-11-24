@@ -162,6 +162,10 @@ These are decision-derived analogues of the arbitrage checks of Paleka et al. (2
 
 A policy that gives the same answer N at every λ in a battery is Θ-rationalizable iff some P ∈ Θ makes N optimal at λ_max. This requires, among other things, p_N ≥ λ_max/(I(N)+λ_max). So λ-blindness is observationally a *certain* Bayesian, and it is caught only on items where Θ cannot produce that much certainty.
 
+**Precise sufficient condition (2026-11-24, written for the paper's appendix).** For N ≠ Ω, take P uniform over N's leaves, so p_N = 1. Then N is optimal at every λ ≥ 0 iff max over M ⊊ N of (|M|/|N|)·I(M) ≤ I(N).
+- This holds for every node of the year/decade/century hierarchy: a century gives 0.062 and 0.01, both ≤ 0.23; a decade gives 0.1 ≤ 0.62.
+- The earlier informal phrase "rationalised by p_N = 1" needs this condition. A point mass on one leaf of N would make that leaf, not N, optimal.
+
 **Test (`revealed/large_lambda.py`, 40 items).** Adding λ = 99 to the grid raises detection of the λ-blind threshold policy only from 17% to 23%. With reliabilities allowed up to 0.99, items whose sources partly agree can support near-certainty.
 
 **Conclusion.** Detecting λ-blindness without gold needs a substantive bound on plausible credence, for example r ≤ 0.9 for a given source type. That bound must be argued for, for instance from the human survey in R2b. Menu design alone cannot supply it. Like Proposition G, this is a limit of decision-based evaluation and should be reported as such.
