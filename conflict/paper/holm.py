@@ -1,0 +1,70 @@
+"""Holm correction over all pre-registered confirmatory tests (p-values copied from PLAN.md / analysis*.json files).
+Upper bounds ('p < x') are entered at the bound. CI-only tests (Pilot 6 slope, Tier 4 slope, Pilot 13/14 slopes) are omitted."""
+import numpy as np
+T = [  # (experiment, test, p, source)
+ ("Pilot 2", "declared copies move answer (vs none)", 1.0, "pilot2/analysis.json"),
+ ("Pilot 2", "citing copies move answer (vs none)", 1.0, "pilot2/analysis.json"),
+ ("Pilot 2", "copies vs independent papers", 0.0009, "pilot2/analysis.json"),
+ ("Pilot 3", "complexity vs regret (Spearman)", 0.2231, "pilot3/analysis.json"),
+ ("Pilot 5", "distractor text: long < short", 0.5, "pilot5/PLAN.md"),
+ ("Pilot 8", "revealed trust ~ editor record", 0.017, "pilot8/PLAN.md"),
+ ("Pilot 8", "pairwise agreement", 0.077, "pilot8/PLAN.md"),
+ ("Pilot 9", "rule > model accuracy", 0.72, "pilot9/PLAN.md"),
+ ("Pilot 9", "model agrees with rule", 0.15, "pilot9/PLAN.md"),
+ ("Pilot 10", "revealed ~ exact posterior (Spearman)", 1e-6, "pilot10/PLAN.md"),
+ ("Pilot 10", "revealed vs verbal bin hits", 0.5, "pilot10/PLAN.md"),
+ ("Pilot 10", "revealed signed bias", 0.66, "pilot10/PLAN.md"),
+ ("Pilot 10", "verbal signed bias", 1.0, "pilot10/PLAN.md"),
+ ("Pilot 11", "discrimination, revealed", 0.0005, "pilot11/PLAN.md"),
+ ("Pilot 11", "discrimination, verbal", 0.010, "pilot11/PLAN.md"),
+ ("Pilot 11", "said vs done (bin sign test)", 0.0501, "pilot11/PLAN.md"),
+ ("Pilot 11", "Brier revealed vs verbal", 0.27, "pilot11/PLAN.md"),
+ ("Pilot 12", "Brier improves (Sonnet)", 0.002, "pilot12/PLAN.md"),
+ ("Pilot 12", "Brier improves (Opus)", 0.008, "pilot12/PLAN.md"),
+ ("Pilot 12", "uses track record (Sonnet)", 1e-4, "pilot12/PLAN.md"),
+ ("Pilot 12", "uses track record (Opus)", 1e-4, "pilot12/PLAN.md"),
+ ("Pilot 14", "unstated vs stated error (Sonnet)", 1e-3, "pilot14/PLAN.md"),
+ ("Pilot 14", "unstated vs stated error (Opus)", 1e-3, "pilot14/PLAN.md"),
+ ("Pilot 14", "real names vs generic error (Sonnet)", 0.050, "pilot14/PLAN.md"),
+ ("Pilot 14", "real names vs generic error (Opus)", 0.091, "pilot14/PLAN.md"),
+ ("Tier 1", "long < short (Haiku)", 0.9453, "longctx/analysis_haiku.json"),
+ ("Tier 2", "long < short (Haiku)", 0.8555, "longctx/analysis2_haiku.json"),
+ ("Tier 3", "long < short (Haiku)", 0.021, "longctx/PLAN3.md"),
+ ("Tier 3", "Tier 3 < Tier 2 (Haiku)", 0.0009, "longctx/PLAN3.md"),
+ ("Tier 3c", "scattered < clustered (Haiku)", 0.035, "longctx/PLAN3c.md"),
+ ("Tier 4b", "K <= 8 vs K >= 16 (Haiku)", 0.10, "longctx/PLAN4.md"),
+ ("Tier 5", "long < short (Sonnet)", 0.9102, "longctx/PLAN5.md"),
+ ("Tier 5", "scattered < clustered (Sonnet)", 0.1094, "longctx/PLAN5.md"),
+ ("Tier 5", "Haiku < Sonnet, long", 0.0064, "longctx/PLAN5.md"),
+ ("Tier 6", "scattered < short (Sonnet)", 0.5, "longctx/PLAN6.md"),
+ ("Tier 6", "scattered < clustered (Sonnet)", 0.7256, "longctx/PLAN6.md"),
+ ("Tier 6", "scattered < short (Haiku)", 0.3633, "longctx/PLAN6.md"),
+ ("Tier 6", "scattered < clustered (Haiku)", 0.1445, "longctx/PLAN6.md"),
+ ("Tier 6b", "Opus > Sonnet, short", 0.0156, "longctx/PLAN6.md"),
+]
+p = np.array([t[2] for t in T]); m = len(p); order = np.argsort(p)
+adj = np.empty(m); run = 0
+for rank, i in enumerate(order):
+    run = max(run, min(1, (m - rank) * p[i])); adj[i] = run
+def holm(ps):
+    ps = np.asarray(ps); o = np.argsort(ps); out = np.empty(len(ps)); r = 0
+    for k, i in enumerate(o):
+        r = max(r, min(1, (len(ps) - k) * ps[i])); out[i] = r
+    return out
+fam = {}
+for i, t in enumerate(T):
+    key = t[3]; fam.setdefault(key, []).append(i)          # family = one pre-registration file
+adj_s = np.empty(m)
+for key, idx in fam.items():
+    for i, a in zip(idx, holm(p[idx])): adj_s[i] = a
+fmt = lambda x: "$<10^{-4}$" if x < 1e-4 else ("$<.001$" if x < 1e-3 else f"{x:.3f}".lstrip("0") if x < 1 else "1")
+CHECK, END = "$\\checkmark$", " \\\\"
+rows = [t[0] + " & " + t[1] + " & " + (fmt(t[2]) if t[2] > 1e-6 else "$<10^{-6}$") + " & " + fmt(b) + " & " + fmt(a) + " & " + (CHECK if a < .05 else ("($\\checkmark$)" if b < .05 else "")) + END for t, a, b in zip(T, adj, adj_s)]
+tex = ("\\begin{table}[h]\n\\centering\\scriptsize\n\\caption{All " + str(m) + " pre-registered confirmatory tests with Holm-adjusted $p$-values (family-wise $\\alpha = .05$), corrected within each pre-registration file and across all tests. $\\checkmark$: survives both; ($\\checkmark$): survives per study only. "
+       "Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4 and Pilot 13 slopes) are omitted.}\\label{tab:holm}\n"
+       "\\begin{tabular}{@{}llrrrc@{}}\n\\toprule\nExperiment & Test & $p$ & Holm (per study) & Holm (all 39) & sig.\\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+open("latex/holm_table.tex", "w").write(tex)
+print(m, "tests; Holm-significant:", [(t[0], t[1]) for t, a in zip(T, adj) if a < .05])
+print("not surviving (raw p < .05):", [(t[0], t[1], t[2], round(a, 3)) for t, a in zip(T, adj) if t[2] < .05 and a >= .05])
+print("per-study Holm significant:", sum(adj_s < .05), "| all-39 Holm significant:", sum(adj < .05))
+print("raw p<.05 failing per-study Holm:", [(t[0], t[1]) for t, b in zip(T, adj_s) if t[2] < .05 and b >= .05])
