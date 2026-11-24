@@ -84,7 +84,7 @@ Risk = how likely a reviewer says "this has been done" about some *component* of
 
 ### (b) Gold-free consistency / coherence / revealed-preference tests
 
-1. **MEDIUM: Fluri, Paleka, Tramèr. "Evaluating Superhuman Models with Consistency Checks." arXiv:2306.09983.** The arXiv page lists no venue; I believe it appeared at SaTML 2024, but that is **unverified**. https://arxiv.org/abs/2306.09983
+1. **MEDIUM: Fluri, Paleka, Tramèr. "Evaluating Superhuman Models with Consistency Checks." arXiv:2306.09983.** Venue: NeurIPS 2023 (verified 2026-11-24 via the NeurIPS virtual page; not SaTML as first guessed). https://arxiv.org/abs/2306.09983
    It proposes logical consistency checks as evaluation without ground truth, applied to chess, forecasting (e.g., non-monotonic forecasts) and legal judgments. *Overlap:* the general framing of your six checks, including monotonicity checks. Cite it; your checks are domain instances of this framework.
 
 2. **MEDIUM: Paleka et al. "Consistency Checks for Language Model Forecasters." arXiv:2412.18544** (the arXiv comment says "Submitted to ICLR 2025"; acceptance **unverified**). https://arxiv.org/abs/2412.18544
