@@ -25,3 +25,8 @@ Written 2026-11-24, before any Tier 8 response. Replication start time (UTC): **
 **Exploratory.**
 - Ideal rates per arm, with a unit-cluster bootstrap CI on the difference.
 - Pooled with the original Tier 3/3c data.
+
+**Timestamp note.**
+- This plan and `analyze8.py` were written before launch.
+- They were committed to the public repository as `8005be7` at 18:48:44Z, about 2 minutes after the subject launch at 18:46:27Z, and before any Tier 8 response was examined.
+- The analysis script was sanity-checked only on pre-T0 (Tier 3/3c) transcripts, through a copy with an earlier cutoff.
