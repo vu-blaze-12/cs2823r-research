@@ -30,7 +30,7 @@
 - Our hull and non-nesting results show that the *ideal* answer itself need not coarsen monotonically. So "coarsens with λ" is the wrong compliance test; the valid one is "no strict refinement".
 
 **Gold-free evaluation.**
-- Consistency checks (Fluri, Paleka & Tramèr 2023†) and arbitrage-based forecaster consistency, which predicts later Brier scores (Paleka et al. 2024†).
+- Consistency checks (Fluri, Paleka & Tramèr, NeurIPS 2023; verified) and arbitrage-based forecaster consistency, which predicts later Brier scores (Paleka et al. 2024†).
 - Revealed-preference tests of model rationality (Chen et al. PNAS 2023†; Andrews 2026†, theory only).
 - Incoherent probability judgments (Zhu & Griffiths 2024†).
 - Our LP gives *quantitative* gold-free regret bounds (Θ-regret) with explicit identification limits, rather than binary violations.
