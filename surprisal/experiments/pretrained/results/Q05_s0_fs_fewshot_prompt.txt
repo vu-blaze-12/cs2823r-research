@@ -1,0 +1,28 @@
+Task: from Jill to Ralph in at most 4 steps.
+Path: Jill, teacher Alice, doctor Ralph.
+
+Task: from John to Jane in at most 4 steps.
+Path: John, employer Ivy, neighbor Fiona, parent Carol, parent Jane.
+
+Task: from Phil to Jerry in at most 4 steps.
+Path: Phil, teacher Iris, neighbor Ann, friend Jeff, neighbor Jerry.
+
+Task: from Kevin to Holly in at most 4 steps.
+Define gamma as: take the neighbor, then the friend.
+Path: Kevin, teacher Iris, gamma: neighbor Ann then friend Jeff, gamma: neighbor Jerry then friend Julie, teacher Holly.
+
+Task: from Iris to Beth in at most 4 steps.
+Path: Iris, neighbor Ann, employer Elaine, parent Joe, teacher Beth.
+
+Task: from Dave to Amy in at most 4 steps.
+Define delta as: take the doctor, then the teacher.
+Path: Dave, parent Sam, doctor Rosa, delta: doctor Alex then teacher Wayne, delta: doctor Zoe then teacher Amy.
+
+Task: from Roger to Ruth in at most 4 steps.
+Define gamma as: take the neighbor, then the doctor.
+Path: Roger, employer Kelly, gamma: neighbor Karen then doctor Grace, gamma: neighbor Stuart then doctor Ruth.
+
+Task: from Helen to Emma in at most 4 steps.
+Define alpha as: take the neighbor, then the doctor.
+Path: Helen, neighbor Lewis, alpha: neighbor Sandra then doctor Irene, employer Erin, parent Emma.
+

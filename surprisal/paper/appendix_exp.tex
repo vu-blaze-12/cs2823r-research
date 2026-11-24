@@ -1,0 +1,519 @@
+\section{Synthetic world: details}\label{app:synthetic}
+\paragraph{Schedule-free replicate.} A constant-LR, zero-weight-decay run on graph seed 1 (XM3nowdr1) replicates the rise ($+9.9$ $\ci{+7.5}{+12.3}$ bits, 1k$\to$12k). Its late-minus-early rate difference is $+2.0$ $\ci{+0.3}{+3.7}$ bits per doubling, and its late rate is 3.9 $\ci{2.4}{5.3}$, above the counting rate. On graph seed 0 (XM3nowd) the difference is $+0.16$ $\ci{-1.4}{+1.7}$; its parameter norm grows ($63\to117\to193$ at 0.5k, 4k, 12k). Late acceleration therefore does not require the cosine schedule, but it is not reliable across graphs (nor in the reaction world, App.~\ref{app:world2}).
+
+\paragraph{Logit gap as a hardening marker.} The first-token logit gap on gap queries rises in every run, including under label smoothing (XM3ls: $5.1\to5.7$ nats). It is therefore not a clean marker of interpolation-driven hardening. From 8k to 12k it rises from 5.9 to 6.9 nats in XM3 and from 6.0 to 7.6 in XM3L.
+
+
+All numbers in this section come from \texttt{experiments/synthetic/RESULTS.md} and \texttt{results/*.csv}, \texttt{results/summary.json}.
+
+\paragraph{World and corpus.} The hidden digraph has $n=200$ entities and out-degree 3. Each node's 3 out-edges carry distinct labels from $R=6$, so a step is a relation choice and the next node is a memorised lookup. The graph has 600 edges. A derivation is written \texttt{BOS Q A B SEP A $r_1$ $X_1$ \dots\ $r_k$ B EOS}. The corpus contains all 600 single-edge facts (25\% of sequences) and derivations for a random 50\% of pairs at distance $\le4$ (8{,}351 pairs), each with a fresh uniformly random shortest path. Held-out queries are 60 pairs per $k=1..6$; those at $k=5,6$ exceed every corpus derivation. $D_{\rm short}$ requires a valid minimal-length derivation; $D_{\rm any}$ accepts any valid path of at most 12 steps.
+
+\paragraph{Models and training.} Models are pre-LN decoder-only transformers with GELU MLPs and tied embeddings. They have no positional embeddings; instead each block has a learned causal token shift, and a role embedding marks the two query slots. The model sizes are S ($d{=}128$, 3 layers, 0.67M parameters), M ($d{=}256$, 4 layers, 3.5M) and L ($d{=}384$, 6 layers). In the concept world, the size-L run (XM3L) has 11.6M parameters. Training uses AdamW ($\beta=(0.9,0.98)$, weight decay 0.1 unless stated), learning rate $10^{-3}$ ($6\times10^{-4}$ for L), 500 warm-up steps, cosine decay to 5\%, batch 256 and 12k steps, with loss on derivation tokens only. In the concept world 12k steps are about 150 passes over the 15{,}163 derivations. XM3ls is XM3 with label smoothing $\varepsilon=0.05$ on the cross-entropy and is otherwise identical (world, seed, optimiser, schedule). There is one model seed per configuration.
+
+\paragraph{Measurement.} $S(D\mid q)$ is estimated from $N=2048$ samples at $T=1$ with Clopper--Pearson intervals. When 0/$N$ samples succeed we report the one-sided bound $S>\log_2N-\log_2\ln(1/0.05)$. Exact $S(D_{\rm short}\mid q)$ is the sum of teacher-forced probabilities over all shortest paths. Two sanity checks pass: teacher-forced and sampled prefix frequencies correlate at 0.9999, and edge recall is 600/600.
+
+\begin{table}[h]
+\centering\small
+\caption{E1: distance vs.\ depth (model M, 60 held-out queries per $k$, bits).}\label{tab:e1}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+$k$ & 1 & 2 & 3 & 4 & 5 & 6\\\midrule
+$D_{\rm any}$ pooled & 0.01 & 0.00 & 0.01 & 0.09 & 0.24 & 0.58\\
+$D_{\rm short}$ pooled (exact) & 0.01 & 0.06 & 0.06 & 0.76 & 0.86 & 1.57\\
+$D_{\rm short}$ median (exact) & 0.00 & 0.00 & 0.00 & 0.70 & 0.85 & 3.22\\
+$D_{\rm short}$ mean (exact) & 0.01 & 0.36 & 0.08 & 1.99 & 3.66 & 7.78\\
+memoriser, $D_{\rm short}$ pooled & 0 & 0 & 0.02 & 0.30 & 0.40 & 1.17\\
+uniform walk on a shortest path (median) & 1.58 & 3.17 & 4.75 & 6.34 & 6.92 & 8.51\\
+$P$(first step on a shortest path) & 1.00 & 0.96 & 0.97 & 0.62 & 0.68 & 0.62\\
+\bottomrule
+\end{tabular}}
+\end{table}
+OLS slopes of exact per-query $S(D_{\rm short})$ on $k$ are 0.57 $\ci{0.31}{0.84}$ bits/step inside corpus depth ($k=1..4$) and 2.89 $\ci{1.66}{4.25}$ beyond it ($k=4..6$). The ``corpus memoriser'' baseline moves to the neighbour with the smallest distance to $B$ observed on any corpus derivation. The model tracks this baseline, which is consistent with learning observed rather than transitive reachability~\citep{wang2024alpine}. Single queries reach 46.7 bits, worse than uniform guessing. Since $\Ss=0$ here, the sandwich gives $\Sm\le\KL$, which holds on 360/360 queries.
+
+\paragraph{E4: hints.} Hints force the first $j$ waypoints of a random shortest path, with 1{,}024 hinted samples each. We analyse $D_{\rm short}$ rows with $S>1$ bit, uncensored and $j<k$ ($n=277$). Bottleneck rows ($n=151$, unique shortest path) have median $S(h\mid q)=2.19$, median $V=2.11$ and median slack $-0.01$ $\ci{-0.07}{0.03}$ (IQR), with $\hat\nu=1.00$. Multi-route rows ($n=126$) have median slack 2.36 (IQR $[0.09,8.59]$) and $\hat\nu=0.23$. The bound $V\le S(h\mid q)$ holds in 97\% of rows within the sampling CI.
+
+\paragraph{E3 along training (model M).} On held-out pairs, distance is a hockey stick at the corpus frontier (Table~\ref{tab:e1}). Paired query-bootstrap changes from 1.5k to 12k steps: at $k\le3$, $\Delta S=-0.06$ $\ci{-0.25}{0.12}$; at $k=5$--6, $\Delta S=+0.63$ $\ci{-0.61}{1.95}$ and $\Delta\KL=+2.07$ $\ci{0.74}{3.43}$. From 4k to 12k at $k\le3$: $\Delta S=-0.17$ $\ci{-0.36}{-0.02}$ and $\Delta\KL=-0.17$ $\ci{-0.37}{-0.03}$. The decomposition $\KL-S=+1.44$ $\ci{0.68}{2.29}$ at $k=5$--6 vs.\ $-0.03$ $\ci{-0.08}{0.00}$ at $k\le3$ comes from \texttt{notes/theorems.md} \S II.3, which uses a separate bootstrap (its $\Delta\KL$ CI is $[0.77,3.45]$). So about 70\% of the KL rise beyond the frontier is mode collapse onto fewer equally short routes (Thm.~\ref{thm:horizon}(c)), not lost distance (moved from \S\ref{sec:synthetic}).
+
+\paragraph{E2: the concept world and its history.} A concept $c=(r_x,r_y)$ is defined by \texttt{DEF m $r_x$ $r_y$} and then used as one budgeted step. The step budget is $K=4$, and there are 80 held-out items per type. The corpus has 15{,}163 derivations (50\% of eligible base and macro pairs with $d\le8$) plus all edge facts. The world went through three formats. In \textbf{v1} (\texttt{m Y}, an implicit two-hop step), a forced correct new definition gave success 0.00, with 59\% of samples making an invalid step. That measured implicit composition (cf.\ \citealp{wang2024grokked}), not a conceptual gap. In \textbf{v2} (\texttt{m Z Y}, XM2), the acceptance test passed at step 4k (forced solving definition 0.14, placebo 0.000), but along training the forced success was only 0.07--0.09 against 0.27--0.53 for a forced corpus definition (Table~\ref{tab:xm2}). \textbf{v3} (\texttt{m $r_x$ Z $r_y$ Y}, XM3) is fully explicit and is the format used in the main text. Its gate also fails (0.08 vs.\ 0.63).
+
+\begin{table}[h]
+\centering\small
+\caption{XM2 (v2) along training; 80 items per type. DEF$_{\rm new}$: a solving never-used definition, forced; DEF$_{\rm corpus}$: a corpus definition, forced. Change from 1k to 6k in gap $S$: $+3.5$ $\ci{1.6}{5.5}$ bits.}\label{tab:xm2}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+step & base $S$ & macro $S$ & gap $S$ & $\Pm$(solving DEF) & gap: $P(D\mid$DEF$_{\rm new})$ & macro: $P(D\mid$DEF$_{\rm corpus})$\\\midrule
+250 & 8.11 & 16.3 & 26.6 & $8.7\times10^{-4}$ & 0.000 & 0.000\\
+1000 & 0.74 & 4.85 & 14.2 & $4.1\times10^{-4}$ & 0.087 & 0.27\\
+2000 & 0.54 & 3.90 & 17.7 & $9.3\times10^{-5}$ & 0.070 & 0.38\\
+4000 & 0.37 & 2.83 & 18.7 & $6.4\times10^{-5}$ & 0.074 & 0.49\\
+6000 & 0.31 & 2.72 & 17.6 & $4.5\times10^{-5}$ & 0.083 & 0.53\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{XM3 protocol and estimator.} Each run uses 30 gap items and $N=512$ samples, with 64 forced samples per (solving concept, symbol) cell. The reported $\Sm$ is the stratified estimate $-\log_2\sum_{c,m}\Pm(\texttt{DEF}\,m\,c\mid q)\,\hat p_{cm}$ (\texttt{S\_strat}), which Eq.~\ref{eq:invexp} splits into invention and weighted exploitation bits. If all $\hat p_{cm}=0$, we use the one-sided 95\% bound \texttt{S\_strat\_lb\_if\_zero}. CIs come from a paired item bootstrap (4{,}000 resamples) between steps 1k and 12k. An earlier draft used the \emph{unweighted} mean of $\hat p_{cm}$ for exploitation and floored it at $0.5/64$ per item, which is neither the identity nor a bound; per item it differed from the weighted estimate by up to 26 bits (medians agree within 0.2 bits). All main-text numbers use the weighted estimator. Censored items (1k/12k): XM3 8/20, XM3r1 7/11, XM3L 11/19, XM3wd5 4/19, XM3ls 7/18; items censored only at 12k: 12, 4, 8, 15, 11. On items uncensored at both checkpoints, the paired change in weighted exploitation bits is $+2.0$ $\ci{-2.5}{+8.4}$ (XM3, $n=10$), $-0.5$ $\ci{-1.8}{+0.8}$ (XM3r1, $n=19$), $-0.2$ $\ci{-1.9}{+1.6}$ (XM3L, $n=11$) and $+1.0$ $\ci{-1.1}{+3.2}$ (XM3wd5, $n=11$). This subset is selected (items that stay solvable), so the overall exploitation change is not identified. The breadth matrix is 30 items $\times$ 36 definitions $\times$ 64 samples per cell; its AUC is 0.62 ($p=5\times10^{-27}$), and concepts that solve more items help more items ($r=0.63$).
+
+\paragraph{Mechanism controls.} \emph{Decomposition.} Invention bits $=-\log_2\Pm(\text{any never-used DEF})+$ selection bits, with selection $=-\log_2[\Pm(\text{solving DEF})/\Pm(\text{any never-used DEF})]$. The chance level of selection is $-\log_2(n_{\rm solving}/18)$, averaged over items. \emph{Counting baseline} (\texttt{ngram\_baseline.py}). A Witten--Bell interpolated trigram over the training token stream (positions with a training loss only), with counts at step $s$ obtained by scaling the counts of the first 500 steps by $s/500$; this is exact in expectation because $\Ps$ never emits the unseen events. Invention bits are computed on the same 30 gap items.
+
+\begin{table}[h]
+\centering\small
+\caption{Mechanism diagnostics on the 30 gap items (means). Inv.: invention bits; new: bits for writing any never-used definition; sel.: selection bits (chance 3.38 for XM3); $\|\theta\|$: parameter norm; gap: first-token logit gap (nats). Bottom: invention bits per doubling of steps over successive intervals.}\label{tab:mech}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+XM3, step & 500 & 1k & 2k & 4k & 8k & 12k\\\midrule
+inv.\ & 10.96 & 14.51 & 16.22 & 18.37 & 21.98 & 25.36\\
+new & 7.55 & 10.21 & 11.45 & 12.54 & 14.93 & 16.24\\
+sel.\ & 3.40 & 4.30 & 4.77 & 5.83 & 7.05 & 9.12\\
+$\|\theta\|$ & 63.0 & 71.4 & 84.5 & 99.1 & 103.9 & 102.0\\
+gap (nats) & 1.50 & 1.45 & 3.74 & 4.05 & 5.92 & 6.87\\\midrule
+bits/doubling & & 0.5--1k & 1--2k & 2--4k & 4--8k & 8--12k\\
+XM3 & & 3.56 & 1.71 & 2.15 & 3.61 & 5.78\\
+XM3r1 & & 1.98 & 0.69 & 3.45 & 2.77 & 6.02\\
+XM3L & & 3.38 & 0.59 & 3.77 & 3.70 & 5.33\\
+XM3wd5 & & 2.35 & 0.59 & 2.48 & 2.61 & 6.02\\
+XM3ls & & 1.53 & 0.45 & 2.54 & 0.82 & 0.64\\
+counting & & 1.98 & 1.99 & 2.00 & 2.00 & 2.00\\
+\bottomrule
+\end{tabular}
+\end{table}
+From step 500 to 12k, the any-new term rises by $+7.5$, $+10.5$ and $+6.8$ bits and selection by $+4.9$, $+4.0$ and $+4.7$ bits in XM3r1, XM3L and XM3wd5; selection ends 4.4--5.7 bits above its chance level in all four interpolating runs (XM3s2: any-new $+8.7$ bits, selection 5.1 bits above chance). The parameter norm plateaus after 8k in all runs (XM3r1 $104.0\to102.3$, XM3L $135.5\to134.4$, XM3wd5 $79.3\to77.8$, XM3ls $108.2\to107.5$). In XM3ls the any-new term rises by only $+3.4$ $\ci{+2.7}{+4.2}$ bits from 500 to 12k, against $+8.7$ $\ci{+7.0}{+10.5}$ in XM3; its base success at 12k is 0.52 (XM3: 0.85). The label-smoothing control replicates on a second graph and seed: invention bits change by $+1.6$ $\ci{-0.1}{+3.1}$ from 4k to 12k, against $+6.3$ $\ci{+4.2}{+8.3}$ for XM3r1, and the smoothed run is 6.9 $\ci{4.5}{9.3}$ bits closer to gap discoveries at 12k.
+
+\paragraph{Size.} The paired XM3L $-$ XM3 gap distance at matched steps is $-0.3$ $\ci{-1.5}{+1.0}$, $+0.9$ $\ci{-0.8}{+2.6}$ and $-0.9$ $\ci{-3.4}{+1.6}$ bits at 1k, 4k and 12k.
+
+\paragraph{Weight decay.} XM3wd5 ends at 22.6 invention bits (XM3: 25.4). Paired XM3wd5 $-$ XM3 invention bits at 12k: $-2.80$ bits; paired $t$-test $p=0.06$ (95\% CI $\ci{-5.7}{+0.1}$), Wilcoxon $p=0.05$; the percentile item bootstrap gives $\ci{-5.5}{-0.1}$, so the level difference is borderline. At 1k the runs already differ by $-1.2$ $\ci{-1.7}{-0.5}$, and the difference in the 1k$\to$12k rise is $-1.6$ $\ci{-4.3}{+1.1}$.
+
+\paragraph{Measurement checks on model M (E1/E4).} The Prop.~\ref{prop:pmi} identity $V=S(h\mid q)+\log_2\hat\nu$ holds with a median $|$residual$|$ of 0.07 bits; it is an identity, so this checks the estimators. Bottleneck waypoints are worth their full surprisal (median slack $-0.01$), while multi-route waypoints have $\hat\nu\approx0.23$. The model's necessity is bimodal (0 or 1) where the graph's share is 1/3--1/2, so necessity belongs to the model, not the world. Ladder increments average $2.95, 0.95, 0, 0$ bits: nearly all bits sit in the first step outside the frontier. A checker therefore saves only about 2 bits at $k=6$, and the heterogeneity identity (Prop.~\ref{prop:hetero}) predicts the per-query saving to within 0.22 bits on homogeneous queries (App.~\ref{app:numerics}). The per-query mean distance beyond the frontier is heavy-tailed, reaching 7.8 bits at $k=6$ (Table~\ref{tab:e1}).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig1_E1_depth.png}
+\caption{E1: distance vs.\ depth for $D_{\rm any}$ (left) and $D_{\rm short}$ (middle), and per-query exact $S(D_{\rm short})$ with the T-A bound $\KL(\Ps\|\Pm)$ (right). Shading marks $k>k_{\rm train}$.}\label{fig:e1}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2_E4_hints.png}
+\caption{E4: hint value vs.\ waypoint surprisal (left), the identity $V=S(h\mid q)+\log_2\hat\nu$ (middle), and model necessity vs.\ the graph's share of shortest paths (right). The model's necessity is bimodal.}\label{fig:e4}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/fig_E3_training_steps.png}
+\caption{E3: exact distance (left) and imitation KL (right) on held-out queries along training (model M).}\label{fig:e3}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/fig3_subgoals.png}
+\caption{Outcome-only vs.\ checker-guided search cost by depth (model M). The mean saving at $k=6$ is 2.1 bits, and on 17\% of $k=6$ queries the checker is worse (commit traps, Prop.~\ref{prop:hetero}).}\label{fig:subgoals}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_E2_horizon_XM3_XM3wd5.png}
+\caption{Weight decay 0.5 (XM3wd5, dashed) vs.\ 0.1 (XM3, solid), plotted with the earlier unweighted exploitation estimator (invention bits are exact and unaffected). The difference in the rise is not significant, and there is no plateau by 12k steps.}\label{fig:wd}
+\end{figure}
+
+\clearpage
+\section{A second world: abelian reactions}\label{app:world2}
+
+All numbers in this section come from \texttt{experiments/synthetic2/DESIGN.md} and \texttt{RESULTS.md}.
+
+\paragraph{Why this world.} In the graph world, using a primitive requires knowing where it leads in a memorised graph, so a definition the model has never planned with is of little use, and the forced-definition gate fails (\S\ref{sec:synthetic}). The reaction world is \emph{abelian and explicit}: the state is a vector of species counts written out after every step, and whether a primitive helps, and how often to use it, follows from the definition and the residual $t-\text{state}$. If the gate passes here, the invention/exploitation split is clean, and a horizon here is not an artefact of the graph world's exploitation gap.
+
+\paragraph{World (shared by v1 and v2).} A mixture is $d=4$ species counts in $\{0,\dots,9\}$, written as $d$ tokens. There are $2d=8$ hidden base reactions $o_r$, each changing one species by $\pm1$; the map $r\mapsto(\text{species},\text{sign})$ is a hidden random permutation, learned only from the corpus. A paper is \texttt{BOS Q $s_1..s_d$ $t_1..t_d$ SEP [DEF m $o_x$ $o_y$ \dots] step \dots\ step EOS}. A base step is \texttt{$o_r$ S}, with $S$ the full new mixture; a macro step writes each constituent reaction and intermediate mixture, \texttt{m $o_x$ S1 $o_y$ S2 \dots}, and counts as \emph{one} step against the budget $K$. The verifier is exact: every written mixture must equal the previous one plus the named reaction's effect and stay in range, a macro step must copy the definition's reactions in order, and the trace must end at $t$ with $1\le$ steps $\le K$; any order of steps is accepted.
+
+\emph{Corpus process $\Ps$.} If the base length $L=|t-s|_1\le K$, the paper has no definition. Otherwise, if a known concept reaches $t$ within $K$, one is chosen uniformly among those of minimal length, with a uniform macro symbol, the definition in canonical order, and a uniformly random ordering of the steps. Otherwise (a gap), $\Ps$ writes the shortest base derivation, which exceeds the budget and fails. $\log_2\Ps(\text{trace})$ is exact (a multinomial count of orderings); against 40k samples, frequencies match and the support sums to 1. \emph{Items.} 40 held-out $(s,t)$ pairs per type in the evaluation, all with $L\le10$: \emph{base} ($L\le K$, $\Ss=0$), \emph{comb} ($L>K$, a known concept solves it, $\Ss=0$) and \emph{gap} (only a new concept solves it, $\Ss=\infty$). For gap items $\Pm(D\mid q)=\sum_{\text{solving DEF}}\Pm(\texttt{DEF}\mid q)\Pm(D\mid q,\texttt{DEF})$ exactly, as in Eq.~\ref{eq:invexp}.
+
+\emph{Model and training.} The graph-world GPT, unchanged, plus learned absolute position embeddings: the next step depends on the \emph{latest} mixture, which the position-free model with token shift cannot locate. Evaluation never exceeds training lengths. The model has 3.47M parameters ($d=256$, 4 layers, 8 heads) and uses the XM3 recipe (AdamW, weight decay 0.1, cosine schedule, 12k steps; checkpoints at 0.5k, 1k, 2k, 4k, 8k, 12k). Runs: RW2 (world seed 0, model seed 0), RW2r1 (world seed 1, model seed 1) and RW2ls (label smoothing 0.05, otherwise as RW2).
+
+\paragraph{v1: the gate failed.} v1 had 32 pair concepts (24 two-species pairs and 8 doubles), split 16 known and 16 new at random, with $K=6$. Its gate ratio was 0.28 $\ci{0.18}{0.41}$ at 1k and 0.19 at 2k (Table~\ref{tab:w2gate}), falling as training improved known-macro use. The model \emph{executed} new macros correctly (invalid mixtures were rare) but did not \emph{plan} with them: with a known macro forced it wrote exactly the needed number of uses (2.42 vs.\ 2.42), while with a new macro it under-used it (2.18 vs.\ 3.0), spent unit steps on species the macro already covered, stopped at its learned 6-step length and ended at the wrong mixture. This is the graph world's failure: with only 16 corpus macros, each is learned as a memorised token with its own ``when to use'' rule rather than by reading the definition.
+
+\paragraph{v2: the world used in \S\ref{sec:synthetic}.} Three changes. \emph{(1) A large primitive pool.} A concept is a multiset of 2--3 base reactions that never moves a species both ways; there are 120, a use saves (size$-1$) steps, and $K=5$. $\Ps$ picks uniformly among the known concepts of minimal length, and all 92 known concepts occur in the corpus (mean tie set 2.7 per paper), so a memorised per-macro rule does not pay and reading the definition does. \emph{(2) A held-out structural class.} NEW is every concept that touches \emph{both} species 0 and 1 (28 concepts: an operator pair the corpus never composes, for any signs or sizes); KNOWN is the other 92. Each new concept is inferable from corpus material (its reactions are all used, and compositions touching species 0, or species 1, are both common), but $\Ps$ never defines or uses one. \emph{(3) A normal form.} Papers write all compound steps first, then the unit reactions in uniformly random order; $\Ps$ is uniform over shortest normal-form derivations (exact), and the verifier still accepts any order. ``Use $m$ again?'' becomes a local test on the residual. The definition line is closed by \texttt{SEP}, since its length varies.
+
+\begin{table}[h]
+\centering\small
+\caption{Reaction world: the forced-definition gate (forced solving new definition on gap items $\ge0.5\times$ forced known definition on comb items; placebos must not help). Top: \texttt{gate2.py}, 30 comb $+$ 30 gap items. Bottom: the ratio along training (\texttt{evaluate2.py}, 40 items).}\label{tab:w2gate}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & known DEF (comb) & solving new DEF (gap) & ratio & placebo new DEF (gap) & irrelevant new DEF (base; unforced)\\\midrule
+v1, 1k & 0.51 & 0.14 & 0.28 & 0 & 0.23 (0.87)\\
+v1, 2k & 0.73 & 0.14 & 0.19 & 0 & 0.27 (0.96)\\
+v2 (RW2), 1k & 0.86 & 0.76 & \textbf{0.88} & \textbf{0} & 0.03 (0.89)\\
+\bottomrule
+\end{tabular}}
+
+\smallskip
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ratio, step & 0.5k & 1k & 2k & 4k & 8k & 12k\\\midrule
+RW2 & 0.89 & 0.89 & 0.71 & 0.71 & 0.59 & 0.54\\
+RW2r1 & --- & 0.74 & --- & 0.59 & --- & 0.40\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Gate.} v2 passes at 0.88 (Table~\ref{tab:w2gate}). Placebo definitions give 0 on gap items, structurally; on base items an irrelevant definition hurts. Along training the ratio drifts down, and RW2r1 falls below the gate at 12k: a weak exploitation horizon appears late. In the graph world the gate failed at every checkpoint ($\approx0.13$).
+
+\paragraph{Measurement.} $\Sm$ is estimated from $N=512$ samples at $T=1$, censored at $0.5/N$. Invention bits are $-\log_2\Pm(\text{any solving DEF})$, exact by teacher forcing over all orders and symbols. Exploitation bits are $-\log_2\Pm(D\mid q,\text{canonical solving DEF forced})$ from 64 forced samples per solving definition string, floored at $0.5/64$ when there are no successes. \texttt{S\_strat} is the exact-weighted stratified $\Sm$ over all solving definition strings, with a censored lower bound. Invention splits into any-new bits plus selection bits, with chance $-\log_2(|C_i|/|C_{\rm new}|)$. $\KL(\Ps\|\Pm\mid q)$ uses exact $\log\Ps$ per trace and Monte Carlo over 128 $\Ps$ traces (the support is up to $\sim10^5$ orderings; standard error $<1$ bit). CIs are paired item-bootstrap 95\% intervals (4{,}000 resamples). At most 7.5\% of gap items are censored at any checkpoint, in either the exploitation term or \texttt{S\_strat}.
+
+\begin{table}[h]
+\centering\small
+\caption{Reaction world, RW2: per-item means (bits). Sel.: selection bits (chance 4.73). KL: $\KL(\Ps\|\Pm)$ on gap and comb queries.}\label{tab:w2}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}rrrrrrrrrrr@{}}
+\toprule
+step & base $S$ & comb $S$ & gap $S$ & invention & exploit. & \texttt{S\_strat} & any-new & sel. & KL gap & KL comb\\\midrule
+500 & 1.81 & 3.39 & 7.98 & 5.75 & 2.24 & 8.19 & 5.11 & 0.64 & 56.4 & 4.5\\
+1k & 0.17 & 0.92 & 8.68 & 8.07 & 0.62 & 8.71 & 7.33 & 0.74 & 53.9 & 1.6\\
+2k & 0.06 & 0.27 & 12.42 & 11.04 & 1.37 & 12.66 & 9.81 & 1.23 & 78.8 & 0.8\\
+4k & 0.03 & 0.35 & 15.09 & 13.98 & 1.11 & 15.12 & 11.56 & 2.42 & 82.8 & 1.0\\
+8k & 0.01 & 0.02 & 15.33 & 13.48 & 1.85 & 15.79 & 10.93 & 2.55 & 112.4 & 0.08\\
+12k & 0.002 & 0.008 & 18.16 & 16.03 & 2.13 & 19.59 & 13.96 & 2.07 & 111.6 & 0.02\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Results (Table~\ref{tab:w2}, Fig.~\ref{fig:world2}).} \emph{(a) Gap distance rises while combinational distance falls, in both seeds.} From 1k to 12k, gap $S$ rises by $+9.5$ $\ci{+8.1}{+10.8}$ in RW2 (39/40 items) and $+6.4$ $\ci{+5.1}{+7.7}$ in RW2r1 (37/40); \texttt{S\_strat} by $+10.9$ $\ci{+8.8}{+13.2}$ and $+7.6$ $\ci{+6.3}{+9.0}$. Comb $S$ falls by $-0.91$ $\ci{-1.19}{-0.65}$ (0/40 rising) and $-1.05$ $\ci{-1.55}{-0.66}$, base $S$ by $-0.17$ $\ci{-0.25}{-0.10}$ and $-0.08$ $\ci{-0.10}{-0.06}$; the gap$-$comb contrast is $+10.4$ $\ci{+9.0}{+11.8}$ and $+7.4$ $\ci{+6.1}{+8.8}$. From step 500, comb $S$ falls from 3.4 to 0.01 bits.
+
+\emph{(b) The rise is mostly, but not entirely, invention.} Invention bits rise by $+8.0$ $\ci{+6.8}{+9.2}$ (84\% of the rise; 38/40 items) in RW2 and $+4.3$ $\ci{+3.2}{+5.4}$ (67\%) in RW2r1; exploitation bits by $+1.5$ $\ci{+0.8}{+2.3}$ and $+2.1$ $\ci{+1.1}{+3.1}$. Of the invention rise in RW2, any-new contributes $+6.6$ $\ci{+5.5}{+7.8}$ and selection $+1.3$ $\ci{+0.9}{+1.7}$ (RW2r1: $+3.9$ and $+0.35$ $\ci{-0.09}{+0.97}$): most of the rise comes from writing \emph{any} never-used composition less often. Unhinted gap success falls from 1.1\% at step 500 to exactly 0 from 4k on.
+
+\emph{(c) Selection starts far above chance and erodes.} At step 500, selection costs 0.64 bits against a chance level of 4.73 ($P\approx0.64$ vs.\ 0.04). At 12k it is 2.07 bits, still 2.7 $\ci{2.3}{3.0}$ bits better than chance (RW2r1: 3.2 $\ci{2.5}{3.7}$). When the model writes a new composition it usually picks the right one; training erodes this by 1.3 bits. In the graph world selection started at chance and ended 5.7 bits worse.
+
+\emph{(d) Breadth.} At 12k (RW2; 40 gap items $\times$ (28 new $+$ 56 known) definitions; 64 samples each), only solving definitions ever help (precision 1.0; 0 successes in 3{,}317 placebo or known cells), with recall 0.79 and AUC 0.90 ($p\approx10^{-192}$), against 0.23 and 0.62 in the graph world.
+
+\emph{(e) Label smoothing: a late plateau, badly confounded.} From 4k to 12k invention bits change by $+0.39$ $\ci{-0.03}{+0.82}$ in RW2ls against $+2.05$ $\ci{+1.22}{+2.83}$ in RW2 (difference $+1.66$ $\ci{+0.85}{+2.50}$), and RW2ls is 4.8 $\ci{3.9}{5.7}$ bits closer to gap discoveries at 12k. But its base success is 0.35 against 0.999: long traces ($\sim$40 tokens) accumulate the smoothed mass. At matched base success (RW2 at step 500, base success 0.38), RW2 had 5.7 invention bits against 11.3 for RW2ls at 12k, so smoothing does not make the model more inventive at matched competence.
+
+\emph{(f) No reliable late acceleration, and no clear excess over counting.} RW2's invention rate per doubling of steps is $+2.3$, $+3.0$, $+2.9$, $-0.5$, $+4.4$ over successive intervals; late minus early is $-1.7$ $\ci{-2.3}{-1.1}$ (RW2r1: $+0.6$ $\ci{-0.1}{+1.3}$). Only the 8k$\to$12k jump of the graph world recurs. A Witten--Bell trigram counting baseline recedes at 1.85 bits per doubling, at a level about 25 bits higher (34.0$\to$42.5); RW2 averages 2.2 bits per doubling from 1k to 12k and RW2r1 1.2, so the transformer's rate is not clearly above counting.
+
+\emph{(g) Off-support KL.} On gap queries it rises strongly, by $+57.7$ $\ci{+50.5}{+65.0}$ bits from 1k to 12k in RW2 (40/40 items), with a shallow dip in RW2 ($56\to54\to112$ at 500, 1k, 12k) and a clear one in RW2r1 ($47\to32\to79$). On comb and base queries it falls to $\approx0.02$ bits. The absolute values are large because $\Ps$'s gap traces are over-budget base derivations (8--10 steps), which the model learns never to write.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_W2_horizon_RW2_RW2ls_RW2r1.png}
+\caption{Reaction world. \emph{Left:} gap, combinational and base distance and invention bits along training, RW2 (solid, with 95\% bands) and replicate RW2r1 (dotted). \emph{Centre:} $\KL(\Ps\|\Pm)$ by query type (``Thm 8'' in the panel title is Thm.~\ref{thm:horizon}). \emph{Right:} invention and any-new bits for RW2, RW2r1 and the label-smoothed RW2ls, against the Witten--Bell trigram counting imitator. Source: \texttt{experiments/synthetic2/analyze2.py}.}\label{fig:world2}
+\end{figure}
+
+\begin{table}[h]
+\centering\small
+\caption{Graph world (XM3 family) vs.\ reaction world (RW2 / RW2r1).}\label{tab:w2compare}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lll@{}}
+\toprule
+ & graph world & reaction world\\\midrule
+forced-definition gate & fails ($\approx0.08$ vs.\ 0.63) & passes (0.88 early; 0.54 / 0.40 at 12k)\\
+share of the rise in invention & $\approx95\%$ (exploitation n.s.) & 84\% / 67\% (exploitation $+1.5$ / $+2.1$)\\
+selection & chance, then 5.7 bits worse & far above chance ($P\approx0.64$), eroding by 1.3 bits\\
+breadth (precision / recall / AUC) & 1.0 / 0.23 / 0.62 & 1.0 / 0.79 / 0.90\\
+label smoothing, 4k$\to$12k invention & $+1.2$ vs.\ $+7.0$ & $+0.4$ vs.\ $+2.05$ (base success 0.35)\\
+trigram counting rate & 2.0 bits per doubling & 1.85 bits per doubling\\
+late acceleration beyond counting & present in some runs & not reliable (RW2 late $<$ early)\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{What generalises, and what does not.} The core horizon holds in a world where the definition suffices for use: distance to snapshot-gap discoveries rises by 6--10 bits while combinational and base distance fall to $\approx0$, carried mainly by the vanishing probability of writing any never-used composition, so the graph-world result is not an artefact of its exploitation gap. Three things do not generalise (Table~\ref{tab:w2compare}). Selection does not collapse to chance: the model ``knows'' which new composition fits and only stops proposing new ones. The rate is smaller and closer to the counting baseline, so the late acceleration is not supported here. And a weaker exploitation horizon appears late (gate ratio $0.89\to0.54$ / 0.40). \emph{Caveats.} Two seeds and one model size; 40 items per type; the structural class (species 0 $\times$ 1) is a single choice; the label-smoothing control is badly confounded by low base success; and v1's failure shows that the gate depends on a large and varied corpus primitive inventory.
+
+\subsection{Discovery yield under verifier-guided search (both worlds)}\label{app:yield}
+{\raggedright All numbers in this subsection come from \texttt{discovery\_yield.py} and its output \texttt{discovery\_yield.csv} in \texttt{experiments/} (analytic, all 6 runs), and from \texttt{hybrid\_RESULTS.md} in \texttt{experiments/synthetic2/} (sampled check). Fig.~\ref{fig:yield} re-plots the CSV with \texttt{figures/make\_fig\_yield.py}; nothing is recomputed.\par}
+
+\paragraph{Measure.} A best-of-$N$ search with a perfect verifier finds gap item $q$ with probability $1-(1-\Pm(D\mid q))^N$. \emph{Coverage} is its mean over gap items (40 per reaction-world run, 30 per graph-world run), the expected fraction of gap items found. $\Pm(D\mid q)$ is the weighted estimate of Eq.~\eqref{eq:invexp} (\texttt{p\_strat}): the exact solving-definition mass times the forced success, which is estimated from 64 forced samples per string. \emph{Combinational success} is the mean unforced success on items that need a known primitive (comb items in the reaction world, macro items in the graph world). \emph{Propose early, execute late}: sample the \texttt{DEF} line from the step-500 checkpoint, then let the step-$s$ checkpoint continue, so $P_{\rm hyb}(D\mid q)=P_{500}(\text{solving DEF}\mid q)\cdot P_s(D\mid q,\text{solving DEF forced})$.
+
+\paragraph{Results (Table~\ref{tab:yield}, Fig.~\ref{fig:yield}).}
+\begin{itemize}
+\item \emph{Coverage collapses as imitation improves.} At $N=16{,}384$, from step 500 to 12k: RW2 $0.95\to0.21$, RW2r1 $0.95\to0.19$; graph world $0.25$--$0.41\to0.00$--$0.06$ in all four runs. At $N=1{,}024$, RW2 falls $0.85\to0.02$ (about $40\times$). Over the same steps, combinational success rises to 0.98--0.99 in the reaction world and to 0.15--0.28 in the graph world.
+\item \emph{The best checkpoint for discovery by search is early} (step 500 or 1k in every run), not the best imitator.
+\item \emph{The hybrid is a partial remedy.} In the reaction world at $N=16{,}384$ it keeps coverage at 0.92 / 0.74 with execution at 12k, but the step-500 model alone reaches 0.95 / 0.95. In the graph world it gives 0.23--0.39 at 12k, against $\le0.06$ for the final model; against the step-500 model alone (0.25--0.41) it is higher in two runs (XM3, XM3r1) and lower in two (XM3s2, XM3L), and it beats early-alone at some intermediate execute steps.
+\end{itemize}
+
+\paragraph{Sampled check (reaction world; Table~\ref{tab:hybrid}).} On the 40 gap items, with $N=1{,}024$ samples per item and method, $T=1$ and the exact verifier: \emph{late} samples from the 12k checkpoint; \emph{early} from the step-500 checkpoint; \emph{hybrid} cuts each early sample after its \texttt{DEF} line and lets the 12k checkpoint continue within the remaining budget. Hybrid and early share draws, so their comparison is paired.
+\begin{itemize}
+\item \emph{Mean success matches the analytic prediction}: RW2 hybrid 0.0158 vs.\ 0.0165 (per-item correlation 0.99; 1 of 40 items more than 3 binomial sd off); RW2r1 hybrid 0.0075 vs.\ 0.0062 (correlation 0.62; 5 of 40 items off). Late and early agree in both runs.
+\item \emph{Analytic coverage is slightly optimistic for the hybrid}: 0.725 vs.\ 0.78 and 0.525 vs.\ 0.57, about 1.5 sd each, likely because items with a small but nonzero 64-sample estimate add to predicted coverage yet often get no success in 1{,}024 draws.
+\item The hybrid's per-sample success is about $1000\times$ the 12k model's (RW2: $0.00002\to0.016$; empirical $\approx$ analytic) and about $2\times$ the step-500 model's, because the 12k model executes better. Its coverage is still lower than the step-500 model's (0.73 vs.\ 0.85; 0.53 vs.\ 0.78): on 11 (RW2) and 18 (RW2r1) items the step-500 model drew solving definitions that the 12k model never completed (over-budget rate 0.47 / 0.55 of hybrid samples).
+\item None of the hybrid's successes used a non-solving definition.
+\end{itemize}
+
+\paragraph{Caveats.} (i) Items whose forced cells all fail have $\Pm(D\mid q)=0$ and add nothing to coverage; this affects 11--20 of 30 graph-world items at 12k (Table~\ref{tab:horizon}), so late graph-world coverage is a plug-in value. (ii) The analytic hybrid multiplies the total solving-definition mass at step 500 by the \emph{unweighted} mean forced success over canonical-order solving strings, not $\sum_{\rm strings}P_{500}(\text{string})P_s(D\mid\text{string})$, which the CSVs do not store. Pooled, it matches sampling (empirical $P_{12k}(D\mid\text{solving DEF from 500})$ 0.591 vs.\ 0.540 and 0.389 vs.\ 0.388), but per item it is noisy; at $s=500$, where the hybrid equals the early model, it gives 0.98 / 0.74 rather than 0.95 / 0.95. (iii) Single sampling seed, $N=1{,}024$ only, 40 items per run; graph-world hybrid values are analytic only.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_yield.pdf}
+\caption{\textbf{Discovery yield collapses as imitation improves.} (a) Expected fraction of gap items found by best-of-$N$ with a perfect verifier, $N=16{,}384$. (b) Unforced combinational success. (c) Propose early, execute late: \texttt{DEF} line from step 500, continuation from the step on the axis (analytic). Solid: reaction world; dashed: graph world.}\label{fig:yield}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\caption{Discovery yield along training (analytic, \texttt{discovery\_yield.csv}). Comb.: unforced combinational success. Cov.$_N$: expected fraction of gap items found by best-of-$N$ with a perfect verifier. Hybrid: \texttt{DEF} line from step 500, execution at the given step, $N=16{,}384$.}\label{tab:yield}
+\footnotesize
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+run & step & comb. & cov.$_{64}$ & cov.$_{1024}$ & cov.$_{16384}$ & hybrid cov.$_{16384}$\\
+\midrule
+RW2 & 0.5k & 0.21 & 0.34 & 0.85 & 0.95 & 0.98\\
+ & 1k & 0.61 & 0.24 & 0.80 & 0.96 & 1.00\\
+ & 2k & 0.86 & 0.05 & 0.30 & 0.76 & 0.95\\
+ & 4k & 0.90 & $<$0.01 & 0.07 & 0.49 & 0.99\\
+ & 8k & 0.99 & 0.04 & 0.15 & 0.45 & 0.90\\
+ & 12k & 0.99 & $<$0.01 & 0.02 & 0.21 & 0.92\\
+\midrule
+RW2r1 & 0.5k & 0.24 & 0.23 & 0.81 & 0.95 & 0.74\\
+ & 1k & 0.60 & 0.08 & 0.46 & 0.87 & 0.97\\
+ & 2k & 0.66 & 0.05 & 0.38 & 0.78 & 0.91\\
+ & 4k & 0.89 & 0.02 & 0.18 & 0.65 & 0.98\\
+ & 8k & 0.95 & 0.02 & 0.20 & 0.55 & 0.88\\
+ & 12k & 0.98 & $<$0.01 & 0.03 & 0.19 & 0.74\\
+\midrule
+XM3 & 0.5k & 0.01 & 0.01 & 0.07 & 0.26 & 0.26\\
+ & 1k & 0.03 & $<$0.01 & 0.02 & 0.15 & 0.40\\
+ & 2k & 0.08 & $<$0.01 & $<$0.01 & 0.04 & 0.38\\
+ & 4k & 0.16 & $<$0.01 & $<$0.01 & 0.03 & 0.38\\
+ & 8k & 0.22 & $<$0.01 & $<$0.01 & 0.01 & 0.31\\
+ & 12k & 0.28 & $<$0.01 & $<$0.01 & 0.03 & 0.29\\
+\midrule
+XM3r1 & 0.5k & 0.01 & $<$0.01 & 0.05 & 0.32 & 0.33\\
+ & 1k & 0.05 & $<$0.01 & 0.04 & 0.23 & 0.39\\
+ & 2k & 0.05 & $<$0.01 & 0.05 & 0.26 & 0.43\\
+ & 4k & 0.09 & $<$0.01 & 0.03 & 0.12 & 0.48\\
+ & 8k & 0.12 & $<$0.01 & 0.04 & 0.09 & 0.37\\
+ & 12k & 0.15 & $<$0.01 & 0.03 & 0.06 & 0.39\\
+\midrule
+XM3s2 & 0.5k & 0.01 & $<$0.01 & 0.04 & 0.25 & 0.24\\
+ & 1k & 0.03 & $<$0.01 & 0.03 & 0.24 & 0.30\\
+ & 2k & 0.05 & $<$0.01 & 0.01 & 0.09 & 0.30\\
+ & 4k & 0.13 & $<$0.01 & $<$0.01 & 0.03 & 0.29\\
+ & 8k & 0.20 & $<$0.01 & $<$0.01 & 0.01 & 0.25\\
+ & 12k & 0.24 & $<$0.01 & $<$0.01 & 0.01 & 0.23\\
+\midrule
+XM3L & 0.5k & 0.02 & 0.01 & 0.08 & 0.41 & 0.43\\
+ & 1k & 0.03 & $<$0.01 & 0.02 & 0.17 & 0.44\\
+ & 2k & 0.06 & $<$0.01 & 0.01 & 0.16 & 0.47\\
+ & 4k & 0.12 & $<$0.01 & $<$0.01 & 0.01 & 0.32\\
+ & 8k & 0.21 & $<$0.01 & $<$0.01 & 0.01 & 0.34\\
+ & 12k & 0.27 & $<$0.01 & $<$0.01 & $<$0.01 & 0.33\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Propose early, execute late: sampled vs.\ analytic, reaction world, 40 gap items, $N=1{,}024$ (\texttt{hybrid\_RESULTS.md}). Coverage: fraction of items with at least one success. Analytic sd treats $p$ as exact and items as independent.}\label{tab:hybrid}
+\footnotesize
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+& & \multicolumn{2}{c}{empirical (sampled)} & \multicolumn{2}{c}{analytic}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+run & method & mean success & coverage & mean $\Pm(D\mid q)$ & coverage $\pm$ sd\\
+\midrule
+RW2 & late (12k) & 0.00002 (1 / 40{,}960) & 0.025 & 0.00002 & $0.020\pm0.021$\\
+RW2 & hybrid & 0.0158 & 0.725 & 0.0165 & $0.782\pm0.034$\\
+RW2 & early (500) & 0.0086 & 0.850 & 0.0089 & $0.849\pm0.035$\\
+\midrule
+RW2r1 & late (12k) & 0 (0 / 40{,}960) & 0.000 & 0.00003 & $0.028\pm0.022$\\
+RW2r1 & hybrid & 0.0075 & 0.525 & 0.0062 & $0.574\pm0.038$\\
+RW2r1 & early (500) & 0.0041 & 0.775 & 0.0046 & $0.813\pm0.037$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section{Pythia: details}\label{app:pythia}
+
+All numbers in this section come from the directory \texttt{experiments/pythia/}: the files \texttt{RESULTS.md}, \texttt{results/analysis.txt} and \texttt{results/summary.json}, and for the exploratory per-token variant the file \texttt{results/analysis\_norm\_EXPLORATORY.txt}. The pre-registration (\texttt{PREREG.md}) was written before any checkpoint scored any item; three earlier runs on the unverified item file checked only numerics and were deleted.
+
+\paragraph{Models and numerics.} pythia-\{160m, 410m, 1b, 1.4b, 2.8b\}-deduped \citep{biderman2023pythia} at steps \{1k, 4k, 16k, 33k, 66k, 100k, 143k\}: 35 checkpoints, each downloaded, scored and deleted in turn. Weights are stored in fp16 and computed in fp32 layer by layer. This matches full fp32 (max $|\Delta|=0.0000$ nats on 1.4B) at fp16 memory cost ($\le7$\,GB). Pure fp16 on MPS was measured to add 0.41 bits (160M) and 0.04 bits (1.4B) of mean $|\Delta S|$ error; fp16 with eager attention gives NaN, and bf16 is worse (3.1 bits).
+
+\paragraph{Checkpoint integrity.} For pythia-1b-deduped and pythia-1.4b-deduped, \texttt{pytorch\_model.bin} has the same sha256 at every \texttt{step*} revision; only \texttt{model.safetensors} differs. A first 1.4B pilot pass used \texttt{.bin}, so all seven ``checkpoints'' gave identical scores. Those outputs are quarantined (\texttt{results/invalid\_1.4b\_bin/}), and the 1B and 1.4B models were rescored from safetensors. Safetensors at step 143k equals the \texttt{.bin} exactly, which confirms that the \texttt{.bin} is the final model. Every output carries a weight fingerprint, and the scorer refuses a fingerprint it has already seen. Training-dynamics work that loads these \texttt{.bin} files is affected.
+
+\paragraph{Measure.} $\Delta S$ contrasts fills that are all absent, so the evidence-of-absence term of Prop.~\ref{prop:rational} cancels asymptotically at equal backoff depth (moved from \S\ref{sec:pythia}): a flat $\Delta S$ means imitation learns no preference for the truth among unseen fills, not that absolute distance is constant. Only the slot tokens (a space, the fill and its final period) are scored, in the context \texttt{<|endoftext|>} followed by the prefix. $\Delta S$ is averaged over 2 prefix paraphrases, whose reliability is a median $r=0.73$ across checkpoints. Levels depend on how alternatives were written, and the item author knew the answers, so inference is on within-item changes across checkpoints and sizes.
+
+\paragraph{Items and verification.} Unseen findings cover ML, astronomy and physics, biology and medicine, and mathematics. Counts come from the infini-gram API \citep{liu2024infinigram} on index \texttt{v4\_piletrain\_llama}, the full non-deduplicated Pile training set: about 2.5k queries, cached, at most 1 request per 2\,s. Unseen and derivable items need count 0 for (last 3 prefix words + true fill) in both paraphrases; seen and timeless items need a positive count for (key AND true fill).
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+category & before verification & included\\\midrule
+unseen 2021--2025 (COMB / NEWCONCEPT) & 61 (43 / 18) & 49 (32 / 17)\\
+seen (chrono items, before 2018) & 28 & 23\\
+timeless & 10 & 8\\
+derivable (copying, successor, unit conversion) & 12 & 11\\
+\bottomrule
+\end{tabular}
+\end{center}
+Most of the 12 unseen exclusions fail because the true phrase occurs in its local context: for example, ``centre of our own galaxy'' and ``the Kakeya conjecture \dots\ three dimensions'' were already Pile phrases. The rule therefore removes findings whose wording was already ``in the air''. Among the 60 included unseen and derivable items, 26 true fills have count 0 standalone and 41 have count 0 with one word of context. Eight COMB items and one NEWCONCEPT item have an alternative with a positive context count; a pre-registered sensitivity analysis drops them. Precursor counts (key co-occurrence and precursor terms) are recorded for every item.
+
+\begin{table}[h]
+\centering\small
+\caption{Pythia: pre-registered contrasts (bits; per-item change averaged over the 5 sizes; 95\% item bootstrap, $B=4000$). Late slope: $L/\log_2(143/33)$, bits per doubling of steps. Scale: per-item OLS slope of $\Delta S$ at 143k on $\log_2$ parameters. Second rows: 95\% CIs. $P(\text{true}\mid\text{set})$: 33k$\to$143k, with the CI of the change.}\label{tab:pythia}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+group ($n$) & $F$ (1k$\to$143k) & $L$ (33k$\to$143k) & late slope & scale slope & $P(\text{true}\mid\text{set})$\\\midrule
+seen (23) & $-7.15$ & $-1.22$ & $-0.57$ & $-1.63$ & $0.455\to0.530$\\
+\scriptsize & \scriptsize[$-10.58,-4.34$] & \scriptsize[$-1.75,-0.72$] & \scriptsize[$-0.83,-0.34$] & \scriptsize[$-2.09,-1.22$] & \scriptsize[$+0.043,+0.108$]\\[2pt]
+timeless (8) & $-4.58$ & $-1.22$ & $-0.58$ & $-1.20$ & $0.529\to0.597$\\
+\scriptsize & \scriptsize[$-5.95,-3.05$] & \scriptsize[$-1.95,-0.54$] & \scriptsize[$-0.92,-0.26$] & \scriptsize[$-1.82,-0.58$] & \scriptsize[$+0.029,+0.107$]\\[2pt]
+derivable (11) & $-2.13$ & $-0.09$ & $-0.04$ & $-0.09$ & $0.490\to0.512$\\
+\scriptsize & \scriptsize[$-3.46,-0.65$] & \scriptsize[$-0.67,+0.53$] & \scriptsize[$-0.32,+0.24$] & \scriptsize[$-0.50,+0.32$] & \scriptsize[$-0.012,+0.060$]\\[2pt]
+COMB (32) & $-3.47$ & $-0.53$ & $-0.25$ & $-0.32$ & $0.107\to0.103$\\
+\scriptsize & \scriptsize[$-5.68,-1.29$] & \scriptsize[$-0.89,-0.18$] & \scriptsize[$-0.43,-0.09$] & \scriptsize[$-0.67,+0.04$] & \scriptsize[$-0.027,+0.020$]\\[2pt]
+NEWCONCEPT (17) & $-0.75$ & $-0.13$ & $-0.06$ & $-0.22$ & $0.147\to0.166$\\
+\scriptsize & \scriptsize[$-5.24,+2.96$] & \scriptsize[$-0.95,+0.68$] & \scriptsize[$-0.45,+0.32$] & \scriptsize[$-0.85,+0.47$] & \scriptsize[$-0.030,+0.069$]\\[2pt]
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Late change by size.} $L$ per size (160M, 410M, 1B, 1.4B, 2.8B): seen $+0.00$, $-0.72$, $-1.06$, $-1.93$, $-2.38$; COMB $+0.06$, $-0.55$, $-0.33$, $-0.38$, $-1.43$ $\ci{-2.39}{-0.54}$; NEWCONCEPT $-0.31$, $-0.09$, $-0.96$, $+0.59$, $+0.13$ (all n.s.).
+
+\paragraph{Fixed effects.} $\Delta S\sim$ item FE $+\log_2$ step $\times\log_2N$, with an item-cluster bootstrap. Seen: $\log_2$ step $-0.98$ $\ci{-1.38}{-0.60}$, $\log_2N$ $-1.02$ $\ci{-1.32}{-0.76}$, interaction $-0.21$ $\ci{-0.28}{-0.15}$. COMB: $-0.40$ $\ci{-0.68}{-0.12}$, $-0.17$ $\ci{-0.44}{+0.10}$, $-0.01$. NEWCONCEPT: $-0.10$ $\ci{-0.61}{+0.37}$, $-0.21$ $\ci{-0.58}{+0.20}$, $+0.03$. Derivable: $-0.29$ $\ci{-0.46}{-0.09}$, $-0.10$ (n.s.).
+
+\paragraph{Between-group differences.} COMB $-$ seen: $L$ $+0.69$ $\ci{+0.07}{+1.30}$, $F$ $+3.68$ $\ci{+0.10}{+7.63}$, scale $+1.31$ $\ci{+0.77}{+1.92}$. NEWCONCEPT $-$ seen: $L$ $+1.09$ $\ci{+0.14}{+2.02}$, scale $+1.41$ $\ci{+0.62}{+2.24}$. NEWCONCEPT $-$ COMB: $L$ $+0.40$ $\ci{-0.49}{+1.28}$, $F$ $+2.72$ (both n.s.). Sensitivity (alternative-seen items removed): COMB ($n=24$) $L=-0.58$ $\ci{-0.99}{-0.17}$; NEWCONCEPT ($n=16$) $L=-0.15$ $\ci{-1.01}{+0.65}$. Conclusions are unchanged.
+
+\paragraph{Covariates.} Precursor co-occurrence and precursor-term counts do not predict $L$ or $F$ ($|\rho|\le0.13$, $n=49$). The standalone count of the true fill predicts the level $\Delta S(143\text{k})$ ($\rho=-0.55$, $p<0.001$) and weakly predicts $L$ ($\rho=+0.29$, $p=0.04$).
+
+\paragraph{Exploratory, not pre-registered: per-token $\Delta S$.} COMB true fills are on average 0.95 tokens longer than their alternatives (seen 0.26, NEWCONCEPT 0.09), and this gap correlates with the COMB change $F$ ($\rho=-0.48$, $p=0.006$). Per token, COMB is flat on every measure: $F=+0.00$ $\ci{-0.29}{+0.29}$, $L=-0.03$ $\ci{-0.10}{+0.03}$, scale $-0.02$ $\ci{-0.07}{+0.04}$. Seen findings still improve ($F=-1.49$ $\ci{-1.94}{-1.01}$, $L=-0.33$ $\ci{-0.46}{-0.21}$, scale $-0.42$ $\ci{-0.53}{-0.31}$), and so do derivable items ($F=-0.65$ $\ci{-1.22}{-0.15}$).
+
+\paragraph{Caveats.} (i) The item author, an LLM with post-2020 knowledge, wrote both truths and alternatives, so $\Delta S$ levels are construction-dependent; below-chance $P(\text{true}\mid\text{set})$ for unseen items may reflect alternatives that are more Pile-like, and the length gap is one symptom. The COMB/NEWCONCEPT tags are one author's a-priori judgement. (ii) The counting index is the non-deduplicated Pile, a superset of the training data: zero counts are conservative, but positive counts for seen items may overstate exposure. (iii) Infini-gram counts Llama-tokenised strings, while Pythia uses the GPT-NeoX tokenizer; exact-phrase zero counts are tokenizer-robust in practice, but word-boundary edge cases are possible. (iv) Verification uses a 3-word context window plus windowed co-occurrence, so paraphrased statements of a finding could still exist in the Pile. (v) Pile components end at different dates in 2020; one item (\texttt{long\_covid}, a term from mid-2020) passed the zero-count check but is borderline in date. (vi) Power: $n=32$ COMB and 17 NEWCONCEPT items, one model family and one data order; checkpoints share a single training run, so steps are not independent samples. (vii) Pythia's learning rate decays by cosine to 10\%, so the late window is also low-learning-rate training.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/pythia_fig1_trajectories.png}
+\caption{Pythia: $\Delta S$ against training step, per size, with 95\% item-bootstrap bands (shaded: the late window 33k$\to$143k).}\label{fig:pythia_sizes}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/pythia_fig2_scale.png}
+\caption{Pythia: $\Delta S$ at step 143k against parameters (left) and the late slope by size, in bits per doubling of steps (right; $>0$ means receding).}\label{fig:pythia_scale}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/pythia_fig3_late_items.png}
+\caption{Pythia: per-item late change $L$ (mean over sizes) by group, with the mean and its 95\% item-bootstrap CI. Only 10 of 32 COMB items rise late.}\label{fig:pythia_items}
+\end{figure}
+
+\clearpage
+\section{Countdown: details}\label{app:countdown}
+
+Source: \texttt{experiments/countdown/RESULTS.md}, \texttt{summary\_1.5b.json} and \texttt{summary\_idea\_exec\_1.5b\_vs\_3b16.json}.
+
+\paragraph{Protocol.} The model is \texttt{mlx-community/Qwen2.5-1.5B-Instruct-bf16}, run with our own lockstep decoding loop at $T=1$ with no top-$p$, top-$k$ or repetition penalty. Hints are tokenised jointly with the templated prompt and sliced at a clean boundary. The prompt gives the rules and a one-shot example with 3 \texttt{a op b = c} lines, then \texttt{Answer: <expr>}. Success means the last \texttt{Answer:} line uses exactly the four numbers and equals the target, checked with exact fractions. We generated 460 solvable instances in four strata, screened 70 (48 samples each; 36/70 had 0/48), and selected 40 by stratum. The main run stopped after 24 of the 40 because GPU contention on a shared machine slowed it 3--5$\times$; the stop did not depend on results. Screen samples are never reused. Brute force over expression trees gives each instance's set of valid first operations. The arms are U (512 samples); $h_1$, the model's own surface form of its modal valid first op (128); $h_1$ in the prompt (128); a swapped/compact paraphrase (64); a ``First, \dots'' paraphrase (64); $h_2$, i.e.\ $h_1$ plus the modal valid second line (96); the modal invalid first op (64); and a random other valid first op (64). Truncation is below 10\% in every arm. Statistics: Clopper--Pearson intervals, percentile bootstrap (2{,}000 resamples), an instance-level bootstrap across instances, and CMH tests stratified by instance.
+
+\paragraph{Main findings (moved from \S\ref{sec:countdown}).} (i) \emph{Prefix conditioning equals intervention, but only when stratified.} Unhinted samples that begin with $h_1$ succeed at the same rate as $h_1$-forced samples (CMH $p=0.83$; second rung 0.82). Pooling raw counts at the second rung gives a spurious violation (Fisher $p=2\times10^{-7}$), a Simpson's paradox. Forcing a step is worth what the model gains when it reaches the step itself: $V_{\rm int}-V_{\rm obs}=+0.07$ $\ci{-0.29}{0.42}$ bits. (ii) \emph{Hint value belongs to the model, not to validity.} The modal valid first step converts a median 76\% of its semantic surprisal into value, a random \emph{valid} first step hurts in 15/24 instances, and the model's modal invalid step gives 0/1{,}536 successes. (iii) \emph{The prompt-versus-prefix assumption fails.} A hint in the prompt is worth $0.61$ $\ci{0.05}{1.17}$ bits less than the same hint forced as a prefix (15/20 instances). The model complies only 75\% of the time, and even when it complies, success is 0.097 vs.\ 0.137. (iv) \emph{Negative result:} importance sampling with the prompt-hinted proposal is unusable (ESS $\approx3.6$). The model is run in bf16 (MLX) with a 96-token budget that counts forced tokens. Arms include unhinted (512 samples), $h_1$ forced (128) or in the prompt (128), and the other hints below.
+
+\paragraph{Scale (pre-registered, 1.5B vs.\ 3B, both bf16, same 24 items).} First-step entropy drops from $3.69$ to $1.74$ bits ($-1.95$ $\ci{-2.20}{-1.70}$, Wilcoxon $p=10^{-7}$, $n=24$). $\nu(h_1)$ rises from 0.56 to 0.75 ($+0.20$, bootstrap CI $\ci{-0.005}{+0.38}$, Wilcoxon $p=0.03$, $n=19$ instances where $\nu$ is defined), so this second effect is fragile. Both are Instruct models with preference and RL post-training, which can itself narrow output distributions, and 1.5B versus 3B is not training time, so we do not attribute this narrowing to Thm.~\ref{thm:horizon}(c). The predicted shift from execution to idea bits is \textbf{not significant} (idea $+1.31$ $\ci{-0.20}{2.76}$, execution $-0.89$ $\ci{-2.40}{0.48}$).
+
+\paragraph{Additional numbers.} For the native hint, $S_{\rm string}-S_{\rm sem}=0.56$ $\ci{0.38}{0.74}$ bits, and string-level necessity is 0.38 $\ci{0.27}{0.50}$. The string bound is therefore nearly tight for short hints in the model's own register, though not for non-native ones (median $S_{\rm string}$ of the ``First,'' form is 32.8 bits). Mean values are $V(h_1)=1.85$ $\ci{1.30}{2.38}$, $S_{\rm sem}(h_1)=2.81$ $\ci{2.39}{3.21}$ and $\hat\nu(h_1)=0.55$ $\ci{0.42}{0.67}$. The ladder gives $V(h_2\mid h_1)=1.25$ $\ci{0.70}{1.82}$. In 3 instances the modal valid first step is a trap ($\hat\nu=0$).
+
+\paragraph{Sanity checks.} These hold by construction under plug-in estimates, or test an assumption rather than a result. (a) The forcing-dominance assumption behind Lemma~\ref{lem:A} with $E$ the semantic event ``first line is step $X$'' held in 19/22 instances (the 3 exceptions lie within their CIs) and in 13/13 for random valid steps. (b) The best-of-$N$ band of Prop.~\ref{prop:exchange}: with plug-in $\hat p$, $\Delta\log_2N_{1/2}-V=\delta(\hat p_h)-\delta(\hat p)$ is an identity, so ``96/96 helpful and 13/13 harmful hints lie in the band'' only confirms the arithmetic. (c) The ladder decomposition adds up by construction. An empirical result that belongs with these: a ``First, \dots'' paraphrase costs about 30 extra string bits, yet its slack is $+0.30$ $\ci{-0.20}{0.84}$ bits, so $V$ tracks the idea, not the string.
+
+\paragraph{Scale test pre-registration.} The hypotheses, fixed before any 3B-bf16 data existed, were H-exec ($\Delta E<0$), H-idea ($\Delta I$ not negative; CI lower end $>-0.5$) and H-ent ($\Delta H<0$). Seeds are crc32(instance id) plus an arm offset. Tests use a two-level bootstrap (4{,}000 resamples) and the Wilcoxon signed-rank test, and all $S$ use Jeffreys-smoothed $\tilde p=(k+\frac12)/(n+1)$. Outcome: H-ent confirmed; H-idea ``does not fall'' confirmed but ``rises'' not; H-exec not confirmed. A cross-hint arm finds that the 3B's own favourite first step is worse for it than the 1.5B's by $+1.09$ $\ci{-0.44}{2.74}$ bits, which is not significant. The $\nu(h_1)$ comparison uses the 19 instances where $\nu$ is defined in both models: $+0.20$, bootstrap 95\% CI $\ci{-0.005}{+0.377}$, Wilcoxon $p=0.03$. Both models are Instruct models; we did not run the base models, so post-training is a confound for the entropy drop. On c433 the 3B opens with an invalid \texttt{12*12} in 489/512 samples (0/512 successes), while forcing the 1.5B's first step gives 70/128. An earlier 5-item comparison with a 4-bit 3B is superseded and not used.
+
+\begin{figure}[h]
+\centering
+\begin{subfigure}{0.42\linewidth}\includegraphics[width=\linewidth]{figures/fig1_value_vs_semantic_1.5b.png}\caption{Sanity check of Lemma~\ref{lem:A}: $V$ vs.\ $S_{\rm sem}$.}\end{subfigure}\hfill
+\begin{subfigure}{0.42\linewidth}\includegraphics[width=\linewidth]{figures/fig2_obs_vs_int_1.5b.png}\caption{Interventional vs.\ observational value.}\end{subfigure}
+\caption{Countdown, Qwen2.5-1.5B, 24 instances.}\label{fig:cd12}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/fig3_A1_and_IS_1.5b.png}
+\caption{(a) Prompt vs.\ prefix placement: points below the diagonal mean the prompt hint is worth less. (b) The failed importance-sampling estimator (marker size $\propto$ ESS).}\label{fig:cd3}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/fig4_ladder_bestofN_1.5b.png}
+\caption{(a) Ladder decomposition per instance. (b) Best-of-$N$ exchange (a sanity check; with plug-in $\hat p$ the band holds by construction): helpful hints lie in $[V,V+0.471]$ and harmful ones in $[V-0.471,V]$. Hollow markers have $p_h>\frac12$ and are outside the bound's scope.}\label{fig:cd4}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig6_idea_vs_exec_1.5b_vs_3b16.png}
+\caption{Scale test (1.5B vs.\ 3B, both bf16, 24 items): idea vs.\ execution bits (a), per instance (b), and paired differences with 95\% CIs (c). Only the drop in first-op entropy is significant.}\label{fig:cd6}
+\end{figure}
+
+\clearpage
+\section{ChronoGPT: details}\label{app:chrono}
+
+Source: \texttt{experiments/chrono/RESULTS.md} and \texttt{results/summary.json}.
+
+\paragraph{Models.} ChronoGPT \citep{he2025chronogpt} is a modded-nanoGPT decoder with 1.55B parameters, 52 layers, $d=1536$ and context 1792, using the GPT-2 tokenizer; we run it in bf16. The 1999 model is trained from scratch on about 7B tokens of pre-2000 text for about 10 epochs. Each later vintage continues the previous one on that year's text (65B tokens in total over 2000--2024). Weights streamed directly to the GPU were validated as bit-exact against the fp32 path (2022 vintage, $\max|\Delta\log p|=0$).
+
+\paragraph{Protocol (moved from \S\ref{sec:chrono}).} Each item is a shared prefix followed by a slot filled with either a true one-sentence finding or 4 matched false alternatives, scored by $\Delta S_t=S_t(\text{true})-S_t(\text{alts})$ at vintage $t$; vintage-wide fluency drift cancels to first order. There are 78 items: 39 discoveries (2001--2020), 13 news events, 7 pre-announced hosts, and 19 controls. The pre-registered statistic is the \emph{3-year window change} $W$ = mean over $k=t-Y\in\{0,1,2\}$ minus mean over $k\in\{-3,-2,-1\}$, where $Y$ is the year of first public report.
+
+\paragraph{Main findings (moved from \S\ref{sec:chrono}).} (i) \emph{The measure tracks information dates.} News gives $W=-3.7$ $\ci{-6.2}{-1.6}$ ($n=13$). Pre-announced hosts shift at the \emph{announcement} year, not the event year ($W=-1.8$ $\ci{-3.0}{-0.5}$, $n=7$). Control drift is small and not significant (timeless facts $-0.08$ bits/yr $\ci{-0.17}{0.01}$, $n=10$), and there is no break at the 2013 mixture change. (ii) \emph{A cutoff step.} For unguessable discoveries ($n=31$), $W=-3.1$ $\ci{-4.2}{-2.0}$; over all 39 discoveries, $W=-2.7$ $\ci{-3.7}{-1.8}$. In the event study ($n=31$), the publication-year vintage moves $-1.5$ $\ci{-2.3}{-0.7}$ relative to $Y-1$, and the decline continues to $-5.9$ $\ci{-9.1}{-3.3}$ by $k\ge4$ (Fig.~\ref{fig:chrono}). Before $Y$, distance already falls: from the earliest pre-publication vintage to $Y-1$, $\Delta S$ drops by $-1.70$ $\ci{-3.11}{-0.33}$ ($n=29$ unguessable items with enough pre-years), and the event-study pre-coefficients fall almost monotonically toward the reference. The pre-$Y$ slope alone is not significant ($-0.21$ bits/yr $\ci{-0.47}{+0.08}$, $n=29$). This is a modest pre-publication approach of uncertain source: precursors, preprints, rumours, or growing familiarity with the prefix. Guessable discoveries ($n=8$) show no significant step ($-1.2$ $\ci{-3.0}{+0.2}$). (iii) \emph{Prompted cutoffs do not simulate ignorance.} Prefixing ``The following was written in the year $t$'' moves $\Delta S$ by at most 0.1--0.3 bits for ChronoGPT-2024 (discovery $J_2=-0.00$ $\ci{-0.05}{0.04}$) and for Qwen2.5-1.5B ($-0.11$ $\ci{-0.20}{-0.03}$), against the true step. This extends \citet{gao2025rewind,li2026simulated} to distance. (iv) \emph{ChronoGPT does not test P2.} Any language model shows a cutoff step, and the pre-$Y$ vintages, which are progressively more trained, move \emph{closer} to discoveries rather than away.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.85\linewidth]{figures/chrono_fig2_discovery_aligned.png}
+  \caption{\textbf{A cutoff step after a modest approach.} \emph{Left:} event-study coefficients (item and vintage fixed effects, $k=-1$ reference, 95\% item-bootstrap CIs) for unguessable discoveries ($n=31$), guessable ones ($n=8$), and news ($n=13$). \emph{Middle:} item-centred curves aligned at the publication year. \emph{Right:} controls by calendar year. Source: \texttt{experiments/chrono/results/summary.json}.}
+  \label{fig:chrono}
+\end{figure}
+
+\paragraph{Items and statistics.} Each item has 2 prefix paraphrases, and the median paraphrase correlation of $\Delta S_t$ across vintages is 0.86 for discoveries. Before scoring, every discovery is labelled \emph{anticipated} or \emph{surprise}. \emph{Guessable} is flagged a priori (\texttt{word2vec}, \texttt{scaling}, \texttt{green\_tao}) or from data (mean $P$(true$\mid$set) $\ge0.4$ over $k\in[-8,-2]$); five of the eight guessable items are flagged only from data, which selects on pre-$Y$ behaviour. The statistics are the pre-trend slope over $k\in[-8,-1]$, the window jumps $W$ (pre-registered) and $J_2$, an event study with item and vintage fixed effects, placebo years with $|Y'-Y|\ge3$, and a 4{,}000-resample item bootstrap. For E8, the 2024 vintage and Qwen2.5-1.5B score the same items under the header ``The following was written in the year $y$.'' for $y=1999..2024$.
+
+\paragraph{Pre-publication approach and robustness.} The statistic \texttt{pre\_drop} is $\Delta S$ at $k=-1$ minus $\Delta S$ at the earliest pre-publication vintage (window $k\ge-8$), defined for items with at least 3 pre-years. Unguessable items ($n=29$): $-1.70$ $\ci{-3.11}{-0.33}$; pre-slope $-0.21$ bits/yr $\ci{-0.47}{+0.08}$, with 90\% CI $\ci{-0.43}{+0.03}$, so over 5--8 pre-years an approach of 2--3 bits is not excluded. Event-study pre-coefficients relative to $k=-1$: $+1.69$ ($k\le-6$), $+0.75$, $+1.16$, $+0.43$, $+0.24$ ($k=-2$). With a-priori guessability flags only ($n=36$ discoveries): $W=-2.8$ $\ci{-3.9}{-1.9}$, \texttt{pre\_drop} $-1.45$ $\ci{-2.67}{-0.26}$ ($n=34$), pre-slope $-0.19$ $\ci{-0.42}{+0.06}$. All 39 discoveries: $W=-2.7$ $\ci{-3.7}{-1.8}$, \texttt{pre\_drop} $-1.31$ $\ci{-2.52}{-0.23}$ ($n=37$). Neither the step nor the modest approach depends on the data-defined split.
+
+\paragraph{Additional numbers.} The event-study $W$ is $-2.9$ $\ci{-4.1}{-1.8}$ for unguessable discoveries and $-4.1$ $\ci{-6.5}{-1.9}$ for news. Prefix familiarity rises before $Y$ ($-0.84$ bits/yr), but this is uncorrelated with the $\Delta S$ pre-slope ($\rho=0.06$). Counting AlphaFold as ML makes the ML-vs-rest pre-slope difference $-0.42$ $\ci{-0.92}{0.04}$ ($p=0.08$), which hinges on one item. Control calendar slopes are small and not significant: timeless facts $-0.08$ $\ci{-0.17}{0.01}$ bits/yr (about 2 bits over 25 vintages; $-0.06$ excluding the 1999 vintage) and pre-2000 discoveries $+0.02$. The 2013 mixture change produces no break ($+0.01$ $\ci{-0.44}{0.44}$).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/chrono_fig1_sanity_news.png}
+\caption{Sanity check: news events (left, aligned at the event year) and pre-announced hosts (right, aligned at the \emph{announcement} year).}\label{fig:chrono1}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/chrono_fig4_prompted_vs_true.png}
+\caption{E8: a prompted cutoff (ChronoGPT-2024 and Qwen2.5-1.5B told ``written in year $t$'') does not reproduce the true-vintage step.}\label{fig:chrono4}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/chrono_fig3_items.png}
+\caption{Per-discovery $\Delta S_t$ across all 26 vintages (dashed: publication year; $\ast$: guessable). Some items decline before publication (e.g.\ AlphaGo, AlphaFold, CRISPR); others are flat until a cliff (e.g.\ Higgs, Zika).}\label{fig:chrono3}
+\end{figure}
+
+
+\section{Pretrained model fine-tuned on the snapshot}\label{app:pretrained}
+\textbf{Setup.}
+\begin{itemize}
+\item Model: Qwen2.5-0.5B (base), full fine-tuning in bf16 on MPS, on $P_*$ derivations plus edge facts from the seed-0 XM3 world.
+\item Rendering: the world is written as text. Entity names, relation words and macro symbols are each a single token, and the text-to-world round trip is exact.
+\item Step 0: a few-shot prompt of corpus examples, including definitions of known concepts.
+\item Edge-fact accuracy exceeds 0.95 from step 200 and is 0.997 at step 1k.
+\item Training stopped at step 1k (out of GPU memory at about 1.2k), so the planned 2k-step checkpoint is missing.
+\item Measurements and conventions are as in \S\ref{sec:synthetic}, on the same 30 gap items, with paired item-bootstrap CIs. Placebo definitions gave 0 successes in 34{,}560 samples.
+\end{itemize}
+\textbf{Moved from \S\ref{sec:synthetic}.} Few-shot, invention bits are $3.8$ $\ci{2.9}{4.6}$ lower than the from-scratch model's at its first checkpoint (29/30 items), and over 1k steps of fine-tuning they rise by $+7.4$ $\ci{+4.8}{+10.3}$ (29/30). Few-shot, the prior writes never-used definitions 22\% of the time, but nearly uniformly. The exploitation gate passes (0.56--0.66), but success stays $\approx0.07$. One seed, 1k steps. \textbf{Prompting confound.} Step 0 uses an 8-example few-shot prompt, while fine-tuned checkpoints are queried zero-shot. Between fine-tuned checkpoints (step 50 to 1k), invention bits rise by $+4.9$ $\ci{+2.7}{+7.5}$ (27/30 items; \texttt{E2\_pretrained\_Q05\_tests.json}). The pretrained and from-scratch runs use batch sizes 32 and 256, so ``on the from-scratch curve'' compares matched steps, not matched examples. \textbf{Non-monotone path.} At step 200 the model almost never writes any definition, so invention bits read about 41; this recovers by step 500. The gap-query KL rises from step 500 to 1k (+3.7 bits) while base and macro KL fall. Scripts and per-item data are in \texttt{experiments/pretrained/}.
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_E2_pretrained.png}
+\caption{\textbf{Fine-tuning erases the pretrained head start.} Qwen2.5-0.5B on the XM3 world. Left: invention bits rise from 7.2 (few-shot) to the from-scratch curve (dotted) by 1k steps, while base distance falls. Right: per-query KL to $P_*$. Step 200 is off-scale; see text.}
+\label{fig:pretrained}
+\end{figure}
+
+
+\section{The theorem's model class on the concept world}\label{app:concept}
+\textbf{Setup.}
+\begin{itemize}
+\item A log-linear policy over the definition decision: no definition, or one of 36 concepts.
+\item Features are concept identity plus shared relation-level features, so assumptions (A1) and (A2) hold.
+\item Training: full-batch gradient descent from $\theta=0$ on the exact expected cross-entropy to $P_*$'s definition choices on the XM3 corpus, to $10^5$ steps.
+\item Evaluation: the same 90 items as XM3 (30 gap, 30 combinational, 30 base), with exact probabilities.
+\end{itemize}
+
+\textbf{Closure.} The exact max-margin direction $\hat u$, solved as a QP (primal and dual agree to $10^{-13}$), excludes all 30 gap items with margin 1, and none of the combinational or base items.
+\begin{itemize}
+\item Exclusion comes from the concept-specific coordinate. Each new concept is passed over in 788--1{,}450 corpus queries where it is at least as short as $P_*$'s choice.
+\item An out-of-window closure test ($v$ from $\theta(10^4)-\theta(10^3)$, growth over $[10^4,10^5]$) has precision and recall 1.0 at tolerance 0.01; recall is 0.53 at tolerance 0.05.
+\end{itemize}
+
+\textbf{Dynamics.}
+\begin{itemize}
+\item Gap invention bits are U-shaped: 4.42, then 1.85 at $t\approx4\times10^3$, then 2.78 at $10^5$. Combinational bits converge to 0.001.
+\item The rate is $+0.25$ bits per doubling over $[10^4,10^5]$ and $+0.60$ over $[10^5,10^6]$, approaching the theory's asymptotic 1.0. Gap bits reach 4.78 at $10^6$, and $\|\theta\|$ grows 5.7 per e-fold against the predicted $\|\hat u\|=6.49$.
+\item A coarse-feature variant (where A1 fails) recedes at 1.0 bits per doubling, to 14.3 bits.
+\item Label smoothing 0.05 plateaus: $\|\theta\|$ goes $17.1\to18.9$ and gap bits $1.25\to1.20$.
+\end{itemize}
+
+\textbf{Link to the transformer.} The per-item correlation of recession rate with XM3 is $\rho=0.26$ ($p=0.16$), and 0.17 after controlling for the number of solving concepts. Two transformer seeds agree with each other only at $\rho=0.34$. The theorem's model identifies the class of discoveries that recede, but not the transformer's rate or item ranking. Code: \texttt{experiments/theory/concept\_loglinear.py}.

@@ -1,0 +1,45 @@
+# Environment, locks, caches
+.venv/
+.locks/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Model weights, checkpoints, downloads (large)
+**/ckpt/
+**/_ckpt/
+**/weights/
+*.pt
+*.bin
+*.safetensors
+*.npy
+
+# Run logs and raw dumps (regenerable)
+**/logs/
+**/*.out
+**/*.log
+experiments/chrono/results/raw/
+experiments/pythia/counts_cache.jsonl
+experiments/synthetic/results/dbg_*
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.out
+paper/*.synctex.gz
+
+# Internal working notes (kept locally, not part of the public write-up)
+LOG.md
+notes/paper_review*.md
+notes/theory_review.md
+notes/paper_outline*.md
+notes/next_experiment_pretrained.md
+notes/FINDINGS_DETAILED.md
+paper/REVISION_NOTES.md
+
+# Raw per-sample model outputs (regenerable; summaries are in results/ and RESULTS.md)
+experiments/countdown/data/main_*.jsonl
+experiments/countdown/data/screen*.jsonl
