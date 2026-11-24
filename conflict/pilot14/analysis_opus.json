@@ -1,0 +1,27 @@
+{
+ "model": "opus",
+ "unstated": {
+  "n": 79,
+  "slope": 1.123,
+  "slope_CI": [
+   1.063,
+   1.187
+  ],
+  "mae": 0.0969,
+  "mae_p13_same_claims": 0.0005,
+  "wilcoxon_vs_p13": 0.0,
+  "mean_signed_logit_shift": 0.509
+ },
+ "realnames": {
+  "n": 80,
+  "slope": 0.989,
+  "slope_CI": [
+   0.962,
+   1.0
+  ],
+  "mae": 0.0006,
+  "mae_p13_same_claims": 0.0005,
+  "wilcoxon_vs_p13": 0.091,
+  "mean_signed_logit_shift": 0.008
+ }
+}

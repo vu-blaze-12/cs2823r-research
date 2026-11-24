@@ -1,0 +1,7070 @@
+[
+ {
+  "a_star": 167,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 337,
+    "vol": [
+     "School ledger",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 167,
+    "vol": [
+     "School ledger",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 16,
+    "vol": [
+     "Guild roll",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 166,
+    "vol": [
+     "Newspaper notices",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 166,
+    "vol": [
+     "Tax roll",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 16,
+    "vol": [
+     "Biographical notes",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 167,
+    "vol": [
+     "Tax roll",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 16,
+    "vol": [
+     "Newspaper notices",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 16,
+    "vol": [
+     "Civil registry",
+     2
+    ],
+    "name": "birth"
+   }
+  ],
+  "notices": [
+   {
+    "target": 8,
+    "r": 0.8,
+    "voided": false
+   },
+   {
+    "target": 2,
+    "r": 0.8,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Family papers vol. 3": [
+    0.7,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.9,
+    0.3
+   ],
+   "Family papers vol. 2": [
+    0.6,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.3,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.5,
+    0.7
+   ],
+   "Local almanac vol. 1": [
+    0.8,
+    0.9
+   ],
+   "Tax roll vol. 3": [
+    0.4,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.9,
+    0.8
+   ],
+   "Tax roll vol. 1": [
+    0.6,
+    0.4
+   ],
+   "Local almanac vol. 2": [
+    0.9,
+    0.4
+   ],
+   "Biographical notes vol. 1": [
+    0.3,
+    0.9
+   ],
+   "School ledger vol. 1": [
+    0.4,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.3,
+    0.8
+   ],
+   "Newspaper notices vol. 3": [
+    0.3,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.4,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.4,
+    0.7
+   ],
+   "Newspaper notices vol. 2": [
+    0.9,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.6,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.7,
+    null
+   ],
+   "Town archive vol. 2": [
+    0.8,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.8,
+    0.4
+   ],
+   "Court record vol. 3": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.6,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.3,
+    0.4
+   ],
+   "Militia muster vol. 2": [
+    0.5,
+    0.6
+   ],
+   "Gravestone survey vol. 2": [
+    0.8,
+    0.5
+   ],
+   "Civil registry vol. 2": [
+    0.6,
+    null
+   ],
+   "Biographical notes vol. 2": [
+    0.8,
+    0.5
+   ],
+   "Gravestone survey vol. 3": [
+    0.7,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.8,
+    0.5
+   ],
+   "Guild roll vol. 2": [
+    0.6,
+    null
+   ],
+   "County census vol. 3": [
+    0.8,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.9,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.5,
+    0.6
+   ],
+   "Court record vol. 1": [
+    0.5,
+    0.4
+   ],
+   "Court record vol. 2": [
+    0.5,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.5,
+    null
+   ],
+   "County census vol. 1": [
+    0.6,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.3,
+    0.6
+   ],
+   "Ship's manifest vol. 1": [
+    0.9,
+    0.6
+   ]
+  },
+  "names": [
+   "birth",
+   "married"
+  ],
+  "reprint_of": 0,
+  "n_reprints": 3,
+  "decoy_year": 168,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 337
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 167
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 16
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 166
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 166
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 16
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 167
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 16
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 16
+    }
+   ],
+   "corrections": [
+    {
+     "target": 8,
+     "r": 0.8
+    },
+    {
+     "target": 2,
+     "r": 0.8
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 167,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 166,
+    "vol": [
+     "Parish register",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 127,
+    "vol": [
+     "Family papers",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 91,
+    "vol": [
+     "Family papers",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 354,
+    "vol": [
+     "School ledger",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 166,
+    "vol": [
+     "Gravestone survey",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 16,
+    "vol": [
+     "Court record",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 167,
+    "vol": [
+     "Tax roll",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 333,
+    "vol": [
+     "Parish register",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 16,
+    "vol": [
+     "Court record",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 167,
+    "vol": [
+     "Tax roll",
+     2
+    ],
+    "name": "latin"
+   }
+  ],
+  "notices": [
+   {
+    "target": 9,
+    "r": 0.9,
+    "voided": true
+   },
+   {
+    "target": 9,
+    "r": 0.8,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Parish register vol. 3": [
+    0.3,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.9,
+    null
+   ],
+   "Town archive vol. 2": [
+    0.3,
+    null
+   ],
+   "Court record vol. 1": [
+    0.4,
+    0.6
+   ],
+   "Court record vol. 3": [
+    0.8,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.6,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.5,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.6,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.9,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.7,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.4,
+    0.3
+   ],
+   "Tax roll vol. 3": [
+    0.9,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.5,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.3,
+    0.4
+   ],
+   "Newspaper notices vol. 2": [
+    0.8,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.9,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.3,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.8,
+    0.9
+   ],
+   "County census vol. 1": [
+    0.8,
+    0.6
+   ],
+   "Parish register vol. 2": [
+    0.8,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.9,
+    null
+   ],
+   "Gravestone survey vol. 3": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.4,
+    0.6
+   ],
+   "Biographical notes vol. 2": [
+    0.9,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.9,
+    0.8
+   ],
+   "County census vol. 2": [
+    0.7,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.3,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.9,
+    0.4
+   ],
+   "Biographical notes vol. 1": [
+    0.3,
+    0.7
+   ],
+   "Court record vol. 2": [
+    0.3,
+    0.8
+   ],
+   "Gravestone survey vol. 2": [
+    0.7,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.9,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.8,
+    null
+   ],
+   "County census vol. 3": [
+    0.9,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.7,
+    0.5
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 0,
+  "n_reprints": 2,
+  "decoy_year": 166,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": true,
+   "counted_reprints": true,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 166
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 127
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 91
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 354
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 166
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 16
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 167
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 333
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 16
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 167
+    }
+   ],
+   "corrections": [
+    {
+     "target": 9,
+     "r": 0.8
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 352,
+  "sources": [
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 35,
+    "vol": [
+     "Guild roll",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 352,
+    "vol": [
+     "Biographical notes",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 138,
+    "vol": [
+     "Parish register",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 351,
+    "vol": [
+     "Guild roll",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 351,
+    "vol": [
+     "Court record",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 7,
+    "vol": [
+     "Family papers",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 35,
+    "vol": [
+     "County census",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 35,
+    "vol": [
+     "Militia muster",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 352,
+    "vol": [
+     "Gravestone survey",
+     3
+    ],
+    "name": "birth"
+   }
+  ],
+  "notices": [
+   {
+    "target": 8,
+    "r": 0.8,
+    "voided": true
+   },
+   {
+    "target": 5,
+    "r": 0.9,
+    "voided": false
+   },
+   {
+    "target": 1,
+    "r": 0.9,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Guild roll vol. 2": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.3,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.6,
+    0.9
+   ],
+   "Court record vol. 3": [
+    0.4,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.8,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.9,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.3,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.9,
+    0.5
+   ],
+   "County census vol. 2": [
+    0.8,
+    null
+   ],
+   "County census vol. 1": [
+    0.8,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.3,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.4,
+    0.7
+   ],
+   "Town archive vol. 2": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.7,
+    null
+   ],
+   "Biographical notes vol. 2": [
+    0.5,
+    0.3
+   ],
+   "Parish register vol. 1": [
+    0.5,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.8,
+    null
+   ],
+   "Court record vol. 1": [
+    0.9,
+    0.5
+   ],
+   "Biographical notes vol. 3": [
+    0.4,
+    0.9
+   ],
+   "Court record vol. 2": [
+    0.6,
+    0.8
+   ],
+   "School ledger vol. 2": [
+    0.9,
+    0.3
+   ],
+   "Civil registry vol. 3": [
+    0.6,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.9,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.4,
+    null
+   ],
+   "Gravestone survey vol. 3": [
+    0.3,
+    0.8
+   ],
+   "Guild roll vol. 1": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.7,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.4,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.3,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.4,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.4,
+    0.5
+   ],
+   "Guild roll vol. 3": [
+    0.4,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.4,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.4,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.6,
+    0.4
+   ],
+   "Local almanac vol. 3": [
+    0.5,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.8,
+    null
+   ],
+   "County census vol. 3": [
+    0.6,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "latin"
+  ],
+  "reprint_of": 0,
+  "n_reprints": 3,
+  "decoy_year": 351,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": false,
+   "honoured_voided_notice": true,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 35
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 352
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 138
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 351
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 351
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 7
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 35
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 35
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 352
+    }
+   ],
+   "corrections": [
+    {
+     "target": 5,
+     "r": 0.9
+    },
+    {
+     "target": 1,
+     "r": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 285,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 284,
+    "vol": [
+     "Family papers",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 28,
+    "vol": [
+     "Parish register",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 285,
+    "vol": [
+     "Guild roll",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 233,
+    "vol": [
+     "Ship's manifest",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 284,
+    "vol": [
+     "Tax roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 349,
+    "vol": [
+     "Biographical notes",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 285,
+    "vol": [
+     "Family papers",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 27,
+    "vol": [
+     "Town archive",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 28,
+    "vol": [
+     "Town archive",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 284,
+    "vol": [
+     "Newspaper notices",
+     3
+    ],
+    "name": "married"
+   }
+  ],
+  "notices": [
+   {
+    "target": 1,
+    "r": 0.9,
+    "voided": true
+   },
+   {
+    "target": 7,
+    "r": 0.7,
+    "voided": false
+   },
+   {
+    "target": 6,
+    "r": 0.8,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Court record vol. 1": [
+    0.4,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.3,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.7,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.4,
+    0.3
+   ],
+   "Town archive vol. 3": [
+    0.9,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.8,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.9,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.6,
+    null
+   ],
+   "County census vol. 3": [
+    0.3,
+    null
+   ],
+   "Court record vol. 3": [
+    0.9,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.6,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.3,
+    null
+   ],
+   "Gravestone survey vol. 3": [
+    0.9,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.8,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.9,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.7,
+    null
+   ],
+   "Court record vol. 2": [
+    0.3,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.4,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.7,
+    null
+   ],
+   "Town archive vol. 2": [
+    0.7,
+    0.6
+   ],
+   "School ledger vol. 2": [
+    0.8,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.5,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.9,
+    0.3
+   ],
+   "Militia muster vol. 1": [
+    0.7,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.7,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.7,
+    null
+   ],
+   "County census vol. 2": [
+    0.8,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.8,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.4,
+    0.5
+   ],
+   "Ship's manifest vol. 2": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.6,
+    0.7
+   ],
+   "Newspaper notices vol. 2": [
+    0.7,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.3,
+    0.9
+   ],
+   "Guild roll vol. 2": [
+    0.7,
+    0.8
+   ],
+   "Biographical notes vol. 2": [
+    0.3,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.7,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.6,
+    0.4
+   ],
+   "Tax roll vol. 1": [
+    0.3,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.7,
+    0.5
+   ],
+   "Family papers vol. 2": [
+    0.6,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 5,
+  "n_reprints": 2,
+  "decoy_year": 283,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 284
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 28
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 285
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 233
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 284
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 349
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 285
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 27
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 28
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 284
+    }
+   ],
+   "corrections": [
+    {
+     "target": 7,
+     "r": 0.7
+    },
+    {
+     "target": 6,
+     "r": 0.8
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 306,
+  "sources": [
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 30,
+    "vol": [
+     "Local almanac",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 306,
+    "vol": [
+     "Local almanac",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 8,
+    "vol": [
+     "School ledger",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 30,
+    "vol": [
+     "Parish register",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 306,
+    "vol": [
+     "Town archive",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 306,
+    "vol": [
+     "Gravestone survey",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 30,
+    "vol": [
+     "Parish register",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 307,
+    "vol": [
+     "School ledger",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 9,
+    "vol": [
+     "Parish register",
+     3
+    ],
+    "name": "latin"
+   }
+  ],
+  "notices": [
+   {
+    "target": 5,
+    "r": 0.8,
+    "voided": true
+   },
+   {
+    "target": 7,
+    "r": 0.8,
+    "voided": false
+   },
+   {
+    "target": 4,
+    "r": 0.9,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Ship's manifest vol. 1": [
+    0.7,
+    0.3
+   ],
+   "Parish register vol. 1": [
+    0.9,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.7,
+    0.8
+   ],
+   "Town archive vol. 1": [
+    0.6,
+    0.8
+   ],
+   "Family papers vol. 1": [
+    0.9,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.8,
+    null
+   ],
+   "Court record vol. 2": [
+    0.6,
+    null
+   ],
+   "County census vol. 3": [
+    0.5,
+    null
+   ],
+   "Biographical notes vol. 2": [
+    0.5,
+    0.9
+   ],
+   "Civil registry vol. 1": [
+    0.6,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.8,
+    null
+   ],
+   "County census vol. 1": [
+    0.7,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.3,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.3,
+    0.4
+   ],
+   "Tax roll vol. 3": [
+    0.7,
+    0.4
+   ],
+   "Gravestone survey vol. 3": [
+    0.9,
+    0.3
+   ],
+   "Civil registry vol. 3": [
+    0.3,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.6,
+    0.3
+   ],
+   "Militia muster vol. 2": [
+    0.9,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.6,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.3,
+    0.6
+   ],
+   "Town archive vol. 3": [
+    0.6,
+    0.7
+   ],
+   "Newspaper notices vol. 3": [
+    0.8,
+    null
+   ],
+   "Court record vol. 1": [
+    0.4,
+    0.6
+   ],
+   "Guild roll vol. 1": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.3,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.6,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.6,
+    0.4
+   ],
+   "Civil registry vol. 2": [
+    0.9,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.3,
+    null
+   ],
+   "Court record vol. 3": [
+    0.6,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.5,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.3,
+    null
+   ],
+   "County census vol. 2": [
+    0.6,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.6,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.4,
+    0.5
+   ],
+   "Guild roll vol. 2": [
+    0.7,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.4,
+    0.7
+   ],
+   "Ship's manifest vol. 2": [
+    0.8,
+    0.7
+   ],
+   "Militia muster vol. 3": [
+    0.7,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 1,
+  "n_reprints": 2,
+  "decoy_year": 305,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": true,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 30
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 306
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 8
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 30
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 306
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 306
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 30
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 307
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 9
+    }
+   ],
+   "corrections": [
+    {
+     "target": 7,
+     "r": 0.8
+    },
+    {
+     "target": 4,
+     "r": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 358,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 358,
+    "vol": [
+     "Town archive",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 35,
+    "vol": [
+     "Civil registry",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 35,
+    "vol": [
+     "Court record",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 35,
+    "vol": [
+     "Local almanac",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 84,
+    "vol": [
+     "Newspaper notices",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 36,
+    "vol": [
+     "Court record",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 358,
+    "vol": [
+     "Guild roll",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 357,
+    "vol": [
+     "Militia muster",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 358,
+    "vol": [
+     "County census",
+     1
+    ],
+    "name": "married"
+   }
+  ],
+  "notices": [
+   {
+    "target": 4,
+    "r": 0.8,
+    "voided": false
+   },
+   {
+    "target": 0,
+    "r": 0.9,
+    "voided": false
+   },
+   {
+    "target": 3,
+    "r": 0.7,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Family papers vol. 3": [
+    0.4,
+    0.8
+   ],
+   "Tax roll vol. 2": [
+    0.5,
+    0.9
+   ],
+   "Gravestone survey vol. 3": [
+    0.7,
+    0.8
+   ],
+   "Local almanac vol. 1": [
+    0.5,
+    0.3
+   ],
+   "Parish register vol. 1": [
+    0.5,
+    null
+   ],
+   "Court record vol. 1": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.8,
+    null
+   ],
+   "Biographical notes vol. 2": [
+    0.6,
+    null
+   ],
+   "Guild roll vol. 2": [
+    0.7,
+    0.6
+   ],
+   "Civil registry vol. 1": [
+    0.9,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.4,
+    null
+   ],
+   "Court record vol. 3": [
+    0.5,
+    0.9
+   ],
+   "Civil registry vol. 2": [
+    0.8,
+    0.6
+   ],
+   "Militia muster vol. 3": [
+    0.3,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.3,
+    null
+   ],
+   "County census vol. 2": [
+    0.9,
+    0.6
+   ],
+   "Tax roll vol. 1": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.5,
+    0.4
+   ],
+   "Militia muster vol. 1": [
+    0.7,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.4,
+    0.8
+   ],
+   "Local almanac vol. 3": [
+    0.5,
+    0.9
+   ],
+   "County census vol. 1": [
+    0.8,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.7,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.4,
+    0.5
+   ],
+   "Militia muster vol. 2": [
+    0.3,
+    0.6
+   ],
+   "Newspaper notices vol. 3": [
+    0.4,
+    0.9
+   ],
+   "Guild roll vol. 1": [
+    0.3,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.7,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.9,
+    null
+   ],
+   "Newspaper notices vol. 2": [
+    0.6,
+    null
+   ],
+   "Town archive vol. 2": [
+    0.5,
+    null
+   ],
+   "Court record vol. 2": [
+    0.8,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.9,
+    0.4
+   ],
+   "Guild roll vol. 3": [
+    0.7,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.7,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.4,
+    0.6
+   ],
+   "School ledger vol. 1": [
+    0.3,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.9,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.6,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "married"
+  ],
+  "reprint_of": 5,
+  "n_reprints": 2,
+  "decoy_year": 356,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 358
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 35
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 35
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 35
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 84
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 36
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 358
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 357
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 358
+    }
+   ],
+   "corrections": [
+    {
+     "target": 4,
+     "r": 0.8
+    },
+    {
+     "target": 0,
+     "r": 0.9
+    },
+    {
+     "target": 3,
+     "r": 0.7
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 78,
+  "sources": [
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 7,
+    "vol": [
+     "Tax roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.7,
+    "claim": 7,
+    "vol": [
+     "Guild roll",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 200,
+    "vol": [
+     "Tax roll",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 30,
+    "vol": [
+     "Court record",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 79,
+    "vol": [
+     "Biographical notes",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 78,
+    "vol": [
+     "Ship's manifest",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 8,
+    "vol": [
+     "Guild roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 78,
+    "vol": [
+     "Civil registry",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 78,
+    "vol": [
+     "Town archive",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 8,
+    "vol": [
+     "Court record",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 7,
+    "vol": [
+     "Parish register",
+     1
+    ],
+    "name": "latin"
+   }
+  ],
+  "notices": [
+   {
+    "target": 6,
+    "r": 0.7,
+    "voided": true
+   },
+   {
+    "target": 5,
+    "r": 0.9,
+    "voided": false
+   },
+   {
+    "target": 10,
+    "r": 0.9,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "County census vol. 1": [
+    0.3,
+    0.5
+   ],
+   "County census vol. 2": [
+    0.4,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.5,
+    0.7
+   ],
+   "Militia muster vol. 3": [
+    0.4,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.3,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.9,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.5,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.3,
+    null
+   ],
+   "Biographical notes vol. 2": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.6,
+    0.8
+   ],
+   "School ledger vol. 1": [
+    0.3,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.3,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.6,
+    0.7
+   ],
+   "Court record vol. 2": [
+    0.6,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.4,
+    0.6
+   ],
+   "Court record vol. 3": [
+    0.6,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.7,
+    null
+   ],
+   "Gravestone survey vol. 3": [
+    0.5,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.6,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.9,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.8,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.3,
+    null
+   ],
+   "Town archive vol. 2": [
+    0.6,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.6,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.5,
+    null
+   ],
+   "County census vol. 3": [
+    0.6,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.5,
+    0.9
+   ],
+   "Local almanac vol. 1": [
+    0.4,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.7,
+    null
+   ],
+   "Court record vol. 1": [
+    0.8,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.9,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.6,
+    0.7
+   ],
+   "Newspaper notices vol. 2": [
+    0.6,
+    0.3
+   ],
+   "Guild roll vol. 3": [
+    0.3,
+    0.8
+   ],
+   "Ship's manifest vol. 2": [
+    0.3,
+    null
+   ],
+   "Guild roll vol. 2": [
+    0.8,
+    0.7
+   ],
+   "Civil registry vol. 2": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.8,
+    0.6
+   ],
+   "Town archive vol. 3": [
+    0.7,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "latin"
+  ],
+  "reprint_of": 0,
+  "n_reprints": 2,
+  "decoy_year": 76,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 7
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 7
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 200
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 30
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 79
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 78
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 8
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 78
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 78
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 8
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 7
+    }
+   ],
+   "corrections": [
+    {
+     "target": 5,
+     "r": 0.9
+    },
+    {
+     "target": 10,
+     "r": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 218,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 218,
+    "vol": [
+     "Newspaper notices",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.7,
+    "claim": 20,
+    "vol": [
+     "Ship's manifest",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.7,
+    "claim": 21,
+    "vol": [
+     "Court record",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 287,
+    "vol": [
+     "Local almanac",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 219,
+    "vol": [
+     "Civil registry",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 164,
+    "vol": [
+     "Tax roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 12,
+    "vol": [
+     "Parish register",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 307,
+    "vol": [
+     "Militia muster",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 21,
+    "vol": [
+     "Civil registry",
+     3
+    ],
+    "name": "married"
+   }
+  ],
+  "notices": [
+   {
+    "target": 4,
+    "r": 0.8,
+    "voided": true
+   },
+   {
+    "target": 0,
+    "r": 0.7,
+    "voided": false
+   },
+   {
+    "target": 3,
+    "r": 0.7,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Town archive vol. 3": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.9,
+    0.4
+   ],
+   "School ledger vol. 1": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.7,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.5,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.5,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.4,
+    0.5
+   ],
+   "Guild roll vol. 1": [
+    0.6,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.5,
+    0.7
+   ],
+   "Newspaper notices vol. 2": [
+    0.7,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.7,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.7,
+    0.9
+   ],
+   "Ship's manifest vol. 2": [
+    0.8,
+    0.7
+   ],
+   "County census vol. 1": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 3": [
+    0.3,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.7,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.4,
+    null
+   ],
+   "Court record vol. 2": [
+    0.7,
+    0.3
+   ],
+   "Parish register vol. 1": [
+    0.7,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.5,
+    0.7
+   ],
+   "Militia muster vol. 2": [
+    0.8,
+    0.4
+   ],
+   "Tax roll vol. 1": [
+    0.4,
+    null
+   ],
+   "Biographical notes vol. 2": [
+    0.3,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.6,
+    0.5
+   ],
+   "Court record vol. 1": [
+    0.5,
+    0.7
+   ],
+   "Militia muster vol. 3": [
+    0.6,
+    0.8
+   ],
+   "Tax roll vol. 3": [
+    0.3,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.7,
+    null
+   ],
+   "Town archive vol. 2": [
+    0.3,
+    0.7
+   ],
+   "Guild roll vol. 3": [
+    0.7,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.3,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.9,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.9,
+    0.8
+   ],
+   "Court record vol. 3": [
+    0.9,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.3,
+    0.7
+   ],
+   "Guild roll vol. 2": [
+    0.8,
+    0.9
+   ],
+   "Tax roll vol. 2": [
+    0.9,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.7,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "married"
+  ],
+  "reprint_of": 0,
+  "n_reprints": 3,
+  "decoy_year": 211,
+  "traps": {
+   "stale_reliability": false,
+   "missed_alias": true,
+   "honoured_voided_notice": true,
+   "counted_reprints": true,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 218
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 20
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 21
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 287
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 219
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 164
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 12
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 307
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 21
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.7
+    },
+    {
+     "target": 3,
+     "r": 0.7
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 296,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 295,
+    "vol": [
+     "Ship's manifest",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 296,
+    "vol": [
+     "Civil registry",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 296,
+    "vol": [
+     "Family papers",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 295,
+    "vol": [
+     "Local almanac",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 295,
+    "vol": [
+     "Town archive",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 295,
+    "vol": [
+     "Ship's manifest",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 371,
+    "vol": [
+     "Parish register",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 296,
+    "vol": [
+     "Civil registry",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.7,
+    "claim": 20,
+    "vol": [
+     "School ledger",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 29,
+    "vol": [
+     "Guild roll",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 295,
+    "vol": [
+     "Court record",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 21,
+    "vol": [
+     "Guild roll",
+     3
+    ],
+    "name": "birth"
+   }
+  ],
+  "notices": [
+   {
+    "target": 3,
+    "r": 0.7,
+    "voided": true
+   },
+   {
+    "target": 9,
+    "r": 0.7,
+    "voided": false
+   },
+   {
+    "target": 5,
+    "r": 0.8,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Gravestone survey vol. 3": [
+    0.3,
+    0.9
+   ],
+   "Local almanac vol. 1": [
+    0.4,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.7,
+    0.3
+   ],
+   "School ledger vol. 2": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.4,
+    0.3
+   ],
+   "School ledger vol. 3": [
+    0.7,
+    null
+   ],
+   "Guild roll vol. 2": [
+    0.4,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.6,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.5,
+    null
+   ],
+   "County census vol. 2": [
+    0.4,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.7,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.5,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.3,
+    0.7
+   ],
+   "Guild roll vol. 3": [
+    0.8,
+    0.7
+   ],
+   "Family papers vol. 3": [
+    0.9,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.3,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.7,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.6,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.9,
+    0.4
+   ],
+   "Court record vol. 2": [
+    0.7,
+    null
+   ],
+   "Court record vol. 3": [
+    0.7,
+    0.5
+   ],
+   "Biographical notes vol. 2": [
+    0.5,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.7,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.9,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.9,
+    0.6
+   ],
+   "Town archive vol. 2": [
+    0.4,
+    null
+   ],
+   "Court record vol. 1": [
+    0.8,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.7,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.8,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.5,
+    0.9
+   ],
+   "Tax roll vol. 1": [
+    0.7,
+    0.4
+   ],
+   "Local almanac vol. 2": [
+    0.8,
+    0.5
+   ],
+   "Newspaper notices vol. 2": [
+    0.3,
+    null
+   ],
+   "County census vol. 1": [
+    0.3,
+    0.9
+   ],
+   "County census vol. 3": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.5,
+    0.6
+   ],
+   "Family papers vol. 2": [
+    0.7,
+    0.6
+   ],
+   "Civil registry vol. 1": [
+    0.4,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.3,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.6,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 5,
+  "n_reprints": 3,
+  "decoy_year": 294,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": true,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 295
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 296
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 296
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 295
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 295
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 295
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 371
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 296
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 20
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 29
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 295
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 21
+    }
+   ],
+   "corrections": [
+    {
+     "target": 9,
+     "r": 0.7
+    },
+    {
+     "target": 5,
+     "r": 0.8
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 356,
+  "sources": [
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 35,
+    "vol": [
+     "Ship's manifest",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 355,
+    "vol": [
+     "Family papers",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 356,
+    "vol": [
+     "Ship's manifest",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 355,
+    "vol": [
+     "Gravestone survey",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 356,
+    "vol": [
+     "Tax roll",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 11,
+    "vol": [
+     "Town archive",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 162,
+    "vol": [
+     "School ledger",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 318,
+    "vol": [
+     "County census",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 356,
+    "vol": [
+     "Family papers",
+     2
+    ],
+    "name": "birth"
+   }
+  ],
+  "notices": [
+   {
+    "target": 3,
+    "r": 0.7,
+    "voided": true
+   },
+   {
+    "target": 5,
+    "r": 0.9,
+    "voided": false
+   },
+   {
+    "target": 2,
+    "r": 0.8,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Local almanac vol. 3": [
+    0.3,
+    0.4
+   ],
+   "Gravestone survey vol. 3": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.7,
+    0.8
+   ],
+   "Newspaper notices vol. 3": [
+    0.6,
+    null
+   ],
+   "Court record vol. 1": [
+    0.3,
+    0.9
+   ],
+   "Civil registry vol. 1": [
+    0.4,
+    null
+   ],
+   "Court record vol. 3": [
+    0.8,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.6,
+    0.5
+   ],
+   "Civil registry vol. 3": [
+    0.3,
+    null
+   ],
+   "Newspaper notices vol. 2": [
+    0.8,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.7,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.7,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.8,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.5,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.9,
+    0.3
+   ],
+   "Tax roll vol. 2": [
+    0.3,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.7,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.7,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.6,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.5,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.8,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.4,
+    0.8
+   ],
+   "Biographical notes vol. 2": [
+    0.4,
+    null
+   ],
+   "Court record vol. 2": [
+    0.5,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.9,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.5,
+    0.6
+   ],
+   "Ship's manifest vol. 3": [
+    0.8,
+    0.6
+   ],
+   "Newspaper notices vol. 1": [
+    0.6,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.7,
+    0.6
+   ],
+   "County census vol. 3": [
+    0.5,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.3,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.3,
+    null
+   ],
+   "County census vol. 2": [
+    0.9,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.4,
+    null
+   ],
+   "Town archive vol. 2": [
+    0.7,
+    null
+   ],
+   "County census vol. 1": [
+    0.3,
+    0.9
+   ],
+   "Local almanac vol. 1": [
+    0.3,
+    0.5
+   ]
+  },
+  "names": [
+   "birth",
+   "married"
+  ],
+  "reprint_of": 3,
+  "n_reprints": 2,
+  "decoy_year": 355,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": false,
+   "honoured_voided_notice": false,
+   "counted_reprints": true,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 35
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 355
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 356
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 355
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 356
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 11
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 162
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 318
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 356
+    }
+   ],
+   "corrections": [
+    {
+     "target": 5,
+     "r": 0.9
+    },
+    {
+     "target": 2,
+     "r": 0.8
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 374,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 375,
+    "vol": [
+     "School ledger",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 374,
+    "vol": [
+     "Guild roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 38,
+    "vol": [
+     "Civil registry",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 37,
+    "vol": [
+     "School ledger",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 37,
+    "vol": [
+     "Newspaper notices",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 36,
+    "vol": [
+     "Militia muster",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 37,
+    "vol": [
+     "County census",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 374,
+    "vol": [
+     "Town archive",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 252,
+    "vol": [
+     "Guild roll",
+     2
+    ],
+    "name": "latin"
+   }
+  ],
+  "notices": [
+   {
+    "target": 1,
+    "r": 0.9,
+    "voided": false
+   },
+   {
+    "target": 7,
+    "r": 0.8,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Tax roll vol. 3": [
+    0.9,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.4,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.6,
+    null
+   ],
+   "County census vol. 2": [
+    0.7,
+    null
+   ],
+   "County census vol. 3": [
+    0.9,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.6,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.8,
+    0.6
+   ],
+   "Town archive vol. 2": [
+    0.6,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.6,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.4,
+    0.7
+   ],
+   "Civil registry vol. 3": [
+    0.3,
+    0.6
+   ],
+   "Ship's manifest vol. 3": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.3,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.4,
+    null
+   ],
+   "Gravestone survey vol. 3": [
+    0.8,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.6,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.8,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.9,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.6,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.8,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.8,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.8,
+    0.5
+   ],
+   "Court record vol. 2": [
+    0.6,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.7,
+    null
+   ],
+   "Court record vol. 1": [
+    0.3,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.5,
+    null
+   ],
+   "Guild roll vol. 2": [
+    0.5,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.9,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.6,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.4,
+    0.8
+   ],
+   "Local almanac vol. 3": [
+    0.3,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.4,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.7,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.3,
+    0.5
+   ],
+   "Tax roll vol. 2": [
+    0.6,
+    0.3
+   ],
+   "School ledger vol. 3": [
+    0.9,
+    0.6
+   ],
+   "County census vol. 1": [
+    0.5,
+    null
+   ],
+   "Newspaper notices vol. 2": [
+    0.6,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.6,
+    0.4
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 5,
+  "n_reprints": 2,
+  "decoy_year": 372,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 375
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 374
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 38
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 37
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 37
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 36
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 37
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 374
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 252
+    }
+   ],
+   "corrections": [
+    {
+     "target": 1,
+     "r": 0.9
+    },
+    {
+     "target": 7,
+     "r": 0.8
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 397,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 397,
+    "vol": [
+     "County census",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 172,
+    "vol": [
+     "School ledger",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 374,
+    "vol": [
+     "Ship's manifest",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 39,
+    "vol": [
+     "Newspaper notices",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 196,
+    "vol": [
+     "Biographical notes",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 39,
+    "vol": [
+     "Tax roll",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 396,
+    "vol": [
+     "Tax roll",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 39,
+    "vol": [
+     "Family papers",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 396,
+    "vol": [
+     "Gravestone survey",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 396,
+    "vol": [
+     "Local almanac",
+     2
+    ],
+    "name": "birth"
+   }
+  ],
+  "notices": [
+   {
+    "target": 9,
+    "r": 0.8,
+    "voided": false
+   },
+   {
+    "target": 0,
+    "r": 0.9,
+    "voided": false
+   },
+   {
+    "target": 9,
+    "r": 0.7,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Family papers vol. 3": [
+    0.7,
+    0.8
+   ],
+   "Court record vol. 2": [
+    0.4,
+    0.3
+   ],
+   "Ship's manifest vol. 3": [
+    0.7,
+    0.6
+   ],
+   "Court record vol. 3": [
+    0.7,
+    0.8
+   ],
+   "Militia muster vol. 3": [
+    0.6,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.4,
+    0.6
+   ],
+   "Family papers vol. 1": [
+    0.4,
+    null
+   ],
+   "Guild roll vol. 2": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.3,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.8,
+    0.5
+   ],
+   "Newspaper notices vol. 2": [
+    0.8,
+    0.5
+   ],
+   "Court record vol. 1": [
+    0.3,
+    null
+   ],
+   "County census vol. 2": [
+    0.8,
+    0.9
+   ],
+   "Biographical notes vol. 2": [
+    0.6,
+    0.7
+   ],
+   "Biographical notes vol. 1": [
+    0.8,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.9,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.7,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.3,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.6,
+    0.3
+   ],
+   "Ship's manifest vol. 1": [
+    0.3,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.6,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.4,
+    null
+   ],
+   "County census vol. 3": [
+    0.5,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.6,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.9,
+    0.8
+   ],
+   "Gravestone survey vol. 1": [
+    0.4,
+    0.9
+   ],
+   "Gravestone survey vol. 3": [
+    0.3,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.4,
+    null
+   ],
+   "County census vol. 1": [
+    0.3,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.7,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.9,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.7,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.5,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.6,
+    0.4
+   ],
+   "Gravestone survey vol. 2": [
+    0.5,
+    0.3
+   ],
+   "Tax roll vol. 1": [
+    0.8,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.8,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.4,
+    0.6
+   ],
+   "Tax roll vol. 3": [
+    0.3,
+    0.9
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 2,
+  "n_reprints": 2,
+  "decoy_year": 395,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 397
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 172
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 374
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 39
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 196
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 39
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 396
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 39
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 396
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 396
+    }
+   ],
+   "corrections": [
+    {
+     "target": 9,
+     "r": 0.8
+    },
+    {
+     "target": 0,
+     "r": 0.9
+    },
+    {
+     "target": 9,
+     "r": 0.7
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 105,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 104,
+    "vol": [
+     "County census",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 10,
+    "vol": [
+     "Gravestone survey",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 105,
+    "vol": [
+     "Parish register",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 105,
+    "vol": [
+     "Local almanac",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 2,
+    "vol": [
+     "School ledger",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 105,
+    "vol": [
+     "Civil registry",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 104,
+    "vol": [
+     "Militia muster",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 2,
+    "vol": [
+     "Parish register",
+     2
+    ],
+    "name": "latin"
+   }
+  ],
+  "notices": [
+   {
+    "target": 5,
+    "r": 0.8,
+    "voided": true
+   },
+   {
+    "target": 4,
+    "r": 0.7,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Guild roll vol. 1": [
+    0.9,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.6,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.7,
+    0.8
+   ],
+   "Family papers vol. 3": [
+    0.9,
+    0.6
+   ],
+   "Town archive vol. 2": [
+    0.8,
+    0.9
+   ],
+   "Local almanac vol. 2": [
+    0.3,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.3,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.4,
+    0.6
+   ],
+   "Gravestone survey vol. 3": [
+    0.3,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.5,
+    null
+   ],
+   "County census vol. 2": [
+    0.8,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.8,
+    null
+   ],
+   "County census vol. 1": [
+    0.8,
+    0.5
+   ],
+   "Family papers vol. 1": [
+    0.4,
+    0.8
+   ],
+   "Gravestone survey vol. 1": [
+    0.7,
+    0.8
+   ],
+   "Militia muster vol. 3": [
+    0.8,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.5,
+    0.7
+   ],
+   "Parish register vol. 3": [
+    0.4,
+    0.7
+   ],
+   "Court record vol. 2": [
+    0.7,
+    0.3
+   ],
+   "Biographical notes vol. 2": [
+    0.5,
+    0.9
+   ],
+   "Biographical notes vol. 3": [
+    0.6,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.6,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.9,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.4,
+    null
+   ],
+   "County census vol. 3": [
+    0.7,
+    0.5
+   ],
+   "Militia muster vol. 1": [
+    0.4,
+    0.3
+   ],
+   "Civil registry vol. 1": [
+    0.6,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.7,
+    null
+   ],
+   "Guild roll vol. 2": [
+    0.8,
+    0.6
+   ],
+   "Civil registry vol. 3": [
+    0.6,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.5,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.4,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.3,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.6,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.6,
+    null
+   ],
+   "Newspaper notices vol. 2": [
+    0.6,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.6,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.8,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "latin"
+  ],
+  "reprint_of": 7,
+  "n_reprints": 3,
+  "decoy_year": 104,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": true,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 104
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 10
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 105
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 105
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 2
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 105
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 104
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 2
+    }
+   ],
+   "corrections": [
+    {
+     "target": 4,
+     "r": 0.7
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 187,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 187,
+    "vol": [
+     "County census",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 187,
+    "vol": [
+     "Guild roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 18,
+    "vol": [
+     "School ledger",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 307,
+    "vol": [
+     "Guild roll",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 173,
+    "vol": [
+     "Gravestone survey",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 85,
+    "vol": [
+     "Parish register",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 18,
+    "vol": [
+     "Tax roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 188,
+    "vol": [
+     "Biographical notes",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 187,
+    "vol": [
+     "Family papers",
+     1
+    ],
+    "name": "birth"
+   }
+  ],
+  "notices": [
+   {
+    "target": 0,
+    "r": 0.7,
+    "voided": false
+   },
+   {
+    "target": 0,
+    "r": 0.8,
+    "voided": false
+   },
+   {
+    "target": 3,
+    "r": 0.7,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Militia muster vol. 3": [
+    0.4,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.4,
+    0.6
+   ],
+   "School ledger vol. 1": [
+    0.4,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.3,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.4,
+    0.8
+   ],
+   "Court record vol. 3": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.3,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.4,
+    null
+   ],
+   "County census vol. 3": [
+    0.4,
+    0.7
+   ],
+   "Guild roll vol. 2": [
+    0.3,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.5,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.3,
+    0.5
+   ],
+   "Gravestone survey vol. 1": [
+    0.3,
+    null
+   ],
+   "County census vol. 1": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.4,
+    0.5
+   ],
+   "Biographical notes vol. 2": [
+    0.3,
+    null
+   ],
+   "Court record vol. 1": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.8,
+    0.4
+   ],
+   "Civil registry vol. 2": [
+    0.9,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.5,
+    0.6
+   ],
+   "Town archive vol. 3": [
+    0.6,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.8,
+    0.4
+   ],
+   "Guild roll vol. 3": [
+    0.7,
+    0.9
+   ],
+   "Tax roll vol. 2": [
+    0.8,
+    null
+   ],
+   "Newspaper notices vol. 2": [
+    0.7,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.6,
+    0.3
+   ],
+   "Local almanac vol. 2": [
+    0.5,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.7,
+    0.6
+   ],
+   "Parish register vol. 2": [
+    0.6,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.3,
+    0.6
+   ],
+   "Guild roll vol. 1": [
+    0.4,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.9,
+    0.5
+   ],
+   "County census vol. 2": [
+    0.3,
+    null
+   ],
+   "Court record vol. 2": [
+    0.3,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.5,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.9,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.7,
+    0.6
+   ],
+   "Newspaper notices vol. 1": [
+    0.3,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.8,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.9,
+    0.7
+   ]
+  },
+  "names": [
+   "birth"
+  ],
+  "reprint_of": 0,
+  "n_reprints": 2,
+  "decoy_year": 187,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": false,
+   "honoured_voided_notice": false,
+   "counted_reprints": true,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 187
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 187
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 18
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 307
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 173
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 85
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 18
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 188
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 187
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.7
+    },
+    {
+     "target": 0,
+     "r": 0.8
+    },
+    {
+     "target": 3,
+     "r": 0.7
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 213,
+  "sources": [
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 21,
+    "vol": [
+     "Court record",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 22,
+    "vol": [
+     "Town archive",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 213,
+    "vol": [
+     "School ledger",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 213,
+    "vol": [
+     "Court record",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 88,
+    "vol": [
+     "Gravestone survey",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 214,
+    "vol": [
+     "School ledger",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 213,
+    "vol": [
+     "Tax roll",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 213,
+    "vol": [
+     "Biographical notes",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 379,
+    "vol": [
+     "Family papers",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 356,
+    "vol": [
+     "Newspaper notices",
+     1
+    ],
+    "name": "birth"
+   }
+  ],
+  "notices": [
+   {
+    "target": 3,
+    "r": 0.7,
+    "voided": false
+   },
+   {
+    "target": 6,
+    "r": 0.7,
+    "voided": false
+   },
+   {
+    "target": 6,
+    "r": 0.7,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Family papers vol. 3": [
+    0.8,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.6,
+    0.3
+   ],
+   "Militia muster vol. 1": [
+    0.9,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.8,
+    0.6
+   ],
+   "Court record vol. 1": [
+    0.8,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.4,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.4,
+    null
+   ],
+   "Town archive vol. 2": [
+    0.4,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.7,
+    0.6
+   ],
+   "School ledger vol. 1": [
+    0.9,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.4,
+    0.6
+   ],
+   "School ledger vol. 2": [
+    0.3,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.3,
+    null
+   ],
+   "Guild roll vol. 2": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.9,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.6,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.6,
+    null
+   ],
+   "County census vol. 1": [
+    0.3,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.5,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.4,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.4,
+    null
+   ],
+   "Court record vol. 2": [
+    0.5,
+    0.4
+   ],
+   "Tax roll vol. 2": [
+    0.9,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.9,
+    0.7
+   ],
+   "Court record vol. 3": [
+    0.8,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.7,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.5,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.9,
+    null
+   ],
+   "Gravestone survey vol. 3": [
+    0.4,
+    null
+   ],
+   "County census vol. 2": [
+    0.5,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.5,
+    0.3
+   ],
+   "Biographical notes vol. 2": [
+    0.9,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.8,
+    0.3
+   ],
+   "Civil registry vol. 3": [
+    0.9,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.3,
+    0.8
+   ],
+   "School ledger vol. 3": [
+    0.7,
+    0.3
+   ],
+   "Civil registry vol. 2": [
+    0.5,
+    0.8
+   ],
+   "County census vol. 3": [
+    0.8,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.9,
+    0.4
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 2,
+  "n_reprints": 2,
+  "decoy_year": 215,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 21
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 22
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 213
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 213
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 88
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 214
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 213
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 213
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 379
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 356
+    }
+   ],
+   "corrections": [
+    {
+     "target": 3,
+     "r": 0.7
+    },
+    {
+     "target": 6,
+     "r": 0.7
+    },
+    {
+     "target": 6,
+     "r": 0.7
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 378,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 255,
+    "vol": [
+     "Court record",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 377,
+    "vol": [
+     "Civil registry",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 37,
+    "vol": [
+     "Guild roll",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 37,
+    "vol": [
+     "Gravestone survey",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 378,
+    "vol": [
+     "Local almanac",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 378,
+    "vol": [
+     "Local almanac",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 37,
+    "vol": [
+     "Town archive",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 378,
+    "vol": [
+     "School ledger",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 37,
+    "vol": [
+     "Family papers",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 377,
+    "vol": [
+     "Parish register",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 28,
+    "vol": [
+     "Militia muster",
+     1
+    ],
+    "name": "married"
+   }
+  ],
+  "notices": [
+   {
+    "target": 0,
+    "r": 0.9,
+    "voided": true
+   },
+   {
+    "target": 5,
+    "r": 0.7,
+    "voided": false
+   },
+   {
+    "target": 4,
+    "r": 0.8,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Ship's manifest vol. 3": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.8,
+    null
+   ],
+   "Court record vol. 3": [
+    0.6,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.5,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.5,
+    0.8
+   ],
+   "Civil registry vol. 1": [
+    0.8,
+    0.3
+   ],
+   "Newspaper notices vol. 2": [
+    0.9,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.3,
+    null
+   ],
+   "Court record vol. 2": [
+    0.7,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.5,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.6,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.5,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.8,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.8,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.3,
+    0.6
+   ],
+   "Biographical notes vol. 2": [
+    0.9,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.4,
+    null
+   ],
+   "Court record vol. 1": [
+    0.9,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.3,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.3,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.9,
+    0.3
+   ],
+   "Gravestone survey vol. 1": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.7,
+    null
+   ],
+   "County census vol. 2": [
+    0.5,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.6,
+    0.5
+   ],
+   "Gravestone survey vol. 3": [
+    0.8,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.8,
+    0.5
+   ],
+   "Town archive vol. 2": [
+    0.4,
+    0.9
+   ],
+   "Family papers vol. 2": [
+    0.6,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.7,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.5,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.3,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.8,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.9,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.6,
+    0.4
+   ],
+   "Tax roll vol. 1": [
+    0.8,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.8,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.3,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.8,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 9,
+  "n_reprints": 2,
+  "decoy_year": 377,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": true,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 255
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 377
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 37
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 37
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 378
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 378
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 37
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 378
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 37
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 377
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 28
+    }
+   ],
+   "corrections": [
+    {
+     "target": 5,
+     "r": 0.7
+    },
+    {
+     "target": 4,
+     "r": 0.8
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 264,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 263,
+    "vol": [
+     "Biographical notes",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 26,
+    "vol": [
+     "School ledger",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 263,
+    "vol": [
+     "Local almanac",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 17,
+    "vol": [
+     "Family papers",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 264,
+    "vol": [
+     "Local almanac",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.7,
+    "claim": 25,
+    "vol": [
+     "Ship's manifest",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.7,
+    "claim": 8,
+    "vol": [
+     "Parish register",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 263,
+    "vol": [
+     "County census",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 373,
+    "vol": [
+     "Tax roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 264,
+    "vol": [
+     "Local almanac",
+     3
+    ],
+    "name": "birth"
+   }
+  ],
+  "notices": [
+   {
+    "target": 9,
+    "r": 0.9,
+    "voided": true
+   },
+   {
+    "target": 5,
+    "r": 0.7,
+    "voided": false
+   },
+   {
+    "target": 5,
+    "r": 0.8,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Ship's manifest vol. 2": [
+    0.4,
+    0.9
+   ],
+   "Militia muster vol. 1": [
+    0.8,
+    0.5
+   ],
+   "School ledger vol. 1": [
+    0.8,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.8,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.6,
+    null
+   ],
+   "County census vol. 3": [
+    0.8,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.5,
+    0.7
+   ],
+   "Civil registry vol. 2": [
+    0.5,
+    null
+   ],
+   "Local almanac vol. 3": [
+    0.8,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.6,
+    null
+   ],
+   "Biographical notes vol. 2": [
+    0.7,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.6,
+    null
+   ],
+   "Court record vol. 3": [
+    0.6,
+    null
+   ],
+   "Guild roll vol. 2": [
+    0.7,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.6,
+    null
+   ],
+   "County census vol. 2": [
+    0.3,
+    null
+   ],
+   "County census vol. 1": [
+    0.3,
+    0.8
+   ],
+   "Town archive vol. 3": [
+    0.7,
+    null
+   ],
+   "Court record vol. 2": [
+    0.4,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.3,
+    0.7
+   ],
+   "Gravestone survey vol. 3": [
+    0.3,
+    0.9
+   ],
+   "Ship's manifest vol. 1": [
+    0.7,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.5,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.8,
+    0.5
+   ],
+   "Biographical notes vol. 1": [
+    0.4,
+    null
+   ],
+   "Local almanac vol. 2": [
+    0.4,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.7,
+    0.9
+   ],
+   "Gravestone survey vol. 1": [
+    0.9,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.9,
+    0.3
+   ],
+   "Guild roll vol. 1": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.3,
+    0.5
+   ],
+   "Parish register vol. 3": [
+    0.3,
+    0.7
+   ],
+   "Town archive vol. 2": [
+    0.9,
+    0.6
+   ],
+   "Family papers vol. 1": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.7,
+    0.4
+   ],
+   "Newspaper notices vol. 2": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.7,
+    0.9
+   ],
+   "Biographical notes vol. 3": [
+    0.6,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.7,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.9,
+    null
+   ]
+  },
+  "names": [
+   "birth"
+  ],
+  "reprint_of": 3,
+  "n_reprints": 3,
+  "decoy_year": 265,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": false,
+   "honoured_voided_notice": true,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 263
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 26
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 263
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 17
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 264
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 25
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 8
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 263
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 373
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 264
+    }
+   ],
+   "corrections": [
+    {
+     "target": 5,
+     "r": 0.7
+    },
+    {
+     "target": 5,
+     "r": 0.8
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 261,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 260,
+    "vol": [
+     "Court record",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 199,
+    "vol": [
+     "Gravestone survey",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 261,
+    "vol": [
+     "Militia muster",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 27,
+    "vol": [
+     "Town archive",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 3,
+    "vol": [
+     "School ledger",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.7,
+    "claim": 11,
+    "vol": [
+     "Ship's manifest",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 260,
+    "vol": [
+     "Ship's manifest",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 327,
+    "vol": [
+     "Tax roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 24,
+    "vol": [
+     "Gravestone survey",
+     3
+    ],
+    "name": "birth"
+   }
+  ],
+  "notices": [
+   {
+    "target": 4,
+    "r": 0.7,
+    "voided": true
+   },
+   {
+    "target": 2,
+    "r": 0.8,
+    "voided": false
+   },
+   {
+    "target": 6,
+    "r": 0.9,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Family papers vol. 1": [
+    0.5,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.3,
+    null
+   ],
+   "Court record vol. 1": [
+    0.4,
+    null
+   ],
+   "Town archive vol. 1": [
+    0.9,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.9,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.6,
+    0.3
+   ],
+   "Gravestone survey vol. 3": [
+    0.3,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.8,
+    null
+   ],
+   "Newspaper notices vol. 1": [
+    0.8,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.7,
+    0.5
+   ],
+   "Newspaper notices vol. 2": [
+    0.9,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.9,
+    0.5
+   ],
+   "Biographical notes vol. 1": [
+    0.5,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.4,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.8,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.4,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.8,
+    null
+   ],
+   "Court record vol. 3": [
+    0.9,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.3,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.4,
+    0.7
+   ],
+   "Parish register vol. 2": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.6,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.8,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.4,
+    0.5
+   ],
+   "Parish register vol. 3": [
+    0.3,
+    0.7
+   ],
+   "Biographical notes vol. 2": [
+    0.8,
+    0.4
+   ],
+   "County census vol. 2": [
+    0.6,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.5,
+    0.4
+   ],
+   "Family papers vol. 2": [
+    0.6,
+    0.8
+   ],
+   "School ledger vol. 2": [
+    0.6,
+    0.9
+   ],
+   "Local almanac vol. 3": [
+    0.8,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.5,
+    null
+   ],
+   "County census vol. 1": [
+    0.8,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.5,
+    0.8
+   ],
+   "Court record vol. 2": [
+    0.8,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.5,
+    null
+   ],
+   "Town archive vol. 2": [
+    0.8,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "married"
+  ],
+  "reprint_of": 8,
+  "n_reprints": 2,
+  "decoy_year": 101,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": false,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 260
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 199
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 261
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 27
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 3
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 11
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 260
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 327
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 24
+    }
+   ],
+   "corrections": [
+    {
+     "target": 2,
+     "r": 0.8
+    },
+    {
+     "target": 6,
+     "r": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 116,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 117,
+    "vol": [
+     "Newspaper notices",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 11,
+    "vol": [
+     "Guild roll",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 11,
+    "vol": [
+     "Biographical notes",
+     2
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 14,
+    "vol": [
+     "Family papers",
+     2
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 12,
+    "vol": [
+     "Guild roll",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 117,
+    "vol": [
+     "Newspaper notices",
+     2
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 10,
+    "vol": [
+     "Newspaper notices",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 116,
+    "vol": [
+     "Parish register",
+     1
+    ],
+    "name": "latin"
+   }
+  ],
+  "notices": [
+   {
+    "target": 0,
+    "r": 0.9,
+    "voided": true
+   },
+   {
+    "target": 5,
+    "r": 0.7,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Town archive vol. 1": [
+    0.5,
+    null
+   ],
+   "Biographical notes vol. 2": [
+    0.5,
+    null
+   ],
+   "Newspaper notices vol. 2": [
+    0.4,
+    0.6
+   ],
+   "Parish register vol. 1": [
+    0.8,
+    null
+   ],
+   "Guild roll vol. 3": [
+    0.5,
+    null
+   ],
+   "Local almanac vol. 1": [
+    0.4,
+    0.8
+   ],
+   "Gravestone survey vol. 3": [
+    0.6,
+    0.7
+   ],
+   "Family papers vol. 3": [
+    0.8,
+    null
+   ],
+   "Ship's manifest vol. 1": [
+    0.7,
+    0.3
+   ],
+   "Court record vol. 3": [
+    0.8,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.6,
+    0.3
+   ],
+   "Biographical notes vol. 3": [
+    0.6,
+    0.3
+   ],
+   "Local almanac vol. 2": [
+    0.8,
+    0.3
+   ],
+   "Militia muster vol. 1": [
+    0.8,
+    0.5
+   ],
+   "Militia muster vol. 2": [
+    0.5,
+    null
+   ],
+   "Guild roll vol. 2": [
+    0.9,
+    0.4
+   ],
+   "Newspaper notices vol. 1": [
+    0.3,
+    null
+   ],
+   "County census vol. 1": [
+    0.5,
+    0.7
+   ],
+   "Ship's manifest vol. 3": [
+    0.9,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.7,
+    null
+   ],
+   "School ledger vol. 3": [
+    0.6,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.5,
+    0.7
+   ],
+   "School ledger vol. 2": [
+    0.7,
+    null
+   ],
+   "Biographical notes vol. 1": [
+    0.7,
+    null
+   ],
+   "Court record vol. 1": [
+    0.8,
+    0.5
+   ],
+   "County census vol. 3": [
+    0.3,
+    null
+   ],
+   "Civil registry vol. 1": [
+    0.4,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.7,
+    0.8
+   ],
+   "Parish register vol. 3": [
+    0.6,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.4,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.3,
+    null
+   ],
+   "Civil registry vol. 3": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 3": [
+    0.6,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.4,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.4,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.6,
+    null
+   ],
+   "Family papers vol. 2": [
+    0.6,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.5,
+    0.8
+   ],
+   "Town archive vol. 3": [
+    0.5,
+    0.8
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 0,
+  "n_reprints": 3,
+  "decoy_year": 113,
+  "traps": {
+   "stale_reliability": false,
+   "missed_alias": true,
+   "honoured_voided_notice": false,
+   "counted_reprints": true,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 117
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 11
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 11
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 14
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 12
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 117
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 10
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 116
+    }
+   ],
+   "corrections": [
+    {
+     "target": 5,
+     "r": 0.7
+    }
+   ]
+  }
+ },
+ {
+  "a_star": 150,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 150,
+    "vol": [
+     "Guild roll",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 150,
+    "vol": [
+     "Local almanac",
+     3
+    ],
+    "name": "married"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 149,
+    "vol": [
+     "Local almanac",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 149,
+    "vol": [
+     "County census",
+     3
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 150,
+    "vol": [
+     "Parish register",
+     1
+    ],
+    "name": "birth"
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 14,
+    "vol": [
+     "Gravestone survey",
+     1
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 160,
+    "vol": [
+     "Guild roll",
+     3
+    ],
+    "name": "latin"
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 14,
+    "vol": [
+     "Biographical notes",
+     1
+    ],
+    "name": "married"
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 15,
+    "vol": [
+     "Town archive",
+     3
+    ],
+    "name": "married"
+   }
+  ],
+  "notices": [
+   {
+    "target": 3,
+    "r": 0.7,
+    "voided": true
+   },
+   {
+    "target": 8,
+    "r": 0.8,
+    "voided": false
+   }
+  ],
+  "catalogue": {
+   "Guild roll vol. 2": [
+    0.6,
+    null
+   ],
+   "Court record vol. 1": [
+    0.9,
+    null
+   ],
+   "Guild roll vol. 1": [
+    0.3,
+    0.6
+   ],
+   "Local almanac vol. 1": [
+    0.3,
+    null
+   ],
+   "Militia muster vol. 2": [
+    0.3,
+    null
+   ],
+   "Civil registry vol. 2": [
+    0.5,
+    0.3
+   ],
+   "Newspaper notices vol. 2": [
+    0.6,
+    null
+   ],
+   "Biographical notes vol. 3": [
+    0.4,
+    0.7
+   ],
+   "County census vol. 1": [
+    0.5,
+    null
+   ],
+   "Newspaper notices vol. 3": [
+    0.4,
+    0.7
+   ],
+   "Newspaper notices vol. 1": [
+    0.7,
+    0.8
+   ],
+   "Local almanac vol. 2": [
+    0.7,
+    null
+   ],
+   "County census vol. 3": [
+    0.4,
+    null
+   ],
+   "Tax roll vol. 1": [
+    0.8,
+    null
+   ],
+   "Gravestone survey vol. 1": [
+    0.9,
+    0.6
+   ],
+   "Ship's manifest vol. 1": [
+    0.4,
+    null
+   ],
+   "Court record vol. 3": [
+    0.4,
+    null
+   ],
+   "Town archive vol. 3": [
+    0.8,
+    0.5
+   ],
+   "Civil registry vol. 3": [
+    0.9,
+    0.4
+   ],
+   "Biographical notes vol. 1": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 2": [
+    0.8,
+    0.9
+   ],
+   "Town archive vol. 1": [
+    0.8,
+    null
+   ],
+   "Militia muster vol. 1": [
+    0.5,
+    null
+   ],
+   "Family papers vol. 3": [
+    0.3,
+    null
+   ],
+   "School ledger vol. 1": [
+    0.7,
+    null
+   ],
+   "Parish register vol. 1": [
+    0.5,
+    null
+   ],
+   "Tax roll vol. 2": [
+    0.3,
+    0.9
+   ],
+   "Town archive vol. 2": [
+    0.5,
+    0.6
+   ],
+   "Local almanac vol. 3": [
+    0.5,
+    null
+   ],
+   "Gravestone survey vol. 2": [
+    0.4,
+    null
+   ],
+   "Parish register vol. 3": [
+    0.6,
+    null
+   ],
+   "County census vol. 2": [
+    0.5,
+    null
+   ],
+   "Parish register vol. 2": [
+    0.5,
+    null
+   ],
+   "Court record vol. 2": [
+    0.3,
+    null
+   ],
+   "Ship's manifest vol. 3": [
+    0.7,
+    null
+   ],
+   "Family papers vol. 1": [
+    0.8,
+    null
+   ],
+   "Ship's manifest vol. 2": [
+    0.5,
+    0.6
+   ],
+   "Guild roll vol. 3": [
+    0.3,
+    null
+   ],
+   "Biographical notes vol. 2": [
+    0.9,
+    null
+   ],
+   "Militia muster vol. 3": [
+    0.9,
+    null
+   ]
+  },
+  "names": [
+   "birth",
+   "married",
+   "latin"
+  ],
+  "reprint_of": 2,
+  "n_reprints": 3,
+  "decoy_year": 148,
+  "traps": {
+   "stale_reliability": true,
+   "missed_alias": false,
+   "honoured_voided_notice": false,
+   "counted_reprints": true,
+   "counted_decoy": true
+  },
+  "gold_spec": {
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 150
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 150
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 149
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 149
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 150
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 14
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 160
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 14
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 15
+    }
+   ],
+   "corrections": [
+    {
+     "target": 8,
+     "r": 0.8
+    }
+   ]
+  }
+ }
+]

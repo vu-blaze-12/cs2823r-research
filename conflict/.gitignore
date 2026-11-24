@@ -1,0 +1,16 @@
+# Regenerable long-context archives (deterministic from seeds via longctx/make_prompts*.py)
+longctx/archives*/
+# Intermediate scraping artefact (raw census data is kept in natural/v2/raw.json)
+natural/v2/scripts/detail_batches.json
+# LaTeX build products
+paper/latex/*.aux
+paper/latex/*.log
+paper/latex/*.out
+paper/latex/*.bbl
+paper/latex/*.blg
+paper/latex/*.fls
+paper/latex/*.fdb_latexmk
+paper/latex/*.synctex.gz
+.venv/
+__pycache__/
+.DS_Store

@@ -1,0 +1,16 @@
+{
+ "model": "opus",
+ "n": 80,
+ "t1_slope": 1.001,
+ "slope_CI": [
+  0.999,
+  1.004
+ ],
+ "t2_mean_abs_err": 0.0005,
+ "expl_rule_mae": {
+  "exact (a+1)/(n+2)": 0.0005,
+  "no shrinkage a/n": 0.0579,
+  "ignore record 0.5": 0.2039
+ },
+ "expl_sum_gt_1.02": "0/40"
+}

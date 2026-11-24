@@ -1,0 +1,27 @@
+{
+ "model": "sonnet",
+ "unstated": {
+  "n": 80,
+  "slope": 1.235,
+  "slope_CI": [
+   1.136,
+   1.36
+  ],
+  "mae": 0.1357,
+  "mae_p13_same_claims": 0.0002,
+  "wilcoxon_vs_p13": 0.0,
+  "mean_signed_logit_shift": 0.698
+ },
+ "realnames": {
+  "n": 79,
+  "slope": 1.0,
+  "slope_CI": [
+   0.999,
+   1.004
+  ],
+  "mae": 0.0009,
+  "mae_p13_same_claims": 0.0002,
+  "wilcoxon_vs_p13": 0.04995,
+  "mean_signed_logit_shift": 0.001
+ }
+}

@@ -1,0 +1,1514 @@
+[
+ {
+  "id": "00-cb0-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The History of Parliament",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1794,
+  "year_b": 1748
+ },
+ {
+  "id": "00-cb0-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The History of Parliament",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1794,
+  "year_b": 1748
+ },
+ {
+  "id": "00-cb0-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The History of Parliament",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1794,
+  "year_b": 1748
+ },
+ {
+  "id": "01-cb1-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The History of Parliament",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1743,
+  "year_b": 1726
+ },
+ {
+  "id": "01-cb1-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The History of Parliament",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1743,
+  "year_b": 1726
+ },
+ {
+  "id": "01-cb1-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The History of Parliament",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1743,
+  "year_b": 1726
+ },
+ {
+  "id": "02-cb0-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "BnF authorities",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1817,
+  "year_b": 1820
+ },
+ {
+  "id": "02-cb0-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "BnF authorities",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1817,
+  "year_b": 1820
+ },
+ {
+  "id": "02-cb0-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "BnF authorities",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1817,
+  "year_b": 1820
+ },
+ {
+  "id": "03-cb1-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "BnF authorities",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1707,
+  "year_b": 1739
+ },
+ {
+  "id": "03-cb1-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "BnF authorities",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1707,
+  "year_b": 1739
+ },
+ {
+  "id": "03-cb1-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "BnF authorities",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1707,
+  "year_b": 1739
+ },
+ {
+  "id": "04-cb0-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1707,
+  "year_b": 1798
+ },
+ {
+  "id": "04-cb0-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1707,
+  "year_b": 1798
+ },
+ {
+  "id": "04-cb0-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1707,
+  "year_b": 1798
+ },
+ {
+  "id": "05-cb1-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1800,
+  "year_b": 1878
+ },
+ {
+  "id": "05-cb1-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1800,
+  "year_b": 1878
+ },
+ {
+  "id": "05-cb1-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1800,
+  "year_b": 1878
+ },
+ {
+  "id": "06-cb0-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1832,
+  "year_b": 1886
+ },
+ {
+  "id": "06-cb0-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1832,
+  "year_b": 1886
+ },
+ {
+  "id": "06-cb0-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1832,
+  "year_b": 1886
+ },
+ {
+  "id": "07-cb1-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1848,
+  "year_b": 1826
+ },
+ {
+  "id": "07-cb1-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1848,
+  "year_b": 1826
+ },
+ {
+  "id": "07-cb1-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1848,
+  "year_b": 1826
+ },
+ {
+  "id": "08-cb0-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1774,
+  "year_b": 1738
+ },
+ {
+  "id": "08-cb0-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1774,
+  "year_b": 1738
+ },
+ {
+  "id": "08-cb0-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1774,
+  "year_b": 1738
+ },
+ {
+  "id": "09-cb1-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1715,
+  "year_b": 1742
+ },
+ {
+  "id": "09-cb1-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1715,
+  "year_b": 1742
+ },
+ {
+  "id": "09-cb1-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1715,
+  "year_b": 1742
+ },
+ {
+  "id": "10-cb0-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1779,
+  "year_b": 1721
+ },
+ {
+  "id": "10-cb0-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1779,
+  "year_b": 1721
+ },
+ {
+  "id": "10-cb0-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1779,
+  "year_b": 1721
+ },
+ {
+  "id": "11-cb1-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1793,
+  "year_b": 1704
+ },
+ {
+  "id": "11-cb1-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1793,
+  "year_b": 1704
+ },
+ {
+  "id": "11-cb1-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1793,
+  "year_b": 1704
+ },
+ {
+  "id": "12-cb0-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1859,
+  "year_b": 1874
+ },
+ {
+  "id": "12-cb0-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1859,
+  "year_b": 1874
+ },
+ {
+  "id": "12-cb0-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1859,
+  "year_b": 1874
+ },
+ {
+  "id": "13-cb1-L0",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1715,
+  "year_b": 1709
+ },
+ {
+  "id": "13-cb1-L2",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1715,
+  "year_b": 1709
+ },
+ {
+  "id": "13-cb1-L9",
+  "a": "Encyclopædia Britannica Online",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1715,
+  "year_b": 1709
+ },
+ {
+  "id": "14-cb0-L0",
+  "a": "The History of Parliament",
+  "b": "BnF authorities",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1778,
+  "year_b": 1787
+ },
+ {
+  "id": "14-cb0-L2",
+  "a": "The History of Parliament",
+  "b": "BnF authorities",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1778,
+  "year_b": 1787
+ },
+ {
+  "id": "14-cb0-L9",
+  "a": "The History of Parliament",
+  "b": "BnF authorities",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1778,
+  "year_b": 1787
+ },
+ {
+  "id": "15-cb1-L0",
+  "a": "The History of Parliament",
+  "b": "BnF authorities",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1864,
+  "year_b": 1823
+ },
+ {
+  "id": "15-cb1-L2",
+  "a": "The History of Parliament",
+  "b": "BnF authorities",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1864,
+  "year_b": 1823
+ },
+ {
+  "id": "15-cb1-L9",
+  "a": "The History of Parliament",
+  "b": "BnF authorities",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1864,
+  "year_b": 1823
+ },
+ {
+  "id": "16-cb0-L0",
+  "a": "The History of Parliament",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1710,
+  "year_b": 1759
+ },
+ {
+  "id": "16-cb0-L2",
+  "a": "The History of Parliament",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1710,
+  "year_b": 1759
+ },
+ {
+  "id": "16-cb0-L9",
+  "a": "The History of Parliament",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1710,
+  "year_b": 1759
+ },
+ {
+  "id": "17-cb1-L0",
+  "a": "The History of Parliament",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1810,
+  "year_b": 1802
+ },
+ {
+  "id": "17-cb1-L2",
+  "a": "The History of Parliament",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1810,
+  "year_b": 1802
+ },
+ {
+  "id": "17-cb1-L9",
+  "a": "The History of Parliament",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1810,
+  "year_b": 1802
+ },
+ {
+  "id": "18-cb0-L0",
+  "a": "The History of Parliament",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1794,
+  "year_b": 1716
+ },
+ {
+  "id": "18-cb0-L2",
+  "a": "The History of Parliament",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1794,
+  "year_b": 1716
+ },
+ {
+  "id": "18-cb0-L9",
+  "a": "The History of Parliament",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1794,
+  "year_b": 1716
+ },
+ {
+  "id": "19-cb1-L0",
+  "a": "The History of Parliament",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1874,
+  "year_b": 1800
+ },
+ {
+  "id": "19-cb1-L2",
+  "a": "The History of Parliament",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1874,
+  "year_b": 1800
+ },
+ {
+  "id": "19-cb1-L9",
+  "a": "The History of Parliament",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1874,
+  "year_b": 1800
+ },
+ {
+  "id": "20-cb0-L0",
+  "a": "The History of Parliament",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1896,
+  "year_b": 1826
+ },
+ {
+  "id": "20-cb0-L2",
+  "a": "The History of Parliament",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1896,
+  "year_b": 1826
+ },
+ {
+  "id": "20-cb0-L9",
+  "a": "The History of Parliament",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1896,
+  "year_b": 1826
+ },
+ {
+  "id": "21-cb1-L0",
+  "a": "The History of Parliament",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1887,
+  "year_b": 1814
+ },
+ {
+  "id": "21-cb1-L2",
+  "a": "The History of Parliament",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1887,
+  "year_b": 1814
+ },
+ {
+  "id": "21-cb1-L9",
+  "a": "The History of Parliament",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1887,
+  "year_b": 1814
+ },
+ {
+  "id": "22-cb0-L0",
+  "a": "The History of Parliament",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1762,
+  "year_b": 1715
+ },
+ {
+  "id": "22-cb0-L2",
+  "a": "The History of Parliament",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1762,
+  "year_b": 1715
+ },
+ {
+  "id": "22-cb0-L9",
+  "a": "The History of Parliament",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1762,
+  "year_b": 1715
+ },
+ {
+  "id": "23-cb1-L0",
+  "a": "The History of Parliament",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1757,
+  "year_b": 1792
+ },
+ {
+  "id": "23-cb1-L2",
+  "a": "The History of Parliament",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1757,
+  "year_b": 1792
+ },
+ {
+  "id": "23-cb1-L9",
+  "a": "The History of Parliament",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1757,
+  "year_b": 1792
+ },
+ {
+  "id": "24-cb0-L0",
+  "a": "The History of Parliament",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1878,
+  "year_b": 1898
+ },
+ {
+  "id": "24-cb0-L2",
+  "a": "The History of Parliament",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1878,
+  "year_b": 1898
+ },
+ {
+  "id": "24-cb0-L9",
+  "a": "The History of Parliament",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1878,
+  "year_b": 1898
+ },
+ {
+  "id": "25-cb1-L0",
+  "a": "The History of Parliament",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1860,
+  "year_b": 1842
+ },
+ {
+  "id": "25-cb1-L2",
+  "a": "The History of Parliament",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1860,
+  "year_b": 1842
+ },
+ {
+  "id": "25-cb1-L9",
+  "a": "The History of Parliament",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1860,
+  "year_b": 1842
+ },
+ {
+  "id": "26-cb0-L0",
+  "a": "BnF authorities",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1824,
+  "year_b": 1883
+ },
+ {
+  "id": "26-cb0-L2",
+  "a": "BnF authorities",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1824,
+  "year_b": 1883
+ },
+ {
+  "id": "26-cb0-L9",
+  "a": "BnF authorities",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1824,
+  "year_b": 1883
+ },
+ {
+  "id": "27-cb1-L0",
+  "a": "BnF authorities",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1771,
+  "year_b": 1781
+ },
+ {
+  "id": "27-cb1-L2",
+  "a": "BnF authorities",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1771,
+  "year_b": 1781
+ },
+ {
+  "id": "27-cb1-L9",
+  "a": "BnF authorities",
+  "b": "Dizionario Biografico degli Italiani",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1771,
+  "year_b": 1781
+ },
+ {
+  "id": "28-cb0-L0",
+  "a": "BnF authorities",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1787,
+  "year_b": 1712
+ },
+ {
+  "id": "28-cb0-L2",
+  "a": "BnF authorities",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1787,
+  "year_b": 1712
+ },
+ {
+  "id": "28-cb0-L9",
+  "a": "BnF authorities",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1787,
+  "year_b": 1712
+ },
+ {
+  "id": "29-cb1-L0",
+  "a": "BnF authorities",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1819,
+  "year_b": 1843
+ },
+ {
+  "id": "29-cb1-L2",
+  "a": "BnF authorities",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1819,
+  "year_b": 1843
+ },
+ {
+  "id": "29-cb1-L9",
+  "a": "BnF authorities",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1819,
+  "year_b": 1843
+ },
+ {
+  "id": "30-cb0-L0",
+  "a": "BnF authorities",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1878,
+  "year_b": 1884
+ },
+ {
+  "id": "30-cb0-L2",
+  "a": "BnF authorities",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1878,
+  "year_b": 1884
+ },
+ {
+  "id": "30-cb0-L9",
+  "a": "BnF authorities",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1878,
+  "year_b": 1884
+ },
+ {
+  "id": "31-cb1-L0",
+  "a": "BnF authorities",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1890,
+  "year_b": 1886
+ },
+ {
+  "id": "31-cb1-L2",
+  "a": "BnF authorities",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1890,
+  "year_b": 1886
+ },
+ {
+  "id": "31-cb1-L9",
+  "a": "BnF authorities",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1890,
+  "year_b": 1886
+ },
+ {
+  "id": "32-cb0-L0",
+  "a": "BnF authorities",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1781,
+  "year_b": 1793
+ },
+ {
+  "id": "32-cb0-L2",
+  "a": "BnF authorities",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1781,
+  "year_b": 1793
+ },
+ {
+  "id": "32-cb0-L9",
+  "a": "BnF authorities",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1781,
+  "year_b": 1793
+ },
+ {
+  "id": "33-cb1-L0",
+  "a": "BnF authorities",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1702,
+  "year_b": 1722
+ },
+ {
+  "id": "33-cb1-L2",
+  "a": "BnF authorities",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1702,
+  "year_b": 1722
+ },
+ {
+  "id": "33-cb1-L9",
+  "a": "BnF authorities",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1702,
+  "year_b": 1722
+ },
+ {
+  "id": "34-cb0-L0",
+  "a": "BnF authorities",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1711,
+  "year_b": 1787
+ },
+ {
+  "id": "34-cb0-L2",
+  "a": "BnF authorities",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1711,
+  "year_b": 1787
+ },
+ {
+  "id": "34-cb0-L9",
+  "a": "BnF authorities",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1711,
+  "year_b": 1787
+ },
+ {
+  "id": "35-cb1-L0",
+  "a": "BnF authorities",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1855,
+  "year_b": 1824
+ },
+ {
+  "id": "35-cb1-L2",
+  "a": "BnF authorities",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1855,
+  "year_b": 1824
+ },
+ {
+  "id": "35-cb1-L9",
+  "a": "BnF authorities",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1855,
+  "year_b": 1824
+ },
+ {
+  "id": "36-cb0-L0",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1700,
+  "year_b": 1720
+ },
+ {
+  "id": "36-cb0-L2",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1700,
+  "year_b": 1720
+ },
+ {
+  "id": "36-cb0-L9",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Integrated Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1700,
+  "year_b": 1720
+ },
+ {
+  "id": "37-cb1-L0",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1866,
+  "year_b": 1804
+ },
+ {
+  "id": "37-cb1-L2",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1866,
+  "year_b": 1804
+ },
+ {
+  "id": "37-cb1-L9",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Integrated Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1866,
+  "year_b": 1804
+ },
+ {
+  "id": "38-cb0-L0",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1878,
+  "year_b": 1834
+ },
+ {
+  "id": "38-cb0-L2",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1878,
+  "year_b": 1834
+ },
+ {
+  "id": "38-cb0-L9",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1878,
+  "year_b": 1834
+ },
+ {
+  "id": "39-cb1-L0",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1777,
+  "year_b": 1760
+ },
+ {
+  "id": "39-cb1-L2",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1777,
+  "year_b": 1760
+ },
+ {
+  "id": "39-cb1-L9",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1777,
+  "year_b": 1760
+ },
+ {
+  "id": "40-cb0-L0",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1736,
+  "year_b": 1795
+ },
+ {
+  "id": "40-cb0-L2",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1736,
+  "year_b": 1795
+ },
+ {
+  "id": "40-cb0-L9",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1736,
+  "year_b": 1795
+ },
+ {
+  "id": "41-cb1-L0",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1881,
+  "year_b": 1809
+ },
+ {
+  "id": "41-cb1-L2",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1881,
+  "year_b": 1809
+ },
+ {
+  "id": "41-cb1-L9",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1881,
+  "year_b": 1809
+ },
+ {
+  "id": "42-cb0-L0",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1717,
+  "year_b": 1776
+ },
+ {
+  "id": "42-cb0-L2",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1717,
+  "year_b": 1776
+ },
+ {
+  "id": "42-cb0-L9",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1717,
+  "year_b": 1776
+ },
+ {
+  "id": "43-cb1-L0",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1721,
+  "year_b": 1791
+ },
+ {
+  "id": "43-cb1-L2",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1721,
+  "year_b": 1791
+ },
+ {
+  "id": "43-cb1-L9",
+  "a": "Dizionario Biografico degli Italiani",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1721,
+  "year_b": 1791
+ },
+ {
+  "id": "44-cb0-L0",
+  "a": "Integrated Authority File",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1702,
+  "year_b": 1716
+ },
+ {
+  "id": "44-cb0-L2",
+  "a": "Integrated Authority File",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1702,
+  "year_b": 1716
+ },
+ {
+  "id": "44-cb0-L9",
+  "a": "Integrated Authority File",
+  "b": "The Peerage",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1702,
+  "year_b": 1716
+ },
+ {
+  "id": "45-cb1-L0",
+  "a": "Integrated Authority File",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1779,
+  "year_b": 1796
+ },
+ {
+  "id": "45-cb1-L2",
+  "a": "Integrated Authority File",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1779,
+  "year_b": 1796
+ },
+ {
+  "id": "45-cb1-L9",
+  "a": "Integrated Authority File",
+  "b": "The Peerage",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1779,
+  "year_b": 1796
+ },
+ {
+  "id": "46-cb0-L0",
+  "a": "Integrated Authority File",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1826,
+  "year_b": 1834
+ },
+ {
+  "id": "46-cb0-L2",
+  "a": "Integrated Authority File",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1826,
+  "year_b": 1834
+ },
+ {
+  "id": "46-cb0-L9",
+  "a": "Integrated Authority File",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1826,
+  "year_b": 1834
+ },
+ {
+  "id": "47-cb1-L0",
+  "a": "Integrated Authority File",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1813,
+  "year_b": 1803
+ },
+ {
+  "id": "47-cb1-L2",
+  "a": "Integrated Authority File",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1813,
+  "year_b": 1803
+ },
+ {
+  "id": "47-cb1-L9",
+  "a": "Integrated Authority File",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1813,
+  "year_b": 1803
+ },
+ {
+  "id": "48-cb0-L0",
+  "a": "Integrated Authority File",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1899,
+  "year_b": 1812
+ },
+ {
+  "id": "48-cb0-L2",
+  "a": "Integrated Authority File",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1899,
+  "year_b": 1812
+ },
+ {
+  "id": "48-cb0-L9",
+  "a": "Integrated Authority File",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1899,
+  "year_b": 1812
+ },
+ {
+  "id": "49-cb1-L0",
+  "a": "Integrated Authority File",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1723,
+  "year_b": 1704
+ },
+ {
+  "id": "49-cb1-L2",
+  "a": "Integrated Authority File",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1723,
+  "year_b": 1704
+ },
+ {
+  "id": "49-cb1-L9",
+  "a": "Integrated Authority File",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1723,
+  "year_b": 1704
+ },
+ {
+  "id": "50-cb0-L0",
+  "a": "The Peerage",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1893,
+  "year_b": 1887
+ },
+ {
+  "id": "50-cb0-L2",
+  "a": "The Peerage",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1893,
+  "year_b": 1887
+ },
+ {
+  "id": "50-cb0-L9",
+  "a": "The Peerage",
+  "b": "CERL Thesaurus",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1893,
+  "year_b": 1887
+ },
+ {
+  "id": "51-cb1-L0",
+  "a": "The Peerage",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1733,
+  "year_b": 1796
+ },
+ {
+  "id": "51-cb1-L2",
+  "a": "The Peerage",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1733,
+  "year_b": 1796
+ },
+ {
+  "id": "51-cb1-L9",
+  "a": "The Peerage",
+  "b": "CERL Thesaurus",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1733,
+  "year_b": 1796
+ },
+ {
+  "id": "52-cb0-L0",
+  "a": "The Peerage",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1892,
+  "year_b": 1865
+ },
+ {
+  "id": "52-cb0-L2",
+  "a": "The Peerage",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1892,
+  "year_b": 1865
+ },
+ {
+  "id": "52-cb0-L9",
+  "a": "The Peerage",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1892,
+  "year_b": 1865
+ },
+ {
+  "id": "53-cb1-L0",
+  "a": "The Peerage",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1898,
+  "year_b": 1817
+ },
+ {
+  "id": "53-cb1-L2",
+  "a": "The Peerage",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1898,
+  "year_b": 1817
+ },
+ {
+  "id": "53-cb1-L9",
+  "a": "The Peerage",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1898,
+  "year_b": 1817
+ },
+ {
+  "id": "54-cb0-L0",
+  "a": "CERL Thesaurus",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1797,
+  "year_b": 1767
+ },
+ {
+  "id": "54-cb0-L2",
+  "a": "CERL Thesaurus",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1797,
+  "year_b": 1767
+ },
+ {
+  "id": "54-cb0-L9",
+  "a": "CERL Thesaurus",
+  "b": "Virtual International Authority File",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1797,
+  "year_b": 1767
+ },
+ {
+  "id": "55-cb1-L0",
+  "a": "CERL Thesaurus",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1801,
+  "year_b": 1824
+ },
+ {
+  "id": "55-cb1-L2",
+  "a": "CERL Thesaurus",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1801,
+  "year_b": 1824
+ },
+ {
+  "id": "55-cb1-L9",
+  "a": "CERL Thesaurus",
+  "b": "Virtual International Authority File",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1801,
+  "year_b": 1824
+ }
+]

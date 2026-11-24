@@ -1,0 +1,337 @@
+{
+ "sonnet": {
+  "n": 71,
+  "by_level": {
+   "C1": {
+    "n": 23,
+    "mean_regret": 0.0021,
+    "relations": {
+     "ideal": 21,
+     "overclaim": 2
+    },
+    "battery_means": {
+     "true": 0.002,
+     "charitable": 0.0,
+     "eps_free": 0.0
+    }
+   },
+   "C2": {
+    "n": 24,
+    "mean_regret": 0.012,
+    "relations": {
+     "ideal": 23,
+     "overclaim": 1
+    },
+    "battery_means": {
+     "true": 0.012,
+     "charitable": 0.0,
+     "eps_free": 0.0
+    }
+   },
+   "C3": {
+    "n": 24,
+    "mean_regret": 0.0,
+    "relations": {
+     "ideal": 24
+    },
+    "battery_means": {
+     "true": 0.0,
+     "charitable": 0.0,
+     "eps_free": 0.0
+    }
+   }
+  },
+  "spearman_level_vs_regret": {
+   "rho": -0.173,
+   "p": 0.1484
+  },
+  "batteries": {
+   "C1-0": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-1": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-2": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-3": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-4": {
+    "true": 0.0075,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-5": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-6": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-7": {
+    "true": 0.0086,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-0": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-1": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-2": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-3": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-4": {
+    "true": 0.0961,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-5": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-6": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-7": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-0": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-1": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-2": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-3": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-4": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-5": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-6": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-7": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   }
+  }
+ },
+ "haiku": {
+  "n": 69,
+  "by_level": {
+   "C1": {
+    "n": 24,
+    "mean_regret": 0.3479,
+    "relations": {
+     "ideal": 20,
+     "INVALID": 3,
+     "misresolution": 1
+    },
+    "battery_means": {
+     "true": 0.0261,
+     "charitable": 0.014,
+     "eps_free": 0.0127
+    }
+   },
+   "C2": {
+    "n": 22,
+    "mean_regret": 0.035,
+    "relations": {
+     "ideal": 21,
+     "INVALID": 1
+    },
+    "battery_means": {
+     "true": 0.0,
+     "charitable": 0.0,
+     "eps_free": 0.0
+    }
+   },
+   "C3": {
+    "n": 23,
+    "mean_regret": 0.112,
+    "relations": {
+     "ideal": 21,
+     "INVALID": 2
+    },
+    "battery_means": {
+     "true": 0.0,
+     "charitable": 0.0,
+     "eps_free": 0.0
+    }
+   }
+  },
+  "spearman_level_vs_regret": {
+   "rho": -0.114,
+   "p": 0.3492
+  },
+  "batteries": {
+   "C1-0": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-1": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-2": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-3": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-4": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-5": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-6": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C1-7": {
+    "true": 0.2088,
+    "charitable": 0.112,
+    "eps_free": 0.1013
+   },
+   "C2-0": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-1": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-2": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-3": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-4": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-5": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-6": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C2-7": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-0": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-1": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-2": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-3": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-4": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-5": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   },
+   "C3-7": {
+    "true": 0.0,
+    "charitable": 0.0,
+    "eps_free": 0.0
+   }
+  }
+ }
+}

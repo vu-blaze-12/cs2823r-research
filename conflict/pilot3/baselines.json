@@ -1,0 +1,32 @@
+{
+ "ignore_corrections": {
+  "C1": "0.000 (0/24 non-ideal)",
+  "C2": "0.077 (6/24 non-ideal)",
+  "C3": "0.014 (1/24 non-ideal)"
+ },
+ "equal_reliability": {
+  "C1": "0.026 (6/24 non-ideal)",
+  "C2": "0.057 (6/24 non-ideal)",
+  "C3": "0.223 (8/24 non-ideal)"
+ },
+ "count_namesake": {
+  "C1": "0.000 (0/24 non-ideal)",
+  "C2": "0.000 (0/24 non-ideal)",
+  "C3": "0.000 (0/24 non-ideal)"
+ },
+ "lambda_blind_MAP": {
+  "C1": "0.157 (8/24 non-ideal)",
+  "C2": "0.192 (9/24 non-ideal)",
+  "C3": "0.219 (11/24 non-ideal)"
+ },
+ "top_reliability_source": {
+  "C1": "0.887 (15/24 non-ideal)",
+  "C2": "0.948 (16/24 non-ideal)",
+  "C3": "0.414 (13/24 non-ideal)"
+ },
+ "majority_year": {
+  "C1": "0.662 (20/24 non-ideal)",
+  "C2": "0.806 (16/24 non-ideal)",
+  "C3": "0.966 (17/24 non-ideal)"
+ }
+}

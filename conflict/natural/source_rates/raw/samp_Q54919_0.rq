@@ -1,0 +1,9 @@
+SELECT ?rank (COUNT(DISTINCT ?st) AS ?n) (COUNT(DISTINCT ?stR) AS ?nWithReason) WHERE {
+  ?ref pr:P248 wd:Q54919 .
+  ?st prov:wasDerivedFrom ?ref .
+  FILTER(STRENDS(LCASE(STR(?st)), "0"))
+  ?item p:P569 ?st .
+  ?item wdt:P31 wd:Q5 .
+  ?st wikibase:rank ?rank .
+  OPTIONAL { ?st pq:P2241 ?reason . BIND(?st AS ?stR) }
+} GROUP BY ?rank

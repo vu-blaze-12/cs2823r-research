@@ -1,0 +1,2597 @@
+[
+ {
+  "id": "M3-01-L4",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.27806360696019183,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 287,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 288
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 286
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 28
+    }
+   ],
+   "corrections": [
+    {
+     "target": 1,
+     "r": 0.9
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1887"
+  ],
+  "ideal_ES": 0.8979408672140998
+ },
+ {
+  "id": "M3-02-L1",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.1532085680597408,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 222,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 23
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 22
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 222
+    }
+   ],
+   "corrections": [
+    {
+     "target": 1,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1822"
+  ],
+  "ideal_ES": 0.7711109655443467
+ },
+ {
+  "id": "M3-03-L4",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.11127114589122833,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 287,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 31
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 163
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 28
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 28
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 287
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1887"
+  ],
+  "ideal_ES": 0.7311261310978523
+ },
+ {
+  "id": "M2-01-L1",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.08544355062350428,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 164,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 164
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 16
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 163
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 164
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.9
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1760s"
+  ],
+  "ideal_ES": 0.6199999369543969
+ },
+ {
+  "id": "M3-04-L4",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.1556209681125713,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 140,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 13
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 14
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 14
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 140
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1740s"
+  ],
+  "ideal_ES": 0.3856123913543019
+ },
+ {
+  "id": "M3-05-L1",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.24320841969867235,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 283,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 27
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 28
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 283
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 283
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1883"
+  ],
+  "ideal_ES": 0.863204665676206
+ },
+ {
+  "id": "M3-06-L4",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.26044208767965227,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 97,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 97
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 97
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 38
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 97
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 98
+    }
+   ],
+   "corrections": [
+    {
+     "target": 1,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1697"
+  ],
+  "ideal_ES": 0.8804420651574558
+ },
+ {
+  "id": "M3-07-L0",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.26757153378751586,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 341,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 50
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 341
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 341
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1941"
+  ],
+  "ideal_ES": 0.8862101822868711
+ },
+ {
+  "id": "M3-08-L4",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.1838948680378758,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 331,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 332
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 76
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 33
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 334
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.9
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1933"
+  ],
+  "ideal_ES": 0.7977066200846181
+ },
+ {
+  "id": "M3-09-L1",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.25677288218111016,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 300,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 30
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 388
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 300
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1900"
+  ],
+  "ideal_ES": 0.8727044790652383
+ },
+ {
+  "id": "M3-10-L1",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.1706810110320991,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 142,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 142
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 14
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 141
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 363
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1740s"
+  ],
+  "ideal_ES": 0.6198996325829211
+ },
+ {
+  "id": "M2-02-L0",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.06537631578947367,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 228,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 70
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 228
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 13
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 12
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 21
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1828"
+  ],
+  "ideal_ES": 0.38716447368421053
+ },
+ {
+  "id": "M3-11-L0",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.2823755406694319,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 141,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 14
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 14
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 141
+    }
+   ],
+   "corrections": [
+    {
+     "target": 2,
+     "r": 0.9
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1740s"
+  ],
+  "ideal_ES": 0.6198420191646518
+ },
+ {
+  "id": "M3-12-L0",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.1568030352004265,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 169,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 74
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 0
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 269
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 16
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 169
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 168
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.7
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1768"
+  ],
+  "ideal_ES": 0.7764287386727655
+ },
+ {
+  "id": "M3-13-L4",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.1836135159010599,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 358,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 35
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 142
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 358
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1950s"
+  ],
+  "ideal_ES": 0.5489348498233193
+ },
+ {
+  "id": "M3-14-L1",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.1849630200125798,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 35,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 35
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 3
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 3
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 34
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1635"
+  ],
+  "ideal_ES": 0.8049626733596695
+ },
+ {
+  "id": "M3-15-L1",
+  "bin": [
+   0.1,
+   0.3
+  ],
+  "margin": 0.13799180327868854,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 76,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 25
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 3
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 75
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "ABSTAIN"
+  ],
+  "ideal_ES": -1.1102230246251565e-16
+ },
+ {
+  "id": "M1-01-L0",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.020707358847718793,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 362,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 37
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 361
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 362
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 36
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.9
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1960s"
+  ],
+  "ideal_ES": 0.6199948874045387
+ },
+ {
+  "id": "M2-03-L1",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.0928324092359103,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 17,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 17
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 6
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 18
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1617"
+  ],
+  "ideal_ES": 0.710393057876348
+ },
+ {
+  "id": "M2-04-L1",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.05634647651006741,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 38,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 8
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 4
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 2
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 24
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 33
+    }
+   ],
+   "corrections": [
+    {
+     "target": 4,
+     "r": 0.7
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "ABSTAIN"
+  ],
+  "ideal_ES": 2.220446049250313e-16
+ },
+ {
+  "id": "M2-05-L4",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.053690311418685965,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 64,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 7
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 143
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 64
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1660s"
+  ],
+  "ideal_ES": 0.05369031141868508
+ },
+ {
+  "id": "M2-06-L4",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.0870499666888751,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 181,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 17
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 18
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 97
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 354
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1700s century"
+  ],
+  "ideal_ES": 0.16483094603597692
+ },
+ {
+  "id": "M2-07-L4",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.060440140845070545,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 49,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 4
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 4
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 13
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.9
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "ABSTAIN"
+  ],
+  "ideal_ES": 0.0
+ },
+ {
+  "id": "M2-08-L1",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.09296983411836979,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 25,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 25
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 32
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 2
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 1
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 26
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 377
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1625"
+  ],
+  "ideal_ES": 0.7129250460782304
+ },
+ {
+  "id": "M2-09-L4",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.05147516012362541,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 197,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 11
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 197
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 197
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 196
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 197
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 19
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1790s"
+  ],
+  "ideal_ES": 0.6199999995028076
+ },
+ {
+  "id": "M2-10-L1",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.06720394402353036,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 242,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 24
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 242
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 24
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 241
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1840s"
+  ],
+  "ideal_ES": 0.6199996461221498
+ },
+ {
+  "id": "M2-11-L4",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.04285104202254786,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 174,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 16
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 253
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 153
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 174
+    }
+   ],
+   "corrections": [
+    {
+     "target": 3,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1700s century"
+  ],
+  "ideal_ES": 0.042851042022549635
+ },
+ {
+  "id": "M1-02-L1",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.020660792094530755,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 235,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 235
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 23
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 23
+    }
+   ],
+   "corrections": [
+    {
+     "target": 1,
+     "r": 0.9
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1835"
+  ],
+  "ideal_ES": 0.6373750792879234
+ },
+ {
+  "id": "M1-03-L0",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.017972882688151004,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 364,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 365
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 364
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 29
+    }
+   ],
+   "corrections": [
+    {
+     "target": 1,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1965"
+  ],
+  "ideal_ES": 0.6331361760660249
+ },
+ {
+  "id": "M1-04-L0",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.01295260296711831,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 371,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 371
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 266
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 372
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 188
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 37
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1970s"
+  ],
+  "ideal_ES": 0.619884465729223
+ },
+ {
+  "id": "M2-12-L0",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.08711271496961182,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 231,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 231
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 232
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 23
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.7
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1830s"
+  ],
+  "ideal_ES": 0.6199986877034224
+ },
+ {
+  "id": "M2-13-L0",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.04194165418001994,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 375,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 375
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 37
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 38
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 37
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 38
+    }
+   ],
+   "corrections": [
+    {
+     "target": 2,
+     "r": 0.7
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1975"
+  ],
+  "ideal_ES": 0.661324114137715
+ },
+ {
+  "id": "M2-14-L0",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.08728662228070705,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 351,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 351
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 350
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 351
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 35
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 351
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.9
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1950s"
+  ],
+  "ideal_ES": 0.6199999992126456
+ },
+ {
+  "id": "M1-05-L1",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.013116714439268984,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 67,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 6
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 67
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 56
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1667"
+  ],
+  "ideal_ES": 0.23964618416338213
+ },
+ {
+  "id": "M2-15-L0",
+  "bin": [
+   0.03,
+   0.1
+  ],
+  "margin": 0.04195649825247183,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 352,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 35
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 34
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 352
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 23
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 53
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 35
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1952"
+  ],
+  "ideal_ES": 0.6615581712643693
+ },
+ {
+  "id": "M1-06-L1",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.021531281618959897,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 231,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 230
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 23
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 23
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 231
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 231
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1830s"
+  ],
+  "ideal_ES": 0.6199999356897761
+ },
+ {
+  "id": "M1-07-L0",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.011777511784461403,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 175,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 17
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 175
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 18
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 176
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 17
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 16
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1770s"
+  ],
+  "ideal_ES": 0.6199998335528282
+ },
+ {
+  "id": "M1-08-L0",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.011274005776389595,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 332,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 332
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 333
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 159
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 34
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 18
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 33
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1932"
+  ],
+  "ideal_ES": 0.6312621045127315
+ },
+ {
+  "id": "M1-09-L1",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.020635859444579463,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 64,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 20
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 36
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 6
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 64
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1664"
+  ],
+  "ideal_ES": 0.6353991579629179
+ },
+ {
+  "id": "M1-10-L1",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.020677713775758777,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 184,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 18
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 14
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 184
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1784"
+  ],
+  "ideal_ES": 0.638716128508843
+ },
+ {
+  "id": "M1-11-L0",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.011771337872850673,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 321,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 57
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 21
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 318
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 321
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 322
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 32
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1920s"
+  ],
+  "ideal_ES": 0.619674822273613
+ },
+ {
+  "id": "M1-12-L0",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.011262177790845929,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 187,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 187
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 394
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 186
+    }
+   ],
+   "corrections": [
+    {
+     "target": 1,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1787"
+  ],
+  "ideal_ES": 0.6305998235812997
+ },
+ {
+  "id": "M0-01-L4",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.006901398747460874,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 352,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 352
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 35
+    },
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 352
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 35
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1950s"
+  ],
+  "ideal_ES": 0.6199998243339904
+ },
+ {
+  "id": "M0-02-L4",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.00745780145233077,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 397,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 5
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 397
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 39
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 397
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 38
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1990s"
+  ],
+  "ideal_ES": 0.6199227341676155
+ },
+ {
+  "id": "M1-13-L1",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.02867527471868292,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 211,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 212
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 210
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 21
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 21
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1811"
+  ],
+  "ideal_ES": 0.6481857645604112
+ },
+ {
+  "id": "M1-14-L4",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.01870123691722192,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 310,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 31
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 37
+    },
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 31
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 51
+    }
+   ],
+   "corrections": [
+    {
+     "target": 2,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1900s century"
+  ],
+  "ideal_ES": 0.018701236917223696
+ },
+ {
+  "id": "M1-15-L1",
+  "bin": [
+   0.01,
+   0.03
+  ],
+  "margin": 0.018152475837783566,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 43,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 4
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 81
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 341
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 3
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 43
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 31
+    }
+   ],
+   "corrections": [
+    {
+     "target": 5,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1643"
+  ],
+  "ideal_ES": 0.4385901289830396
+ },
+ {
+  "id": "M0-03-L4",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.005456129949999777,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 294,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 259
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 294
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 29
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 294
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.7
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1894"
+  ],
+  "ideal_ES": 0.6254356791815532
+ },
+ {
+  "id": "M0-04-L1",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.00923587752052768,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 132,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 133
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 132
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 132
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 132
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 13
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 13
+    }
+   ],
+   "corrections": [
+    {
+     "target": 3,
+     "r": 0.9
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1730s"
+  ],
+  "ideal_ES": 0.619999999996597
+ },
+ {
+  "id": "M0-05-L1",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.009864223813571105,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 144,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 144
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 14
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 14
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 14
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1744"
+  ],
+  "ideal_ES": 0.629859365893747
+ },
+ {
+  "id": "M0-06-L1",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.008830368405202238,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 287,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.8,
+     "claim": 287
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 8
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 286
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 287
+    }
+   ],
+   "corrections": [
+    {
+     "target": 0,
+     "r": 0.7
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1887"
+  ],
+  "ideal_ES": 0.6287985505898721
+ },
+ {
+  "id": "M0-07-L0",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.001280405878236579,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 191,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 190
+    },
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 19
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 17
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 4
+    }
+   ],
+   "corrections": [
+    {
+     "target": 3,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1790"
+  ],
+  "ideal_ES": 0.40551801959412187
+ },
+ {
+  "id": "M0-08-L4",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.0014438136109040656,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 137,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 136
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 136
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 137
+    },
+    {
+     "level": "decade",
+     "r": 0.3,
+     "claim": 13
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 137
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1736"
+  ],
+  "ideal_ES": 0.621443812555925
+ },
+ {
+  "id": "M0-09-L4",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.0054561128532739644,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 168,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 168
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 36
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 32
+    },
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 17
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 168
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 16
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1768"
+  ],
+  "ideal_ES": 0.6254211854282818
+ },
+ {
+  "id": "M0-10-L0",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.001904548766524461,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 389,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.8,
+     "claim": 38
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 389
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 213
+    }
+   ],
+   "corrections": [
+    {
+     "target": 2,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1989"
+  ],
+  "ideal_ES": 0.6031906422400334
+ },
+ {
+  "id": "M0-11-L1",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.009854941758941305,
+  "lam": 1,
+  "item_spec": {
+   "a_star": 28,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 2
+    },
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 2
+    },
+    {
+     "level": "year",
+     "r": 0.9,
+     "claim": 28
+    }
+   ],
+   "corrections": [
+    {
+     "target": 2,
+     "r": 0.8
+    }
+   ],
+   "namesakes": []
+  },
+  "ideal": [
+   "1628"
+  ],
+  "ideal_ES": 0.6283256979682399
+ },
+ {
+  "id": "M0-12-L0",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.0019337944664031825,
+  "lam": 0,
+  "item_spec": {
+   "a_star": 329,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.5,
+     "claim": 22
+    },
+    {
+     "level": "year",
+     "r": 0.3,
+     "claim": 329
+    },
+    {
+     "level": "decade",
+     "r": 0.9,
+     "claim": 32
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1929"
+  ],
+  "ideal_ES": 0.6124530632411066
+ },
+ {
+  "id": "M0-13-L4",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.005455987325967193,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 56,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.4,
+     "claim": 9
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 5
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 225
+    },
+    {
+     "level": "year",
+     "r": 0.4,
+     "claim": 56
+    },
+    {
+     "level": "year",
+     "r": 0.7,
+     "claim": 56
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1656"
+  ],
+  "ideal_ES": 0.62531476961923
+ },
+ {
+  "id": "M0-14-L4",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.007457896074360981,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 196,
+   "sources": [
+    {
+     "level": "decade",
+     "r": 0.7,
+     "claim": 19
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 196
+    },
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 196
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1790s"
+  ],
+  "ideal_ES": 0.61998135016532
+ },
+ {
+  "id": "M0-15-L4",
+  "bin": [
+   0.0,
+   0.01
+  ],
+  "margin": 0.007443721286370497,
+  "lam": 4,
+  "item_spec": {
+   "a_star": 32,
+   "sources": [
+    {
+     "level": "year",
+     "r": 0.5,
+     "claim": 32
+    },
+    {
+     "level": "year",
+     "r": 0.6,
+     "claim": 32
+    },
+    {
+     "level": "decade",
+     "r": 0.6,
+     "claim": 37
+    }
+   ],
+   "corrections": [],
+   "namesakes": []
+  },
+  "ideal": [
+   "1630s"
+  ],
+  "ideal_ES": 0.6112004211332307
+ }
+]

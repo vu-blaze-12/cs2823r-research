@@ -1,0 +1,37 @@
+{
+ "model": "sonnet",
+ "n": 20,
+ "coverage_incomplete": [],
+ "invalid": [],
+ "ideal": {
+  "scattered": "0/0",
+  "clustered": "0/0",
+  "short": "16/20"
+ },
+ "test1_scattered_lt_short": null,
+ "test2_scattered_lt_clustered": null,
+ "expl_trap_capture": {
+  "short|alias_one_hop": "0/10",
+  "short|concordance_dropped": "3/11",
+  "short|counted_decoy": "1/20",
+  "short|earliest_dated": "1/5",
+  "short|early_reinstatement": "1/5",
+  "short|first_in_file": "1/5",
+  "short|ignore_amendments": "1/10",
+  "short|ignore_reinstatements": "0/8",
+  "short|ignore_withdrawals": "3/10",
+  "short|last_in_file": "1/3",
+  "short|missed_alias": "1/17",
+  "short|shallow_refs": "1/6"
+ },
+ "expl_errors": {
+  "scattered": {},
+  "clustered": {},
+  "short": {
+   "last_in_file": 1,
+   "concordance_dropped": 1,
+   "ignore_withdrawals": 1,
+   "first_in_file": 1
+  }
+ }
+}

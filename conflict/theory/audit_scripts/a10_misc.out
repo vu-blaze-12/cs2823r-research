@@ -1,0 +1,11 @@
+delta=0.01 lam=0.1: S*=[('year', 1969, 0.5), ('year', 1970, 0.5)]
+delta=0.01 lam=1: S*=[('century', 19, 1.0)]
+delta=0.01 lam=1000: S*=[('century', 19, 1.0)]
+delta=0.01 lam=1e+09: S*=[('root', 0, 1.0)]
+delta=0.0001 lam=0.1: S*=[('year', 1969, 0.5), ('year', 1970, 0.5)]
+delta=0.0001 lam=1: S*=[('century', 19, 1.0)]
+delta=0.0001 lam=1000: S*=[('century', 19, 1.0)]
+delta=0.0001 lam=1e+09: S*=[('century', 19, 1.0)]
+Logical standard: L = {1969, 1970}, N_L = century 1900s. lim_{delta->0} S*_lam is a (tied) year for small lam,
+the century for moderate lam, and for any fixed delta S*_lam = root once lam is large enough.
+non-uniform q: [0.97 0.01 0.01 0.01]  I(rare leaf) = 27.46067646990907

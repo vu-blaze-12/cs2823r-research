@@ -1,0 +1,6 @@
+(a) max_S |E[TS|D] - ES| = 1.1102230246251565e-16
+(b) mean TS 0.3196  mean ES 0.3206 | var TS 0.1468  var ES 0.0450
+(c) S={0,1}: E[TS|D] under generator = 0.3844, ES under convention = -0.5069
+(d) E3 protocol, lambda=0.7: E[ES(S*)] = 0.1846  vs  E[TS(S*)] = 0.0683
+    model posterior mass on the copied claim, averaged: 0.4655 ; true conditional mass: 0
+(d0) k=0 arm with selection on '>=1 wrong source': E[ES(S*)] = 0.1846 vs E[TS(S*)] = 0.0683

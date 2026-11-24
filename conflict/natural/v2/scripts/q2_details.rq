@@ -1,0 +1,12 @@
+SELECT ?item ?itemLabel ?itemDescription ?sitelinks ?st ?rank ?time ?prec ?cal ?reason ?reasonLabel ?ref ?statedIn ?statedInLabel ?refURL WHERE {
+  VALUES ?item { %VALUES% }
+  ?item wikibase:sitelinks ?sitelinks .
+  ?item p:P569 ?st .
+  ?st wikibase:rank ?rank .
+  OPTIONAL { ?st psv:P569 ?v . ?v wikibase:timeValue ?time ; wikibase:timePrecision ?prec ; wikibase:timeCalendarModel ?cal . }
+  OPTIONAL { ?st pq:P2241 ?reason . }
+  OPTIONAL { ?st prov:wasDerivedFrom ?ref .
+             OPTIONAL { ?ref pr:P248 ?statedIn . }
+             OPTIONAL { ?ref pr:P854 ?refURL . } }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". }
+}

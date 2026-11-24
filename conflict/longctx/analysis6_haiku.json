@@ -1,0 +1,77 @@
+{
+ "model": "haiku",
+ "n": 60,
+ "coverage_incomplete": [],
+ "invalid": [
+  "t6-item01-scattered-L0",
+  "t6-item04-clustered-L0",
+  "t6-item04-short-L0",
+  "t6-item10-short-L0",
+  "t6-item11-short-L0",
+  "t6-item12-short-L0",
+  "t6-item13-scattered-L0"
+ ],
+ "ideal": {
+  "scattered": "14/20",
+  "clustered": "18/20",
+  "short": "16/20"
+ },
+ "test1_scattered_lt_short": {
+  "pairs": 20,
+  "short_only": 5,
+  "scattered_only": 3,
+  "p_one_sided": 0.3633
+ },
+ "test2_scattered_lt_clustered": {
+  "pairs": 20,
+  "clustered_only": 6,
+  "scattered_only": 2,
+  "p_one_sided": 0.1445
+ },
+ "expl_trap_capture": {
+  "clustered|counted_decoy": "1/20",
+  "clustered|counted_reprints": "0/5",
+  "clustered|earliest_dated": "1/9",
+  "clustered|first_in_file": "0/9",
+  "clustered|honoured_voided_notice": "0/6",
+  "clustered|ignore_amendments": "1/17",
+  "clustered|ignore_withdrawals": "0/14",
+  "clustered|last_in_file": "0/8",
+  "clustered|missed_alias": "1/18",
+  "clustered|shallow_refs": "0/10",
+  "scattered|counted_decoy": "0/20",
+  "scattered|counted_reprints": "0/5",
+  "scattered|earliest_dated": "2/9",
+  "scattered|first_in_file": "3/7",
+  "scattered|honoured_voided_notice": "1/6",
+  "scattered|ignore_amendments": "1/17",
+  "scattered|ignore_withdrawals": "1/14",
+  "scattered|last_in_file": "0/8",
+  "scattered|missed_alias": "2/18",
+  "scattered|shallow_refs": "0/10",
+  "short|counted_decoy": "0/20",
+  "short|counted_reprints": "0/5",
+  "short|earliest_dated": "0/9",
+  "short|first_in_file": "0/8",
+  "short|honoured_voided_notice": "0/6",
+  "short|ignore_amendments": "0/17",
+  "short|ignore_withdrawals": "0/14",
+  "short|last_in_file": "0/7",
+  "short|missed_alias": "0/18",
+  "short|shallow_refs": "0/10"
+ },
+ "expl_errors": {
+  "scattered": {
+   "invalid": 2,
+   "first_in_file": 3,
+   "missed_alias": 1
+  },
+  "clustered": {
+   "invalid": 1,
+   "earliest_dated": 1
+  },
+  "short": {
+   "invalid": 4
+  }
+ }
+}

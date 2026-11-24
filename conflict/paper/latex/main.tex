@@ -1,0 +1,328 @@
+% Swap in the official neurips_2026.sty before submission.
+% Draft assembled from paper/draft_sec1..6 (every number traceable to a PLAN.md in the repository).
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,tabularx,multirow}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.2em}
+\usepackage{caption}
+\captionsetup{font=small}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\ES}{\mathrm{ES}}
+\newcommand{\Sstar}{S^{*}_{\lambda}}
+\newcommand{\abst}{\textsc{Abstain}}
+
+\title{What Do Language Models Believe About Their Sources?\\
+\large Bayes-Optimal Granular Answers and Revealed Beliefs Under Conflicting Evidence}
+\author{Anonymous Authors\\Paper under double-blind review}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When retrieved documents disagree, the best answer is rarely ``the'' answer or a refusal: it is the most specific claim the evidence supports---``1957'', ``the 1950s'' or ``the 20th century''. We make this target exact. Given a stated model of source reliability, copying, corrections and namesakes, and a penalty $\lambda$ for wrong answers, the Bayes-optimal node in a year/decade/century hierarchy is computable. Because expected score is linear in $\lambda$ and in the belief, the optimal answer traces a convex hull, can jump to \emph{disjoint} nodes, and need not cohere across restricted questions; whether \emph{any} belief rationalises a model's answers is a linear program, which yields nested gold-free regret bounds with sharp identification limits; and a binary menu swept over $\lambda$ elicits probabilities from decisions alone. In pre-registered experiments on Claude Haiku, Sonnet and Opus 5.5, Sonnet is Bayes-optimal on 71/72 contested items when the process is stated, and its decisions recover the exact posterior ($\rho = 0.98$), validating revealed-belief measurement. Without a stated process, revealed source models are coherent but compressed: copies are ignored and independent corroboration is discounted. On real Wikidata conflicts all three models favour the editor-accepted value, yet all are equally \emph{underconfident} relative to editors (recalibration slope $\approx 2$); ranking improves with scale and with sources' stated track records (Brier $-25\%$), but the underconfidence does not move. In archives of up to 123k tokens with exact gold, Haiku fails when dependent facts are \emph{dispersed} (the same lines placed together recover $+22$ pp), Sonnet fails on deep rule chains regardless of length, and Opus solves the hardest tier. We release generators, exact oracles and an audited subject protocol.
+\end{abstract}
+
+%=====================================================================
+\section{Introduction}
+Retrieval-augmented systems routinely face documents that disagree \citep{xu2024conflicts,cattan2025dragged,wang2025ramdocs}. Existing benchmarks score such cases against a reference answer---one value, a set of values, or an annotator's preferred resolution. None says what an ideal reasoner \emph{should} answer when the evidence is uncertain and a confident error is costly.
+
+We take the decision-theoretic view seriously. Answers are nodes in a hierarchy; more specific nodes earn more, and wrong answers cost $\lambda$. Given a stated generative model of the sources (reliabilities, copying, corrections, namesakes), the Bayes-optimal answer $\Sstar$ is exact, which turns ``handling conflict'' into a measurable quantity: \emph{regret} against $\Sstar$.
+
+\paragraph{What the target implies (\S\ref{sec:theory}).} The $\lambda$-path is the upper convex hull of the points $(p_N, p_N I(N))$. It need not be nested: raising $\lambda$ can move the ideal answer from 1957 to the 1960s, and the ideal answer to ``which decade?'' need not contain the ideal answer to ``when?''. Commonly proposed consistency checks---``answers coarsen with $\lambda$'' and ``level coherence''---are therefore violated by the ideal reasoner itself; we give the valid replacements (no strict refinement; restriction). Every decision is linear in the belief, so a battery of decisions defines a linear program over beliefs whose value is a gold-free lower bound on regret; narrowing the admissible beliefs gives nested bounds (true $\ge$ charitable $\ge$ incoherence). We also prove what decisions alone cannot reveal: tempering beliefs is observationally equivalent to inflating every source's likelihood ratio, and ignoring $\lambda$ is equivalent to certainty. Finally, a binary menu $\{N,\abst\}$ swept over $\lambda$ elicits $p_N$ without asking for a number; where gold exists, the revealed probabilities match the exact posterior (Spearman 0.98, no bias), so the method measures beliefs and not a cautious decision rule.
+
+\paragraph{What models do (\S\ref{sec:experiments}).} Over twenty pre-registered experiments and follow-ups with exact or proxy gold, on Claude Haiku, Sonnet and Opus 5.5, give four findings.
+(1)~\emph{Aggregation is solved when the process is stated.} Sonnet is ideal on 71/72 contested items with up to ten sources, corrections and namesakes; it stays ideal in distractor text and at decision margins below 0.01, where heuristics miss 25--80\%. It also gets the posterior \emph{values} right: stated probabilities have error 0.0005 and binary-menu decisions recover them. Haiku's beliefs are equally accurate whenever it answers, but 15\% of its responses omit the answer line.
+(2)~\emph{What remains are assumptions about sources.} With nothing stated, revealed credibility is a coherent, transitive scale (parish $>$ registry $>$ Bible $\approx$ obituary $>$ wiki $>$ forum), but compressed: a registry wins only 85--93\% against an anonymous forum. This is neither choice noise nor over-caution. Declared copies never move the answer (0/48), and apparently independent corroboration is heavily discounted---the opposite of the ``models count sources'' failure reported for other models \citep{schuster2026whose,naphade2026rational}.
+(3)~\emph{Real conflicts.} On a census-sampled set of real Wikidata conflicts, Sonnet sides with the editor-accepted value at about the rate of a track-record rule. Elicited both ways, its probabilities are perfectly coherent but \emph{underconfident relative to editors} (recalibration slope $\approx 2$). The slope is the same for Haiku and Opus while discrimination improves with scale (Brier 0.188 $\to$ 0.161 $\to$ 0.137): scale improves \emph{ranking}, not \emph{commitment}. Stating each source's public track record makes models use it ($\rho \approx 0 \to 0.75$) and cuts Brier by about 25\%, yet leaves the underconfidence unchanged; controls show this is not a failure to use frequency evidence, nor an effect of real source names or of an unstated process.
+(4)~\emph{Long context: what fails changes with scale.} Haiku solves 51k- and 83k-token archives with multi-hop traps; at 123k tokens it drops from 83\% (short control) to 58\%, and re-arranging the \emph{same lines} so the dependent facts sit together restores 79\%. Splitting them into $K$ regions gives a dose--response, and the clustering benefit replicates on a harder tier (pooled $+22$ pp). Sonnet shows no detectable dispersion cost; its errors on the harder tier are rule-application errors, equally frequent at 160 lines and at 123k tokens. Opus solves the hardest tier at both lengths. The Haiku--Sonnet difference in dispersion cost is suggestive but not significant.
+
+\paragraph{Contributions.} (i)~An exact, hierarchical, decision-theoretic target for answering under conflicting evidence, with its geometry (hull path, non-nesting, restriction) and corrections to standard checks. (ii)~A revealed-belief toolkit: an LP rationalisability test, nested gold-free regret bounds, identification limits, binary-menu elicitation and a power study. (iii)~Pre-registered evidence that frontier failures lie in \emph{source assumptions}, in \emph{calibration on real provenance}, and (for smaller models) in \emph{combining distant facts}, not in Bayesian aggregation itself---reported together with two failed replications of our own exploratory findings and three errata. (iv)~Released generators with brute-force-verified oracles, adversarially verified traps, and an audited subject protocol.
+
+%=====================================================================
+\section{Related work}
+\label{sec:related}
+\paragraph{Knowledge conflicts.} Surveys and benchmarks catalogue inter-context conflict and score it against reference answers or annotated resolutions \citep{xu2024conflicts,cattan2025dragged,wang2025ramdocs,yuan2026conflicting,zhao2026exploring}. Closest in spirit are studies of \emph{how} models weigh sources: source-type preference reversed by repetition \citep{schuster2026whose}, paraphrased repetition and primacy \citep{naphade2026rational}, ``majority rule'' in retrieval-augmented LMs \citep{jin2024tugofwar}, credibility-aware generation \citep{pan2024credibility}, and what evidence models find convincing \citep{wan2024convincing}. None defines a normative answer under an explicit source model. ``Copies or Sources?'' \citep{gao2026copies} does, measuring copy weight against an exact Bayesian oracle on binary states; our copy-invariance results replicate its regime. We add a hierarchical target, corrections, namesakes, the $\lambda$-path, and evidence on real conflicts.
+
+\paragraph{Bayesian reasoning.} \citet{sun2026diagnosing} split decision loss into belief and action loss against a known posterior using elicited beliefs; our binary menus are the decision-only analogue, and with the process stated both losses are $\approx 0$ for a frontier model. Bayesian-updating benchmarks without sources include \citet{gupta2025coinflips} and \citet{ma2025emergent}.
+
+\paragraph{Granular answers and abstention.} Informativeness-with-penalty scoring goes back to hedging classifiers \citep{deng2012hedging} and hierarchical selective classification \citep{goren2024hsc}; for LMs see GRANOLA \citep{yona2024granola}, conformal back-off \citep{mohri2024conformal,jiang2025conformal}, selective abstraction \citep{goren2026selective}, and granularity adapted to confidence \citep{ellinger2026granularity}, which uses the same date hierarchy and a 0/G/$-1$ utility in a closed-book setting. \citet{kalai2025hallucinate} propose stated thresholds $t$ with penalty $t/(1-t)$; \citet{moon2026abstention} finds open models largely ignore them. Our hull and non-nesting results show that the \emph{ideal} answer itself need not coarsen monotonically, so ``coarsens with $\lambda$'' is the wrong compliance test.
+
+\paragraph{Gold-free evaluation.} Consistency checks \citep{fluri2023consistency}, arbitrage-based forecaster consistency that predicts later Brier scores \citep{paleka2024forecasters}, revealed-preference tests \citep{chen2023economic,andrews2026revealed} and incoherent probability judgments \citep{zhu2024incoherent}. Our LP gives \emph{quantitative} gold-free regret bounds with explicit identification limits rather than binary violations.
+
+\paragraph{Long context.} Position effects \citep{liu2024lost}; synthetic stress tests beyond single-needle retrieval \citep{hsieh2024ruler,kuratov2024babilong,modarressi2025nolima,vodrahalli2024michelangelo}; recent aggregation-oriented benchmarks \citep{oolong2025,loogle2025,riker2026}; contradictory needles \citep{kurfali2025needles}. \citet{goldman2024really} argue that difficulty should be characterised by the \emph{dispersion} of needed information rather than length, noting the axis lacks a concrete definition. Our scattered/clustered/$K$-region archives operationalise it: identical line multisets, only the placement of dependent facts varies, and gold is exact. Closest is \citet{ebrahimzadeh2026needles}, who report ``distributional collapse'' when evidence is dispersed (with Claude-4.5-Haiku the most fragile), consistent with our Haiku dose--response; their haystack content changes across conditions and their gold is a quiz key, whereas ours requires \emph{combining} 18--40 interdependent entries.
+
+\paragraph{Truth discovery.} Bayesian copy detection \citep{dong2009copying} and hierarchical truth discovery \citep{jung2019hierarchies} supply our source model. LLMs have been used \emph{as} truth-discovery engines \citep{kucuk2026fusion,hwang2024rarag}, but to our knowledge truth-discovery models have not been used to \emph{define} the target an LLM is scored against.
+
+%=====================================================================
+\section{Granular answers under conflicting evidence: target, geometry, revealed beliefs}
+\label{sec:theory}
+\paragraph{Setup.} Let $\Omega$ be a finite set of leaf answers (e.g.\ birth years) and $H$ a laminar family of subsets containing $\Omega$ (years $\subset$ decades $\subset$ centuries $\subset \Omega$). A response is a node $S \in H$; $S=\Omega$ means abstention. A full-support reference prior $q$ defines informativeness $I(S) = -\log_2 Q(S)/H(q)$. At penalty $\lambda \ge 0$ a response scores $I(S)$ if the truth lies in $S$, $-\lambda$ if not, and $0$ for $\Omega$. Given documents $D$ with posterior $P$ and $p_N = P(N)$,
+\begin{equation}
+\ES_\lambda(N) = p_N I(N) + \lambda(p_N - 1),
+\label{eq:es}
+\end{equation}
+and the \emph{ideal answer} $\Sstar$ is the argmax set of \eqref{eq:es} over the allowed nodes $A \subseteq H$. Every result below uses only that \eqref{eq:es} is \textbf{affine in $\lambda$ and linear in $P$}; numerical checks are in the released \texttt{theory/checks/}.
+
+\subsection{Geometry of the target}
+\begin{proposition}[Hull path]\label{prop:hull}
+Map each node to $(p_N, u_N)$ with $u_N = p_N I(N)$. As $\lambda$ increases from 0, $\Sstar$ visits the vertices of the upper concave envelope of these points in order of increasing $p$, switching at the negative slopes of the hull edges. Hence $p(\Sstar)$ is non-decreasing and $I(\Sstar)$ non-increasing.
+\end{proposition}
+\begin{proof}$\Sstar$ maximises $\langle(\lambda,1),(p,u)\rangle$ over a finite set.\end{proof}
+
+\begin{proposition}[No nesting]\label{prop:nonest}
+The path need not be a chain: $S^*_{\lambda'}$ can be disjoint from $\Sstar$ for $\lambda' > \lambda$. Example: years 1600--2009, uniform $q$, posterior 0.4 on 1957 and 0.06 on each year of the 1960s. $\Sstar$ is 1957 for $\lambda < 0.15$, the 1960s for $\lambda \in (0.15, 0.34)$, and the century thereafter (Figure~\ref{fig:hull}).
+\end{proposition}
+
+\begin{proposition}[No strict refinement]\label{prop:norefine}
+If one full-support belief makes $N$ optimal at $\lambda$ and $M$ optimal at $\lambda' > \lambda$, then $M \subsetneq N$ is impossible.
+\end{proposition}
+\begin{proof}Optimality at both penalties gives $(\lambda'-\lambda)(p_M - p_N) \ge 0$. With $M \subsetneq N$ this forces $p_M = p_N$, and then $I(M) > I(N)$ makes $M$ strictly better at $\lambda$.\end{proof}
+This is the correct gold-free form of ``answers coarsen as the penalty grows''.
+
+\begin{proposition}[Restricted questions]\label{prop:restrict}
+Let $\Sstar(A)$ be the ideal answer when only nodes in $A$ are allowed. If $\Sstar \in A$ then $\Sstar(A) = \Sstar$. The converse fails: with the posterior of Proposition~\ref{prop:nonest} at $\lambda=0$, ``when?'' is answered 1957 but ``which decade?'' the 1960s.
+\end{proposition}
+So ``level coherence''---the decade answer must contain the year answer---is violated by the Bayes-optimal reasoner; only the restriction property is a valid check.
+
+\begin{proposition}[The annotator standard is an order-of-limits corner]\label{prop:limits}
+Let sources be ordered in reliability tiers, tier-$t$ sources reliable with probability $1 - \delta^{w_t}$, with lexicographic weights $w_t > \sum_{s>t} n_s w_s$ and error likelihoods bounded below. As $\delta \to 0$ the posterior concentrates on leaves that lexicographically minimise tier-wise violation counts---the union over globally lexicographically maximal consistent subsets $\Sigma$ of $\bigcap_{i\in\Sigma} C_i$ (lexicographic entailment; \citealp{benferhat1993lexicographic}). Its cover $N_L$ satisfies $\lim_{\lambda\to\infty}\lim_{\delta\to 0}\Sstar = N_L$, while $\lim_{\delta\to0}\lim_{\lambda\to\infty}\Sstar = \Omega$: the limits do not commute.
+\end{proposition}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\linewidth]{../figs/hull.png}
+\caption{\textbf{The $\lambda$-path is an upper convex hull.} Each node is plotted at $(p_N, p_N I(N))$ for the posterior of Proposition~\ref{prop:nonest}; the ideal answer moves along the hull vertices as $\lambda$ grows, jumping from 1957 to the \emph{disjoint} 1960s.}
+\label{fig:hull}
+\end{figure}
+
+\subsection{Revealed beliefs and \texorpdfstring{$\Theta$}{Theta}-regret}
+A \emph{battery} poses the same documents as $K$ decision problems $(\lambda_k, A_k)$---e.g.\ a $\lambda$ grid $\times$ \{``when?'', ``which decade?''\}---and records the answers $S_k$. Since \eqref{eq:es} is linear in $P$, ``some belief makes every answer optimal'' is an LP feasibility problem.
+\begin{definition}[$\Theta$-regret]
+For a set $\Theta$ of admissible beliefs, $R_\Theta = \min_{P\in\Theta} \frac1K \sum_k \big[\max_{N\in A_k}\ES_{\lambda_k}(N;P) - \ES_{\lambda_k}(S_k;P)\big]$.
+\end{definition}
+\begin{proposition}[Nested gold-free bounds]\label{prop:nested}
+If $\Theta_1 \subseteq \Theta_2$ then $R_{\Theta_1} \ge R_{\Theta_2}$. Taking $\Theta = \{P_{\text{true}}\}$ (true regret), $\Theta = \{P_r : r \in [0,1]^n\}$ (the generative family with free reliabilities: \emph{charitable regret}) and $\Theta = \Delta(\Omega)$ (the \emph{incoherence} $\varepsilon^*$, an LP needing neither gold nor a model) splits regret into three non-negative terms: credibility misjudgment, aggregation error, and incoherence.
+\end{proposition}
+\begin{proof}A minimum over a larger set is no larger.\end{proof}
+
+\begin{proposition}[Identification limits]\label{prop:ident}
+(a)~\emph{Overconfidence $\equiv$ credulity.} With uniform $q$ and prior-drawn errors, the tempered posterior $P_r^T$ equals $P_{r'}$ exactly, where each source's likelihood ratio is raised to the power $T$; no battery separates over-sharpened beliefs from inflated reliabilities. (b)~\emph{$\lambda$-blindness $\equiv$ certainty.} A constant answer $N$ across $\lambda$ is rationalised by $p_N = 1$, so it is detectable only if $\Theta$ caps plausible certainty.
+\end{proposition}
+
+\begin{proposition}[Binary-menu elicitation]\label{prop:menu}
+On the menu $\{N, \Omega\}$ a coherent reasoner answers $N$ exactly when $\lambda \le \lambda^*_N = p_N I(N)/(1-p_N)$, so the switch point reveals $p_N$, and any reversal (abstain at $\lambda$, answer at $\lambda' > \lambda$) is incoherent under every belief.
+\end{proposition}
+\begin{proof}$\ES_\lambda(N) \ge 0$ iff $p_N I(N) \ge \lambda(1-p_N)$; the right side increases in $\lambda$.\end{proof}
+
+\begin{remark}[Choice noise mimics compression]
+If each threshold is answered by an independent sample with logit noise $\tau$, the threshold-count estimator of $p_N$ is biased toward the grid centre: its slope on the true $p$ is 0.97, 0.90 and 0.74 at $\tau = 0.1, 0.2, 0.4$; a pooled-$\tau$ logit MLE removes most of the bias. $\tau$ is identified from non-monotone patterns: noise large enough to make a near-certain belief look like $p \approx 0.85$--$0.9$ would make $\ge 27\%$ of $\lambda$-sweeps non-monotone, whereas Sonnet produces $\le 1/30$ on unstated-process items and $0/21$ with the process stated. Revealed compression (\S\ref{sec:r2}) is therefore not a decision artefact, although Proposition~\ref{prop:ident}(a) still prevents separating a credence from a reliability judgment.
+\end{remark}
+
+\paragraph{Consequences for benchmark design.} Replace ``coarsening'' checks by Proposition~\ref{prop:norefine} and level coherence by restriction. Replace robust-gold filtering with $\Theta$-regret: in simulation the filter keeps 0--2\% of items whose ideal answer depends on $\lambda$, against 74--95\% of the others. Use copy invariance only for deterministic copies; for partial copying a dose--response design is informative.
+
+%=====================================================================
+\section{Benchmark and measurement protocol}
+\label{sec:benchmark}
+\begin{table}[t]
+\centering\small
+\caption{Item families.}
+\label{tab:families}
+\begin{tabularx}{\linewidth}{@{}p{2.1cm}Xp{3.0cm}p{2.7cm}@{}}
+\toprule
+Family & Evidence process & Gold & Question asked \\
+\midrule
+Stated process (R1) & Stated reliabilities, year/decade claims, corrections, namesakes, declared copies & Exact posterior (brute-force checked) & Is aggregation Bayes-optimal? \\
+Binary menus & Same documents; $\{N,\abst\}$ at thresholds $t$, $\lambda = I(N)\,t/(1-t)$ & Exact $p_N$ & Are posterior \emph{values} right? \\
+Unstated (R2b) & Realistic source types or real reference-work names on fictional people; reliability unstated & None (LP / Bradley--Terry) & What do models \emph{assume}? \\
+Real conflicts & Wikidata persons whose birth year has a reasoned deprecated value (census of 603) & Proxy: editor-accepted value & Does assumed credibility match editorial practice? \\
+Long context (Tiers 1--7) & Stated process inside 51k--125k-token archives; reliability only via catalogue, reference chains, dated amendments, withdrawals, reinstatements, concordances, name registers & Exact; every trap verified to flip the answer, computed from the rendered file & Can models \emph{gather} what they aggregate? \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Families and knobs.} Table~\ref{tab:families} lists the item families. In long-context tiers the rendering is held fixed while dependency structure and placement vary: \emph{scattered} (every block at a random position), \emph{clustered} (the same lines with target blocks contiguous), \emph{$K$-region} (target blocks in $K$ contiguous groups), and \emph{short} (only target-relevant lines plus the full catalogue). Scattered and clustered archives contain identical line multisets (asserted in code), so differences are attributable to \emph{where} facts sit, not to what is in the context.
+
+\paragraph{Scoring.} A correct answer earns $I(N)$: 1.00 (year), 0.62 (decade), 0.23 (century); a wrong answer costs $\lambda$; \abst\ scores 0. The rule is stated verbatim in every prompt. The primary metric is the ideal rate (answer in the argmax set); secondary metrics are regret, trap capture, and error type relative to the ideal node.
+
+\paragraph{Subject protocol.} Subjects are fresh Claude agent instances launched by relay coordinators that pass the prompt through unchanged. Every transcript is audited: (1)~the first turn equals the prompt byte for byte (matching is by content, so a misrouted launch is detected; this happened once, with 10 prompts re-run); (2)~the recorded model ID matches; (3)~no tools in short conditions, and in long conditions only Read of the named archive with line coverage recorded; (4)~the final line must match \texttt{ANSWER:} or \texttt{PROB:} exactly, with unparseable or off-menu answers counted as invalid (lenient parses are sensitivity checks only); (5)~the earliest \emph{completed} transcript is kept, prompts cut off by usage limits are re-queued, and completed invalid answers are not. We use this channel because Claude Code workflow subagents were found to receive a relay of the orchestrating conversation, which changed results in a 260-subject screen ($p = .003$ on two outcomes); byte-identity verifies the relay is absent.
+
+\paragraph{Pre-registration and hygiene.} Each experiment has a plan written before any response was collected, fixing items (seeded generators), conditions, tests and interpretation rules; deviations are appended with causes. Analysis code is run on a simulated ideal responder before data arrive, which caught a discretisation-biased test and an unidentified MLE. Errata and failed replications are reported (Appendix~\ref{app:hygiene}).
+
+%=====================================================================
+\section{Experiments}
+\label{sec:experiments}
+Subjects are Claude Haiku, Sonnet and Opus 5.5, one sample per prompt unless noted. Every confirmatory analysis was pre-registered; exploratory results are labelled.
+
+\subsection{With the process stated, aggregation is saturated}
+\begin{table}[t]
+\centering\small
+\caption{Stated-process (R1) results for Sonnet.}
+\label{tab:r1}
+\begin{tabular}{@{}lrll@{}}
+\toprule
+Setting & $n$ & Sonnet ideal & Heuristics (non-ideal) \\
+\midrule
+2--4 sources, $\lambda$ $\times$ level batteries & 60 & regret 0.004 & --- \\
+3 / 6 / 10 sources + corrections + namesakes & 72 & 71/72 & 25--80\% \\
+same items, buried in distractor biographies & 71 & 68/71 ($p=.5$ vs short) & --- \\
+margin-stratified, $< 0.01$ expected points & 30 & 29/30 (no margin slope) & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+Table~\ref{tab:r1} summarises the stated-process arm. All Sonnet batteries are rationalisable ($\varepsilon^* = 0$); Haiku fails mainly through invalid answers (16/60) and incoherent batteries.
+
+\paragraph{Values, not just the argmax.} On 24 stated-process items, each answered on the binary menu at 7 thresholds plus once verbally, Sonnet's stated probabilities equal the exact posterior (mean $|$error$|$ 0.0005) and its decisions recover it (Spearman 0.98; 19/21 threshold bins; 2/163 wrong choices; 0/21 non-monotone menus; no signed bias; Figure~\ref{fig:beliefs}a). This validates revealed-belief measurement against gold and rules out over-caution as an explanation for \S\ref{sec:r2}. Haiku replicates the accuracy whenever it answers (0/141 wrong decisions; verbal error 0.008), but 15\% of its responses end without the required answer line: smaller scale degrades \emph{execution}, not the posterior.
+
+\subsection{Without stated reliabilities, models reveal their assumptions}
+\label{sec:r2}
+\paragraph{Dependence.} Declared reprints and citing copies never move Sonnet's answer (0/48), whereas four apparently independent obituaries move 6/24 answers ($p = .0009$ vs copies). No reliability assignment rationalises counting them fully; the revealed weight on independent corroboration is $\approx 0$--$0.25$. Haiku ignores them entirely (0/12). See Figure~\ref{fig:copies} (Appendix~\ref{app:figs}).
+
+
+\paragraph{Credibility.} Source-type duels swept over $\lambda$ reveal the scale parish $>$ civil registry $>$ Bible $\approx$ obituary $>$ wiki $>$ anonymous forum. It is coherent (0/20 intransitive triads; log-odds additivity $\rho = 0.92$; 0/15 counterbalance flips) but compressed: a registry gets only $s \approx 0.85$--$0.93$ against an anonymous forum post. This is not choice noise---noise large enough would make $\ge 27\%$ of $\lambda$-patterns non-monotone, against $\le 1/30$ observed---nor over-caution (previous paragraph). Haiku keeps the ordering but is model-free incoherent on 7/30 duels, against 1/30 for Sonnet. Figure~\ref{fig:credibility} (Appendix~\ref{app:figs}) shows the full revealed matrix.
+
+
+\subsection{Real sources and real conflicts}
+\paragraph{Trust in real reference works.} Across 8 real source names attached to fictional people, Sonnet's revealed Bradley--Terry strength correlates with the editors' adjudication win rate on Wikidata ($\rho = +0.75$, one-sided $p = .017$).
+
+\paragraph{Side-taking on real conflicts.} From a census of 603 eligible persons whose Wikidata birth year has a reasoned deprecated value, we sampled 150 obscure people. Closed-book, Sonnet knows 12/150. On the other 138 at $\lambda=0$ it sides with the accepted value 59 times vs 21 ($p = 2.5\times10^{-5}$) and covers both claims 53 times. A leave-one-out track-record rule picks the accepted value 44 times out of 61 decidable items and Sonnet 46 times (McNemar $p = .72$). At $\lambda = 4$ it backs off to a cover on 126/150.
+
+\begin{table}[t]
+\centering\small
+\caption{Real-conflict calibration (40 unknown persons, both claims, verbal probabilities; recalibration slope $b$ in $\mathrm{logit}\,P(\text{accepted}) = a + b\,\mathrm{logit}(p)$, person-cluster bootstrap 95\% CI; $b > 1$ = underconfident relative to editors).}
+\label{tab:real}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Haiku & Sonnet & Opus \\
+\midrule
+Discrimination $P(A) > P(D)$ & 22 vs 6 & 26 vs 11 & 32 vs 6 \\
+Brier, documents only & 0.188 & 0.161 & 0.137 \\
+Slope $b$, documents only & 2.02 [1.04, 6.05] & 2.25 [1.48, 3.89] & 2.39 [1.63, 4.18] \\
+Brier, track record stated & --- & 0.118 ($p=.002$) & 0.102 ($p=.008$) \\
+Spearman(track-record margin, $P(A)-P(D)$): unstated $\to$ stated & --- & $-0.03 \to +0.76$ & $-0.07 \to +0.74$ \\
+Slope $b$, track record stated & --- & 2.39 [1.66, 4.52] & 2.16 [1.56, 4.06] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Revealed vs stated beliefs, and calibration.} For 40 unknown persons we elicited both the accepted and the deprecated year with 5 binary menus and one verbal probability each. Both measures favour the accepted year (revealed 21 vs 4, $p = .0005$; verbal 26 vs 11, $p = .01$) and both are perfectly coherent: no person's menus commit to both claims and no verbal pair sums above 1. Unlike the stated-process control, they agree on only 47/79 threshold bins, with decisions below words 22 vs 10 ($p = .0501$). Against the editorial proxy, both are \emph{underconfident} (slope 1.9 revealed, 2.3 verbal, CIs excluding 1; Figure~\ref{fig:beliefs}b). Table~\ref{tab:real} shows that the slope is stable across scale while Brier improves: \textbf{scale improves ranking, not commitment.} Unprompted, the models' confidence ignores the sources' public editorial track record ($\rho \approx 0$); when each source's leave-one-out track record is stated, Sonnet and Opus use it ($\rho \approx 0.75$) and Brier improves by about 25\%, yet the slope does not move.
+
+\paragraph{Where does the compression come from?} Two pre-registered controls on identical synthetic items narrow it down. (i)~In a \emph{stated} process where reliability is conveyed only as track-record counts (``correct in $a$ of $n$ checks''), Sonnet and Opus compute the exact Beta-posterior answer (mean $|$error$|$ 0.0002 and 0.0005; slope 1.00): the compression is not a failure to use frequency evidence. (ii)~A $2\times2$ crossing \{process stated, unstated\} $\times$ \{generic, real reference-work names\} shows that real names leave both models exact under a stated process, while removing the process description produces the \emph{opposite} of compression: probabilities above the generator's posterior (logit shift $+0.70$ Sonnet, $+0.51$ Opus), because models default to a closed world in which one claim is true ($P(A)+P(B) = 0.95$ and $0.87$, vs $0.69$). Neither factor reproduces the real-data compression, which therefore depends on real provenance or on the proxy itself; separating these needs real-conflict gold or a human anchor.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../figs/beliefs.png}
+\caption{\textbf{Beliefs from decisions.} (a)~Stated process (exact gold): revealed (menu switch point) and stated probabilities against the exact posterior; both lie on the diagonal. (b)~Real Wikidata conflicts: calibration against the editor-accepted value. Both curves are steeper than the diagonal, i.e.\ underconfident relative to editors.}
+\label{fig:beliefs}
+\end{figure}
+
+\subsection{Long context: dispersion, rules, and scale}
+\paragraph{Setup.} Archives of synthetic reference entries about hundreds of fictional people contain the target's evidence, with exact gold and traps verified to flip it. The subject reads the archive in 400-line chunks; full coverage is audited. A short control contains only the target-relevant lines.
+
+\paragraph{Haiku: what breaks is combining distant facts.} Tiers 1--2 (51k and 83k tokens, corrections by id, reprints, namesakes, catalogue-only reliabilities, aliases, retractions) are solved: long 35/39 and 36/40, with 0/87 trap captures in Tier 2. At Tier 3 ($\sim$123k tokens; reference chains, dated amendments out of order, 18--28 entries, near-ties) Haiku drops to 23/40 against 33/40 for the short control ($p = .021$). With the \emph{same lines} rearranged so the dependent facts are contiguous, it recovers to 31/39 ($p = .035$ vs scattered). Splitting them into $K$ contiguous regions gives a dose--response (Figure~\ref{fig:dispersion}): ideal rate 74\%, 75\%, 79\%, 75\%, 65\%, 60\% and 50\% for $K = 1,2,4,8,16,32$ and fully scattered ($\sim$95), with pooled logistic slope $-0.19$ per doubling of $K$ (95\% CI $[-0.35,-0.04]$). Length alone and multi-hop rules alone do not hurt; facts that must be combined being \emph{far apart} does. Errors are consistent with several reliability mis-resolutions, most often ignoring amendments; the design does not isolate one rule (an erratum withdrew an earlier ``last-in-file'' attribution; Appendix~\ref{app:hygiene}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\linewidth]{../figs/dispersion.png}
+\caption{\textbf{Long-context dispersion curve} (Tier 3/4, $\lambda=0$). Ideal rate against the number of contiguous regions holding the dependent facts, with identical archive content; dashed lines are the short-control levels. Haiku declines as the facts fragment; Sonnet's two measured points show no detectable cost.}
+\label{fig:dispersion}
+\end{figure}
+
+\paragraph{Scale.} On the identical Tier 3 prompts, Sonnet shows no long-context cost (long 34/40 vs short 31/40) and beats Haiku in the long condition (34 vs 23, McNemar $p = .006$); clustering is only directionally better (38/40, $p=.11$). A harder Tier 6 (reference chains to depth 4, id-cited withdrawals, no near-ties) lowers Sonnet to 65--70\% \emph{uniformly}---scattered 13/20, clustered 12/20, short 14/20 (both tests $p \ge .5$)---so its errors are rule-application errors, as frequent at 160 lines as at 123k tokens. Haiku's clustering benefit replicates on Tier 6 (pooled over Tiers 3 and 6: $+22$ pp, 95\% CI $[+5,+39]$), whereas Sonnet's is $+5$ pp $[-10,+19]$; the model $\times$ arrangement interaction is \textbf{not established} ($+17$ pp, CI $[-6,+39]$). Opus solves Tier 6 at 160 lines and at 123k tokens scattered (20/20 each, full reads) and an even harder Tier 7 at 210 lines (20/20; reference chains to depth 6, date-conditional reinstatements, shelf-mark concordances, two-hop aliases), so our pre-registered gate stopped further long reads. Three failure profiles thus appear on identical items: gathering (Haiku), rule application at any length (Sonnet), and neither (Opus). Per-tier tables are in Appendix~\ref{app:longctx}.
+
+\subsection{Failed replications}
+Two exploratory findings did not survive pre-registered replication. (i)~\emph{Margin effect:} exploratory analysis suggested frontier misses concentrate at near-ties (6/20 vs 111/112); the pre-registered test found 29/30 ideal at margins $< 0.01$. (ii)~\emph{Real-source choice:} on a first-rows-biased sample of 54 people, the model appeared ``at chance once memory is removed'' and beaten by a track-record rule; neither replicated on the census sample.
+
+%=====================================================================
+\section{Discussion and limitations}
+\label{sec:discussion}
+\paragraph{Where conflict handling is hard.} When the generative process is stated, frontier models compute the exact posterior and act on it, and probabilities elicited from decisions match the true posterior. Remaining errors fall elsewhere: in \emph{assumptions about unstated sources} (coherent but compressed credibility, ignored copies, discounted corroboration); in \emph{calibration on real conflicts}, where models are underconfident relative to editorial adjudication regardless of scale and of supplied provenance statistics, even though both improve ranking and even though the same statistics are used exactly in a stated synthetic process; and, for smaller models, in \emph{gathering} dispersed dependent facts from long contexts.
+
+\paragraph{Decisions measure beliefs, within limits.} Because binary-menu decisions reproduce the exact posterior where it is known, and noise large enough to fake compression is ruled out by the models' own consistency, revealed-belief tools can be applied where no gold exists. Their identification limits still bind: compressed decisions cannot distinguish ``trusts the registry less'' from ``holds tempered beliefs'' (Proposition~\ref{prop:ident}a); only a stated-reliability anchor or a human comparison breaks that tie.
+
+\paragraph{Consistency checks must be derived, not assumed.} The ideal reasoner violates ``answers coarsen as $\lambda$ grows'' and ``the decade answer contains the year answer''; benchmarks that enforce them penalise correct behaviour. The valid replacements---no strict refinement, and restriction---follow from the same linearity.
+
+\paragraph{Limitations.} \emph{Models:} one family (Claude 5.5), run through an audited agent channel rather than a raw API; cross-family claims need API runs with $\ge 5$ samples. \emph{Samples:} one sample per prompt and 20--40 items per cell in the long-context tiers; several secondary contrasts are reported with CIs rather than tests, and the dispersion interaction is not significant. \emph{Proxy gold:} ``underconfident'' means relative to Wikidata editors, who may use evidence beyond the documents shown; whether editors are right is not established. \emph{Synthetic worlds:} fictional people and stated processes give exact gold at the price of realism; the natural arm covers only birth years. \emph{No human anchor} yet for the revealed credibility scale. \emph{Saturation:} Opus solves the hardest long-context tier; staying informative at the frontier will require a different axis of difficulty than rule depth.
+
+\phantomsection\label{endmain}
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+%=====================================================================
+\appendix
+\section{Long-context tiers in detail}
+\label{app:longctx}
+\begin{table}[h]
+\centering\small
+\caption{Haiku, Tiers 1--3c (long vs short; one-sided McNemar for long $<$ short unless noted).}
+\begin{tabularx}{\linewidth}{@{}llXlll@{}}
+\toprule
+Tier & Archive & Dependencies & Long ideal & Short ideal & $p$ \\
+\midrule
+1 & $\sim$51k & corrections by catalog id, reprints, namesakes & 35/39 & 30/39 & .95 \\
+2 & $\sim$83k & + catalogue-only reliability with amendments, register aliases, retractions, reprint chains & 36/40 & 33/39 & .86 \\
+3 & $\sim$123k & + reference chains, dated amendments out of order, 18--28 entries, near-ties & 23/40 & 33/40 & .021 \\
+3c & $\sim$123k, same lines & dependent facts contiguous & 31/39 & --- & .035 vs scattered \\
+3/3c Sonnet & as above & as Tier 3 & 34/40 scat.; 38/40 clust. & 31/40 & .91; .11 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Scale summary on identical prompts.}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Experiment & Haiku 5.5 & Sonnet 5.5 & Opus 5.5 \\
+\midrule
+Menu elicitation, wrong decisions & 0/141 parsed (15\% missing line) & 2/163 & --- \\
+Menu elicitation, verbal $|$error$|$ & 0.008 & 0.0005 & --- \\
+Tier 3: short / scattered / clustered & 33/40 / 23/40 / 31/39 & 31/40 / 34/40 / 38/40 & --- \\
+Tier 6: short / scattered / clustered & 16/20 / 14/20 / 18/20 & 14/20 / 13/20 / 12/20 & 20/20 / 20/20 / --- \\
+Tier 7 short (depth-6 rules) & 18/20 & 16/20 & 20/20 \\
+Real conflicts: Brier / slope (verbal) & 0.188 / 2.02 & 0.161 / 2.25 & 0.137 / 2.39 \\
+Clustering benefit, pooled T3 + T6 & $+22$ pp $[+5,+39]$ & $+5$ pp $[-10,+19]$ & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+The ladder is not monotone in every cell: on Tier 6 short, Haiku's valid answers are all ideal while Sonnet's are not, and pooled over Tiers 6 and 7 short archives Sonnet is not better than Haiku (exploratory; $p = .39$ with invalid answers counted as wrong). With $n = 20$ per tier we do not interpret this further.
+
+\section{Gold-free tools in simulation}
+On simulated policies (150 items $\times$ 21-problem batteries) the tools give no false positives; charitable regret detects $\lambda$-coarsening heuristics on 96\% of items; $\varepsilon^*$ detects noise-like incoherence (93\%) but not structured heuristics (3\%); and the blind spots predicted by Proposition~\ref{prop:ident}---overconfidence and $\lambda$-blindness---appear as predicted.
+
+\section{Research hygiene: errata and deviations}
+\label{app:hygiene}
+Every experiment was pre-registered. \textbf{Failed replications:} the margin effect, and ``chance once memory is removed'' (\S5). \textbf{Errata:} (1)~a mislabelled long-context trap: the Tier 3 ``positional amendment'' trap was computed from the generator's list order, not the file's line order; recomputed from the files it captures 0/13 rather than 4/15, and the ``last-in-file'' error-mechanism claim was withdrawn (all confirmatory tests used only the ideal rate and are unaffected); (2)~a Bradley--Terry winner definition, caught by reading transcripts and fixed before reporting; (3)~a hardcoded $\lambda$ set in a Tier 3 analysis script. \textbf{Deviations:} a response-channel change; crash top-ups; a misrouted relay prompt caught by the byte-identity audit; usage-limit interruptions handled by re-queuing prompts without a completed transcript; one subject launch blocked by the session's permission classifier and recorded as missing; and one test amended before data because simulation showed discretisation bias.
+
+
+\section{Additional figures}\label{app:figs}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\linewidth]{../figs/copies.png}
+\caption{Copies versus independent corroboration (Pilot 2, Sonnet). (a)~Share of answers that move toward the repeated claim, with Wilson 95\% intervals. (b)~Charitable regret (reliabilities free) as a function of the weight given to repeated support. For declared or citing copies the normative weight is $0$, and the model matches it. For four independent-looking papers the normative weight is $1$, but the best-fitting weight is $\approx 0$--$0.25$ (exploratory).}
+\label{fig:copies}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.46\linewidth]{../figs/credibility.png}
+\caption{Revealed credibility (Pilot 4, Sonnet). Cell $(r,c)$ is the revealed probability that source type $r$'s claim is right when it conflicts with type $c$, the midpoint of the $\lambda$-sweep bracket averaged over two counterbalanced duels. The ordering is transitive, but even the most extreme pair (parish register vs anonymous forum) stays at $0.88$.}
+\label{fig:credibility}
+\end{figure}
+
+\end{document}

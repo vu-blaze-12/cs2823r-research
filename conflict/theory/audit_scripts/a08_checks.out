@@ -1,0 +1,16 @@
+COPY INVARIANCE  (sources: 1969 r=.6, 1970 r=.65; add declared copier of the 1969 source)
+  c=1.0, lam=0.1: before [('year', 1970, 0.552)]  after [('year', 1970, 0.552)]
+  c=1.0, lam=0.25: before [('year', 1970, 0.552)]  after [('year', 1970, 0.552)]
+  c=0.8, lam=0.1: before [('year', 1970, 0.552)]  after [('year', 1970, 0.524)]
+  c=0.8, lam=0.25: before [('year', 1970, 0.552)]  after [('year', 1970, 0.524)]
+  c=0.5, lam=0.1: before [('year', 1970, 0.552)]  after [('year', 1969, 0.54)]
+  c=0.5, lam=0.25: before [('year', 1970, 0.552)]  after [('year', 1969, 0.54)]
+IRRELEVANCE INVARIANCE: namesake claim generated independently of a* vs as a near miss of a*
+  independent of a*: lam=0.1 before [('year', 1970, 0.552)] after [('year', 1970, 0.552)]
+  near miss of a*: lam=0.1 before [('year', 1970, 0.552)] after [('year', 1970, 1.0)]
+LEVEL COHERENCE (sources: '1962' year-level r=.50; '1970s' decade-level r=.55; q-draw errors)
+  lam=0.0: 'when?' -> [('year', 1962, 0.311)];  'which decade?' (decade or coarser) -> [('decade', 197, 0.387)]; (decades only) -> [('decade', 197, 0.387)]
+  lam=0.1: 'when?' -> [('year', 1962, 0.311)];  'which decade?' (decade or coarser) -> [('century', 19, 0.765)]; (decades only) -> [('decade', 197, 0.387)]
+  lam=0.2: 'when?' -> [('century', 19, 0.765)];  'which decade?' (decade or coarser) -> [('century', 19, 0.765)]; (decades only) -> [('decade', 197, 0.387)]
+LEVEL COHERENCE, valid direction broken by a different normalizer for the restricted question
+  lam=0.3: 'when?' -> [('decade', 196, 0.58)]; 'which decade?' scored with I/H(q_decade) (x3.20) -> ('decade', 201, 0.42)

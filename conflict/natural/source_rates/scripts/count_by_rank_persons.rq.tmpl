@@ -1,0 +1,10 @@
+SELECT ?rank (COUNT(DISTINCT ?st) AS ?n) (COUNT(DISTINCT ?stR) AS ?nWithReason) (COUNT(DISTINCT ?item) AS ?nItems) WHERE {
+  hint:Query hint:optimizer "None" .
+  { SELECT DISTINCT ?item WHERE { ?item p:%IDPROP% ?idst . FILTER(STRENDS(STR(?item), "%SUF%")) } }
+  ?item p:P569 ?st .
+  ?st prov:wasDerivedFrom ?ref .
+  ?ref pr:P248 wd:%QID% .
+  ?item wdt:P31 wd:Q5 .
+  ?st wikibase:rank ?rank .
+  OPTIONAL { ?st pq:P2241 ?reason . BIND(?st AS ?stR) }
+} GROUP BY ?rank

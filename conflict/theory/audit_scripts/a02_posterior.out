@@ -1,0 +1,5 @@
+1. independent sources, fixed known levels (incl. an off-grid partition level): formula exact? True
+1b. level depends on reliability: P(5|D) true = 109/120 ~ 0.9083333333333333  formula = 13/24 ~ 0.5416666666666666
+2. copier closed form exact? True | P({2,3}|D): parent only 0.6126331811263318  with c=1/2 copy 0.6938600797073501  naive-independent 0.8755627435402716
+3. correction closed form exact? True
+3b. corrector's claim and correction share latent Zk: factorized form exact? False | P({0,1}|D) joint = 0.3684210526315789  factorized = 0.08375634517766498

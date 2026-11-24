@@ -1,0 +1,803 @@
+{
+ "generated_utc": "2026-11-23T05:20:57Z",
+ "endpoint": "https://query.wikidata.org/sparql",
+ "unit": "P569 (date of birth) statements on items with wdt:P31 wd:Q5, having >=1 reference with pr:P248 (stated in) = source QID; counted with COUNT(DISTINCT statement)",
+ "sources": [
+  {
+   "source": "The Peerage",
+   "qid": "Q21401824",
+   "mode": "sampled_statements",
+   "sampling": "statement IRI (lower-cased) ends with one of the listed hex suffixes",
+   "sample_fraction": 0.125,
+   "shards": [
+    "0",
+    "2"
+   ],
+   "counts": {
+    "deprecated": 34,
+    "deprecated_with_reason": 22,
+    "normal": 37193,
+    "preferred": 358
+   },
+   "queries_utc": [
+    "2026-11-23T04:19:18Z",
+    "2026-11-23T04:35:31Z"
+   ],
+   "total": 37585,
+   "estimated_population_total": 300680,
+   "estimated_population_deprecated": 272,
+   "deprecation_rate": 0.000905,
+   "deprecation_rate_wilson95": [
+    0.000647,
+    0.001264
+   ],
+   "deprecation_with_reason_rate": 0.000585,
+   "deprecation_with_reason_rate_wilson95": [
+    0.000387,
+    0.000886
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "CERL Thesaurus",
+   "qid": "Q60909659",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 160,
+    "deprecated_with_reason": 65,
+    "normal": 48060,
+    "preferred": 1284
+   },
+   "queries_utc": [
+    "2026-11-23T03:52:14Z"
+   ],
+   "total": 49504,
+   "deprecation_rate": 0.003232,
+   "deprecation_rate_wilson95": [
+    0.002769,
+    0.003772
+   ],
+   "deprecation_with_reason_rate": 0.001313,
+   "deprecation_with_reason_rate_wilson95": [
+    0.00103,
+    0.001673
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Integrated Authority File (GND)",
+   "qid": "Q36578",
+   "mode": "sampled_persons",
+   "sampling": "persons carrying identifier P227 (any rank) whose QID ends with one of the listed decimal suffixes; all their qualifying P569 statements counted",
+   "id_property": "P227",
+   "sample_fraction": 0.04,
+   "shards": [
+    "14",
+    "25",
+    "37",
+    "48"
+   ],
+   "counts": {
+    "deprecated": 50,
+    "deprecated_with_reason": 14,
+    "normal": 44630,
+    "preferred": 1395
+   },
+   "queries_utc": [
+    "2026-11-23T05:12:07Z",
+    "2026-11-23T04:45:02Z",
+    "2026-11-23T04:32:16Z",
+    "2026-11-23T05:12:52Z"
+   ],
+   "total": 46075,
+   "estimated_population_total": 1151875,
+   "estimated_population_deprecated": 1250,
+   "deprecation_rate": 0.001085,
+   "deprecation_rate_wilson95": [
+    0.000823,
+    0.00143
+   ],
+   "deprecation_with_reason_rate": 0.000304,
+   "deprecation_with_reason_rate_wilson95": [
+    0.000181,
+    0.00051
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Bibliothèque nationale de France (BnF authorities)",
+   "qid": "Q19938912",
+   "mode": "sampled_statements",
+   "sampling": "statement IRI (lower-cased) ends with one of the listed hex suffixes",
+   "sample_fraction": 0.125,
+   "shards": [
+    "0",
+    "3"
+   ],
+   "counts": {
+    "deprecated": 110,
+    "deprecated_with_reason": 30,
+    "normal": 20812,
+    "preferred": 2179
+   },
+   "queries_utc": [
+    "2026-11-23T04:20:59Z",
+    "2026-11-23T04:41:40Z"
+   ],
+   "total": 23101,
+   "estimated_population_total": 184808,
+   "estimated_population_deprecated": 880,
+   "deprecation_rate": 0.004762,
+   "deprecation_rate_wilson95": [
+    0.003953,
+    0.005735
+   ],
+   "deprecation_with_reason_rate": 0.001299,
+   "deprecation_with_reason_rate_wilson95": [
+    0.00091,
+    0.001853
+   ],
+   "alternate_qids": [
+    {
+     "qid": "Q15222191",
+     "label": "general catalog of BnF",
+     "mode": "full",
+     "sample_fraction": 1.0,
+     "shards": null,
+     "counts": {
+      "deprecated": 36,
+      "deprecated_with_reason": 12,
+      "normal": 3512,
+      "preferred": 355
+     },
+     "queries_utc": [
+      "2026-11-23T03:58:00Z"
+     ],
+     "total": 3903,
+     "deprecation_rate": 0.009224,
+     "deprecation_rate_wilson95": [
+      0.00667,
+      0.012742
+     ],
+     "deprecation_with_reason_rate": 0.003075,
+     "deprecation_with_reason_rate_wilson95": [
+      0.00176,
+      0.005367
+     ]
+    }
+   ]
+  },
+  {
+   "source": "Virtual International Authority File (VIAF)",
+   "qid": "Q54919",
+   "mode": "sampled_persons",
+   "sampling": "persons carrying identifier P214 (any rank) whose QID ends with one of the listed decimal suffixes; all their qualifying P569 statements counted",
+   "id_property": "P214",
+   "sample_fraction": 0.03,
+   "shards": [
+    "37",
+    "48",
+    "61"
+   ],
+   "counts": {
+    "deprecated": 6,
+    "deprecated_with_reason": 3,
+    "normal": 1562,
+    "preferred": 121
+   },
+   "queries_utc": [
+    "2026-11-23T04:33:38Z",
+    "2026-11-23T04:55:52Z",
+    "2026-11-23T05:18:24Z"
+   ],
+   "total": 1689,
+   "estimated_population_total": 56300,
+   "estimated_population_deprecated": 200,
+   "deprecation_rate": 0.003552,
+   "deprecation_rate_wilson95": [
+    0.001629,
+    0.007729
+   ],
+   "deprecation_with_reason_rate": 0.001776,
+   "deprecation_with_reason_rate_wilson95": [
+    0.000604,
+    0.005209
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Social Networks and Archival Context (SNAC)",
+   "qid": "Q29861311",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 273,
+    "deprecated_with_reason": 115,
+    "normal": 95132,
+    "preferred": 6523
+   },
+   "queries_utc": [
+    "2026-11-23T03:52:38Z"
+   ],
+   "total": 101928,
+   "deprecation_rate": 0.002678,
+   "deprecation_rate_wilson95": [
+    0.002379,
+    0.003015
+   ],
+   "deprecation_with_reason_rate": 0.001128,
+   "deprecation_with_reason_rate_wilson95": [
+    0.00094,
+    0.001354
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Dizionario Biografico degli Italiani",
+   "qid": "Q1128537",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 21,
+    "deprecated_with_reason": 11,
+    "normal": 8230,
+    "preferred": 1507
+   },
+   "queries_utc": [
+    "2026-11-23T03:52:02Z"
+   ],
+   "total": 9758,
+   "deprecation_rate": 0.002152,
+   "deprecation_rate_wilson95": [
+    0.001408,
+    0.003288
+   ],
+   "deprecation_with_reason_rate": 0.001127,
+   "deprecation_with_reason_rate_wilson95": [
+    0.00063,
+    0.002018
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Find a Grave",
+   "qid": "Q63056",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 160,
+    "deprecated_with_reason": 66,
+    "normal": 60397,
+    "preferred": 4941
+   },
+   "queries_utc": [
+    "2026-11-23T03:53:23Z"
+   ],
+   "total": 65498,
+   "deprecation_rate": 0.002443,
+   "deprecation_rate_wilson95": [
+    0.002093,
+    0.002851
+   ],
+   "deprecation_with_reason_rate": 0.001008,
+   "deprecation_with_reason_rate_wilson95": [
+    0.000792,
+    0.001282
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Library of Congress Authorities",
+   "qid": "Q13219454",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 264,
+    "deprecated_with_reason": 106,
+    "normal": 40462,
+    "preferred": 6253
+   },
+   "queries_utc": [
+    "2026-11-23T03:56:26Z"
+   ],
+   "total": 46979,
+   "deprecation_rate": 0.00562,
+   "deprecation_rate_wilson95": [
+    0.004983,
+    0.006337
+   ],
+   "deprecation_with_reason_rate": 0.002256,
+   "deprecation_with_reason_rate_wilson95": [
+    0.001866,
+    0.002728
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "RKDartists",
+   "qid": "Q17299517",
+   "mode": "sampled_statements",
+   "sampling": "statement IRI (lower-cased) ends with one of the listed hex suffixes",
+   "sample_fraction": 0.1875,
+   "shards": [
+    "0",
+    "2",
+    "3"
+   ],
+   "counts": {
+    "deprecated": 63,
+    "deprecated_with_reason": 25,
+    "normal": 12770,
+    "preferred": 1266
+   },
+   "queries_utc": [
+    "2026-11-23T04:15:56Z",
+    "2026-11-23T04:38:53Z",
+    "2026-11-23T04:39:02Z"
+   ],
+   "total": 14099,
+   "estimated_population_total": 75195,
+   "estimated_population_deprecated": 336,
+   "deprecation_rate": 0.004468,
+   "deprecation_rate_wilson95": [
+    0.003494,
+    0.005712
+   ],
+   "deprecation_with_reason_rate": 0.001773,
+   "deprecation_with_reason_rate_wilson95": [
+    0.001201,
+    0.002616
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Union List of Artist Names (ULAN)",
+   "qid": "Q2494649",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 120,
+    "deprecated_with_reason": 30,
+    "normal": 19882,
+    "preferred": 149
+   },
+   "queries_utc": [
+    "2026-11-23T03:50:24Z"
+   ],
+   "total": 20151,
+   "deprecation_rate": 0.005955,
+   "deprecation_rate_wilson95": [
+    0.004983,
+    0.007116
+   ],
+   "deprecation_with_reason_rate": 0.001489,
+   "deprecation_with_reason_rate_wilson95": [
+    0.001043,
+    0.002124
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Benezit Dictionary of Artists",
+   "qid": "Q24255573",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 147,
+    "deprecated_with_reason": 56,
+    "normal": 26226,
+    "preferred": 4190
+   },
+   "queries_utc": [
+    "2026-11-23T03:50:02Z"
+   ],
+   "total": 30563,
+   "deprecation_rate": 0.00481,
+   "deprecation_rate_wilson95": [
+    0.004094,
+    0.00565
+   ],
+   "deprecation_with_reason_rate": 0.001832,
+   "deprecation_with_reason_rate_wilson95": [
+    0.001411,
+    0.002378
+   ],
+   "alternate_qids": [
+    {
+     "qid": "Q2929945",
+     "label": "Benezit Dictionary of Artists (the lexicon, all editions)",
+     "mode": "full",
+     "sample_fraction": 1.0,
+     "shards": null,
+     "counts": {
+      "deprecated": 1,
+      "deprecated_with_reason": 1,
+      "normal": 76,
+      "preferred": 30
+     },
+     "queries_utc": [
+      "2026-11-23T03:54:02Z"
+     ],
+     "total": 107,
+     "deprecation_rate": 0.009346,
+     "deprecation_rate_wilson95": [
+      0.001652,
+      0.051049
+     ],
+     "deprecation_with_reason_rate": 0.009346,
+     "deprecation_with_reason_rate_wilson95": [
+      0.001652,
+      0.051049
+     ]
+    }
+   ]
+  },
+  {
+   "source": "Oxford Dictionary of National Biography",
+   "qid": "Q17565097",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 43,
+    "deprecated_with_reason": 11,
+    "normal": 16462,
+    "preferred": 443
+   },
+   "queries_utc": [
+    "2026-11-23T03:49:49Z"
+   ],
+   "total": 16948,
+   "deprecation_rate": 0.002537,
+   "deprecation_rate_wilson95": [
+    0.001884,
+    0.003416
+   ],
+   "deprecation_with_reason_rate": 0.000649,
+   "deprecation_with_reason_rate_wilson95": [
+    0.000362,
+    0.001162
+   ],
+   "alternate_qids": [
+    {
+     "qid": "Q1210343",
+     "label": "Dictionary of National Biography (original DNB, not ODNB)",
+     "mode": "full",
+     "sample_fraction": 1.0,
+     "shards": null,
+     "counts": {
+      "deprecated": 3,
+      "deprecated_with_reason": 0,
+      "normal": 230,
+      "preferred": 16
+     },
+     "queries_utc": [
+      "2026-11-23T03:49:55Z"
+     ],
+     "total": 249,
+     "deprecation_rate": 0.012048,
+     "deprecation_rate_wilson95": [
+      0.004106,
+      0.034818
+     ],
+     "deprecation_with_reason_rate": 0.0,
+     "deprecation_with_reason_rate_wilson95": [
+      0.0,
+      0.015193
+     ]
+    }
+   ]
+  },
+  {
+   "source": "The History of Parliament",
+   "qid": "Q7739799",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 4,
+    "deprecated_with_reason": 2,
+    "normal": 1267,
+    "preferred": 76
+   },
+   "queries_utc": [
+    "2026-11-23T03:49:37Z"
+   ],
+   "total": 1347,
+   "deprecation_rate": 0.00297,
+   "deprecation_rate_wilson95": [
+    0.001155,
+    0.007611
+   ],
+   "deprecation_with_reason_rate": 0.001485,
+   "deprecation_with_reason_rate_wilson95": [
+    0.000407,
+    0.005398
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Biographical Dictionary of the Czech Lands",
+   "qid": "Q29538944",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 1,
+    "deprecated_with_reason": 1,
+    "normal": 67,
+    "preferred": 13
+   },
+   "queries_utc": [
+    "2026-11-23T03:46:50Z"
+   ],
+   "total": 81,
+   "deprecation_rate": 0.012346,
+   "deprecation_rate_wilson95": [
+    0.002183,
+    0.066669
+   ],
+   "deprecation_with_reason_rate": 0.012346,
+   "deprecation_with_reason_rate_wilson95": [
+    0.002183,
+    0.066669
+   ],
+   "alternate_qids": [
+    {
+     "qid": "Q121944199",
+     "label": "Biografický slovník českých zemí (book edition 2004–)",
+     "mode": "full",
+     "sample_fraction": 1.0,
+     "shards": null,
+     "counts": {
+      "deprecated": 0,
+      "deprecated_with_reason": 0,
+      "normal": 0,
+      "preferred": 0
+     },
+     "queries_utc": [
+      "2026-11-23T03:46:55Z"
+     ],
+     "total": 0,
+     "deprecation_rate": null,
+     "deprecation_rate_wilson95": [
+      null,
+      null
+     ],
+     "deprecation_with_reason_rate": null,
+     "deprecation_with_reason_rate_wilson95": [
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "source": "Czech National Authority Database (NKC)",
+   "qid": "Q13550863",
+   "mode": "sampled_persons",
+   "sampling": "persons carrying identifier P691 (any rank) whose QID ends with one of the listed decimal suffixes; all their qualifying P569 statements counted",
+   "id_property": "P691",
+   "sample_fraction": 0.09999999999999999,
+   "shards": [
+    "03",
+    "14",
+    "25",
+    "37",
+    "48",
+    "59",
+    "61",
+    "72",
+    "86",
+    "90"
+   ],
+   "counts": {
+    "deprecated": 77,
+    "deprecated_with_reason": 24,
+    "normal": 36310,
+    "preferred": 536
+   },
+   "queries_utc": [
+    "2026-11-23T04:46:56Z",
+    "2026-11-23T04:47:25Z",
+    "2026-11-23T04:48:13Z",
+    "2026-11-23T04:33:14Z",
+    "2026-11-23T04:48:41Z",
+    "2026-11-23T04:49:21Z",
+    "2026-11-23T04:49:53Z",
+    "2026-11-23T04:50:16Z",
+    "2026-11-23T04:51:05Z",
+    "2026-11-23T04:51:41Z"
+   ],
+   "total": 36923,
+   "estimated_population_total": 369230,
+   "estimated_population_deprecated": 770,
+   "deprecation_rate": 0.002085,
+   "deprecation_rate_wilson95": [
+    0.001669,
+    0.002605
+   ],
+   "deprecation_with_reason_rate": 0.00065,
+   "deprecation_with_reason_rate_wilson95": [
+    0.000437,
+    0.000967
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "Geni.com",
+   "qid": "Q2621214",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 30,
+    "deprecated_with_reason": 24,
+    "normal": 4775,
+    "preferred": 418
+   },
+   "queries_utc": [
+    "2026-11-23T03:49:30Z"
+   ],
+   "total": 5223,
+   "deprecation_rate": 0.005744,
+   "deprecation_rate_wilson95": [
+    0.004026,
+    0.008188
+   ],
+   "deprecation_with_reason_rate": 0.004595,
+   "deprecation_with_reason_rate_wilson95": [
+    0.00309,
+    0.006828
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "WikiTree",
+   "qid": "Q1074931",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 44,
+    "deprecated_with_reason": 23,
+    "normal": 73992,
+    "preferred": 617
+   },
+   "queries_utc": [
+    "2026-11-23T03:48:20Z"
+   ],
+   "total": 74653,
+   "deprecation_rate": 0.000589,
+   "deprecation_rate_wilson95": [
+    0.000439,
+    0.000791
+   ],
+   "deprecation_with_reason_rate": 0.000308,
+   "deprecation_with_reason_rate_wilson95": [
+    0.000205,
+    0.000462
+   ],
+   "alternate_qids": []
+  },
+  {
+   "source": "FamilySearch",
+   "qid": "Q3066228",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 2,
+    "deprecated_with_reason": 0,
+    "normal": 771,
+    "preferred": 230
+   },
+   "queries_utc": [
+    "2026-11-23T03:49:10Z"
+   ],
+   "total": 1003,
+   "deprecation_rate": 0.001994,
+   "deprecation_rate_wilson95": [
+    0.000547,
+    0.007241
+   ],
+   "deprecation_with_reason_rate": 0.0,
+   "deprecation_with_reason_rate_wilson95": [
+    0.0,
+    0.003815
+   ],
+   "alternate_qids": [
+    {
+     "qid": "Q94509406",
+     "label": "FamilySearch Family Tree",
+     "mode": "full",
+     "sample_fraction": 1.0,
+     "shards": null,
+     "counts": {
+      "deprecated": 6,
+      "deprecated_with_reason": 4,
+      "normal": 1654,
+      "preferred": 291
+     },
+     "queries_utc": [
+      "2026-11-23T03:49:16Z"
+     ],
+     "total": 1951,
+     "deprecation_rate": 0.003075,
+     "deprecation_rate_wilson95": [
+      0.00141,
+      0.006694
+     ],
+     "deprecation_with_reason_rate": 0.00205,
+     "deprecation_with_reason_rate_wilson95": [
+      0.000798,
+      0.00526
+     ]
+    },
+    {
+     "qid": "Q94420095",
+     "label": "FamilySearch Historical Records",
+     "mode": "full",
+     "sample_fraction": 1.0,
+     "shards": null,
+     "counts": {
+      "deprecated": 1,
+      "deprecated_with_reason": 0,
+      "normal": 763,
+      "preferred": 130
+     },
+     "queries_utc": [
+      "2026-11-23T03:49:25Z"
+     ],
+     "total": 894,
+     "deprecation_rate": 0.001119,
+     "deprecation_rate_wilson95": [
+      0.000197,
+      0.006309
+     ],
+     "deprecation_with_reason_rate": 0.0,
+     "deprecation_with_reason_rate_wilson95": [
+      0,
+      0.004279
+     ]
+    }
+   ]
+  },
+  {
+   "source": "Prabook",
+   "qid": "Q25328680",
+   "mode": "full",
+   "sample_fraction": 1.0,
+   "shards": null,
+   "counts": {
+    "deprecated": 53,
+    "deprecated_with_reason": 25,
+    "normal": 4200,
+    "preferred": 3045
+   },
+   "queries_utc": [
+    "2026-11-23T03:48:11Z"
+   ],
+   "total": 7298,
+   "deprecation_rate": 0.007262,
+   "deprecation_rate_wilson95": [
+    0.005557,
+    0.009486
+   ],
+   "deprecation_with_reason_rate": 0.003426,
+   "deprecation_with_reason_rate_wilson95": [
+    0.002321,
+    0.005052
+   ],
+   "alternate_qids": []
+  }
+ ]
+}

@@ -1,0 +1,5882 @@
+{
+ "filters": [
+  [
+   "candidates returned by query (LIMIT 350)",
+   350
+  ],
+  [
+   "verified: reasoned deprecated year not among accepted (truthy) years",
+   336
+  ],
+  [
+   "sitelinks <= 5",
+   234
+  ],
+  [
+   "single unambiguous accepted year",
+   232
+  ],
+  [
+   "accepted year in 1600-1999",
+   129
+  ],
+  [
+   "accepted and conflicting deprecated values both at year precision or finer (>=9)",
+   112
+  ],
+  [
+   "stated-in (P248) source on both a conflicting deprecated claim and an accepted claim",
+   60
+  ]
+ ],
+ "n": 60,
+ "records": [
+  {
+   "qid": "Q125579302",
+   "label": "Michaela Štenglová",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q125579302-9E86F673-5DA8-4F4A-8300-6399A933A57A",
+     "rank": "deprecated",
+     "value": "0026-11-03T00:00:00Z",
+     "year": 26,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "183b265b8786b7e020010460d8640f1f14db7e8e",
+       "stated_in": [
+        {
+         "qid": "Q125545196",
+         "label": "regional database of the Pilsen City Library"
+        }
+       ],
+       "reference_urls": [
+        "https://tritius.plzen.eu/authority/56128"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "regional database of the Pilsen City Library"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q125579302-b0b93b29-4af5-11fe-9b83-359bdc1534aa",
+     "rank": "normal",
+     "value": "1995-01-01T00:00:00Z",
+     "year": 1995,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "99a962ef2dbf4da96a6513fcde14e04f1fc1c54b",
+       "stated_in": [
+        {
+         "qid": "Q125545196",
+         "label": "regional database of the Pilsen City Library"
+        }
+       ],
+       "reference_urls": [
+        "https://tritius.plzen.eu/authority/56128"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "regional database of the Pilsen City Library"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q125579302-b0b93b29-4af5-11fe-9b83-359bdc1534aa"
+   ],
+   "accepted_years": [
+    1995
+   ],
+   "conflicting_deprecated_ids": [
+    "Q125579302-9E86F673-5DA8-4F4A-8300-6399A933A57A"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1969,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q112463185",
+   "label": "Wolf Paprotté",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q112463185-ABD2912F-2534-4A7B-86CA-F95F568B126A",
+     "rank": "deprecated",
+     "value": "1043-01-10T00:00:00Z",
+     "year": 1043,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q734832",
+       "label": "typographical error"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "4f6ae7aeba84567af88735fcec8c7e785551f78b",
+       "stated_in": [
+        {
+         "qid": "Q36578",
+         "label": "Integrated Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Integrated Authority File"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q112463185-6AF4907B-3E35-4F50-BFE5-D71CF9C19686",
+     "rank": "normal",
+     "value": "1943-01-01T00:00:00Z",
+     "year": 1943,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "a58601f8b93e2ac0ad496296039731dfb8649839",
+       "stated_in": [
+        {
+         "qid": "Q13550863",
+         "label": "Czech National Authority Database"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Czech National Authority Database"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q112463185-6AF4907B-3E35-4F50-BFE5-D71CF9C19686"
+   ],
+   "accepted_years": [
+    1943
+   ],
+   "conflicting_deprecated_ids": [
+    "Q112463185-ABD2912F-2534-4A7B-86CA-F95F568B126A"
+   ],
+   "any_julian": false,
+   "year_gap_min": 900,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q116189967",
+   "label": "Martha Sommer",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q116189967-57cc958b-4815-d9ce-4973-038b8078884b",
+     "rank": "normal",
+     "value": "1896-07-03T00:00:00Z",
+     "year": 1896,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "7af876c07c43ebd2ca1bf76c51150bbe4d56f882",
+       "stated_in": [
+        {
+         "qid": "Q37774202",
+         "label": "BillionGraves"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "BillionGraves"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q116189967-80E723F1-4B27-4B0F-B591-0A4C4AD3F3DF",
+     "rank": "deprecated",
+     "value": "1096-07-03T00:00:00Z",
+     "year": 1096,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "fbb473356039f1826e8453d0870f287de2c977f2",
+       "stated_in": [
+        {
+         "qid": "Q107062483",
+         "label": "Documentation of Jewish cemeteries in Moravia and Silesia"
+        }
+       ],
+       "reference_urls": [
+        "https://cemeteries.jewishbrno.eu/cemetery/hrobovemisto/id/3236/cemetery_id/1"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Documentation of Jewish cemeteries in Moravia and Silesia"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q116189967-57cc958b-4815-d9ce-4973-038b8078884b"
+   ],
+   "accepted_years": [
+    1896
+   ],
+   "conflicting_deprecated_ids": [
+    "Q116189967-80E723F1-4B27-4B0F-B591-0A4C4AD3F3DF"
+   ],
+   "any_julian": false,
+   "year_gap_min": 800,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q55670690",
+   "label": "Monelle Parent-Belzile",
+   "description": "Canadian researcher",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q55670690-7cad437b-474f-da4f-5277-833cbc6a2b54",
+     "rank": "normal",
+     "value": "1956-01-01T00:00:00Z",
+     "year": 1956,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "7613e4fcac44b8e5d5d87d66d3112ba669007b7c",
+       "stated_in": [
+        {
+         "qid": "Q1201876",
+         "label": "Open Library"
+        }
+       ],
+       "reference_urls": [
+        "https://openlibrary.org/authors/OL1276001A/Monelle_Parent-Belzile"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Open Library"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q55670690-E858405B-3C57-48CF-9EA2-151F58B36E3C",
+     "rank": "deprecated",
+     "value": "1503-01-01T00:00:00Z",
+     "year": 1503,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q16886573",
+       "label": "implausibility"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "598ba5e5a24e9362cfdd22a87c4dd67ae230527e",
+       "stated_in": [
+        {
+         "qid": "Q19938912",
+         "label": "BnF authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "BnF authorities"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q55670690-7cad437b-474f-da4f-5277-833cbc6a2b54"
+   ],
+   "accepted_years": [
+    1956
+   ],
+   "conflicting_deprecated_ids": [
+    "Q55670690-E858405B-3C57-48CF-9EA2-151F58B36E3C"
+   ],
+   "any_julian": false,
+   "year_gap_min": 453,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q95487529",
+   "label": "Stanislav Plíšek",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q95487529-81687616-9442-47CC-B4AD-089AC87EC938",
+     "rank": "normal",
+     "value": "1954-10-29T00:00:00Z",
+     "year": 1954,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "3878113f310082ded4becc776e85dd2130743251",
+       "stated_in": [
+        {
+         "qid": "Q129889245",
+         "label": "regional database of the Municipal Library of Hradec Kralove"
+        }
+       ],
+       "reference_urls": [
+        "https://kmhk.tritius.cz/authority/2104784"
+       ],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "cfba72d83c5edaa0fd979300b8758953473ae97a",
+       "stated_in": [
+        {
+         "qid": "Q128485799",
+         "label": "regional database of the  Research Library in Hradec Králové"
+        }
+       ],
+       "reference_urls": [
+        "https://www.svkhk.cz/tools/vyroci.asp?zobr=fulllist"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "regional database of the  Research Library in Hradec Králové",
+      "regional database of the Municipal Library of Hradec Kralove"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q95487529-DFFD44E4-215F-4602-8F7A-089C769CECF6",
+     "rank": "deprecated",
+     "value": "1594-10-29T00:00:00Z",
+     "year": 1594,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q734832",
+       "label": "typographical error"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "34f5d8bacc4fd1b02ec7cfe48edae52d0386498b",
+       "stated_in": [
+        {
+         "qid": "Q13550863",
+         "label": "Czech National Authority Database"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Czech National Authority Database"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q95487529-81687616-9442-47CC-B4AD-089AC87EC938"
+   ],
+   "accepted_years": [
+    1954
+   ],
+   "conflicting_deprecated_ids": [
+    "Q95487529-DFFD44E4-215F-4602-8F7A-089C769CECF6"
+   ],
+   "any_julian": false,
+   "year_gap_min": 360,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q6145860",
+   "label": "James Wriothesley, Lord Wriothesley",
+   "description": "English politician (1605-1624)",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q6145860-00113DD4-2738-479C-9A0A-B33100374AC5",
+     "rank": "normal",
+     "value": "1605-03-11T00:00:00Z",
+     "year": 1605,
+     "precision": 11,
+     "calendar": "julian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "99cc4e05541da3e52538f1d58f15f3cd700ec1d8",
+       "stated_in": [
+        {
+         "qid": "Q7739799",
+         "label": "The History of Parliament"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The History of Parliament"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q6145860-E1EAAB6C-4149-4F45-891D-AADA45F8600D",
+     "rank": "deprecated",
+     "value": "1604-03-11T00:00:00Z",
+     "year": 1604,
+     "precision": 11,
+     "calendar": "julian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "0904f430b1fcb86131204c84425a3a56771bfb81",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "99cc4e05541da3e52538f1d58f15f3cd700ec1d8",
+       "stated_in": [
+        {
+         "qid": "Q7739799",
+         "label": "The History of Parliament"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The History of Parliament",
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q6145860-00113DD4-2738-479C-9A0A-B33100374AC5"
+   ],
+   "accepted_years": [
+    1605
+   ],
+   "conflicting_deprecated_ids": [
+    "Q6145860-E1EAAB6C-4149-4F45-891D-AADA45F8600D"
+   ],
+   "any_julian": true,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": true
+  },
+  {
+   "qid": "Q3085130",
+   "label": "François Le Vau",
+   "description": "French architect",
+   "sitelinks": 5,
+   "statements": [
+    {
+     "statement_id": "Q3085130-80337B76-4B23-46CC-ACFD-DFAE4133B22A",
+     "rank": "deprecated",
+     "value": "1613-01-01T00:00:00Z",
+     "year": 1613,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q107356532",
+       "label": "obsolete"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "02089314b074e523676836d49c63d56fa529746e",
+       "stated_in": [
+        {
+         "qid": "Q1061861",
+         "label": "Structurae"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "2b04db65132f0ab80f15d0f179ed632722f6b5a9",
+       "stated_in": [
+        {
+         "qid": "Q842858",
+         "label": "Nationalmuseum"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "3940ca19a89c65cdaa8041e9754036610a972a90",
+       "stated_in": [
+        {
+         "qid": "Q1165538",
+         "label": "Nationalencyklopedin"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "6116a5240e4d393a0643696ef2d85c214569683d",
+       "stated_in": [
+        {
+         "qid": "Q21994367",
+         "label": "AGORHA"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "967717fd42e4c31f89949e7d7d8ad3b23b29e20e",
+       "stated_in": [
+        {
+         "qid": "Q16323066",
+         "label": "KulturNav"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "AGORHA",
+      "KulturNav",
+      "Nationalencyklopedin",
+      "Nationalmuseum",
+      "Structurae"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3085130-88ba8f58-42e0-69fe-cd65-c753e2023485",
+     "rank": "preferred",
+     "value": "1624-01-01T00:00:00Z",
+     "year": 1624,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "36d6bc78ca56193ba75071754d644965be61135f",
+       "stated_in": [
+        {
+         "qid": "Q77057296",
+         "label": "Louis Le Vau et les nouvelles ambitions de l'architecture française 1612–1654"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "fd751d8b70713cf4d5bd52487874daef4a2a42bf",
+       "stated_in": [
+        {
+         "qid": "Q109666357",
+         "label": "Le Vau"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Le Vau",
+      "Louis Le Vau et les nouvelles ambitions de l'architecture française 1612–1654"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q3085130-88ba8f58-42e0-69fe-cd65-c753e2023485"
+   ],
+   "accepted_years": [
+    1624
+   ],
+   "conflicting_deprecated_ids": [
+    "Q3085130-80337B76-4B23-46CC-ACFD-DFAE4133B22A"
+   ],
+   "any_julian": false,
+   "year_gap_min": 11,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q3068085",
+   "label": "Felice Cignani",
+   "description": "Italian painter (1660-1724)",
+   "sitelinks": 5,
+   "statements": [
+    {
+     "statement_id": "Q3068085-99378BDC-652A-4A94-A6EB-62EE6D7B4A9F",
+     "rank": "normal",
+     "value": "1660-01-27T00:00:00Z",
+     "year": 1660,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "fb73bff63b0f3bb97b7b26fd0427d66c6a0f143a",
+       "stated_in": [
+        {
+         "qid": "Q107456632",
+         "label": "The Fine Art Archive Db"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The Fine Art Archive Db"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3068085-f8b72af0-4658-425f-43a2-6c085fc82e26",
+     "rank": "deprecated",
+     "value": "1618-01-27T00:00:00Z",
+     "year": 1618,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "c46523d5380f2bf34cc2ec7010d63c6f4dbf29e2",
+       "stated_in": [
+        {
+         "qid": "Q1128537",
+         "label": "Dizionario Biografico degli Italiani"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Dizionario Biografico degli Italiani"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q3068085-99378BDC-652A-4A94-A6EB-62EE6D7B4A9F"
+   ],
+   "accepted_years": [
+    1660
+   ],
+   "conflicting_deprecated_ids": [
+    "Q3068085-f8b72af0-4658-425f-43a2-6c085fc82e26"
+   ],
+   "any_julian": false,
+   "year_gap_min": 42,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q95137823",
+   "label": "Boleslav Vaca",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q95137823-2D9B7A09-1499-4C25-91BE-D16621B5EB38",
+     "rank": "preferred",
+     "value": "1926-03-21T00:00:00Z",
+     "year": 1926,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "9edcdcdfa53b02c58b8f9582514922a38ec75ad3",
+       "stated_in": [
+        {
+         "qid": "Q130368343",
+         "label": "Olomouc City Library regional database"
+        }
+       ],
+       "reference_urls": [
+        "https://tritius.kmol.cz/authority/740621"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Olomouc City Library regional database"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q95137823-E535F994-13C0-44B8-A356-FD3A03E45BF5",
+     "rank": "deprecated",
+     "value": "1626-03-21T00:00:00Z",
+     "year": 1626,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "7246b65907f2722fa06ef728278ed023480a7470",
+       "stated_in": [
+        {
+         "qid": "Q13550863",
+         "label": "Czech National Authority Database"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Czech National Authority Database"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q95137823-fa42d547-4563-8167-70fc-b38eed21eb71",
+     "rank": "normal",
+     "value": "1926-01-01T00:00:00Z",
+     "year": 1926,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "8a591dc63c50fb6d230d037d5d9b6540a985b4d6",
+       "stated_in": [
+        {
+         "qid": "Q125023568",
+         "label": "REGO"
+        }
+       ],
+       "reference_urls": [
+        "https://aleph.vkol.cz/F/?func=find-c&ccl_term=sys=000014863&local_base=svk04"
+       ],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "bb843ce40e2f6446a24e3cf9222a019db06ddd3a",
+       "stated_in": [
+        {
+         "qid": "Q11157847",
+         "label": "Deník.cz"
+        }
+       ],
+       "reference_urls": [
+        "https://olomoucky.denik.cz/zpravy_region/zemrel-hanacky-patriot-folklorista-a-jezdec-z-orloje-boleslav-vaca-20161104.html"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Deník.cz",
+      "REGO"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q95137823-2D9B7A09-1499-4C25-91BE-D16621B5EB38"
+   ],
+   "accepted_years": [
+    1926
+   ],
+   "conflicting_deprecated_ids": [
+    "Q95137823-E535F994-13C0-44B8-A356-FD3A03E45BF5"
+   ],
+   "any_julian": false,
+   "year_gap_min": 300,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q5081116",
+   "label": "Charles Morton",
+   "description": "Educator and physicist",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q5081116-1545C3F9-C789-4B10-B48D-F24C7B42D021",
+     "rank": "normal",
+     "value": "1626-01-01T00:00:00Z",
+     "year": 1626,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "9716602c015418f29c21d9329e7727db73ab4f5d",
+       "stated_in": [
+        {
+         "qid": "Q109933856",
+         "label": "Annals of the American Pulpit"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Annals of the American Pulpit"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q5081116-C545B6A5-1574-42E8-A09F-106E377ECC34",
+     "rank": "deprecated",
+     "value": "1627-02-15T00:00:00Z",
+     "year": 1627,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q80996755",
+       "label": "baptism date imported or interpreted as birth date"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "28f8a4a5005e0e9818ba8207caeb3b693e53e26c",
+       "stated_in": [
+        {
+         "qid": "Q19055804",
+         "label": "Morton, Charles (1627-1698) (DNB00)"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "50495786397346baa600b8a22acdf344ae0911cf",
+       "stated_in": [
+        {
+         "qid": "Q29861311",
+         "label": "SNAC"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Morton, Charles (1627-1698) (DNB00)",
+      "SNAC"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q5081116-1545C3F9-C789-4B10-B48D-F24C7B42D021"
+   ],
+   "accepted_years": [
+    1626
+   ],
+   "conflicting_deprecated_ids": [
+    "Q5081116-C545B6A5-1574-42E8-A09F-106E377ECC34"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q3340316",
+   "label": "Nicolas Filleau de La Chaise",
+   "description": "French historian and barrister",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q3340316-58EDE634-42DF-43E2-9DA0-A20F06946AE9",
+     "rank": "preferred",
+     "value": "1631-10-26T00:00:00Z",
+     "year": 1631,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "1171ef62b7f9b13cf1ab3013a6293f7f4e0e9a82",
+       "stated_in": [
+        {
+         "qid": "Q19938912",
+         "label": "BnF authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "3530e33e30a948985fc4fd4da279225544119a19",
+       "stated_in": [
+        {
+         "qid": "Q139882254",
+         "label": null
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "f3e3fbec74fe7154fe5235abe8383cc96763e727",
+       "stated_in": [
+        {
+         "qid": "Q59348820",
+         "label": null
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "BnF authorities"
+     ],
+     "stated_in_unlabeled_qids": [
+      "Q139882254",
+      "Q59348820"
+     ],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3340316-AA681EB4-66A8-4CA3-814A-59721E995D77",
+     "rank": "deprecated",
+     "value": "1630-01-01T00:00:00Z",
+     "year": 1630,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "9b78ef13472d0251049faf4e5a0fd76a22fdf68b",
+       "stated_in": [
+        {
+         "qid": "Q105192847",
+         "label": "MAK"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "a3b05319b66d52ce3503d511f2077a2423f418de",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus",
+      "MAK"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3340316-BC665218-8C4C-4FD4-803A-F053E81BCB90",
+     "rank": "deprecated",
+     "value": "1630-11-01T00:00:00Z",
+     "year": 1630,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q35773207",
+       "label": "refers to different person"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "ae78c8a8bf4009f6cb39317950dfb5320b40eaaf",
+       "stated_in": [
+        {
+         "qid": "Q106509962",
+         "label": "National Library of Israel Names and Subjects Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "National Library of Israel Names and Subjects Authority File"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3340316-96f9e56d-4664-e9db-e505-af4a438145e0",
+     "rank": "normal",
+     "value": "1631-01-01T00:00:00Z",
+     "year": 1631,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "c07f1a4ad8a5e2f03db6119a8f1ddf413a37097f",
+       "stated_in": [
+        {
+         "qid": "Q107425887",
+         "label": "Bibliographie de la littérature française du dix-septième siècle"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Bibliographie de la littérature française du dix-septième siècle"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3340316-dcb86a63-4b5e-e7e9-07c5-2dd9d62f29d1",
+     "rank": "normal",
+     "value": "1630-01-01T00:00:00Z",
+     "year": 1630,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "0bbc9d8d2f7afeda48e7cc7efd67efc33e031a2b",
+       "stated_in": [
+        {
+         "qid": "Q64850675",
+         "label": "Biographie universelle ancienne et moderne (2nd edition, 1843-1865)"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Biographie universelle ancienne et moderne (2nd edition, 1843-1865)"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q3340316-58EDE634-42DF-43E2-9DA0-A20F06946AE9"
+   ],
+   "accepted_years": [
+    1631
+   ],
+   "conflicting_deprecated_ids": [
+    "Q3340316-AA681EB4-66A8-4CA3-814A-59721E995D77",
+    "Q3340316-BC665218-8C4C-4FD4-803A-F053E81BCB90"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q55881827",
+   "label": "Karl Ehrentreich von Burgsdorff",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q55881827-ACC3BE75-6181-4027-AF2B-69CE38AC1B9A",
+     "rank": "normal",
+     "value": "1672-09-18T00:00:00Z",
+     "year": 1672,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "756fa1237f649390ced32ca7668ea49468bd6b17",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q55881827-F7D726C4-D3E0-4B44-BB95-CC2016283E07",
+     "rank": "deprecated",
+     "value": "1627-09-18T00:00:00Z",
+     "year": 1627,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "412dccc7a442a5686e4b7cd7132f1cc2ab7f31c3",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q55881827-ACC3BE75-6181-4027-AF2B-69CE38AC1B9A"
+   ],
+   "accepted_years": [
+    1672
+   ],
+   "conflicting_deprecated_ids": [
+    "Q55881827-F7D726C4-D3E0-4B44-BB95-CC2016283E07"
+   ],
+   "any_julian": false,
+   "year_gap_min": 45,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q6169471",
+   "label": "Jean-Louis de Cordemoy",
+   "description": "French architectural historian",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q6169471-7D31ADBC-5BD9-4D40-B0D4-934416B606B7",
+     "rank": "normal",
+     "value": "1655-01-01T00:00:00Z",
+     "year": 1655,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "da9ed473a4a39b6a909b73d8404446d596771c57",
+       "stated_in": [
+        {
+         "qid": "Q19938912",
+         "label": "BnF authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "BnF authorities"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q6169471-8ade1308-451d-2c2c-947d-61724128ab13",
+     "rank": "deprecated",
+     "value": "1631-01-01T00:00:00Z",
+     "year": 1631,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "94f75070117635fea4e6d85854a04e1d6153d157",
+       "stated_in": [
+        {
+         "qid": "Q13219454",
+         "label": "Library of Congress Authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Library of Congress Authorities"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q6169471-7D31ADBC-5BD9-4D40-B0D4-934416B606B7"
+   ],
+   "accepted_years": [
+    1655
+   ],
+   "conflicting_deprecated_ids": [
+    "Q6169471-8ade1308-451d-2c2c-947d-61724128ab13"
+   ],
+   "any_julian": false,
+   "year_gap_min": 24,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q75578094",
+   "label": "Abigail Jenney",
+   "description": "(born 1619)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q75578094-515CA66D-C18D-4617-BA2C-3AD48060A065",
+     "rank": "normal",
+     "value": "1619-04-16T00:00:00Z",
+     "year": 1619,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "fb0e596f945c16abe55bd65b1bb6ef307ac285dc",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q75578094-FA3BC502-6574-4CA6-BFC6-9DB2CBAFD184",
+     "rank": "deprecated",
+     "value": "1632-01-01T00:00:00Z",
+     "year": 1632,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "97cf027c84ec36d82be7e2438e63824d4e8c2e37",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q75578094-515CA66D-C18D-4617-BA2C-3AD48060A065"
+   ],
+   "accepted_years": [
+    1619
+   ],
+   "conflicting_deprecated_ids": [
+    "Q75578094-FA3BC502-6574-4CA6-BFC6-9DB2CBAFD184"
+   ],
+   "any_julian": false,
+   "year_gap_min": 13,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q94505857",
+   "label": "Mihály Esterházy",
+   "description": "Hungarian noble (1629-1686)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q94505857-0E4E7F00-315A-4D4A-A9C7-97E2389101AD",
+     "rank": "preferred",
+     "value": "1629-02-28T00:00:00Z",
+     "year": 1629,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "b053c8f5efc6c090ac3114cca0cb66eb1ce08127",
+       "stated_in": [
+        {
+         "qid": "Q104601195",
+         "label": "Data Collection of the Hungarian Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Data Collection of the Hungarian Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q94505857-77D5E8CA-6377-4B8D-A183-ACE91B9DBECB",
+     "rank": "deprecated",
+     "value": "1640-01-01T00:00:00Z",
+     "year": 1640,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q25895909",
+       "label": "cannot be confirmed by other sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "8c345de77d54d21c5eecc0393b6db39ca7c6345f",
+       "stated_in": [
+        {
+         "qid": "Q88681914",
+         "label": "Eßterházy, Michael (Generalfeldwachtmeister) (BLKÖ)"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Eßterházy, Michael (Generalfeldwachtmeister) (BLKÖ)"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q94505857-0E4E7F00-315A-4D4A-A9C7-97E2389101AD"
+   ],
+   "accepted_years": [
+    1629
+   ],
+   "conflicting_deprecated_ids": [
+    "Q94505857-77D5E8CA-6377-4B8D-A183-ACE91B9DBECB"
+   ],
+   "any_julian": false,
+   "year_gap_min": 11,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q102412575",
+   "label": "Philips Bol",
+   "description": null,
+   "sitelinks": 1,
+   "statements": [
+    {
+     "statement_id": "Q102412575-445AC58A-8EF7-489E-9E58-C1D7E1936797",
+     "rank": "deprecated",
+     "value": "1639-01-01T00:00:00Z",
+     "year": 1639,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q80833195",
+       "label": "work period dates imported or interpreted as birth/death dates"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "8d95641eb0b1ee9664bc2b636babcbc72bab150b",
+       "stated_in": [
+        {
+         "qid": "Q266566",
+         "label": "Artnet"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Artnet"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q102412575-8001B4F7-A64B-4FE0-99D1-77D935D4F0E5",
+     "rank": "normal",
+     "value": "1620-01-01T00:00:00Z",
+     "year": 1620,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "20e650056eb1fb846ba1b53455a6a36712e05b46",
+       "stated_in": [
+        {
+         "qid": "Q24694883",
+         "label": "ECARTICO"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "ECARTICO"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q102412575-8001B4F7-A64B-4FE0-99D1-77D935D4F0E5"
+   ],
+   "accepted_years": [
+    1620
+   ],
+   "conflicting_deprecated_ids": [
+    "Q102412575-445AC58A-8EF7-489E-9E58-C1D7E1936797"
+   ],
+   "any_julian": false,
+   "year_gap_min": 19,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q3532585",
+   "label": "Tosa Mitsunari",
+   "description": "Japanese painter (1647-1710)",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q3532585-238C779E-E9DD-4BD0-982D-036876705953",
+     "rank": "deprecated",
+     "value": "1646-01-01T00:00:00Z",
+     "year": 1646,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q41755623",
+       "label": "incorrect value"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "4875e1966286005f301827d082f9831e45dc93a4",
+       "stated_in": [
+        {
+         "qid": "Q50813730",
+         "label": "Invaluable"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "7b415cf3ddf9ef532a59ad8849c7f8ab9de332e3",
+       "stated_in": [
+        {
+         "qid": "Q24255573",
+         "label": "Benezit Dictionary of Artists"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Benezit Dictionary of Artists",
+      "Invaluable"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3532585-B596D047-5058-4183-80F1-34224E0FCDF6",
+     "rank": "preferred",
+     "value": "1647-01-25T00:00:00Z",
+     "year": 1647,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "deee065351481d43f3f6e6bf56d6b950360ae0b1",
+       "stated_in": [
+        {
+         "qid": "Q11302260",
+         "label": "Kotobank"
+        }
+       ],
+       "reference_urls": [
+        "https://kotobank.jp/word/%E5%9C%9F%E4%BD%90%E5%85%89%E6%88%90-18994"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Kotobank"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q3532585-B596D047-5058-4183-80F1-34224E0FCDF6"
+   ],
+   "accepted_years": [
+    1647
+   ],
+   "conflicting_deprecated_ids": [
+    "Q3532585-238C779E-E9DD-4BD0-982D-036876705953"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": true
+  },
+  {
+   "qid": "Q75260213",
+   "label": "Richard Grenville",
+   "description": "(1647-1719)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q75260213-4331FB45-7CFC-43C5-8880-50939CBC05B7",
+     "rank": "deprecated",
+     "value": "1646-01-14T00:00:00Z",
+     "year": 1646,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q1922815",
+       "label": "Old Style and New Style dates"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "6c8fef850ab69beb9c1b42982d473468d37a97a3",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q75260213-4920a05e-4191-1004-cdd4-af56ad32701d",
+     "rank": "normal",
+     "value": "1647-01-14T00:00:00Z",
+     "year": 1647,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "e5823a4f28d35706cd7a689da3822f942b5306e6",
+       "stated_in": [
+        {
+         "qid": "Q63056",
+         "label": "Find a Grave"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Find a Grave"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q75260213-4920a05e-4191-1004-cdd4-af56ad32701d"
+   ],
+   "accepted_years": [
+    1647
+   ],
+   "conflicting_deprecated_ids": [
+    "Q75260213-4331FB45-7CFC-43C5-8880-50939CBC05B7"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": true
+  },
+  {
+   "qid": "Q117087563",
+   "label": "Gijsbert van Zijll",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q117087563-1CEFF54F-AD01-4E8A-873D-221B66A753F6",
+     "rank": "deprecated",
+     "value": "1645-01-01T00:00:00Z",
+     "year": 1645,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q80833195",
+       "label": "work period dates imported or interpreted as birth/death dates"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "93772320a99598a931616bbba738f52ea3d6f39d",
+       "stated_in": [
+        {
+         "qid": "Q50358336",
+         "label": "datos.bne.es"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "cf39fabe6f8968cb49806d0f8df1fc10e8ec940b",
+       "stated_in": [
+        {
+         "qid": "Q106158560",
+         "label": "OpenData BNP"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "OpenData BNP",
+      "datos.bne.es"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q117087563-9de28144-174e-4b34-8f94-842e17ddee76",
+     "rank": "normal",
+     "value": "1618-04-04T00:00:00Z",
+     "year": 1618,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "d8f3bedcd41227b2fc00ca3fde88935f0aec4356",
+       "stated_in": [
+        {
+         "qid": "Q19847326",
+         "label": "Genealogics"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Genealogics"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q117087563-9de28144-174e-4b34-8f94-842e17ddee76"
+   ],
+   "accepted_years": [
+    1618
+   ],
+   "conflicting_deprecated_ids": [
+    "Q117087563-1CEFF54F-AD01-4E8A-873D-221B66A753F6"
+   ],
+   "any_julian": false,
+   "year_gap_min": 27,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q21544866",
+   "label": "Friedrich Hildebrand",
+   "description": "German rector and writer (1626-1688)",
+   "sitelinks": 1,
+   "statements": [
+    {
+     "statement_id": "Q21544866-C572BFBB-81E1-45AC-AEB6-E473B3004C28",
+     "rank": "normal",
+     "value": "1626-03-22T00:00:00Z",
+     "year": 1626,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "2db1c8db827f7740190144234cc9b93402af8f0e",
+       "stated_in": [
+        {
+         "qid": "Q23833686",
+         "label": "Catalog of the German National Library"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "33c7de5f3d93686610fb3c0dd7e466f5500deabf",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus",
+      "Catalog of the German National Library"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q21544866-E24F09B5-1FF4-40DA-A272-187D9B9E0C31",
+     "rank": "deprecated",
+     "value": "1645-01-01T00:00:00Z",
+     "year": 1645,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29485",
+       "label": "error"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "2ceef68a8d46223a5de2ef821558492df4d96ce1",
+       "stated_in": [
+        {
+         "qid": "Q106509962",
+         "label": "National Library of Israel Names and Subjects Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "5e0756d2b51706b1a7023150570ca2c9f14161f1",
+       "stated_in": [
+        {
+         "qid": "Q1201876",
+         "label": "Open Library"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "721c9c8dca19e3ec9d2b6015c519678fb6c1a3b4",
+       "stated_in": [],
+       "reference_urls": [
+        "http://www.nationaltrustcollections.org.uk/results?Maker=Friedrich+Hildebrand+%281645-1688%29"
+       ],
+       "url_domains": [
+        "nationaltrustcollections.org.uk"
+       ]
+      }
+     ],
+     "stated_in_labels": [
+      "National Library of Israel Names and Subjects Authority File",
+      "Open Library"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": [
+      "nationaltrustcollections.org.uk"
+     ]
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q21544866-C572BFBB-81E1-45AC-AEB6-E473B3004C28"
+   ],
+   "accepted_years": [
+    1626
+   ],
+   "conflicting_deprecated_ids": [
+    "Q21544866-E24F09B5-1FF4-40DA-A272-187D9B9E0C31"
+   ],
+   "any_julian": false,
+   "year_gap_min": 19,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q1693275",
+   "label": "Johann Dürr",
+   "description": "German artist and copperplate engraver",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q1693275-96C7667E-B370-4199-92DC-9F9EE08C8B3B",
+     "rank": "deprecated",
+     "value": "1650-01-01T00:00:00Z",
+     "year": 1650,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q80833195",
+       "label": "work period dates imported or interpreted as birth/death dates"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "6188884e2889d2aa4906b7b6c0b931e98a6fc6ec",
+       "stated_in": [
+        {
+         "qid": "Q50828580",
+         "label": "Web umenia"
+        }
+       ],
+       "reference_urls": [
+        "https://www.webumenia.sk/autor/2247"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Web umenia"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q1693275-C2D7C185-5650-43AB-B56D-084852D40590",
+     "rank": "normal",
+     "value": "1600-01-01T00:00:00Z",
+     "year": 1600,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "2fe339134953bcfd66714fdb1644a49a8a0f6fe2",
+       "stated_in": [
+        {
+         "qid": "Q105192847",
+         "label": "MAK"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "6fca53c899e526cd330d6b9fc4be94c93286248c",
+       "stated_in": [
+        {
+         "qid": "Q90422263",
+         "label": "Biographisches Lexikon der Münzmeister und Wardeine, Stempelschneider und Medailleure"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "9a21061c20675b969a82c7cc0412e3c70890abf9",
+       "stated_in": [
+        {
+         "qid": "Q11789729",
+         "label": "NUKAT"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "9ab1de37e4cb588d8af7bd203569a39560e1cf12",
+       "stated_in": [
+        {
+         "qid": "Q36578",
+         "label": "Integrated Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Biographisches Lexikon der Münzmeister und Wardeine, Stempelschneider und Medailleure",
+      "Integrated Authority File",
+      "MAK",
+      "NUKAT"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q1693275-C2D7C185-5650-43AB-B56D-084852D40590"
+   ],
+   "accepted_years": [
+    1600
+   ],
+   "conflicting_deprecated_ids": [
+    "Q1693275-96C7667E-B370-4199-92DC-9F9EE08C8B3B"
+   ],
+   "any_julian": false,
+   "year_gap_min": 50,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q133633733",
+   "label": "Peter Melchior von Zuanna",
+   "description": "German lawyer",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q133633733-DD338D9C-2981-409E-853B-CF0FDE3195A7",
+     "rank": "deprecated",
+     "value": "1656-09-23T00:00:00Z",
+     "year": 1656,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "a3b08c3664feb74fe36e8fb5d5e49a002a5ebf8d",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q133633733-3faf554f-41e7-76e6-57e3-81e508a9c9a2",
+     "rank": "normal",
+     "value": "1601-01-01T00:00:00Z",
+     "year": 1601,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "1fbcbc423faf95e954aa38ddb0faaf037226b060",
+       "stated_in": [
+        {
+         "qid": "Q36578",
+         "label": "Integrated Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "ef55dbf43783adc290de40d8f1f55f23f8a97750",
+       "stated_in": [
+        {
+         "qid": "Q138508770",
+         "label": null
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Integrated Authority File"
+     ],
+     "stated_in_unlabeled_qids": [
+      "Q138508770"
+     ],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q133633733-3faf554f-41e7-76e6-57e3-81e508a9c9a2"
+   ],
+   "accepted_years": [
+    1601
+   ],
+   "conflicting_deprecated_ids": [
+    "Q133633733-DD338D9C-2981-409E-853B-CF0FDE3195A7"
+   ],
+   "any_julian": false,
+   "year_gap_min": 55,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q59527103",
+   "label": "Giuseppe Mansi",
+   "description": "Italian Oratorian preacher (1607-1694)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q59527103-8b83c3e6-46ac-b908-74bf-3e5bd09f8d76",
+     "rank": "deprecated",
+     "value": "1658-01-01T00:00:00Z",
+     "year": 1658,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "db533cac24947ec5d5f9c207adc6a4977bf29994",
+       "stated_in": [
+        {
+         "qid": "Q16744133",
+         "label": "CONOR.SI"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CONOR.SI"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q59527103-DA5E6284-CB9B-4D8B-968A-16866FA8E1C9",
+     "rank": "normal",
+     "value": "1607-01-01T00:00:00Z",
+     "year": 1607,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "e772cef96705d7bf9bf5e9d4c46e91b271eb3f49",
+       "stated_in": [
+        {
+         "qid": "Q47757534",
+         "label": "IdRef"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "IdRef"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q59527103-DA5E6284-CB9B-4D8B-968A-16866FA8E1C9"
+   ],
+   "accepted_years": [
+    1607
+   ],
+   "conflicting_deprecated_ids": [
+    "Q59527103-8b83c3e6-46ac-b908-74bf-3e5bd09f8d76"
+   ],
+   "any_julian": false,
+   "year_gap_min": 51,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q1420606",
+   "label": "Ádám Vay",
+   "description": "Hungarian soldier and politician (1657-1719)",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q1420606-0906b524-4aff-3e3f-297a-3f8ca19123c9",
+     "rank": "preferred",
+     "value": "1657-05-14T00:00:00Z",
+     "year": 1657,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "8cc8d7fe57dd65e83f0ac21ff7e63ec59b7d3c52",
+       "stated_in": [
+        {
+         "qid": "Q104601195",
+         "label": "Data Collection of the Hungarian Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Data Collection of the Hungarian Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q1420606-cf043d10-4304-10a9-659f-09f54d8da823",
+     "rank": "deprecated",
+     "value": "1656-01-01T00:00:00Z",
+     "year": 1656,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q41755623",
+       "label": "incorrect value"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "4ae17cedb326c3f1d3b6eb4b29faf8d2dfe40c47",
+       "stated_in": [
+        {
+         "qid": "Q19158937",
+         "label": "Magyar életrajzi lexikon"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Magyar életrajzi lexikon"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q1420606-E50F3323-7580-4095-A2B3-0892A6AE47A9",
+     "rank": "normal",
+     "value": "1657-01-01T00:00:00Z",
+     "year": 1657,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "f4670c2c8863f9c125e39e495e8fd95074f6f4bc",
+       "stated_in": [
+        {
+         "qid": "Q19847326",
+         "label": "Genealogics"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Genealogics"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q1420606-0906b524-4aff-3e3f-297a-3f8ca19123c9"
+   ],
+   "accepted_years": [
+    1657
+   ],
+   "conflicting_deprecated_ids": [
+    "Q1420606-cf043d10-4304-10a9-659f-09f54d8da823"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q15502156",
+   "label": "William Cheyne, 2nd Viscount Newhaven",
+   "description": "English politician and Scottish viscount",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q15502156-1FDB9FE3-C08B-48CA-AA93-6EA2F42B3AF5",
+     "rank": "deprecated",
+     "value": "1667-01-01T00:00:00Z",
+     "year": 1667,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "6968fbebb77f66c67a7fa8dcf8e71ec4858792a3",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q15502156-518DD7D8-B7C9-4E98-9DEE-48CA7DCDE851",
+     "rank": "normal",
+     "value": "1657-07-14T00:00:00Z",
+     "year": 1657,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "ba32ec8157b97519ba78eeef5955eaa0681a11a3",
+       "stated_in": [
+        {
+         "qid": "Q29861311",
+         "label": "SNAC"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "SNAC"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q15502156-518DD7D8-B7C9-4E98-9DEE-48CA7DCDE851"
+   ],
+   "accepted_years": [
+    1657
+   ],
+   "conflicting_deprecated_ids": [
+    "Q15502156-1FDB9FE3-C08B-48CA-AA93-6EA2F42B3AF5"
+   ],
+   "any_julian": false,
+   "year_gap_min": 10,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q7025504",
+   "label": "Nicholas Hardinge",
+   "description": "British Member of Parliament",
+   "sitelinks": 4,
+   "statements": [
+    {
+     "statement_id": "Q7025504-6B126C2D-376D-4249-81B0-21B58B6128BA",
+     "rank": "normal",
+     "value": "1699-02-17T00:00:00Z",
+     "year": 1699,
+     "precision": 11,
+     "calendar": "julian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "49c91921522991d0f03ef46a918089d087e5a452",
+       "stated_in": [],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "d77b5b66963c48e1aa0e44786bd596d437dc6dd1",
+       "stated_in": [
+        {
+         "qid": "Q29861311",
+         "label": "SNAC"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "SNAC"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q7025504-EC94817C-BE65-4C02-AC70-80FABD3E104C",
+     "rank": "deprecated",
+     "value": "1669-02-07T00:00:00Z",
+     "year": 1669,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "77d53ca8cfd53f4da319c3c6ae3198c6d49a4afb",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q7025504-6B126C2D-376D-4249-81B0-21B58B6128BA"
+   ],
+   "accepted_years": [
+    1699
+   ],
+   "conflicting_deprecated_ids": [
+    "Q7025504-EC94817C-BE65-4C02-AC70-80FABD3E104C"
+   ],
+   "any_julian": true,
+   "year_gap_min": 30,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q97481026",
+   "label": "Johann Ritz",
+   "description": "Swiss painter",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q97481026-235F809A-CAA9-4E21-86EC-B510D0A77D8E",
+     "rank": "deprecated",
+     "value": "1668-01-01T00:00:00Z",
+     "year": 1668,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q25895909",
+       "label": "cannot be confirmed by other sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "c5128b00017d57ed3d2d2781dc527daaa6974f0d",
+       "stated_in": [
+        {
+         "qid": "Q24255573",
+         "label": "Benezit Dictionary of Artists"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Benezit Dictionary of Artists"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q97481026-6B57F08D-EC8B-4319-A3B7-DAEB6142DFA7",
+     "rank": "normal",
+     "value": "1666-01-01T00:00:00Z",
+     "year": 1666,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "8db2accdc47ae22a95f4e6f22c2582ed10d5b26a",
+       "stated_in": [
+        {
+         "qid": "Q109202437",
+         "label": "guide to churches and chapels: churches and chapels in Obergoms"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "e8678aeaa079d06195d764dea8255aea2ccd3c54",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus",
+      "guide to churches and chapels: churches and chapels in Obergoms"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q97481026-E66AF823-DAEB-40A7-9E78-AE87728F0849",
+     "rank": "preferred",
+     "value": "1666-11-06T00:00:00Z",
+     "year": 1666,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "3b2491df6150095371d962fcf4703e9448eb61d3",
+       "stated_in": [
+        {
+         "qid": "Q683543",
+         "label": "SIKART"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "57f2d119f6c008c7f4c7865f8e97b95914dc3b86",
+       "stated_in": [
+        {
+         "qid": "Q17299517",
+         "label": "RKDartists"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "bdcfe324b032cbf4ef3a6789534764b759708a62",
+       "stated_in": [
+        {
+         "qid": "Q109715744",
+         "label": "Parish Church and Chapels of Grafschaft in Goms"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "d1ad14ca79ef8052a55a3b08151821e60436083e",
+       "stated_in": [
+        {
+         "qid": "Q642074",
+         "label": "Historical Dictionary of Switzerland"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Historical Dictionary of Switzerland",
+      "Parish Church and Chapels of Grafschaft in Goms",
+      "RKDartists",
+      "SIKART"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q97481026-E66AF823-DAEB-40A7-9E78-AE87728F0849"
+   ],
+   "accepted_years": [
+    1666
+   ],
+   "conflicting_deprecated_ids": [
+    "Q97481026-235F809A-CAA9-4E21-86EC-B510D0A77D8E"
+   ],
+   "any_julian": false,
+   "year_gap_min": 2,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q3107215",
+   "label": "Giovanni Girolamo Frezza",
+   "description": "Italian painter and engraver (1659-1741)",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q3107215-9A4E4205-8243-41B1-A27E-A436291BAF19",
+     "rank": "normal",
+     "value": "1659-01-01T00:00:00Z",
+     "year": 1659,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "065f1c344c928f518351b11de9f193045598ef0d",
+       "stated_in": [
+        {
+         "qid": "Q19938912",
+         "label": "BnF authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "1778c144c59d3c83ba151e5dec8f770cb50e0112",
+       "stated_in": [
+        {
+         "qid": "Q270920",
+         "label": "Royal Academy of Arts"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "180bf7962b5e724eecd180ebedc3f74f41238d4c",
+       "stated_in": [
+        {
+         "qid": "Q21994367",
+         "label": "AGORHA"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "50bc9d5f8a111e35721f52d84e6b33bc704f4760",
+       "stated_in": [
+        {
+         "qid": "Q1798125",
+         "label": "LIBRIS"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "fe60568e3829ff9db9028eae65b2ef0020e93bda",
+       "stated_in": [
+        {
+         "qid": "Q84353965",
+         "label": "opac.vatlib.it"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "AGORHA",
+      "BnF authorities",
+      "LIBRIS",
+      "Royal Academy of Arts",
+      "opac.vatlib.it"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3107215-bacd79b1-4943-90c7-ce77-88fbbc03134b",
+     "rank": "deprecated",
+     "value": "1671-01-01T00:00:00Z",
+     "year": 1671,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "26f3302f0d24002b62ae2e599434eadb48107ffb",
+       "stated_in": [
+        {
+         "qid": "Q77541206",
+         "label": "BeWeB"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "b3853ac01089bc24527703c18a8a8c2d60683b4d",
+       "stated_in": [
+        {
+         "qid": "Q77541206",
+         "label": "BeWeB"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "BeWeB"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q3107215-9A4E4205-8243-41B1-A27E-A436291BAF19"
+   ],
+   "accepted_years": [
+    1659
+   ],
+   "conflicting_deprecated_ids": [
+    "Q3107215-bacd79b1-4943-90c7-ce77-88fbbc03134b"
+   ],
+   "any_julian": false,
+   "year_gap_min": 12,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q93251886",
+   "label": "Pantaleone Dolera",
+   "description": "Italian Camillian regular clergyman (1656-1737)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q93251886-3820fab8-482e-b16f-145a-9f8a7ea7f13a",
+     "rank": "deprecated",
+     "value": "1671-01-01T00:00:00Z",
+     "year": 1671,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "50f54c2e43824387680562b0b35a49c6d2903347",
+       "stated_in": [
+        {
+         "qid": "Q2593612",
+         "label": "World Biographical Information System Online"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "World Biographical Information System Online"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q93251886-70bc30f4-4448-12f5-d07d-6d133d6c4bca",
+     "rank": "preferred",
+     "value": "1656-09-14T00:00:00Z",
+     "year": 1656,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "72ee604f47c9881efcacc198d6bea54451a744b8",
+       "stated_in": [
+        {
+         "qid": "Q105086090",
+         "label": "OPAC SBN"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "OPAC SBN"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q93251886-D435D889-F6E6-4BBF-9D9B-592ADBFA98B6",
+     "rank": "normal",
+     "value": "1656-01-01T00:00:00Z",
+     "year": 1656,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "8b15839bbb68596b3efd3666c5c83febd72eb9e2",
+       "stated_in": [
+        {
+         "qid": "Q84353965",
+         "label": "opac.vatlib.it"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "opac.vatlib.it"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q93251886-70bc30f4-4448-12f5-d07d-6d133d6c4bca"
+   ],
+   "accepted_years": [
+    1656
+   ],
+   "conflicting_deprecated_ids": [
+    "Q93251886-3820fab8-482e-b16f-145a-9f8a7ea7f13a"
+   ],
+   "any_julian": false,
+   "year_gap_min": 15,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q76074258",
+   "label": "Thomas Netterville",
+   "description": "Peerage person ID=512024",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q76074258-48a3f047-49cf-6d0b-ddf7-24b3bd865af8",
+     "rank": "normal",
+     "value": "1656-01-01T00:00:00Z",
+     "year": 1656,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "11c6f266bb6cc176c2f164fc664d8fecf55c7905",
+       "stated_in": [
+        {
+         "qid": "Q94509406",
+         "label": "FamilySearch Family Tree"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "FamilySearch Family Tree"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q76074258-8931480c-4206-c5c5-a098-0c56a06d7606",
+     "rank": "deprecated",
+     "value": "1672-01-01T00:00:00Z",
+     "year": 1672,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      },
+      {
+       "qid": "Q16886573",
+       "label": "implausibility"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "d1e51992ea1fa0928c8e6d996b58a415bae47d66",
+       "stated_in": [
+        {
+         "qid": "Q94509406",
+         "label": "FamilySearch Family Tree"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "FamilySearch Family Tree"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q76074258-48a3f047-49cf-6d0b-ddf7-24b3bd865af8"
+   ],
+   "accepted_years": [
+    1656
+   ],
+   "conflicting_deprecated_ids": [
+    "Q76074258-8931480c-4206-c5c5-a098-0c56a06d7606"
+   ],
+   "any_julian": false,
+   "year_gap_min": 16,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q26690202",
+   "label": "Timotheus ten Hoorn",
+   "description": "printer",
+   "sitelinks": 2,
+   "statements": [
+    {
+     "statement_id": "Q26690202-5F03DDE9-E3FD-4E45-9D17-6E557BE5172A",
+     "rank": "normal",
+     "value": "1644-06-07T00:00:00Z",
+     "year": 1644,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "beca17f6b3cef3c6191efebcdf482f7bc9724e0c",
+       "stated_in": [
+        {
+         "qid": "Q19938912",
+         "label": "BnF authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "BnF authorities"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q26690202-E329AF3F-51A6-4347-B990-0C1C19B371F2",
+     "rank": "deprecated",
+     "value": "1677-01-01T00:00:00Z",
+     "year": 1677,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q80833195",
+       "label": "work period dates imported or interpreted as birth/death dates"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "41bde3227cc1668c6bc914ae96501d169bab29a8",
+       "stated_in": [
+        {
+         "qid": "Q2451336",
+         "label": "Digital Library for Dutch Literature"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "946ee2f60e68d1e727e4519d873c771d39e24a89",
+       "stated_in": [
+        {
+         "qid": "Q18785969",
+         "label": "British Museum person-institution thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "b8789a43849ce1d8b840cb09babc8244bcf1cb44",
+       "stated_in": [
+        {
+         "qid": "Q1868372",
+         "label": "Biografisch Portaal"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Biografisch Portaal",
+      "British Museum person-institution thesaurus",
+      "Digital Library for Dutch Literature"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q26690202-5F03DDE9-E3FD-4E45-9D17-6E557BE5172A"
+   ],
+   "accepted_years": [
+    1644
+   ],
+   "conflicting_deprecated_ids": [
+    "Q26690202-E329AF3F-51A6-4347-B990-0C1C19B371F2"
+   ],
+   "any_julian": false,
+   "year_gap_min": 33,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q111441129",
+   "label": "Marie Chartier",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q111441129-2209f815-4364-6db8-5eab-25c9bfb8e7b9",
+     "rank": "normal",
+     "value": "1647-01-01T00:00:00Z",
+     "year": 1647,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "c6dcb6243758913e431f3d27ebd002656f7fb2db",
+       "stated_in": [
+        {
+         "qid": "Q19938912",
+         "label": "BnF authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "BnF authorities"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q111441129-847f89af-44ae-9307-92b7-69357530c046",
+     "rank": "deprecated",
+     "value": "1674-01-01T00:00:00Z",
+     "year": 1674,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q734832",
+       "label": "typographical error"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "f7df6861ce8a4cf517ce06edab026d4008a3c3ff",
+       "stated_in": [
+        {
+         "qid": "Q36578",
+         "label": "Integrated Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Integrated Authority File"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q111441129-2209f815-4364-6db8-5eab-25c9bfb8e7b9"
+   ],
+   "accepted_years": [
+    1647
+   ],
+   "conflicting_deprecated_ids": [
+    "Q111441129-847f89af-44ae-9307-92b7-69357530c046"
+   ],
+   "any_julian": false,
+   "year_gap_min": 27,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q26197185",
+   "label": "Pierre-Charles-Fabiot Aunillon",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q26197185-ba0dcb66-4079-a811-a370-fa3a150d88ff",
+     "rank": "normal",
+     "value": "1685-04-30T00:00:00Z",
+     "year": 1685,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "c3f77e660977d3844ddbf532acf2a88464219ff9",
+       "stated_in": [
+        {
+         "qid": "Q19938912",
+         "label": "BnF authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "BnF authorities"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q26197185-CD9A3BBD-B3FD-49E0-8726-44BE78437C66",
+     "rank": "deprecated",
+     "value": "1684-01-01T00:00:00Z",
+     "year": 1684,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "077c68072e2efd8aa63a14294240ef2ea459f214",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "0f3647a6f03997652fe3b9b3326bb3230528e35e",
+       "stated_in": [
+        {
+         "qid": "Q1201876",
+         "label": "Open Library"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "86feeafc13f95af3798e68ba72078c8328661005",
+       "stated_in": [
+        {
+         "qid": "Q1326050",
+         "label": "Electronic Enlightenment"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "f3ee80b1df1a280b961c9a1f3ca5ec49be16045b",
+       "stated_in": [
+        {
+         "qid": "Q67414686",
+         "label": "CESAR - Calendrier électronique des spectacles sous l'Ancien Régime et la Révolution"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus",
+      "CESAR - Calendrier électronique des spectacles sous l'Ancien Régime et la Révolution",
+      "Electronic Enlightenment",
+      "Open Library"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q26197185-ba0dcb66-4079-a811-a370-fa3a150d88ff"
+   ],
+   "accepted_years": [
+    1685
+   ],
+   "conflicting_deprecated_ids": [
+    "Q26197185-CD9A3BBD-B3FD-49E0-8726-44BE78437C66"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q3756907",
+   "label": "Gaetano Berenstadt",
+   "description": "Italian opera singer",
+   "sitelinks": 5,
+   "statements": [
+    {
+     "statement_id": "Q3756907-220711F2-37A9-4347-BA33-908A04C8F16B",
+     "rank": "normal",
+     "value": "1687-06-07T00:00:00Z",
+     "year": 1687,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "4915378efe99437393cc1eba921764a6dd2419fe",
+       "stated_in": [
+        {
+         "qid": "Q30532476",
+         "label": "Grove Music Online"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Grove Music Online"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3756907-2d3b7187-474b-221b-9fd8-126afa8fac39",
+     "rank": "deprecated",
+     "value": "1690-01-01T00:00:00Z",
+     "year": 1690,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q107356532",
+       "label": "obsolete"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "db5f65ea07f79600ed6159c24dd31166c205e083",
+       "stated_in": [
+        {
+         "qid": "Q112109621",
+         "label": "Die Musik in Geschichte und Gegenwart Online Version"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Die Musik in Geschichte und Gegenwart Online Version"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q3756907-220711F2-37A9-4347-BA33-908A04C8F16B"
+   ],
+   "accepted_years": [
+    1687
+   ],
+   "conflicting_deprecated_ids": [
+    "Q3756907-2d3b7187-474b-221b-9fd8-126afa8fac39"
+   ],
+   "any_julian": false,
+   "year_gap_min": 3,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q7526515",
+   "label": "Sir Edward Barry, 1st Baronet",
+   "description": "Irish politician",
+   "sitelinks": 1,
+   "statements": [
+    {
+     "statement_id": "Q7526515-55CD6D45-EA5C-48F9-B5D2-59AAA8189E42",
+     "rank": "normal",
+     "value": "1696-01-01T00:00:00Z",
+     "year": 1696,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "2fbcc9797401ffe0a29ae96dcc0eb6ab359e39f0",
+       "stated_in": [
+        {
+         "qid": "Q3294867",
+         "label": "Faceted Application of Subject Terminology"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "487c86b8083a0290408b34d4d8a3ea27494fd643",
+       "stated_in": [],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "64ca26727bc3f94958ff8b42084b27fab3306603",
+       "stated_in": [
+        {
+         "qid": "Q18609226",
+         "label": "Trove"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "2133dd7b275c56b05c52bc457a25759ea40e8c8d",
+       "stated_in": [
+        {
+         "qid": "Q44526767",
+         "label": "Early Modern Letters Online"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "2758eaea2b217c63e21c63bd994ce40457685698",
+       "stated_in": [
+        {
+         "qid": "Q6936720",
+         "label": "Munk's Roll"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Early Modern Letters Online",
+      "Faceted Application of Subject Terminology",
+      "Munk's Roll",
+      "Trove"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q7526515-9B5DDD34-1221-4DCD-9A8E-A36A4DA4C395",
+     "rank": "deprecated",
+     "value": "1698-01-01T00:00:00Z",
+     "year": 1698,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q22979588",
+       "label": "source known to be unreliable"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "2eda57e4051d71cc421b3b77164599b7ec14f079",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q7526515-55CD6D45-EA5C-48F9-B5D2-59AAA8189E42"
+   ],
+   "accepted_years": [
+    1696
+   ],
+   "conflicting_deprecated_ids": [
+    "Q7526515-9B5DDD34-1221-4DCD-9A8E-A36A4DA4C395"
+   ],
+   "any_julian": false,
+   "year_gap_min": 2,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q55874839",
+   "label": "Giovanni Stefano Remondini",
+   "description": "1699-1777; Ital. Gelehrter, Archäologe, Geistlicher",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q55874839-506d9dbe-4c05-709b-d95e-76d0fe1fa076",
+     "rank": "normal",
+     "value": "1699-10-29T00:00:00Z",
+     "year": 1699,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "b0fd738677e29aff01241a2d84282019e3fdce34",
+       "stated_in": [
+        {
+         "qid": "Q1128537",
+         "label": "Dizionario Biografico degli Italiani"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Dizionario Biografico degli Italiani"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q55874839-D1C887C6-65FC-4F81-B029-F8C81973BD4C",
+     "rank": "deprecated",
+     "value": "1700-01-01T00:00:00Z",
+     "year": 1700,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q107356532",
+       "label": "obsolete"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "8227a8a16851e1d3c96717a6c4bfa55e12432c6e",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "d52843a839e524b1ce1c863f0a6ccc6e13de2769",
+       "stated_in": [
+        {
+         "qid": "Q84353965",
+         "label": "opac.vatlib.it"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus",
+      "opac.vatlib.it"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q55874839-506d9dbe-4c05-709b-d95e-76d0fe1fa076"
+   ],
+   "accepted_years": [
+    1699
+   ],
+   "conflicting_deprecated_ids": [
+    "Q55874839-D1C887C6-65FC-4F81-B029-F8C81973BD4C"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q1694023",
+   "label": "Johann Georg Üblhör",
+   "description": null,
+   "sitelinks": 2,
+   "statements": [
+    {
+     "statement_id": "Q1694023-61553F94-160E-4626-ABEF-3C4F089B34A2",
+     "rank": "normal",
+     "value": "1703-03-23T00:00:00Z",
+     "year": 1703,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "34998e6c4da3276ee0edf0768b2a117246ade7e7",
+       "stated_in": [],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "99b3442413ac05eade9bdec6e87ba926650d32bb",
+       "stated_in": [
+        {
+         "qid": "Q103971198",
+         "label": "Üblher, Johann Georg"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "9d97baeb2f0f46ba34241726fb139cd05fb263fa",
+       "stated_in": [
+        {
+         "qid": "Q41640909",
+         "label": "Artists of the World Online"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Artists of the World Online",
+      "Üblher, Johann Georg"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q1694023-936EE7EF-D1E7-41B8-B3F8-E7A4C6544BA7",
+     "rank": "deprecated",
+     "value": "1700-04-21T00:00:00Z",
+     "year": 1700,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q76449977",
+       "label": "explicitly designated as wrong in other source"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "079871d7dac24344680a9afe79d32c071311306b",
+       "stated_in": [
+        {
+         "qid": "Q237227",
+         "label": "Brockhaus Enzyklopädie"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "cd67ac97f8db2399c18e28684829b73413b939a8",
+       "stated_in": [
+        {
+         "qid": "Q24255573",
+         "label": "Benezit Dictionary of Artists"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Benezit Dictionary of Artists",
+      "Brockhaus Enzyklopädie"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q1694023-a39afa2a-407a-3133-b36c-4c9922f61df0",
+     "rank": "deprecated",
+     "value": "1700-01-01T00:00:00Z",
+     "year": 1700,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q76449977",
+       "label": "explicitly designated as wrong in other source"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "ae3aa663faf54b2de2ee2d3878b2a93a44e04ab9",
+       "stated_in": [
+        {
+         "qid": "Q2494649",
+         "label": "Union List of Artist Names"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Union List of Artist Names"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q1694023-61553F94-160E-4626-ABEF-3C4F089B34A2"
+   ],
+   "accepted_years": [
+    1703
+   ],
+   "conflicting_deprecated_ids": [
+    "Q1694023-936EE7EF-D1E7-41B8-B3F8-E7A4C6544BA7",
+    "Q1694023-a39afa2a-407a-3133-b36c-4c9922f61df0"
+   ],
+   "any_julian": false,
+   "year_gap_min": 3,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q76374576",
+   "label": "Sophia Grosvenor",
+   "description": "Peerage person ID=720487",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q76374576-72C566AA-B41B-40D6-A340-AB19D05D5DCC",
+     "rank": "normal",
+     "value": "1815-10-08T00:00:00Z",
+     "year": 1815,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "5daf1b86b2f166d42948c7118efdda7b9bd2261d",
+       "stated_in": [
+        {
+         "qid": "Q1074931",
+         "label": "WikiTree"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "WikiTree"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q76374576-7DBF4C75-A95A-422A-A529-332AD32DC4DE",
+     "rank": "deprecated",
+     "value": "1699-01-01T00:00:00Z",
+     "year": 1699,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q80122004",
+       "label": "superseded by later scholarship or research"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "0ec007edb953bab71d3479d46773d27c59ccf0fa",
+       "stated_in": [
+        {
+         "qid": "Q1074931",
+         "label": "WikiTree"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "WikiTree"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q76374576-72C566AA-B41B-40D6-A340-AB19D05D5DCC"
+   ],
+   "accepted_years": [
+    1815
+   ],
+   "conflicting_deprecated_ids": [
+    "Q76374576-7DBF4C75-A95A-422A-A529-332AD32DC4DE"
+   ],
+   "any_julian": false,
+   "year_gap_min": 116,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q113717041",
+   "label": "Christian Friedrich Faber",
+   "description": null,
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q113717041-0F6BE77C-A6D4-4838-B238-C98174B8DE25",
+     "rank": "deprecated",
+     "value": "1697-01-01T00:00:00Z",
+     "year": 1697,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "467d85f9dba88385e522de349becb851d0874d3a",
+       "stated_in": [
+        {
+         "qid": "Q36578",
+         "label": "Integrated Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "7f38e71f914b29618827f7c00190f03b6162353a",
+       "stated_in": [
+        {
+         "qid": "Q2593612",
+         "label": "World Biographical Information System Online"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Integrated Authority File",
+      "World Biographical Information System Online"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q113717041-31E2ABCA-7D01-485E-A663-1C9485937028",
+     "rank": "normal",
+     "value": "1686-02-13T00:00:00Z",
+     "year": 1686,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "7b986bfcd0a3993265cb8ca1c2a6ab12bb61773d",
+       "stated_in": [
+        {
+         "qid": "Q64112041",
+         "label": "Württembergische Kirchengeschichte Online"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Württembergische Kirchengeschichte Online"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q113717041-31E2ABCA-7D01-485E-A663-1C9485937028"
+   ],
+   "accepted_years": [
+    1686
+   ],
+   "conflicting_deprecated_ids": [
+    "Q113717041-0F6BE77C-A6D4-4838-B238-C98174B8DE25"
+   ],
+   "any_julian": false,
+   "year_gap_min": 11,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q5733212",
+   "label": "Otto Fleming",
+   "description": "Swedish politician (1696-1778)",
+   "sitelinks": 2,
+   "statements": [
+    {
+     "statement_id": "Q5733212-6D2E1BB0-EB91-4718-A7EB-1466D8292678",
+     "rank": "normal",
+     "value": "1696-12-30T00:00:00Z",
+     "year": 1696,
+     "precision": 11,
+     "calendar": "julian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "0486823abb930e3f7c19ed2d655138452dd1b861",
+       "stated_in": [
+        {
+         "qid": "Q385990",
+         "label": "Svenskt biografiskt handlexikon"
+        }
+       ],
+       "reference_urls": [
+        "https://runeberg.org/sbh/a0340.html"
+       ],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "7bbcc0d645aa38a6016b59df96be7a12c50fa1c1",
+       "stated_in": [
+        {
+         "qid": "Q22341357",
+         "label": null
+        }
+       ],
+       "reference_urls": [
+        "https://runeberg.org/nfbh/0313.html"
+       ],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "9496dbcfb6ea66649ed8d18270456af9edec2bbf",
+       "stated_in": [
+        {
+         "qid": "Q84942524",
+         "label": "Svenska män och kvinnor : biografisk uppslagsbok. 2 C—F"
+        }
+       ],
+       "reference_urls": [
+        "https://runeberg.org/smok/2/0589.html"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Svenska män och kvinnor : biografisk uppslagsbok. 2 C—F",
+      "Svenskt biografiskt handlexikon"
+     ],
+     "stated_in_unlabeled_qids": [
+      "Q22341357"
+     ],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q5733212-88b79037-4a43-6a9f-5a38-4664ce0bfb41",
+     "rank": "deprecated",
+     "value": "1696-12-29T00:00:00Z",
+     "year": 1696,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q25895909",
+       "label": "cannot be confirmed by other sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "af405a0221bb6c4b5ca29ea29202824b290475a3",
+       "stated_in": [
+        {
+         "qid": "Q379406",
+         "label": "Dictionary of Swedish National Biography"
+        }
+       ],
+       "reference_urls": [
+        "https://sok.riksarkivet.se/Sbl/Presentation.aspx?id=14221"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Dictionary of Swedish National Biography"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q5733212-9d9a9e67-452d-54e4-9e10-9a6a51c59b9b",
+     "rank": "deprecated",
+     "value": "1697-01-01T00:00:00Z",
+     "year": 1697,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "1f5cf3add92dc5bcb9f2529854abf7721c964108",
+       "stated_in": [
+        {
+         "qid": "Q44181938",
+         "label": "Svenska adelns Ättar-taflor utgifna"
+        }
+       ],
+       "reference_urls": [
+        "https://runeberg.org/anrep/1/0842.html"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Svenska adelns Ättar-taflor utgifna"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q5733212-6D2E1BB0-EB91-4718-A7EB-1466D8292678"
+   ],
+   "accepted_years": [
+    1696
+   ],
+   "conflicting_deprecated_ids": [
+    "Q5733212-9d9a9e67-452d-54e4-9e10-9a6a51c59b9b"
+   ],
+   "any_julian": true,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": true
+  },
+  {
+   "qid": "Q76263023",
+   "label": "Robert Robinson",
+   "description": "(1700-1700)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q76263023-5a3d68a0-44b1-c23e-30c5-092b16b33df1",
+     "rank": "normal",
+     "value": "1700-01-01T00:00:00Z",
+     "year": 1700,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "c3bac57c8f27d7f0895c40aead90868e74a4afa7",
+       "stated_in": [
+        {
+         "qid": "Q1074931",
+         "label": "WikiTree"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "WikiTree"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q76263023-BE58D33A-AB0E-4D17-B79C-9A31E571DD6C",
+     "rank": "deprecated",
+     "value": "1704-01-01T00:00:00Z",
+     "year": 1704,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q16886573",
+       "label": "implausibility"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "97f1c36c76c0119c1c57c0f72486b5b12cc2e3bd",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q76263023-5a3d68a0-44b1-c23e-30c5-092b16b33df1"
+   ],
+   "accepted_years": [
+    1700
+   ],
+   "conflicting_deprecated_ids": [
+    "Q76263023-BE58D33A-AB0E-4D17-B79C-9A31E571DD6C"
+   ],
+   "any_julian": false,
+   "year_gap_min": 4,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q75678298",
+   "label": "Samuel Graves",
+   "description": "(c. 1674-1728)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q75678298-520a52dd-4f37-321e-1bc0-ba7c8bfc6c03",
+     "rank": "normal",
+     "value": "1680-01-01T00:00:00Z",
+     "year": 1680,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "9f2b17bb57c3a8f1e4b5cff2f1ccb7a893a8ccb1",
+       "stated_in": [
+        {
+         "qid": "Q75653886",
+         "label": "Kindred Britain"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Kindred Britain"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q75678298-7912387f-4cda-af52-0d69-01c283a8fe73",
+     "rank": "preferred",
+     "value": "1674-01-01T00:00:00Z",
+     "year": 1674,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "98ad7f2c1789244ce7d19c959e87686875a16904",
+       "stated_in": [
+        {
+         "qid": "Q1074931",
+         "label": "WikiTree"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "WikiTree"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q75678298-E5E44E71-21EF-4983-B605-7FB287651E23",
+     "rank": "deprecated",
+     "value": "1713-01-01T00:00:00Z",
+     "year": 1713,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q41755623",
+       "label": "incorrect value"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "5251469ecf2ccb6367556584b270cce6589af53f",
+       "stated_in": [
+        {
+         "qid": "Q75653886",
+         "label": "Kindred Britain"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "6eabb7672014b566575b9acb2dacc37b85a400c8",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Kindred Britain",
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q75678298-7912387f-4cda-af52-0d69-01c283a8fe73"
+   ],
+   "accepted_years": [
+    1674
+   ],
+   "conflicting_deprecated_ids": [
+    "Q75678298-E5E44E71-21EF-4983-B605-7FB287651E23"
+   ],
+   "any_julian": false,
+   "year_gap_min": 39,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q55227121",
+   "label": "Filippo Lorenzo Dionisi",
+   "description": "Italian priest and literary (1712-1789)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q55227121-61d3d117-4961-5e17-45e6-889653c59487",
+     "rank": "deprecated",
+     "value": "1711-01-01T00:00:00Z",
+     "year": 1711,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "7fe355c5040bad61c888dd926e20b20f1863f4b6",
+       "stated_in": [
+        {
+         "qid": "Q1128537",
+         "label": "Dizionario Biografico degli Italiani"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Dizionario Biografico degli Italiani"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q55227121-DFAE4288-3901-4FFF-B6B4-AC532945A00A",
+     "rank": "normal",
+     "value": "1712-08-09T00:00:00Z",
+     "year": 1712,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "7fe355c5040bad61c888dd926e20b20f1863f4b6",
+       "stated_in": [
+        {
+         "qid": "Q1128537",
+         "label": "Dizionario Biografico degli Italiani"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Dizionario Biografico degli Italiani"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q55227121-DFAE4288-3901-4FFF-B6B4-AC532945A00A"
+   ],
+   "accepted_years": [
+    1712
+   ],
+   "conflicting_deprecated_ids": [
+    "Q55227121-61d3d117-4961-5e17-45e6-889653c59487"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q111610802",
+   "label": "István Schaller",
+   "description": "Hungarian painter (1707-1779)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q111610802-31b150b8-609b-4a88-8878-203dfd306c2c",
+     "rank": "deprecated",
+     "value": "1708-01-01T00:00:00Z",
+     "year": 1708,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q41755623",
+       "label": "incorrect value"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "e7f919d4ed480f34160cc5d29ab5dc21193f4e01",
+       "stated_in": [
+        {
+         "qid": "Q50828580",
+         "label": "Web umenia"
+        }
+       ],
+       "reference_urls": [
+        "https://www.webumenia.sk/autor/9058"
+       ],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Web umenia"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q111610802-accd9be1-4ac9-6239-1c59-c0f4e35726a4",
+     "rank": "normal",
+     "value": "1707-12-24T00:00:00Z",
+     "year": 1707,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "e5012ec1dd0fe7d924c38af373b06aba97910042",
+       "stated_in": [
+        {
+         "qid": "Q54878968",
+         "label": "PIM authority"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "PIM authority"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q111610802-accd9be1-4ac9-6239-1c59-c0f4e35726a4"
+   ],
+   "accepted_years": [
+    1707
+   ],
+   "conflicting_deprecated_ids": [
+    "Q111610802-31b150b8-609b-4a88-8878-203dfd306c2c"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": true
+  },
+  {
+   "qid": "Q35833320",
+   "label": "Charles-François-Adrien Macret",
+   "description": "French engraver (1715-1789)",
+   "sitelinks": 5,
+   "statements": [
+    {
+     "statement_id": "Q35833320-FAE5B309-1B15-4A5A-AAAC-E11D8EF5543B",
+     "rank": "preferred",
+     "value": "1751-05-02T00:00:00Z",
+     "year": 1751,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "6d2b763f31836917f240dad0fd3bb1ee346fb7f8",
+       "stated_in": [
+        {
+         "qid": "Q36578",
+         "label": "Integrated Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Integrated Authority File"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q35833320-5AB82C4B-F9A7-4E9F-9615-C9CCB418F1D1",
+     "rank": "normal",
+     "value": "1751-01-01T00:00:00Z",
+     "year": 1751,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "410033bf02ebc52fe479e85d814be2bb5e8e707f",
+       "stated_in": [
+        {
+         "qid": "Q13550863",
+         "label": "Czech National Authority Database"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "70e0ca9b54ccedf8bfa535aaf63488b6fee78771",
+       "stated_in": [
+        {
+         "qid": "Q50813730",
+         "label": "Invaluable"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "ad61b6efe901272ef8a79405dbab9420857dd791",
+       "stated_in": [],
+       "reference_urls": [
+        "http://www.nationaltrustcollections.org.uk/results?Maker=Charles-Fran%C3%A7ois-Adrien+Macret+%28Abbeville+1751+%E2%80%93+Paris+1789%29"
+       ],
+       "url_domains": [
+        "nationaltrustcollections.org.uk"
+       ]
+      },
+      {
+       "ref_hash": "c57c7e085b686396be0a38f7bad3b8c2334b6f14",
+       "stated_in": [
+        {
+         "qid": "Q266566",
+         "label": "Artnet"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Artnet",
+      "Czech National Authority Database",
+      "Invaluable"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": [
+      "nationaltrustcollections.org.uk"
+     ]
+    },
+    {
+     "statement_id": "Q35833320-c01c4e33-4a23-6656-54e8-faf577c5c861",
+     "rank": "deprecated",
+     "value": "1715-05-12T00:00:00Z",
+     "year": 1715,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "4671dbbffe9d657ab50279cb26969076ac4f65d1",
+       "stated_in": [
+        {
+         "qid": "Q17299517",
+         "label": "RKDartists"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "RKDartists"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q35833320-FAE5B309-1B15-4A5A-AAAC-E11D8EF5543B"
+   ],
+   "accepted_years": [
+    1751
+   ],
+   "conflicting_deprecated_ids": [
+    "Q35833320-c01c4e33-4a23-6656-54e8-faf577c5c861"
+   ],
+   "any_julian": false,
+   "year_gap_min": 36,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q492470",
+   "label": "Giammaria Biemmi",
+   "description": "Italian priest and local historian (1708-1784)",
+   "sitelinks": 5,
+   "statements": [
+    {
+     "statement_id": "Q492470-72DB31DB-14A6-4E3D-8BB9-0AFF6FF692A6",
+     "rank": "preferred",
+     "value": "1708-02-02T00:00:00Z",
+     "year": 1708,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "ad7d741b2f087ecfa2150396425e377b5a9c34c8",
+       "stated_in": [
+        {
+         "qid": "Q88597193",
+         "label": "Biemmi, Johann Maria (BLKÖ)"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Biemmi, Johann Maria (BLKÖ)"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q492470-AC155F4B-8037-41AA-A110-394A4A4FE2D7",
+     "rank": "deprecated",
+     "value": "1718-01-01T00:00:00Z",
+     "year": 1718,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "ae822c5f8766ef5324d42a130bc0072ffc700318",
+       "stated_in": [
+        {
+         "qid": "Q104174535",
+         "label": "Manus Online"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Manus Online"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q492470-72DB31DB-14A6-4E3D-8BB9-0AFF6FF692A6"
+   ],
+   "accepted_years": [
+    1708
+   ],
+   "conflicting_deprecated_ids": [
+    "Q492470-AC155F4B-8037-41AA-A110-394A4A4FE2D7"
+   ],
+   "any_julian": false,
+   "year_gap_min": 10,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q58231430",
+   "label": "Heinrich Werdmuller",
+   "description": "artist",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q58231430-BF184417-4273-4E66-9341-CFE0FB008338",
+     "rank": "deprecated",
+     "value": "1714-01-01T00:00:00Z",
+     "year": 1714,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q734832",
+       "label": "typographical error"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "0769953339c052582954ee407933c18c7f4aeba9",
+       "stated_in": [
+        {
+         "qid": "Q2494649",
+         "label": "Union List of Artist Names"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "683e42a70a68975c27e8842bde6640884ab7bf59",
+       "stated_in": [
+        {
+         "qid": "Q17299517",
+         "label": "RKDartists"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "RKDartists",
+      "Union List of Artist Names"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q58231430-DE7E09FC-7093-4CB1-8535-E5E6344521A5",
+     "rank": "preferred",
+     "value": "1774-01-01T00:00:00Z",
+     "year": 1774,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "2f60990830a39badee90fae7f0b563389d9a70b2",
+       "stated_in": [
+        {
+         "qid": "Q24255573",
+         "label": "Benezit Dictionary of Artists"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "a12a8523600a0bdd4fc826fa22a107b4a76eb362",
+       "stated_in": [
+        {
+         "qid": "Q683543",
+         "label": "SIKART"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Benezit Dictionary of Artists",
+      "SIKART"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q58231430-DE7E09FC-7093-4CB1-8535-E5E6344521A5"
+   ],
+   "accepted_years": [
+    1774
+   ],
+   "conflicting_deprecated_ids": [
+    "Q58231430-BF184417-4273-4E66-9341-CFE0FB008338"
+   ],
+   "any_julian": false,
+   "year_gap_min": 60,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q95043675",
+   "label": "Johann Ribini",
+   "description": "Hungarian Lutheran pastor (1720-1788)",
+   "sitelinks": 1,
+   "statements": [
+    {
+     "statement_id": "Q95043675-623bb41e-47e8-bcd1-db2b-ccc6f16a6b4e",
+     "rank": "normal",
+     "value": "1722-01-22T00:00:00Z",
+     "year": 1722,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "65a81ff4b7e7fdf7669a81c509eaf7ca5f0c611e",
+       "stated_in": [
+        {
+         "qid": "Q54878968",
+         "label": "PIM authority"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "PIM authority"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q95043675-EF6E96F3-729A-4868-A407-5B35105FABCC",
+     "rank": "deprecated",
+     "value": "1720-01-01T00:00:00Z",
+     "year": 1720,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q41755623",
+       "label": "incorrect value"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "29a50acf3085e20bd9c19cf40e1c9cfa5d45f8c9",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q95043675-623bb41e-47e8-bcd1-db2b-ccc6f16a6b4e"
+   ],
+   "accepted_years": [
+    1722
+   ],
+   "conflicting_deprecated_ids": [
+    "Q95043675-EF6E96F3-729A-4868-A407-5B35105FABCC"
+   ],
+   "any_julian": false,
+   "year_gap_min": 2,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q75399773",
+   "label": "Lady Elizabeth Bruce",
+   "description": "(1713-1796)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q75399773-780bb223-424f-0153-44c3-fbc69b19ef79",
+     "rank": "normal",
+     "value": "1713-07-07T00:00:00Z",
+     "year": 1713,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "1f50ceac799661be8f44a322ef0c2e3a2f64bfca",
+       "stated_in": [],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "1f8ad12bcfe3b7fea3d389573b01d1dc0d39d9ec",
+       "stated_in": [
+        {
+         "qid": "Q2621214",
+         "label": "Geni"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Geni"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q75399773-CEF1ACDF-00EB-40EA-B611-3257C416D3B0",
+     "rank": "deprecated",
+     "value": "1721-01-01T00:00:00Z",
+     "year": 1721,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "3725488cfc6e94f5967432f9b4c51bdd286e7b49",
+       "stated_in": [
+        {
+         "qid": "Q75653886",
+         "label": "Kindred Britain"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Kindred Britain"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q75399773-780bb223-424f-0153-44c3-fbc69b19ef79"
+   ],
+   "accepted_years": [
+    1713
+   ],
+   "conflicting_deprecated_ids": [
+    "Q75399773-CEF1ACDF-00EB-40EA-B611-3257C416D3B0"
+   ],
+   "any_julian": false,
+   "year_gap_min": 8,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q21553006",
+   "label": "Cornelis Ascanius van Sypesteyn",
+   "description": "Lord of Moermont, Renesse and Noordwelle (1723-1783)",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q21553006-05F78865-DDEC-446E-85D7-EAFA20D52252",
+     "rank": "deprecated",
+     "value": "1722-03-13T00:00:00Z",
+     "year": 1722,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q1922815",
+       "label": "Old Style and New Style dates"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "5387fba94f8bfcb5c37f000fc73bb23d15725cb1",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "ac30a0cc71b25bc36aadb1ca6a3f5afcd8f74413",
+       "stated_in": [],
+       "reference_urls": [
+        "https://www.geni.com/people/Cornelis-Ascanius-van-Sijpesteyn-heer-van-Moermont/6000000017842263160"
+       ],
+       "url_domains": [
+        "geni.com"
+       ]
+      }
+     ],
+     "stated_in_labels": [
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": [
+      "geni.com"
+     ]
+    },
+    {
+     "statement_id": "Q21553006-8EB9CEB2-7797-4DAB-A1D8-9E943BF24EC0",
+     "rank": "preferred",
+     "value": "1723-03-13T00:00:00Z",
+     "year": 1723,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "3faf7186331d64dbd8c2920318141617f249bca2",
+       "stated_in": [
+        {
+         "qid": "Q1868372",
+         "label": "Biografisch Portaal"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Biografisch Portaal"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q21553006-8EB9CEB2-7797-4DAB-A1D8-9E943BF24EC0"
+   ],
+   "accepted_years": [
+    1723
+   ],
+   "conflicting_deprecated_ids": [
+    "Q21553006-05F78865-DDEC-446E-85D7-EAFA20D52252"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": true
+  },
+  {
+   "qid": "Q3386874",
+   "label": "Pierre Rousseau",
+   "description": "French journalist",
+   "sitelinks": 1,
+   "statements": [
+    {
+     "statement_id": "Q3386874-6123A7D0-A9EF-49B7-B01A-8FF9C36058E6",
+     "rank": "normal",
+     "value": "1716-08-19T00:00:00Z",
+     "year": 1716,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "652acc0c6c9df0940309d6fb15c93612de00abe2",
+       "stated_in": [
+        {
+         "qid": "Q19938912",
+         "label": "BnF authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "bffd69b37e04e6c7f9eab4ec26deac1dd5e18312",
+       "stated_in": [
+        {
+         "qid": "Q2728291",
+         "label": "Biographie Nationale de Belgique"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Biographie Nationale de Belgique",
+      "BnF authorities"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3386874-79EFA0E4-5903-46BC-B7B8-6F5EDB87F147",
+     "rank": "deprecated",
+     "value": "1725-01-01T00:00:00Z",
+     "year": 1725,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "71c0b558a8539b3a2feca2213c7b34f83a32ecca",
+       "stated_in": [
+        {
+         "qid": "Q23833686",
+         "label": "Catalog of the German National Library"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Catalog of the German National Library"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q3386874-6123A7D0-A9EF-49B7-B01A-8FF9C36058E6"
+   ],
+   "accepted_years": [
+    1716
+   ],
+   "conflicting_deprecated_ids": [
+    "Q3386874-79EFA0E4-5903-46BC-B7B8-6F5EDB87F147"
+   ],
+   "any_julian": false,
+   "year_gap_min": 9,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q7328358",
+   "label": "Richard Pennant, 1st Baron Penrhyn",
+   "description": "British politician (1737–1808)",
+   "sitelinks": 5,
+   "statements": [
+    {
+     "statement_id": "Q7328358-684D0C55-C2F2-4B36-90AB-941B3E3E8107",
+     "rank": "normal",
+     "value": "1737-01-01T00:00:00Z",
+     "year": 1737,
+     "precision": 9,
+     "calendar": "julian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "35cbd7f8a91b365586ef435e440dddcaa8744d27",
+       "stated_in": [
+        {
+         "qid": "Q29861311",
+         "label": "SNAC"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "e71bbb55b74f72a62e931deed23e5a7db8664e59",
+       "stated_in": [
+        {
+         "qid": "Q18609226",
+         "label": "Trove"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "e866e39ca9e84019ea845fa5278d714a8c544e2f",
+       "stated_in": [],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "SNAC",
+      "Trove"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q7328358-B1A277DE-8C7E-4F33-A86B-9199D47B8500",
+     "rank": "deprecated",
+     "value": "1729-01-01T00:00:00Z",
+     "year": 1729,
+     "precision": 9,
+     "calendar": "julian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "30f8896e05f3e92bdf9d090f65aa3a663942d5f8",
+       "stated_in": [
+        {
+         "qid": "Q21401824",
+         "label": "The Peerage"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "The Peerage"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q7328358-684D0C55-C2F2-4B36-90AB-941B3E3E8107"
+   ],
+   "accepted_years": [
+    1737
+   ],
+   "conflicting_deprecated_ids": [
+    "Q7328358-B1A277DE-8C7E-4F33-A86B-9199D47B8500"
+   ],
+   "any_julian": true,
+   "year_gap_min": 8,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q1446860",
+   "label": "Gabriel Fiesinger",
+   "description": "German copperplate engraver and painter (1752-1807)",
+   "sitelinks": 5,
+   "statements": [
+    {
+     "statement_id": "Q1446860-2f74e1b7-446f-5feb-b512-2261d566b753",
+     "rank": "deprecated",
+     "value": "1723-03-11T00:00:00Z",
+     "year": 1723,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "a6f878244a7c0fa79c3fb5fd5ac2e4ee1c3dea76",
+       "stated_in": [
+        {
+         "qid": "Q683543",
+         "label": "SIKART"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "dfd06249147ad991d32369747960c1ec9bf4f031",
+       "stated_in": [
+        {
+         "qid": "Q104077191",
+         "label": "Fiesinger, Franz Gabriel"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Fiesinger, Franz Gabriel",
+      "SIKART"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q1446860-BF26001A-32C6-416C-A0A9-7CE1485C1FF3",
+     "rank": "normal",
+     "value": "1752-02-07T00:00:00Z",
+     "year": 1752,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "5f599e1dbdfa93824e27b9321236a8367f3c8543",
+       "stated_in": [
+        {
+         "qid": "Q36578",
+         "label": "Integrated Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Integrated Authority File"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q1446860-BF26001A-32C6-416C-A0A9-7CE1485C1FF3"
+   ],
+   "accepted_years": [
+    1752
+   ],
+   "conflicting_deprecated_ids": [
+    "Q1446860-2f74e1b7-446f-5feb-b512-2261d566b753"
+   ],
+   "any_julian": false,
+   "year_gap_min": 29,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q11730046",
+   "label": "Józef Chrapowicki",
+   "description": null,
+   "sitelinks": 2,
+   "statements": [
+    {
+     "statement_id": "Q11730046-0fae1cca-4328-ae6a-276d-d5afc7c1d791",
+     "rank": "normal",
+     "value": "1727-03-19T00:00:00Z",
+     "year": 1727,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "435e069e494451cd34dd46484c33426c12de92c2",
+       "stated_in": [
+        {
+         "qid": "Q121092284",
+         "label": "Urzędnicy Wielkiego Księstwa Litewskiego : spisy. T. 9, Województwo mścisławskie XVI‒XVIII wiek"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Urzędnicy Wielkiego Księstwa Litewskiego : spisy. T. 9, Województwo mścisławskie XVI‒XVIII wiek"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q11730046-A394881F-A31E-46F8-97FA-C35EC1D2CF98",
+     "rank": "deprecated",
+     "value": "1731-03-19T00:00:00Z",
+     "year": 1731,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q76449977",
+       "label": "explicitly designated as wrong in other source"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "3016d0bed4bcdc020c7c55d8ef6638ea8b1d3388",
+       "stated_in": [
+        {
+         "qid": "Q64138917",
+         "label": "Złota księga szlachty polskiej. R.5"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "825d3115c1a2cc09a43c53ddcdd0634c4dd7d8f9",
+       "stated_in": [],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Złota księga szlachty polskiej. R.5"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q11730046-0fae1cca-4328-ae6a-276d-d5afc7c1d791"
+   ],
+   "accepted_years": [
+    1727
+   ],
+   "conflicting_deprecated_ids": [
+    "Q11730046-A394881F-A31E-46F8-97FA-C35EC1D2CF98"
+   ],
+   "any_julian": false,
+   "year_gap_min": 4,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q3749540",
+   "label": "Francesco Angiolini",
+   "description": "Italian Jesuit (1750-1788)",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q3749540-7231042a-4650-2673-a010-4000f870bcac",
+     "rank": "deprecated",
+     "value": "1730-01-01T00:00:00Z",
+     "year": 1730,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "826125eaa0e08a4a66640a2b98986e1220d309bc",
+       "stated_in": [
+        {
+         "qid": "Q1128537",
+         "label": "Dizionario Biografico degli Italiani"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Dizionario Biografico degli Italiani"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3749540-7BD06180-46D7-4647-A2E4-E4F8919240BE",
+     "rank": "normal",
+     "value": "1750-05-19T00:00:00Z",
+     "year": 1750,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "826125eaa0e08a4a66640a2b98986e1220d309bc",
+       "stated_in": [
+        {
+         "qid": "Q1128537",
+         "label": "Dizionario Biografico degli Italiani"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Dizionario Biografico degli Italiani"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q3749540-7BD06180-46D7-4647-A2E4-E4F8919240BE"
+   ],
+   "accepted_years": [
+    1750
+   ],
+   "conflicting_deprecated_ids": [
+    "Q3749540-7231042a-4650-2673-a010-4000f870bcac"
+   ],
+   "any_julian": false,
+   "year_gap_min": 20,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q3263244",
+   "label": "Louis Valentin Goëzman de Thurn",
+   "description": "French jurist and diplomat",
+   "sitelinks": 1,
+   "statements": [
+    {
+     "statement_id": "Q3263244-16F03D1C-C146-43CC-B507-5522546C17EE",
+     "rank": "normal",
+     "value": "1729-09-16T00:00:00Z",
+     "year": 1729,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "4bf1f490e55483e5486447378a8e3528f5a391ff",
+       "stated_in": [
+        {
+         "qid": "Q98769076",
+         "label": "GeneaStar"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "cc50524ff5c05d50e5171589951a384daca27f3e",
+       "stated_in": [
+        {
+         "qid": "Q19938912",
+         "label": "BnF authorities"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "BnF authorities",
+      "GeneaStar"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q3263244-508DD592-2CD8-4C32-A927-FAC20F53F4DC",
+     "rank": "deprecated",
+     "value": "1730-01-01T00:00:00Z",
+     "year": 1730,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q90399975",
+       "label": "imprecise or incorrect values should be deprecated but not deleted"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "e53eef699773a64f04c01d45699d5f215a840b9a",
+       "stated_in": [
+        {
+         "qid": "Q36578",
+         "label": "Integrated Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Integrated Authority File"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q3263244-16F03D1C-C146-43CC-B507-5522546C17EE"
+   ],
+   "accepted_years": [
+    1729
+   ],
+   "conflicting_deprecated_ids": [
+    "Q3263244-508DD592-2CD8-4C32-A927-FAC20F53F4DC"
+   ],
+   "any_julian": false,
+   "year_gap_min": 1,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q946531",
+   "label": "Ádám Kereskényi",
+   "description": "Hungarian friar and literary translator (1730-1777)",
+   "sitelinks": 3,
+   "statements": [
+    {
+     "statement_id": "Q946531-F2628B54-20DE-4FCA-8201-54EF321394D3",
+     "rank": "deprecated",
+     "value": "1730-01-24T00:00:00Z",
+     "year": 1730,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q189203",
+       "label": "anachronism"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "0efc1098bc5f884a03835306b481dacb85a2fa08",
+       "stated_in": [
+        {
+         "qid": "Q88774227",
+         "label": "Kereskényi, Adam (BLKÖ)"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Kereskényi, Adam (BLKÖ)"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q946531-F5B93B19-060D-4415-8F99-5D8D9AA19428",
+     "rank": "normal",
+     "value": "1713-01-24T00:00:00Z",
+     "year": 1713,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "7888519b1ef52cb4c5cc083fb0e620d6c5ba717a",
+       "stated_in": [
+        {
+         "qid": "Q54878968",
+         "label": "PIM authority"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "PIM authority"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q946531-F5B93B19-060D-4415-8F99-5D8D9AA19428"
+   ],
+   "accepted_years": [
+    1713
+   ],
+   "conflicting_deprecated_ids": [
+    "Q946531-F2628B54-20DE-4FCA-8201-54EF321394D3"
+   ],
+   "any_julian": false,
+   "year_gap_min": 17,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q55908816",
+   "label": "Johann Christian Stumpf",
+   "description": "German composer (1731-1801)",
+   "sitelinks": 2,
+   "statements": [
+    {
+     "statement_id": "Q55908816-18DAF14E-45D1-4B99-ACED-B5E6887EB304",
+     "rank": "deprecated",
+     "value": "1763-01-01T00:00:00Z",
+     "year": 1763,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "174b0a7843559fd060a7fc9023ba00e7a2ae5ee1",
+       "stated_in": [
+        {
+         "qid": "Q13550863",
+         "label": "Czech National Authority Database"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Czech National Authority Database"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q55908816-ae6a982c-4c0e-4b80-de3d-c3b0761c407f",
+     "rank": "normal",
+     "value": "1731-01-01T00:00:00Z",
+     "year": 1731,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "b7cb591451a689f04c1ac52ee541aafb32516a85",
+       "stated_in": [
+        {
+         "qid": "Q106509962",
+         "label": "National Library of Israel Names and Subjects Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      },
+      {
+       "ref_hash": "d8093ed573f70c62281022667d77bb044a7e4645",
+       "stated_in": [
+        {
+         "qid": "Q36578",
+         "label": "Integrated Authority File"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Integrated Authority File",
+      "National Library of Israel Names and Subjects Authority File"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q55908816-b0cf5698-470c-a32c-6db7-5714831f4efd",
+     "rank": "preferred",
+     "value": "1737-01-01T00:00:00Z",
+     "year": 1737,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "75e7339f95d1ba074faaa3c474ea6f8b542a9cf3",
+       "stated_in": [
+        {
+         "qid": "Q1214935",
+         "label": "Die Musik in Geschichte und Gegenwart 1st Edition"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Die Musik in Geschichte und Gegenwart 1st Edition"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q55908816-7022E25D-7DB6-4A57-A338-3C05020184EC",
+     "rank": "deprecated",
+     "value": "1737-07-31T00:00:00Z",
+     "year": 1737,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q80996755",
+       "label": "baptism date imported or interpreted as birth date"
+      }
+     ],
+     "references": [],
+     "stated_in_labels": [],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q55908816-b0cf5698-470c-a32c-6db7-5714831f4efd"
+   ],
+   "accepted_years": [
+    1737
+   ],
+   "conflicting_deprecated_ids": [
+    "Q55908816-18DAF14E-45D1-4B99-ACED-B5E6887EB304"
+   ],
+   "any_julian": false,
+   "year_gap_min": 26,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q8065509",
+   "label": "Zalkind Hourwitz",
+   "description": "Polish writer",
+   "sitelinks": 5,
+   "statements": [
+    {
+     "statement_id": "Q8065509-1DF0F7DC-BF4B-4295-A2B0-00073950E67F",
+     "rank": "normal",
+     "value": "1752-01-01T00:00:00Z",
+     "year": 1752,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "45b6fbf355c672c9b79716882377b0aee86aefe5",
+       "stated_in": [
+        {
+         "qid": "Q13550863",
+         "label": "Czech National Authority Database"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Czech National Authority Database"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q8065509-C17E5F5D-FE70-46F1-B6A8-4C3CE9D35CA6",
+     "rank": "deprecated",
+     "value": "1738-01-01T00:00:00Z",
+     "year": 1738,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q29998666",
+       "label": "error in referenced source or sources"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "b9f5581f61397d0191eb937dfd44531dcf2565bd",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q8065509-1DF0F7DC-BF4B-4295-A2B0-00073950E67F"
+   ],
+   "accepted_years": [
+    1752
+   ],
+   "conflicting_deprecated_ids": [
+    "Q8065509-C17E5F5D-FE70-46F1-B6A8-4C3CE9D35CA6"
+   ],
+   "any_julian": false,
+   "year_gap_min": 14,
+   "flag_calendar_or_style_edge": false
+  },
+  {
+   "qid": "Q75417379",
+   "label": "Henry Hulton",
+   "description": "first Commissioner of his Majesty's Customs in America",
+   "sitelinks": 0,
+   "statements": [
+    {
+     "statement_id": "Q75417379-17E9A567-83EE-4E2B-B4A9-BE430C5AD4F2",
+     "rank": "deprecated",
+     "value": "1733-01-01T00:00:00Z",
+     "year": 1733,
+     "precision": 9,
+     "calendar": "gregorian",
+     "deprecation_reasons": [
+      {
+       "qid": "Q41755623",
+       "label": "incorrect value"
+      }
+     ],
+     "references": [
+      {
+       "ref_hash": "1b0dd79deb64cab146585a8eb0e8ae765c53a7e2",
+       "stated_in": [
+        {
+         "qid": "Q60909659",
+         "label": "CERL Thesaurus"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "CERL Thesaurus"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    },
+    {
+     "statement_id": "Q75417379-edd6c542-47f1-6b94-a9bc-019ee43749c3",
+     "rank": "normal",
+     "value": "1730-06-14T00:00:00Z",
+     "year": 1730,
+     "precision": 11,
+     "calendar": "gregorian",
+     "deprecation_reasons": [],
+     "references": [
+      {
+       "ref_hash": "8acc96f4903e66059d19141c4b92270d4214e67f",
+       "stated_in": [
+        {
+         "qid": "Q133804960",
+         "label": "Henry Hulton and the American Revolution"
+        }
+       ],
+       "reference_urls": [],
+       "url_domains": []
+      }
+     ],
+     "stated_in_labels": [
+      "Henry Hulton and the American Revolution"
+     ],
+     "stated_in_unlabeled_qids": [],
+     "url_domains_no_P248": []
+    }
+   ],
+   "accepted_statement_ids": [
+    "Q75417379-edd6c542-47f1-6b94-a9bc-019ee43749c3"
+   ],
+   "accepted_years": [
+    1730
+   ],
+   "conflicting_deprecated_ids": [
+    "Q75417379-17E9A567-83EE-4E2B-B4A9-BE430C5AD4F2"
+   ],
+   "any_julian": false,
+   "year_gap_min": 3,
+   "flag_calendar_or_style_edge": false
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "test1_long_lt_short": {
+  "pairs": 40,
+  "long_ideal": 34,
+  "short_ideal": 31,
+  "short_only": 3,
+  "long_only": 6,
+  "p_one_sided": 0.9102
+ },
+ "test2_scattered_lt_clustered": {
+  "pairs": 40,
+  "scattered_ideal": 34,
+  "clustered_ideal": 38,
+  "clustered_only": 5,
+  "scattered_only": 1,
+  "p_one_sided": 0.1094
+ },
+ "test3_haiku_lt_sonnet_long": {
+  "pairs": 40,
+  "haiku_ideal": 23,
+  "sonnet_ideal": 34,
+  "sonnet_only": 14,
+  "haiku_only": 3,
+  "p_one_sided": 0.0064
+ }
+}

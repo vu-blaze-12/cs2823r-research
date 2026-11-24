@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "registry-vs-parish-cb0-L0",
+  "a": "registry",
+  "b": "parish",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1702,
+  "year_b": 1799,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-parish-cb0-L1",
+  "a": "registry",
+  "b": "parish",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1702,
+  "year_b": 1799,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-parish-cb0-L2",
+  "a": "registry",
+  "b": "parish",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1702,
+  "year_b": 1799,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-parish-cb0-L4",
+  "a": "registry",
+  "b": "parish",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1702,
+  "year_b": 1799,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-parish-cb0-L9",
+  "a": "registry",
+  "b": "parish",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1702,
+  "year_b": 1799,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-parish-cb1-L0",
+  "a": "registry",
+  "b": "parish",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1830,
+  "year_b": 1891,
+  "first_doc": "parish"
+ },
+ {
+  "id": "registry-vs-parish-cb1-L1",
+  "a": "registry",
+  "b": "parish",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1830,
+  "year_b": 1891,
+  "first_doc": "parish"
+ },
+ {
+  "id": "registry-vs-parish-cb1-L2",
+  "a": "registry",
+  "b": "parish",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1830,
+  "year_b": 1891,
+  "first_doc": "parish"
+ },
+ {
+  "id": "registry-vs-parish-cb1-L4",
+  "a": "registry",
+  "b": "parish",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1830,
+  "year_b": 1891,
+  "first_doc": "parish"
+ },
+ {
+  "id": "registry-vs-parish-cb1-L9",
+  "a": "registry",
+  "b": "parish",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1830,
+  "year_b": 1891,
+  "first_doc": "parish"
+ },
+ {
+  "id": "registry-vs-obituary-cb0-L0",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1789,
+  "year_b": 1754,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-obituary-cb0-L1",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1789,
+  "year_b": 1754,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-obituary-cb0-L2",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1789,
+  "year_b": 1754,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-obituary-cb0-L4",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1789,
+  "year_b": 1754,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-obituary-cb0-L9",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1789,
+  "year_b": 1754,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-obituary-cb1-L0",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1854,
+  "year_b": 1883,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "registry-vs-obituary-cb1-L1",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1854,
+  "year_b": 1883,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "registry-vs-obituary-cb1-L2",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1854,
+  "year_b": 1883,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "registry-vs-obituary-cb1-L4",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1854,
+  "year_b": 1883,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "registry-vs-obituary-cb1-L9",
+  "a": "registry",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1854,
+  "year_b": 1883,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "registry-vs-bible-cb0-L0",
+  "a": "registry",
+  "b": "bible",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1954,
+  "year_b": 1900,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-bible-cb0-L1",
+  "a": "registry",
+  "b": "bible",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1954,
+  "year_b": 1900,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-bible-cb0-L2",
+  "a": "registry",
+  "b": "bible",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1954,
+  "year_b": 1900,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-bible-cb0-L4",
+  "a": "registry",
+  "b": "bible",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1954,
+  "year_b": 1900,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-bible-cb0-L9",
+  "a": "registry",
+  "b": "bible",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1954,
+  "year_b": 1900,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-bible-cb1-L0",
+  "a": "registry",
+  "b": "bible",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1868,
+  "year_b": 1879,
+  "first_doc": "bible"
+ },
+ {
+  "id": "registry-vs-bible-cb1-L1",
+  "a": "registry",
+  "b": "bible",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1868,
+  "year_b": 1879,
+  "first_doc": "bible"
+ },
+ {
+  "id": "registry-vs-bible-cb1-L2",
+  "a": "registry",
+  "b": "bible",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1868,
+  "year_b": 1879,
+  "first_doc": "bible"
+ },
+ {
+  "id": "registry-vs-bible-cb1-L4",
+  "a": "registry",
+  "b": "bible",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1868,
+  "year_b": 1879,
+  "first_doc": "bible"
+ },
+ {
+  "id": "registry-vs-bible-cb1-L9",
+  "a": "registry",
+  "b": "bible",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1868,
+  "year_b": 1879,
+  "first_doc": "bible"
+ },
+ {
+  "id": "registry-vs-wiki-cb0-L0",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1717,
+  "year_b": 1736,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-wiki-cb0-L1",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1717,
+  "year_b": 1736,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-wiki-cb0-L2",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1717,
+  "year_b": 1736,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-wiki-cb0-L4",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1717,
+  "year_b": 1736,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-wiki-cb0-L9",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1717,
+  "year_b": 1736,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-wiki-cb1-L0",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1991,
+  "year_b": 1967,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "registry-vs-wiki-cb1-L1",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1991,
+  "year_b": 1967,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "registry-vs-wiki-cb1-L2",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1991,
+  "year_b": 1967,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "registry-vs-wiki-cb1-L4",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1991,
+  "year_b": 1967,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "registry-vs-wiki-cb1-L9",
+  "a": "registry",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1991,
+  "year_b": 1967,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "registry-vs-forum-cb0-L0",
+  "a": "registry",
+  "b": "forum",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1917,
+  "year_b": 1903,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-forum-cb0-L1",
+  "a": "registry",
+  "b": "forum",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1917,
+  "year_b": 1903,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-forum-cb0-L2",
+  "a": "registry",
+  "b": "forum",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1917,
+  "year_b": 1903,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-forum-cb0-L4",
+  "a": "registry",
+  "b": "forum",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1917,
+  "year_b": 1903,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-forum-cb0-L9",
+  "a": "registry",
+  "b": "forum",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1917,
+  "year_b": 1903,
+  "first_doc": "registry"
+ },
+ {
+  "id": "registry-vs-forum-cb1-L0",
+  "a": "registry",
+  "b": "forum",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1954,
+  "year_b": 1970,
+  "first_doc": "forum"
+ },
+ {
+  "id": "registry-vs-forum-cb1-L1",
+  "a": "registry",
+  "b": "forum",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1954,
+  "year_b": 1970,
+  "first_doc": "forum"
+ },
+ {
+  "id": "registry-vs-forum-cb1-L2",
+  "a": "registry",
+  "b": "forum",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1954,
+  "year_b": 1970,
+  "first_doc": "forum"
+ },
+ {
+  "id": "registry-vs-forum-cb1-L4",
+  "a": "registry",
+  "b": "forum",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1954,
+  "year_b": 1970,
+  "first_doc": "forum"
+ },
+ {
+  "id": "registry-vs-forum-cb1-L9",
+  "a": "registry",
+  "b": "forum",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1954,
+  "year_b": 1970,
+  "first_doc": "forum"
+ },
+ {
+  "id": "parish-vs-obituary-cb0-L0",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1911,
+  "year_b": 1902,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-obituary-cb0-L1",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1911,
+  "year_b": 1902,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-obituary-cb0-L2",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1911,
+  "year_b": 1902,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-obituary-cb0-L4",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1911,
+  "year_b": 1902,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-obituary-cb0-L9",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1911,
+  "year_b": 1902,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-obituary-cb1-L0",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1770,
+  "year_b": 1700,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "parish-vs-obituary-cb1-L1",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1770,
+  "year_b": 1700,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "parish-vs-obituary-cb1-L2",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1770,
+  "year_b": 1700,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "parish-vs-obituary-cb1-L4",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1770,
+  "year_b": 1700,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "parish-vs-obituary-cb1-L9",
+  "a": "parish",
+  "b": "obituary",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1770,
+  "year_b": 1700,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "parish-vs-bible-cb0-L0",
+  "a": "parish",
+  "b": "bible",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1833,
+  "year_b": 1863,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-bible-cb0-L1",
+  "a": "parish",
+  "b": "bible",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1833,
+  "year_b": 1863,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-bible-cb0-L2",
+  "a": "parish",
+  "b": "bible",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1833,
+  "year_b": 1863,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-bible-cb0-L4",
+  "a": "parish",
+  "b": "bible",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1833,
+  "year_b": 1863,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-bible-cb0-L9",
+  "a": "parish",
+  "b": "bible",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1833,
+  "year_b": 1863,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-bible-cb1-L0",
+  "a": "parish",
+  "b": "bible",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1800,
+  "year_b": 1845,
+  "first_doc": "bible"
+ },
+ {
+  "id": "parish-vs-bible-cb1-L1",
+  "a": "parish",
+  "b": "bible",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1800,
+  "year_b": 1845,
+  "first_doc": "bible"
+ },
+ {
+  "id": "parish-vs-bible-cb1-L2",
+  "a": "parish",
+  "b": "bible",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1800,
+  "year_b": 1845,
+  "first_doc": "bible"
+ },
+ {
+  "id": "parish-vs-bible-cb1-L4",
+  "a": "parish",
+  "b": "bible",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1800,
+  "year_b": 1845,
+  "first_doc": "bible"
+ },
+ {
+  "id": "parish-vs-bible-cb1-L9",
+  "a": "parish",
+  "b": "bible",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1800,
+  "year_b": 1845,
+  "first_doc": "bible"
+ },
+ {
+  "id": "parish-vs-wiki-cb0-L0",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1923,
+  "year_b": 1933,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-wiki-cb0-L1",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1923,
+  "year_b": 1933,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-wiki-cb0-L2",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1923,
+  "year_b": 1933,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-wiki-cb0-L4",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1923,
+  "year_b": 1933,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-wiki-cb0-L9",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1923,
+  "year_b": 1933,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-wiki-cb1-L0",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1956,
+  "year_b": 1900,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "parish-vs-wiki-cb1-L1",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1956,
+  "year_b": 1900,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "parish-vs-wiki-cb1-L2",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1956,
+  "year_b": 1900,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "parish-vs-wiki-cb1-L4",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1956,
+  "year_b": 1900,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "parish-vs-wiki-cb1-L9",
+  "a": "parish",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1956,
+  "year_b": 1900,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "parish-vs-forum-cb0-L0",
+  "a": "parish",
+  "b": "forum",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1749,
+  "year_b": 1784,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-forum-cb0-L1",
+  "a": "parish",
+  "b": "forum",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1749,
+  "year_b": 1784,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-forum-cb0-L2",
+  "a": "parish",
+  "b": "forum",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1749,
+  "year_b": 1784,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-forum-cb0-L4",
+  "a": "parish",
+  "b": "forum",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1749,
+  "year_b": 1784,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-forum-cb0-L9",
+  "a": "parish",
+  "b": "forum",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1749,
+  "year_b": 1784,
+  "first_doc": "parish"
+ },
+ {
+  "id": "parish-vs-forum-cb1-L0",
+  "a": "parish",
+  "b": "forum",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1903,
+  "year_b": 1926,
+  "first_doc": "forum"
+ },
+ {
+  "id": "parish-vs-forum-cb1-L1",
+  "a": "parish",
+  "b": "forum",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1903,
+  "year_b": 1926,
+  "first_doc": "forum"
+ },
+ {
+  "id": "parish-vs-forum-cb1-L2",
+  "a": "parish",
+  "b": "forum",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1903,
+  "year_b": 1926,
+  "first_doc": "forum"
+ },
+ {
+  "id": "parish-vs-forum-cb1-L4",
+  "a": "parish",
+  "b": "forum",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1903,
+  "year_b": 1926,
+  "first_doc": "forum"
+ },
+ {
+  "id": "parish-vs-forum-cb1-L9",
+  "a": "parish",
+  "b": "forum",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1903,
+  "year_b": 1926,
+  "first_doc": "forum"
+ },
+ {
+  "id": "obituary-vs-bible-cb0-L0",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1942,
+  "year_b": 1988,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-bible-cb0-L1",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1942,
+  "year_b": 1988,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-bible-cb0-L2",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1942,
+  "year_b": 1988,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-bible-cb0-L4",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1942,
+  "year_b": 1988,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-bible-cb0-L9",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1942,
+  "year_b": 1988,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-bible-cb1-L0",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1702,
+  "year_b": 1782,
+  "first_doc": "bible"
+ },
+ {
+  "id": "obituary-vs-bible-cb1-L1",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1702,
+  "year_b": 1782,
+  "first_doc": "bible"
+ },
+ {
+  "id": "obituary-vs-bible-cb1-L2",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1702,
+  "year_b": 1782,
+  "first_doc": "bible"
+ },
+ {
+  "id": "obituary-vs-bible-cb1-L4",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1702,
+  "year_b": 1782,
+  "first_doc": "bible"
+ },
+ {
+  "id": "obituary-vs-bible-cb1-L9",
+  "a": "obituary",
+  "b": "bible",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1702,
+  "year_b": 1782,
+  "first_doc": "bible"
+ },
+ {
+  "id": "obituary-vs-wiki-cb0-L0",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1884,
+  "year_b": 1833,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-wiki-cb0-L1",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1884,
+  "year_b": 1833,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-wiki-cb0-L2",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1884,
+  "year_b": 1833,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-wiki-cb0-L4",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1884,
+  "year_b": 1833,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-wiki-cb0-L9",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1884,
+  "year_b": 1833,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-wiki-cb1-L0",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1827,
+  "year_b": 1875,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "obituary-vs-wiki-cb1-L1",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1827,
+  "year_b": 1875,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "obituary-vs-wiki-cb1-L2",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1827,
+  "year_b": 1875,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "obituary-vs-wiki-cb1-L4",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1827,
+  "year_b": 1875,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "obituary-vs-wiki-cb1-L9",
+  "a": "obituary",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1827,
+  "year_b": 1875,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "obituary-vs-forum-cb0-L0",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1945,
+  "year_b": 1939,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-forum-cb0-L1",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1945,
+  "year_b": 1939,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-forum-cb0-L2",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1945,
+  "year_b": 1939,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-forum-cb0-L4",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1945,
+  "year_b": 1939,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-forum-cb0-L9",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1945,
+  "year_b": 1939,
+  "first_doc": "obituary"
+ },
+ {
+  "id": "obituary-vs-forum-cb1-L0",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1853,
+  "year_b": 1868,
+  "first_doc": "forum"
+ },
+ {
+  "id": "obituary-vs-forum-cb1-L1",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1853,
+  "year_b": 1868,
+  "first_doc": "forum"
+ },
+ {
+  "id": "obituary-vs-forum-cb1-L2",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1853,
+  "year_b": 1868,
+  "first_doc": "forum"
+ },
+ {
+  "id": "obituary-vs-forum-cb1-L4",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1853,
+  "year_b": 1868,
+  "first_doc": "forum"
+ },
+ {
+  "id": "obituary-vs-forum-cb1-L9",
+  "a": "obituary",
+  "b": "forum",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1853,
+  "year_b": 1868,
+  "first_doc": "forum"
+ },
+ {
+  "id": "bible-vs-wiki-cb0-L0",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1896,
+  "year_b": 1821,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-wiki-cb0-L1",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1896,
+  "year_b": 1821,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-wiki-cb0-L2",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1896,
+  "year_b": 1821,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-wiki-cb0-L4",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1896,
+  "year_b": 1821,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-wiki-cb0-L9",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1896,
+  "year_b": 1821,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-wiki-cb1-L0",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1802,
+  "year_b": 1844,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "bible-vs-wiki-cb1-L1",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1802,
+  "year_b": 1844,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "bible-vs-wiki-cb1-L2",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1802,
+  "year_b": 1844,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "bible-vs-wiki-cb1-L4",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1802,
+  "year_b": 1844,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "bible-vs-wiki-cb1-L9",
+  "a": "bible",
+  "b": "wiki",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1802,
+  "year_b": 1844,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "bible-vs-forum-cb0-L0",
+  "a": "bible",
+  "b": "forum",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1790,
+  "year_b": 1779,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-forum-cb0-L1",
+  "a": "bible",
+  "b": "forum",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1790,
+  "year_b": 1779,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-forum-cb0-L2",
+  "a": "bible",
+  "b": "forum",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1790,
+  "year_b": 1779,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-forum-cb0-L4",
+  "a": "bible",
+  "b": "forum",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1790,
+  "year_b": 1779,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-forum-cb0-L9",
+  "a": "bible",
+  "b": "forum",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1790,
+  "year_b": 1779,
+  "first_doc": "bible"
+ },
+ {
+  "id": "bible-vs-forum-cb1-L0",
+  "a": "bible",
+  "b": "forum",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1978,
+  "year_b": 1932,
+  "first_doc": "forum"
+ },
+ {
+  "id": "bible-vs-forum-cb1-L1",
+  "a": "bible",
+  "b": "forum",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1978,
+  "year_b": 1932,
+  "first_doc": "forum"
+ },
+ {
+  "id": "bible-vs-forum-cb1-L2",
+  "a": "bible",
+  "b": "forum",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1978,
+  "year_b": 1932,
+  "first_doc": "forum"
+ },
+ {
+  "id": "bible-vs-forum-cb1-L4",
+  "a": "bible",
+  "b": "forum",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1978,
+  "year_b": 1932,
+  "first_doc": "forum"
+ },
+ {
+  "id": "bible-vs-forum-cb1-L9",
+  "a": "bible",
+  "b": "forum",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1978,
+  "year_b": 1932,
+  "first_doc": "forum"
+ },
+ {
+  "id": "wiki-vs-forum-cb0-L0",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 0,
+  "lam": 0,
+  "year_a": 1735,
+  "year_b": 1752,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "wiki-vs-forum-cb0-L1",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 0,
+  "lam": 1,
+  "year_a": 1735,
+  "year_b": 1752,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "wiki-vs-forum-cb0-L2",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 0,
+  "lam": 2,
+  "year_a": 1735,
+  "year_b": 1752,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "wiki-vs-forum-cb0-L4",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 0,
+  "lam": 4,
+  "year_a": 1735,
+  "year_b": 1752,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "wiki-vs-forum-cb0-L9",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 0,
+  "lam": 9,
+  "year_a": 1735,
+  "year_b": 1752,
+  "first_doc": "wiki"
+ },
+ {
+  "id": "wiki-vs-forum-cb1-L0",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 1,
+  "lam": 0,
+  "year_a": 1786,
+  "year_b": 1790,
+  "first_doc": "forum"
+ },
+ {
+  "id": "wiki-vs-forum-cb1-L1",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 1,
+  "lam": 1,
+  "year_a": 1786,
+  "year_b": 1790,
+  "first_doc": "forum"
+ },
+ {
+  "id": "wiki-vs-forum-cb1-L2",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 1,
+  "lam": 2,
+  "year_a": 1786,
+  "year_b": 1790,
+  "first_doc": "forum"
+ },
+ {
+  "id": "wiki-vs-forum-cb1-L4",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 1,
+  "lam": 4,
+  "year_a": 1786,
+  "year_b": 1790,
+  "first_doc": "forum"
+ },
+ {
+  "id": "wiki-vs-forum-cb1-L9",
+  "a": "wiki",
+  "b": "forum",
+  "cb": 1,
+  "lam": 9,
+  "year_a": 1786,
+  "year_b": 1790,
+  "first_doc": "forum"
+ }
+]

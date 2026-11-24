@@ -1,0 +1,49 @@
+### Q21401824 suffix=1 05:03:06
+http=504 ok=False elapsed=68.0s
+ERR: upstream request timeout
+### Q21401824 suffix=3 05:04:18
+http=504 ok=False elapsed=65.3s
+ERR: upstream request timeout
+### Q17299517 suffix=1 05:05:27
+  HTTP 429 -> backing off 30s
+http=504 ok=False elapsed=65.2s
+ERR: upstream request timeout
+### Q19938912 suffix=1 05:07:07
+http=504 ok=False elapsed=65.2s
+ERR: upstream request timeout
+### Q19938912 suffix=2 05:08:17
+  HTTP 429 -> backing off 30s
+http=504 ok=False elapsed=66.1s
+ERR: upstream request timeout
+### Q36578 via P227 suffix=03 05:10:57
+http=504 ok=False elapsed=65.6s
+ERR: upstream request timeout
+### Q36578 via P227 suffix=14 05:12:07
+http=200 ok=True elapsed=39.9s
+{'rank': 'DeprecatedRank', 'n': '12', 'nWithReason': '5', 'nItems': '11'}
+{'rank': 'NormalRank', 'n': '11229', 'nWithReason': '0', 'nItems': '11222'}
+{'rank': 'PreferredRank', 'n': '348', 'nWithReason': '0', 'nItems': '348'}
+### Q36578 via P227 suffix=48 05:12:51
+http=200 ok=True elapsed=48.9s
+{'rank': 'NormalRank', 'n': '11144', 'nWithReason': '0', 'nItems': '11135'}
+{'rank': 'PreferredRank', 'n': '338', 'nWithReason': '0', 'nItems': '338'}
+{'rank': 'DeprecatedRank', 'n': '16', 'nWithReason': '0', 'nItems': '16'}
+### Q54919 via P214 suffix=03 05:13:45
+http=504 ok=False elapsed=65.4s
+ERR: upstream request timeout
+### Q54919 via P214 suffix=14 05:14:54
+http=504 ok=False elapsed=65.7s
+ERR: upstream request timeout
+### Q54919 via P214 suffix=25 05:16:04
+http=504 ok=False elapsed=66.3s
+ERR: upstream request timeout
+### Q54919 via P214 suffix=59 05:17:15
+http=504 ok=False elapsed=65.2s
+ERR: upstream request timeout
+### Q54919 via P214 suffix=61 05:18:24
+http=200 ok=True elapsed=58.6s
+{'rank': 'DeprecatedRank', 'n': '3', 'nWithReason': '2', 'nItems': '3'}
+{'rank': 'NormalRank', 'n': '501', 'nWithReason': '0', 'nItems': '501'}
+{'rank': 'PreferredRank', 'n': '34', 'nWithReason': '0', 'nItems': '34'}
+### Q54919 via P214 suffix=72 05:19:27
+STOPPED_EARLY (VIAF retry of 72 interrupted, 86 and 90 not retried: server consistently timing out)

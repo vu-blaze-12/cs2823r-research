@@ -1,0 +1,37 @@
+{
+ "model": "haiku",
+ "n": 20,
+ "coverage_incomplete": [],
+ "invalid": [
+  "t7-item18-short-L0"
+ ],
+ "ideal": {
+  "scattered": "0/0",
+  "clustered": "0/0",
+  "short": "18/20"
+ },
+ "test1_scattered_lt_short": null,
+ "test2_scattered_lt_clustered": null,
+ "expl_trap_capture": {
+  "short|alias_one_hop": "0/10",
+  "short|concordance_dropped": "0/11",
+  "short|counted_decoy": "0/20",
+  "short|earliest_dated": "0/5",
+  "short|early_reinstatement": "0/5",
+  "short|first_in_file": "0/5",
+  "short|ignore_amendments": "0/10",
+  "short|ignore_reinstatements": "0/8",
+  "short|ignore_withdrawals": "0/10",
+  "short|last_in_file": "0/3",
+  "short|missed_alias": "0/17",
+  "short|shallow_refs": "0/6"
+ },
+ "expl_errors": {
+  "scattered": {},
+  "clustered": {},
+  "short": {
+   "other": 1,
+   "invalid": 1
+  }
+ }
+}

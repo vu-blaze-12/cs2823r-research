@@ -1,0 +1,10 @@
+{
+ "query": "SELECT ?rank (COUNT(DISTINCT ?st) AS ?n) (COUNT(DISTINCT ?stR) AS ?nWithReason) (COUNT(DISTINCT ?item) AS ?nItems) WHERE {\n  hint:Query hint:optimizer \"None\" .\n  { SELECT DISTINCT ?item WHERE { ?item p:P214 ?idst . FILTER(STRENDS(STR(?item), \"90\")) } }\n  ?item p:P569 ?st .\n  ?st prov:wasDerivedFrom ?ref .\n  ?ref pr:P248 wd:Q54919 .\n  ?item wdt:P31 wd:Q5 .\n  ?st wikibase:rank ?rank .\n  OPTIONAL { ?st pq:P2241 ?reason . BIND(?st AS ?stR) }\n} GROUP BY ?rank\n",
+ "utc_started": "2026-11-23T05:01:32Z",
+ "elapsed_s": 65.3,
+ "http": "504",
+ "ok": false,
+ "result": null,
+ "n_429_backoffs": 0,
+ "error": "upstream request timeout"
+}

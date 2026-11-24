@@ -1,0 +1,26 @@
+{
+ "sonnet": {
+  "n_paired": 71,
+  "ideal_short": 70,
+  "ideal_long": 68,
+  "short_only_ideal": 2,
+  "long_only_ideal": 0,
+  "mcnemar_exact_p": 0.5,
+  "mean_regret_short": 0.0004,
+  "mean_regret_long": 0.0047,
+  "invalid_long": 0,
+  "distractor_capture": []
+ },
+ "haiku": {
+  "n_paired": 68,
+  "ideal_short": 60,
+  "ideal_long": 61,
+  "short_only_ideal": 7,
+  "long_only_ideal": 8,
+  "mcnemar_exact_p": 1.0,
+  "mean_regret_short": 0.3554,
+  "mean_regret_long": 0.172,
+  "invalid_long": 6,
+  "distractor_capture": []
+ }
+}

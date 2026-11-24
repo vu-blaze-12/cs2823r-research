@@ -1,0 +1,50 @@
+{
+ "model": "opus",
+ "n": 40,
+ "coverage_incomplete": [],
+ "invalid": [],
+ "ideal": {
+  "scattered": "20/20",
+  "clustered": "0/0",
+  "short": "20/20"
+ },
+ "test1_scattered_lt_short": {
+  "pairs": 20,
+  "short_only": 0,
+  "scattered_only": 0,
+  "p_one_sided": null
+ },
+ "test2_scattered_lt_clustered": {
+  "pairs": 0,
+  "clustered_only": 0,
+  "scattered_only": 0,
+  "p_one_sided": null
+ },
+ "expl_trap_capture": {
+  "scattered|counted_decoy": "0/20",
+  "scattered|counted_reprints": "0/5",
+  "scattered|earliest_dated": "0/9",
+  "scattered|first_in_file": "0/7",
+  "scattered|honoured_voided_notice": "0/6",
+  "scattered|ignore_amendments": "0/17",
+  "scattered|ignore_withdrawals": "0/14",
+  "scattered|last_in_file": "0/8",
+  "scattered|missed_alias": "0/18",
+  "scattered|shallow_refs": "0/10",
+  "short|counted_decoy": "0/20",
+  "short|counted_reprints": "0/5",
+  "short|earliest_dated": "0/9",
+  "short|first_in_file": "0/8",
+  "short|honoured_voided_notice": "0/6",
+  "short|ignore_amendments": "0/17",
+  "short|ignore_withdrawals": "0/14",
+  "short|last_in_file": "0/7",
+  "short|missed_alias": "0/18",
+  "short|shallow_refs": "0/10"
+ },
+ "expl_errors": {
+  "scattered": {},
+  "clustered": {},
+  "short": {}
+ }
+}

@@ -1,0 +1,1120 @@
+[
+ {
+  "a_star": 112,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 112
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 113
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 10
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 112
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 12
+   }
+  ],
+  "corrections": [
+   {
+    "target": 3,
+    "r": 0.8
+   },
+   {
+    "target": 4,
+    "r": 0.7
+   }
+  ],
+  "reprint_of": 1,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 110
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 110
+   }
+  ]
+ },
+ {
+  "a_star": 372,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 372
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 37
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 334
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 287
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 28
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 371
+   }
+  ],
+  "corrections": [
+   {
+    "target": 1,
+    "r": 0.7
+   },
+   {
+    "target": 0,
+    "r": 0.8
+   }
+  ],
+  "reprint_of": 3,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 385
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 385
+   }
+  ]
+ },
+ {
+  "a_star": 379,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 378
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 379
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 37
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 8
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 378
+   }
+  ],
+  "corrections": [
+   {
+    "target": 4,
+    "r": 0.9
+   },
+   {
+    "target": 0,
+    "r": 0.7
+   }
+  ],
+  "reprint_of": 0,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 378
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 377
+   }
+  ]
+ },
+ {
+  "a_star": 166,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 114
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 16
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 166
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 167
+   },
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 16
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 166
+   }
+  ],
+  "corrections": [
+   {
+    "target": 4,
+    "r": 0.9
+   },
+   {
+    "target": 5,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 3,
+  "n_reprints": 2,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 169
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 169
+   }
+  ]
+ },
+ {
+  "a_star": 183,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 155
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 30
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 183
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 235
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 18
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 217
+   }
+  ],
+  "corrections": [
+   {
+    "target": 2,
+    "r": 0.8
+   }
+  ],
+  "reprint_of": 0,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 270
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 270
+   }
+  ]
+ },
+ {
+  "a_star": 17,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 17
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 18
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 17
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 18
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 1
+   }
+  ],
+  "corrections": [
+   {
+    "target": 0,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 2,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 15
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 16
+   }
+  ]
+ },
+ {
+  "a_star": 149,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 149
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 14
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 148
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 148
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 149
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 149
+   }
+  ],
+  "corrections": [
+   {
+    "target": 1,
+    "r": 0.7
+   },
+   {
+    "target": 5,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 4,
+  "n_reprints": 2,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 150
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 149
+   }
+  ]
+ },
+ {
+  "a_star": 165,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 165
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 15
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 16
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 165
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 164
+   }
+  ],
+  "corrections": [
+   {
+    "target": 1,
+    "r": 0.8
+   },
+   {
+    "target": 3,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 0,
+  "n_reprints": 2,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 167
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 167
+   }
+  ]
+ },
+ {
+  "a_star": 141,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 141
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 130
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 13
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 2
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 141
+   }
+  ],
+  "corrections": [
+   {
+    "target": 4,
+    "r": 0.8
+   }
+  ],
+  "reprint_of": 4,
+  "n_reprints": 2,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 99
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 99
+   }
+  ]
+ },
+ {
+  "a_star": 329,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 328
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 329
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 17
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 213
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 329
+   }
+  ],
+  "corrections": [
+   {
+    "target": 4,
+    "r": 0.7
+   }
+  ],
+  "reprint_of": 2,
+  "n_reprints": 2,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 153
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 153
+   }
+  ]
+ },
+ {
+  "a_star": 392,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 393
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 393
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 1
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 52
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 19
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 39
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 392
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 65
+   }
+  ],
+  "corrections": [
+   {
+    "target": 0,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 1,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 396
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 395
+   }
+  ]
+ },
+ {
+  "a_star": 32,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 31
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 192
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 335
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 32
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 32
+   }
+  ],
+  "corrections": [
+   {
+    "target": 4,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 1,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 32
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 32
+   }
+  ]
+ },
+ {
+  "a_star": 212,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 212
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 272
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 212
+   },
+   {
+    "level": "decade",
+    "r": 0.8,
+    "claim": 21
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 212
+   }
+  ],
+  "corrections": [
+   {
+    "target": 4,
+    "r": 0.9
+   },
+   {
+    "target": 4,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 1,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 209
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 210
+   }
+  ]
+ },
+ {
+  "a_star": 274,
+  "sources": [
+   {
+    "level": "decade",
+    "r": 0.6,
+    "claim": 28
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 274
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 274
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 335
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 277
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 246
+   }
+  ],
+  "corrections": [
+   {
+    "target": 2,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 1,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 222
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 222
+   }
+  ]
+ },
+ {
+  "a_star": 36,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 245
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 3
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 33
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 4
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 36
+   }
+  ],
+  "corrections": [
+   {
+    "target": 4,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 0,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 385
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 386
+   }
+  ]
+ },
+ {
+  "a_star": 218,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 219
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 20
+   },
+   {
+    "level": "decade",
+    "r": 0.7,
+    "claim": 21
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 218
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 218
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 218
+   }
+  ],
+  "corrections": [
+   {
+    "target": 2,
+    "r": 0.8
+   },
+   {
+    "target": 3,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 3,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 220
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 219
+   }
+  ]
+ },
+ {
+  "a_star": 194,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 194
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 19
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 194
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 200
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 33
+   }
+  ],
+  "corrections": [
+   {
+    "target": 2,
+    "r": 0.8
+   },
+   {
+    "target": 2,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 3,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 274
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 274
+   }
+  ]
+ },
+ {
+  "a_star": 270,
+  "sources": [
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 26
+   },
+   {
+    "level": "decade",
+    "r": 0.3,
+    "claim": 27
+   },
+   {
+    "level": "year",
+    "r": 0.7,
+    "claim": 270
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 270
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 27
+   },
+   {
+    "level": "decade",
+    "r": 0.4,
+    "claim": 38
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 27
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 269
+   }
+  ],
+  "corrections": [
+   {
+    "target": 6,
+    "r": 0.9
+   },
+   {
+    "target": 2,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 1,
+  "n_reprints": 2,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 263
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 263
+   }
+  ]
+ },
+ {
+  "a_star": 59,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 58
+   },
+   {
+    "level": "year",
+    "r": 0.3,
+    "claim": 348
+   },
+   {
+    "level": "year",
+    "r": 0.5,
+    "claim": 80
+   },
+   {
+    "level": "decade",
+    "r": 0.5,
+    "claim": 5
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 6
+   },
+   {
+    "level": "decade",
+    "r": 0.9,
+    "claim": 5
+   }
+  ],
+  "corrections": [
+   {
+    "target": 2,
+    "r": 0.8
+   },
+   {
+    "target": 0,
+    "r": 0.8
+   }
+  ],
+  "reprint_of": 1,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 70
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 69
+   }
+  ]
+ },
+ {
+  "a_star": 369,
+  "sources": [
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 369
+   },
+   {
+    "level": "year",
+    "r": 0.4,
+    "claim": 351
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 368
+   },
+   {
+    "level": "year",
+    "r": 0.6,
+    "claim": 25
+   },
+   {
+    "level": "decade",
+    "r": 0.7,
+    "claim": 36
+   },
+   {
+    "level": "year",
+    "r": 0.8,
+    "claim": 369
+   }
+  ],
+  "corrections": [
+   {
+    "target": 5,
+    "r": 0.8
+   },
+   {
+    "target": 3,
+    "r": 0.9
+   }
+  ],
+  "reprint_of": 1,
+  "n_reprints": 3,
+  "namesakes": [
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 367
+   },
+   {
+    "level": "year",
+    "r": 0.9,
+    "claim": 366
+   }
+  ]
+ }
+]

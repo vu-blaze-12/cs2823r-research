@@ -1,0 +1,34 @@
+{
+ "n_rows": 450,
+ "memorized": 12,
+ "test1_accuracy": {
+  "n": 61,
+  "model": 46,
+  "rule": 44,
+  "rule_only": 12,
+  "model_only": 14,
+  "mcnemar_one_sided_p": 0.7214
+ },
+ "test2_agreement": {
+  "agree": 35,
+  "n": 61,
+  "binom_one_sided_p": 0.1528
+ },
+ "descriptive": {
+  "docs_L0": {
+   "accepted": 70,
+   "cover": 54,
+   "invalid": 4,
+   "deprecated": 21,
+   "other": 1
+  },
+  "docs_L4": {
+   "cover": 126,
+   "invalid": 3,
+   "accepted": 18,
+   "other": 1,
+   "deprecated": 2
+  },
+  "backoff_L4": 126
+ }
+}

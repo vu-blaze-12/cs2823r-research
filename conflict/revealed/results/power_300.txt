@@ -1,0 +1,2 @@
+ideal                    regret=0.0000 charitable=0.0000 free=0.0000 | detected: charitable=0.00 free=0.00
+tempered_T3              regret=0.0686 charitable=0.0000 free=0.0000 | detected: charitable=0.00 free=0.00
