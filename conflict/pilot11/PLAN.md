@@ -107,3 +107,14 @@ Written 2026-11-24, before any Pilot 11 response was collected.
 - None of the three models' confidence tracks the editorial track record of the cited sources, yet all three discriminate the accepted value.
 - So they rely on other cues, such as source-type prestige or chronological plausibility. This is consistent with Pilot 9, where model and rule were equally accurate but agreed on only 35/61 items.
 - The two signals are complementary. Whether combining them beats both would need a larger sample.
+
+## Exploratory (review response, 2026-11-24): slope differences between models (`slope_diff.py`)
+Paired person-cluster bootstrap on the verbal arm:
+
+| Difference | Estimate | 95% CI |
+|---|---|---|
+| Sonnet − Haiku | +0.23 | [−2.44, +0.72] |
+| Opus − Sonnet | +0.14 | [−1.26, +1.32] |
+| Opus − Haiku | +0.37 | [−3.03, +1.51] |
+
+No difference is detected, but the CIs are wide. The paper says "each model is underconfident; no between-model difference detected", not "equally underconfident".

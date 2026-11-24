@@ -19,4 +19,4 @@ In Pilots 1 and 3, Sonnet's misses sit at small decision margins (exploratory, `
 ## Result (recorded after analysis)
 - **Not supported.** Logistic slope −0.205, 95% CI [−1.94, 1.00].
 - **Ideal rate by band:** 29/30, 28/30, 29/30, 28/30.
-- **Misses:** 7 in total, of which 2 are invalid (unparseable) answers.
+- **Misses:** 6 in total (114/120 ideal), of which 2 are invalid (unparseable) answers. *(Corrected 2026-11-24: earlier text said 7.)*
