@@ -304,6 +304,13 @@ The ladder is not monotone in every cell: on Tier 6 short, Haiku's valid answers
 \section{Gold-free tools in simulation}
 On simulated policies (150 items $\times$ 21-problem batteries) the tools give no false positives; charitable regret detects $\lambda$-coarsening heuristics on 96\% of items; $\varepsilon^*$ detects noise-like incoherence (93\%) but not structured heuristics (3\%); and the blind spots predicted by Proposition~\ref{prop:ident}---overconfidence and $\lambda$-blindness---appear as predicted.
 
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\linewidth]{../figs/ladder.png}
+\caption{The bound ladder on simulated policies (150 items $\times$ 21-problem batteries). True regret $\ge$ charitable regret $\ge \varepsilon^*$. Labels give each gold-free bound's detection rate. Overconfidence (tempering) is invisible to both bounds, as Proposition~7(a) predicts. Coarsening with $\lambda$ is caught by charitable regret but not by $\varepsilon^*$. Noise is caught by both.}
+\label{fig:ladder}
+\end{figure}
+
 \section{Research hygiene: errata and deviations}
 \label{app:hygiene}
 Every experiment was pre-registered. \textbf{Failed replications:} the margin effect, and ``chance once memory is removed'' (\S5). \textbf{Errata:} (1)~a mislabelled long-context trap: the Tier 3 ``positional amendment'' trap was computed from the generator's list order, not the file's line order; recomputed from the files it captures 0/13 rather than 4/15, and the ``last-in-file'' error-mechanism claim was withdrawn (all confirmatory tests used only the ideal rate and are unaffected); (2)~a Bradley--Terry winner definition, caught by reading transcripts and fixed before reporting; (3)~a hardcoded $\lambda$ set in a Tier 3 analysis script. \textbf{Deviations:} a response-channel change; crash top-ups; a misrouted relay prompt caught by the byte-identity audit; usage-limit interruptions handled by re-queuing prompts without a completed transcript; one subject launch blocked by the session's permission classifier and recorded as missing; and one test amended before data because simulation showed discretisation bias.

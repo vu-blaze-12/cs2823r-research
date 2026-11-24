@@ -38,7 +38,7 @@ When documents conflict, the right answer is the most specific claim the evidenc
 
 ## Figures
 1. **λ-path hull.** Points (p_N, u_N) with the hull path, illustrating the "1957 → 1960s" jump.
-2. **Bound ladder.** True / charitable / ε* for the simulated policies (power table) and for the models.
+2. **Bound ladder** (`figs/ladder.png`, `fig_ladder.py`; done, Appendix B). True ≥ charitable ≥ ε* on simulated policies, with detection rates. A ladder for the real models still needs batteries with stated gold.
 3. **Copies vs independent corroboration** (`figs/copies.png`, `fig_copies.py`; done). (a) Rate at which answers move toward the repeated claim, by arm. (b) Charitable regret vs assumed weight; the revealed weight is ≈ 0 for copies (normative 0) and ≈ 0–0.25 for independent papers (normative 1).
 4. **Revealed credibility matrix** (`figs/credibility.png`, `fig_credibility.py`; done). Pairwise revealed P(row right), ordered but compressed (max 0.88). The Bradley–Terry magnitudes are degenerate under perfect separation, so the matrix is shown instead. The human comparison still needs the survey.
 5. **Complexity, reading and margin curves.** Pilots 3, 5 and 6, all flat at the frontier, with Haiku for contrast.
