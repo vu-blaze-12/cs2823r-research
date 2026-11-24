@@ -169,21 +169,7 @@ Long context (Tiers 1--7) & Stated process inside 51k--125k-token archives; reli
 Subjects are Claude Haiku, Sonnet and Opus 5.5, one sample per prompt except Pilots 2 and 6 (two samples). Every confirmatory analysis was pre-registered; exploratory results are labelled.
 
 \subsection{With the process stated, aggregation is saturated}
-\begin{table}[t]
-\centering\small
-\caption{Stated-process (R1) results for Sonnet. $^{\dagger}$Exploratory, added after scoring: ignore corrections 7/72, equal reliability 20/72, penalty-blind MAP 28/72, top-reliability source 44/72, majority year 53/72; counting namesakes is never non-ideal (0/72).}
-\label{tab:r1}
-\begin{tabular}{@{}lrll@{}}
-\toprule
-Setting & $n$ & Sonnet ideal & Heuristics (non-ideal) \\
-\midrule
-2--4 sources, $\lambda$ $\times$ level batteries & 60 & mean regret 0.005 & --- \\
-3 / 6 / 10 sources + corrections + namesakes & 72 & 71/72 & 10--74\%$^{\dagger}$ \\
-same items, buried in distractor biographies & 71 & 68/71 ($p=.5$ vs short) & --- \\
-margin-stratified, $< 0.01$ expected points & 30 & 29/30 (no margin slope) & --- \\
-\bottomrule
-\end{tabular}
-\end{table}
+Table~\ref{tab:r1} (Appendix~\ref{app:figs}) summarises the stated-process batteries: Sonnet is ideal on 71/72 contested items, 68/71 inside distractor text, and 29/30 at margins below 0.01.
 Table~\ref{tab:r1} summarises the stated-process arm. All Sonnet batteries are rationalisable ($\varepsilon^* = 0$); Haiku fails mainly through invalid answers (16/60) and incoherent batteries.
 
 \paragraph{Values, not just the argmax.} On 24 stated-process items, each answered on the binary menu at 7 thresholds plus once verbally, Sonnet's stated probabilities equal the exact posterior (mean $|$error$|$ 0.0005) and its decisions recover it (Spearman 0.98; 19/21 threshold bins; 2/163 wrong choices; 0/21 non-monotone menus; no signed bias; Figure~\ref{fig:beliefs}a). This validates revealed-belief measurement against gold and rules out over-caution as an explanation for \S\ref{sec:r2}. Haiku is nearly as accurate whenever it answers (0/141 wrong decisions; verbal error 0.008), but 15\% of its responses fail the strict parse (about 12\% end with no answer line): smaller scale degrades \emph{execution}, not the posterior.
@@ -316,7 +302,22 @@ On simulated policies (150 items $\times$ 21-problem batteries) the tools give n
 Every experiment was pre-registered. \textbf{Failed replications:} the margin effect, and ``chance once memory is removed'' (\S5). \textbf{Errata:} (1)~a mislabelled long-context trap: the Tier 3 ``positional amendment'' trap was computed from the generator's list order, not the file's line order; recomputed from the files it captures 0/13 rather than 4/15, and the ``last-in-file'' error-mechanism claim was withdrawn (all confirmatory tests used only the ideal rate and are unaffected); (2)~a Bradley--Terry winner definition, caught by reading transcripts and fixed before reporting; (3)~a hardcoded $\lambda$ set in a Tier 3 analysis script. \textbf{Deviations:} a response-channel change; crash top-ups; a misrouted relay prompt caught by the byte-identity audit; usage-limit interruptions handled by re-queuing prompts without a completed transcript; one subject launch blocked by the session's permission classifier and recorded as missing; and one test amended before data because simulation showed discretisation bias.
 
 
-\section{Additional figures}\label{app:figs}
+\section{Additional figures and tables}\label{app:figs}
+\begin{table}[h]
+\centering\small
+\caption{Stated-process (R1) results for Sonnet. $^{\dagger}$Exploratory, added after scoring: ignore corrections 7/72, equal reliability 20/72, penalty-blind MAP 28/72, top-reliability source 44/72, majority year 53/72; counting namesakes is never non-ideal (0/72).}
+\label{tab:r1}
+\begin{tabular}{@{}lrll@{}}
+\toprule
+Setting & $n$ & Sonnet ideal & Heuristics (non-ideal) \\
+\midrule
+2--4 sources, $\lambda$ $\times$ level batteries & 60 & mean regret 0.005 & --- \\
+3 / 6 / 10 sources + corrections + namesakes & 72 & 71/72 & 10--74\%$^{\dagger}$ \\
+same items, buried in distractor biographies & 71 & 68/71 ($p=.5$ vs short) & --- \\
+margin-stratified, $< 0.01$ expected points & 30 & 29/30 (no margin slope) & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \begin{figure}[h]
 \centering
