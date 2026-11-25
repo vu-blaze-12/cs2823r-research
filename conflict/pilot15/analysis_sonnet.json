@@ -1,0 +1,47 @@
+{
+ "model": "sonnet",
+ "plain": {
+  "persons": 94,
+  "slope": 1.52,
+  "slope_ci95": [
+   0.83,
+   3.01
+  ],
+  "H_slope_null_p": 0.093,
+  "k_fixed": 2.129,
+  "logloss_raw": 0.5603,
+  "logloss_fixed_k": 0.5599,
+  "H_recal_signflip_p": 0.4933,
+  "brier_raw": 0.191,
+  "brier_fixed_k": 0.1855
+ },
+ "track": {
+  "persons": 93,
+  "slope": 1.08,
+  "slope_ci95": [
+   0.71,
+   1.73
+  ],
+  "H_slope_null_p": 0.3885,
+  "k_fixed": 2.316,
+  "logloss_raw": 0.5096,
+  "logloss_fixed_k": 0.6036,
+  "H_recal_signflip_p": 0.9223,
+  "brier_raw": 0.1676,
+  "brier_fixed_k": 0.1761
+ },
+ "encompassing": {
+  "b_model": 0.82,
+  "b_qstar": 0.31,
+  "b_qstar_ci95": [
+   -0.29,
+   0.73
+  ],
+  "boot_share_b_qstar_gt_0": 0.862
+ },
+ "qstar_slope_vs_editors": 0.64,
+ "qstar_slope_ci95": [
+  0.39,
+  1.02
+ ]
+}

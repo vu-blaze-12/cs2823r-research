@@ -49,3 +49,43 @@ All of this was found on the same 40 persons. This pilot tests it on fresh perso
 - If test 1 holds but test 2 fails, the compression replicates but its size is not stable enough to correct with a fixed factor.
 
 `analyze.py` was written before data and dry-run only on simulated responses.
+
+## Results: Sonnet (analysis run once, 2026-11-25, after Sonnet collection was complete; Opus still collecting)
+- Coverage: 380/380 transcripts, 0 duplicates, 0 audit failures. 3 parse failures, counted as missing. Persons with both claims: plain 94, track 93.
+
+| Condition | Slope [95% CI] | Test 1 p | Log loss raw → fixed k | Test 2 p |
+|---|---|---|---|---|
+| plain | 1.52 [0.83, 3.01] | .093 | 0.560 → 0.560 | .49 |
+| track | 1.08 [0.71, 1.73] | .39 | 0.510 → 0.604 (worse) | .92 |
+
+- **Neither confirmatory test holds for Sonnet. The compression does not replicate out of sample, and the fixed stretch does not transfer.**
+- Secondary (track condition):
+  - q\* slope vs editors is 0.64 [0.39, 1.02]. Prediction (CI includes 1) held, barely.
+  - Encompassing: b2 = 0.31 [−0.29, 0.73]. Prediction (CI includes 0 or lies below it) held, but the point estimate is now positive.
+
+## Results: Opus, and the study overall (analysis run once, after Opus collection was complete)
+- Coverage: 380/380, 0 duplicates, 0 audit failures, 0 parse failures. 95 persons in each condition.
+
+| Condition | Slope [95% CI] | Test 1 p | Log loss raw → fixed k | Test 2 p |
+|---|---|---|---|---|
+| plain | 2.37 [1.46, 4.07] | .0015 | 0.480 → 0.424 | .056 |
+| track | 1.38 [0.94, 2.13] | .074 | 0.439 → 0.465 (worse) | .70 |
+
+- Secondary (track condition):
+  - q\* slope 0.66 [0.42, 1.06]. Prediction held.
+  - Encompassing b2 = 0.07 [−0.77, 0.54]. Prediction held.
+- **Holm over the 8 tests:** only Opus plain test 1 survives (adjusted p = .012). Every other test has adjusted p ≥ .39.
+
+**Interpretation, using the rules fixed in advance.**
+1. Without provenance statistics, Opus's compression replicates out of sample at nearly the same size (2.41 → 2.37). Sonnet's does not reach significance on the fresh sample (1.52, p = .093).
+2. **With track records stated, the compression largely disappears on fresh persons** (Sonnet 1.08, Opus 1.38, neither significant). The earlier claim that "track records leave the underconfidence unchanged", which rested on the original 40 persons, does **not** replicate.
+3. A fixed stretch learned on the old 40 does not transfer to the new persons in any of the four conditions. The "pure scale" claim therefore holds only in the weak sense that q\* adds no information beyond the model (both models). A stable correction factor is not supported.
+
+**Exploratory pooled estimates over all 135 persons** (`pooled.py`, `pooled.json`). These are not independent of the discovery sample.
+
+| | Plain | Track |
+|---|---|---|
+| Sonnet | 1.69 [1.10, 2.77] | 1.29 [0.91, 1.91] |
+| Opus | 2.38 [1.69, 3.64] | 1.53 [1.15, 2.17] |
+
+- The original 40 persons happened to show larger compression with track records (2.3) than the population does.

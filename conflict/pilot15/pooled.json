@@ -1,0 +1,102 @@
+{
+ "sonnet/plain/old40": {
+  "n": 40,
+  "slope": 2.13,
+  "ci95": [
+   1.42,
+   3.7
+  ]
+ },
+ "sonnet/plain/fresh95": {
+  "n": 94,
+  "slope": 1.52,
+  "ci95": [
+   0.83,
+   3.01
+  ]
+ },
+ "sonnet/plain/pooled": {
+  "n": 134,
+  "slope": 1.69,
+  "ci95": [
+   1.1,
+   2.77
+  ],
+  "null_p": 0.0185
+ },
+ "sonnet/track/old40": {
+  "n": 39,
+  "slope": 2.31,
+  "ci95": [
+   1.61,
+   4.27
+  ]
+ },
+ "sonnet/track/fresh95": {
+  "n": 93,
+  "slope": 1.08,
+  "ci95": [
+   0.71,
+   1.73
+  ]
+ },
+ "sonnet/track/pooled": {
+  "n": 132,
+  "slope": 1.29,
+  "ci95": [
+   0.91,
+   1.91
+  ],
+  "null_p": 0.09125
+ },
+ "opus/plain/old40": {
+  "n": 40,
+  "slope": 2.41,
+  "ci95": [
+   1.61,
+   4.44
+  ]
+ },
+ "opus/plain/fresh95": {
+  "n": 95,
+  "slope": 2.37,
+  "ci95": [
+   1.46,
+   4.07
+  ]
+ },
+ "opus/plain/pooled": {
+  "n": 135,
+  "slope": 2.38,
+  "ci95": [
+   1.69,
+   3.64
+  ],
+  "null_p": 0.0
+ },
+ "opus/track/old40": {
+  "n": 40,
+  "slope": 2.25,
+  "ci95": [
+   1.57,
+   5.3
+  ]
+ },
+ "opus/track/fresh95": {
+  "n": 95,
+  "slope": 1.38,
+  "ci95": [
+   0.94,
+   2.13
+  ]
+ },
+ "opus/track/pooled": {
+  "n": 135,
+  "slope": 1.53,
+  "ci95": [
+   1.15,
+   2.17
+  ],
+  "null_p": 0.01025
+ }
+}

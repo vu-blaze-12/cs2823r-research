@@ -42,6 +42,14 @@ T = [  # (experiment, test, p, source)
  ("Tier 6", "scattered < clustered (Haiku)", 0.1445, "longctx/PLAN6.md"),
  ("Tier 6b", "Opus > Sonnet, short", 0.0156, "longctx/PLAN6.md"),
  ("Tier 8", "replication: scattered < clustered (Haiku)", 0.05388, "longctx/PLAN8.md"),
+ ("Pilot 15", "slope > 1, plain (Sonnet)", 0.093, "pilot15/PLAN.md"),
+ ("Pilot 15", "fixed-k recal., plain (Sonnet)", 0.4933, "pilot15/PLAN.md"),
+ ("Pilot 15", "slope > 1, track (Sonnet)", 0.3885, "pilot15/PLAN.md"),
+ ("Pilot 15", "fixed-k recal., track (Sonnet)", 0.9223, "pilot15/PLAN.md"),
+ ("Pilot 15", "slope > 1, plain (Opus)", 0.0015, "pilot15/PLAN.md"),
+ ("Pilot 15", "fixed-k recal., plain (Opus)", 0.0563, "pilot15/PLAN.md"),
+ ("Pilot 15", "slope > 1, track (Opus)", 0.07375, "pilot15/PLAN.md"),
+ ("Pilot 15", "fixed-k recal., track (Opus)", 0.7028, "pilot15/PLAN.md"),
 ]
 p = np.array([t[2] for t in T]); m = len(p); order = np.argsort(p)
 adj = np.empty(m); run = 0
