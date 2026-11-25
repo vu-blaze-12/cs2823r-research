@@ -34,3 +34,26 @@ Ideal rates per stratum and per model are reported descriptively.
 - `analyze.py`, written before data, scores an excluded prompt as non-ideal. That remains the primary analysis; it is conservative for Opus.
 - **Added now, before analysis:** a sensitivity analysis that drops audit-failed prompts from that model's comparisons (paired comparisons use only prompts both sides answered validly).
 - Tool use on a "think as much as you need" prompt is itself reported as a finding.
+
+## Results (analysis run once, after collection was complete)
+- **Coverage.**
+  - Haiku: 180/180; 3 audit failures, 13 invalid answers.
+  - Sonnet: 360/360 (1 mis-copied prompt re-run); 0 audit failures; 6 invalid (think).
+  - Opus: 180/180; 30 audit failures (Bash), 0 invalid.
+- Best heuristic: ignore-corrections, 146/180.
+
+| | Ideal (primary: audit failures count as non-ideal) | T1 vs best heuristic | By stratum: corrections / namesakes / reliability | Sensitivity (valid answers only) |
+|---|---|---|---|---|
+| Haiku | 153/180 (85%) | 26 vs 19, p = .19 | 47 / 50 / 56 of 60 | 153/177; 26 vs 17, p = .11 |
+| **Sonnet** | **170/180 (94%)** | **34 vs 10, p = .0002** | **60 / 56 / 54** | same |
+| Opus | 149/180 (83%) | 25 vs 22, p = .39 | 42 / 59 / 48 | **149/150 (99%)**; 25 vs 1, p = 4e-7 |
+| Sonnet fast (no reasoning) | 161/180 (89%) | — | — | — |
+
+- **T2:** Sonnet think beats fast, 15 vs 6, p = .039.
+- **Holm over the 4 tests:** only Sonnet's T1 survives (adjusted .0008). T2 is adjusted to .12.
+
+**Interpretation, using the rules fixed in advance.**
+- **For Sonnet, "aggregation is not the bottleneck" holds on items that exercise every feature:** 94% ideal, and every correction-pivotal item right.
+- **Opus** is ideal on 149/150 of its tool-free answers. In 17% of transcripts it wrote code to compute the posterior. The primary test (tool use scored as failure) is therefore not supported; the pre-specified sensitivity analysis strongly is.
+- **Haiku** is not better than the best heuristic and is weakest on correction-pivotal items (47/60). Aggregation *is* a bottleneck at small scale.
+- **Without reasoning,** Sonnet still reaches 89%. Reasoning helps modestly (not significant after Holm).

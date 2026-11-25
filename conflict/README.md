@@ -23,11 +23,11 @@ When documents disagree, the best answer is usually neither "the" answer nor a r
 - **Binary menus.** A menu {N, ABSTAIN} swept over λ elicits p_N from decisions alone.
 
 ## Main results
-Every confirmatory test was pre-registered (80 tests; Holm-corrected table in the paper). Exploratory results are labelled. Gold is exact unless marked as a proxy.
+Every confirmatory test was pre-registered (84 tests; Holm-corrected table in the paper). Exploratory results are labelled. Gold is exact unless marked as a proxy.
 
 | | Finding | Key numbers |
 |---|---|---|
-| **Aggregation** | With the evidence process stated, Sonnet is Bayes-optimal | 71/72 contested items; heuristics miss 10–74% |
+| **Aggregation** | With the evidence process stated, Sonnet is Bayes-optimal, also on items where corrections, namesakes and reliabilities are pivotal (Pilot 22) | 71/72 contested items; pivotal items: Sonnet 94% (all 60 correction-pivotal), Opus 149/150 tool-free, Haiku 85% (≈ heuristic) |
 | **Beliefs from decisions** | Menu decisions recover the exact posterior; stated probabilities are exact | ρ = 0.98, 0/21 inconsistent menus; verbal error 0.0005. Validated against gold. **Without a stated posterior (Pilot 21), menus still reveal the known closed-world bias (28 vs 1, 32 vs 0 above exact; ρ = 0.95), slightly more cautiously than words** |
 | **Source assumptions** | Unstated credibility is ordered but compressed. Copies are ignored; independent corroboration is discounted | parish > registry > Bible ≈ obituary > wiki > forum, max 0.88; copies 0/48; revealed weight on independent papers ≈ 0–0.25 |
 | **Real Wikidata conflicts** (proxy: editors) | All three models favour the editor-accepted value. Sonnet's and Opus's probabilities are compressed relative to editors (Haiku's CI includes 1). Because editors commit to one value, the slope needs an exact-gold check (Prop. 9). **For P(editors kept X), which has exact gold, Opus is compressed in every pre-registered test, in words and in bets, including on 131 fresh persons no model can recall.** Sonnet and Haiku are not significantly compressed, but the **pre-registered test that Opus differs from them failed** (Pilot 19). Its own calibration record halves Opus's compression; a stated log scoring rule does not detectably change it | Editor question: Opus 2.97 (135 persons), **1.59 [1.09, 2.36] on 131 fresh unmemorized persons** (p = .01); bets 1.77 (p = .017). Sonnet 1.18 / 1.34, Haiku 1.20 / 1.04 (n.s.). Opus − Sonnet +0.24 [−0.26, +0.78] (n.s.). Feedback: 3.19 → 1.65 (p < .001). **Memory controls (Pilot 20):** anonymised names → Opus 2.44 [1.77, 3.41], accuracy unchanged (80% vs 79%); with years swapped, Opus follows the documents for 87/127 |

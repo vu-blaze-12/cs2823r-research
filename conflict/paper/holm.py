@@ -82,6 +82,10 @@ T = [  # (experiment, test, p, source)
  ("Pilot 21", "said vs done offset (Sonnet)", 0.0004883, "pilot21/PLAN.md"),
  ("Pilot 21", "menus show closed-world bias (Opus)", 2.328e-10, "pilot21/PLAN.md"),
  ("Pilot 21", "said vs done offset (Opus)", 0.03088, "pilot21/PLAN.md"),
+ ("Pilot 22", "pivotal items: Haiku > best heuristic", 0.1856, "pilot22/PLAN.md"),
+ ("Pilot 22", "pivotal items: Sonnet > best heuristic", 0.0001941, "pilot22/PLAN.md"),
+ ("Pilot 22", "pivotal items: Opus > best heuristic", 0.3854, "pilot22/PLAN.md"),
+ ("Pilot 22", "Sonnet think > fast", 0.03918, "pilot22/PLAN.md"),
 ]
 p = np.array([t[2] for t in T]); m = len(p); order = np.argsort(p)
 adj = np.empty(m); run = 0
