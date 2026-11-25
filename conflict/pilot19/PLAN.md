@@ -36,3 +36,11 @@ The Opus − Haiku gap is exploratory.
 - Tests 1–3 significant: "only Opus is compressed about editors' decisions" becomes a confirmatory, replicated claim on fresh persons.
 - Test 4 significant: "Opus is more accurate than Sonnet without being correspondingly more confident" is confirmed.
 - Any failure is reported as a failed replication in §5.5.
+
+## Stage 1 result and deviation (recorded before stage 2 was launched)
+- Coverage: 160/160 transcripts per model.
+- **Deviation:** **Haiku called WebSearch in 135/160 closed-book transcripts.** The audit excludes these, so Haiku's memorization screen covers only 25 persons. They were not re-run: the protocol does not retry, and re-runs would likely search again.
+  - Sonnet and Opus had 0 audit failures. Haiku used no tools in Pilot 16's editor question, where documents are supplied.
+  - Consequence: persons Haiku knows may remain in stage 2. Haiku knew 2 of its 25 valid answers.
+- **Known closed-book:** Opus 26, Sonnet 14, Haiku 2 (of 25 valid); known by any model: 29. **Kept: 131 persons (262 editor prompts per model).**
+- Parse failures (counted as not known): Haiku 6, Sonnet 8+, Opus 0.
