@@ -1,0 +1,19 @@
+{
+ "persons": 94,
+ "sonnet": {
+  "gap": 0.095,
+  "hit": 0.756,
+  "conf": 0.661
+ },
+ "opus": {
+  "gap": 0.157,
+  "hit": 0.843,
+  "conf": 0.685
+ },
+ "opus_minus_sonnet_gap": 0.062,
+ "ci95": [
+  -0.019,
+  0.148
+ ],
+ "p_two_sided": 0.1315
+}

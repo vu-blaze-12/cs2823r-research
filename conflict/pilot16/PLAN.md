@@ -78,3 +78,16 @@ Hit rate = share of persons where the favoured side is the kept value. Confidenc
 - When Opus states 0.65–0.8, it is right in 51/54 cases (94%).
 - Opus is no more timid than the smaller models; its probabilities are more extreme (median |p − 0.5| = 0.20 vs 0.12–0.15).
 - **Reading.** Its accuracy rose by about 14 pp over Sonnet and Haiku, while its confidence rose by only 2–4 pp. Scale bought accuracy without matching confidence.
+
+**Prediction for a secondary check, written before computing it** (2026-11-25).
+- On Pilot 15 "plain" (the truth question, 95 fresh persons, data already collected but never analysed this way), Opus's hit − confidence gap will exceed Sonnet's.
+- Test: person-bootstrap CI of the difference in gaps, two-sided; reported whatever the result.
+- Pilot 15 has no Haiku arm. This is a check on existing data, not a new pre-registered experiment.
+- **Result of the secondary check** (`conf_vs_acc_p15.py`, 94 persons):
+
+  | | Hit rate | Confidence | Gap |
+  |---|---|---|---|
+  | Opus | 84.3% | 68.5% | +15.7 pp |
+  | Sonnet | 75.6% | 66.1% | +9.5 pp |
+
+  - Opus − Sonnet gap: +6.2 pp [−1.9, +14.8], p = .13. The direction holds and Opus's gap is the same size as on the editor question, but the difference between models is **not significant** on the truth question. There, Sonnet also shows a positive gap, consistent with its truth-question slope of 1.52.
