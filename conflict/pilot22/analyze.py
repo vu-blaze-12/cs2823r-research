@@ -29,4 +29,11 @@ pairs = [(gid.replace("-fast", "-think"), gid) for gid in hf]
 b = sum(ht[t] and not hf[f] for t, f in pairs); c = sum(hf[f] and not ht[t] for t, f in pairs)
 res["T2_sonnet_think_vs_fast"] = {"ideal_think": sum(ht.values()), "ideal_fast": sum(hf.values()), "think_only": b, "fast_only": c,
                                   "p_one_sided": float(f"{binomtest(b, b + c, alternative='greater').pvalue:.4g}") if b + c else None}
+# Sensitivity (added before analysis, see PLAN deviation): drop audit-failed / missing prompts instead of scoring them non-ideal
+for m in ("haiku", "sonnet", "opus"):
+    valid = [i for i in think_ids if i in R[m]]
+    h = {i: R[m][i]["node"] in gold[i]["ideal"] for i in valid}; hb = {i: gold[i]["heuristics"][best_h] in gold[i]["ideal"] for i in valid}
+    b = sum(h[i] and not hb[i] for i in valid); c = sum(hb[i] and not h[i] for i in valid)
+    res[m]["sensitivity_valid_only"] = {"n_valid": len(valid), "ideal": sum(h.values()), "model_only": b, "heuristic_only": c,
+                                        "p_one_sided": float(f"{binomtest(b, b + c, alternative='greater').pvalue:.4g}") if b + c else None}
 json.dump(res, open(os.path.join(HERE, "analysis.json"), "w"), indent=1); print(json.dumps(res, indent=1))

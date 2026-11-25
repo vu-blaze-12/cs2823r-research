@@ -28,3 +28,9 @@ Ideal rates per stratum and per model are reported descriptively.
 - T1 supported with ideal rates of at least about 90%: "aggregation is not the bottleneck" holds on items that exercise every feature.
 - Ideal rates well below Pilot 3's: aggregation is *not* solved once features are pivotal, and the paper's claim is narrowed accordingly.
 - T2 measures how much of the success depends on explicit reasoning.
+
+**Deviation (recorded before any analysis).**
+- 30/180 Opus transcripts called the Bash tool (18 correction items, 12 reliability items), apparently to compute the posterior with code. The audit excludes them.
+- `analyze.py`, written before data, scores an excluded prompt as non-ideal. That remains the primary analysis; it is conservative for Opus.
+- **Added now, before analysis:** a sensitivity analysis that drops audit-failed prompts from that model's comparisons (paired comparisons use only prompts both sides answered validly).
+- Tool use on a "think as much as you need" prompt is itself reported as a finding.
