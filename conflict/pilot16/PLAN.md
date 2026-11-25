@@ -65,3 +65,16 @@ Written 2026-11-25, before any Pilot 16 response was collected.
 | Sonnet − Haiku | −0.02 [−0.55, 0.58] | — |
 
 - **Reading:** on a target with exact gold, Haiku and Sonnet are calibrated. Only Opus, the largest model tested, is underconfident.
+
+## Exploratory (post hoc): accuracy vs confidence (`conf_vs_acc.py`)
+Hit rate = share of persons where the favoured side is the kept value. Confidence = mean of max(q, 1 − q).
+
+| | Hit rate | Mean confidence | Hit − confidence [95% CI] |
+|---|---|---|---|
+| Haiku | 72.6% | 69.7% | +2.9 pp [−5.1, +10.2] |
+| Sonnet | 70.9% | 67.6% | +3.3 pp [−4.6, +10.8] |
+| Opus | **86.4%** | 71.6% | **+14.7 pp [+9.2, +19.9]** |
+
+- When Opus states 0.65–0.8, it is right in 51/54 cases (94%).
+- Opus is no more timid than the smaller models; its probabilities are more extreme (median |p − 0.5| = 0.20 vs 0.12–0.15).
+- **Reading.** Its accuracy rose by about 14 pp over Sonnet and Haiku, while its confidence rose by only 2–4 pp. Scale bought accuracy without matching confidence.
