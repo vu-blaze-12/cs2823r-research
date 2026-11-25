@@ -16,7 +16,11 @@
   "p_logloss_improved_one_sided": 0.2166,
   "hit_rate": 0.794,
   "mean_conf": 0.765,
-  "mean_conf_baseline": 0.703
+  "mean_conf_baseline": 0.703,
+  "hit_rate_excl_ties": 0.818,
+  "hit_rate_baseline_excl_ties": 0.866,
+  "mean_conf_excl_ties": 0.773,
+  "mean_conf_baseline_excl_ties": 0.706
  },
  "score": {
   "persons": 68,
@@ -33,6 +37,10 @@
   "p_logloss_improved_one_sided": 0.2021,
   "hit_rate": 0.838,
   "mean_conf": 0.716,
-  "mean_conf_baseline": 0.703
+  "mean_conf_baseline": 0.703,
+  "hit_rate_excl_ties": 0.877,
+  "hit_rate_baseline_excl_ties": 0.866,
+  "mean_conf_excl_ties": 0.726,
+  "mean_conf_baseline_excl_ties": 0.706
  }
 }

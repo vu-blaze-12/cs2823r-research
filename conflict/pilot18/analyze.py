@@ -30,5 +30,7 @@ for cond in ("feedback", "score"):
                  "logloss": round(float(la.mean()), 4), "logloss_baseline": round(float(lb.mean()), 4),
                  "p_logloss_improved_one_sided": round(float((np.sum(perm >= dl.mean()) + 1) / (len(perm) + 1)), 4),
                  "hit_rate": round(float((a > .5).mean()), 3), "mean_conf": round(float(np.maximum(a, 1 - a).mean()), 3),
-                 "mean_conf_baseline": round(float(np.maximum(b, 1 - b).mean()), 3)}
+                 "mean_conf_baseline": round(float(np.maximum(b, 1 - b).mean()), 3),
+                 "hit_rate_excl_ties": round(float((a[a != .5] > .5).mean()), 3), "hit_rate_baseline_excl_ties": round(float((b[b != .5] > .5).mean()), 3),
+                 "mean_conf_excl_ties": round(float(np.maximum(a[a != .5], 1 - a[a != .5]).mean()), 3), "mean_conf_baseline_excl_ties": round(float(np.maximum(b[b != .5], 1 - b[b != .5]).mean()), 3)}
 json.dump(res, open(os.path.join(HERE, "analysis_opus.json"), "w"), indent=1); print(json.dumps(res, indent=1))
