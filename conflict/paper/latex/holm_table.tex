@@ -1,20 +1,20 @@
 \begin{table}[h]
 \centering\scriptsize
-\caption{All 64 pre-registered confirmatory tests that report a $p$-value, with Holm-adjusted $p$-values (family-wise $\alpha = .05$), corrected within each pre-registration file and across all tests. $\checkmark$: survives both; ($\checkmark$): survives per study only. Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4, Pilot 11b, 13 and 14 slopes) are omitted.}\label{tab:holm}
+\caption{All 68 pre-registered confirmatory tests that report a $p$-value, with Holm-adjusted $p$-values (family-wise $\alpha = .05$), corrected within each pre-registration file and across all tests. $\checkmark$: survives both; ($\checkmark$): survives per study only. Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4, Pilot 11b, 13 and 14 slopes) are omitted.}\label{tab:holm}
 \begin{tabular}{@{}llrrrc@{}}
 \toprule
-Experiment & Test & $p$ & Holm (per study) & Holm (all 64) & sig.\\
+Experiment & Test & $p$ & Holm (per study) & Holm (all 68) & sig.\\
 \midrule
 Pilot 2 & declared copies move answer (vs none) & 1 & 1 & 1 &  \\
 Pilot 2 & citing copies move answer (vs none) & 1 & 1 & 1 &  \\
-Pilot 2 & copies vs independent papers & $<.001$ & .003 & .047 & $\checkmark$ \\
+Pilot 2 & copies vs independent papers & $<.001$ & .003 & .049 & $\checkmark$ \\
 Pilot 3 & complexity vs regret (Spearman) & .223 & .223 & 1 &  \\
 Pilot 5 & distractor text: long < short & .500 & .500 & 1 &  \\
 Pilot 5 & distractor text: long < short (Haiku) & 1 & 1 & 1 &  \\
 Pilot 4 & log-odds additivity (Spearman) & $<10^{-6}$ & $<10^{-4}$ & $<10^{-4}$ & $\checkmark$ \\
-Pilot 7 & side-taking: accepted vs deprecated & .023 & .023 & .904 & ($\checkmark$) \\
+Pilot 7 & side-taking: accepted vs deprecated & .023 & .023 & .972 & ($\checkmark$) \\
 Pilot 7 & back-off at lambda = 4 (McNemar) & $<10^{-6}$ & $<10^{-4}$ & $<10^{-4}$ & $\checkmark$ \\
-Pilot 8 & revealed trust ~ editor record & .017 & .034 & .720 & ($\checkmark$) \\
+Pilot 8 & revealed trust ~ editor record & .017 & .034 & .771 & ($\checkmark$) \\
 Pilot 8 & pairwise agreement & .077 & .077 & 1 &  \\
 Pilot 9 & rule > model accuracy & .720 & .720 & 1 &  \\
 Pilot 9 & model agrees with rule & .150 & .300 & 1 &  \\
@@ -23,15 +23,15 @@ Pilot 10 & revealed vs verbal bin hits & .500 & 1 & 1 &  \\
 Pilot 10 & revealed signed bias & .660 & 1 & 1 &  \\
 Pilot 10 & verbal signed bias & 1 & 1 & 1 &  \\
 Pilot 10 & verbal more precise than revealed (Wilcoxon) & $<10^{-6}$ & $<10^{-4}$ & $<10^{-4}$ & $\checkmark$ \\
-Pilot 11 & discrimination, revealed & $<.001$ & .003 & .026 & $\checkmark$ \\
-Pilot 11 & discrimination, verbal & .010 & .030 & .450 & ($\checkmark$) \\
+Pilot 11 & discrimination, revealed & $<.001$ & .003 & .028 & $\checkmark$ \\
+Pilot 11 & discrimination, verbal & .010 & .030 & .480 & ($\checkmark$) \\
 Pilot 11 & said vs done (bin sign test) & .050 & .100 & 1 &  \\
 Pilot 11 & Brier revealed vs verbal & .270 & .270 & 1 &  \\
-Pilot 11b & discrimination, verbal (Haiku) & .002 & .008 & .098 & ($\checkmark$) \\
+Pilot 11b & discrimination, verbal (Haiku) & .002 & .008 & .104 & ($\checkmark$) \\
 Pilot 11b & discrimination, verbal (Opus) & $<10^{-4}$ & $<10^{-4}$ & $<.001$ & $\checkmark$ \\
 Authority & authority files side with editors > 50% & $<10^{-4}$ & $<10^{-4}$ & .006 & $\checkmark$ \\
-Pilot 12 & Brier improves (Sonnet) & .002 & .004 & .098 & ($\checkmark$) \\
-Pilot 12 & Brier improves (Opus) & .008 & .008 & .368 & ($\checkmark$) \\
+Pilot 12 & Brier improves (Sonnet) & .002 & .004 & .104 & ($\checkmark$) \\
+Pilot 12 & Brier improves (Opus) & .008 & .008 & .392 & ($\checkmark$) \\
 Pilot 12 & uses track record (Sonnet) & $<.001$ & $<.001$ & .006 & $\checkmark$ \\
 Pilot 12 & uses track record (Opus) & $<.001$ & $<.001$ & .006 & $\checkmark$ \\
 Pilot 14 & unstated vs stated error (Sonnet) & $<10^{-6}$ & $<10^{-4}$ & $<10^{-4}$ & $\checkmark$ \\
@@ -41,34 +41,38 @@ Pilot 14 & real names vs generic error (Opus) & .091 & .100 & 1 &  \\
 Tier 1 & long < short (Haiku) & .945 & .945 & 1 &  \\
 Tier 2 & long < short (Haiku) & .856 & .856 & 1 &  \\
 Tier 2 & Tier 2 < Tier 1 (Haiku) & .660 & .660 & 1 &  \\
-Tier 3 & long < short (Haiku) & .021 & .021 & .861 & ($\checkmark$) \\
-Tier 3 & Tier 3 < Tier 2 (Haiku) & $<.001$ & .002 & .047 & $\checkmark$ \\
+Tier 3 & long < short (Haiku) & .021 & .021 & .924 & ($\checkmark$) \\
+Tier 3 & Tier 3 < Tier 2 (Haiku) & $<.001$ & .002 & .049 & $\checkmark$ \\
 Tier 3c & scattered < clustered (Haiku) & .035 & .035 & 1 & ($\checkmark$) \\
 Tier 4b & K <= 8 vs K >= 16 (Haiku) & .100 & .100 & 1 &  \\
 Tier 5 & long < short (Sonnet) & .910 & .910 & 1 &  \\
 Tier 5 & scattered < clustered (Sonnet) & .109 & .219 & 1 &  \\
-Tier 5 & Haiku < Sonnet, long & .006 & .019 & .301 & ($\checkmark$) \\
+Tier 5 & Haiku < Sonnet, long & .006 & .019 & .320 & ($\checkmark$) \\
 Tier 6 & scattered < short (Sonnet) & .500 & 1 & 1 &  \\
 Tier 6 & scattered < clustered (Sonnet) & .726 & 1 & 1 &  \\
 Tier 6 & scattered < short (Haiku) & .363 & 1 & 1 &  \\
 Tier 6 & scattered < clustered (Haiku) & .144 & .578 & 1 &  \\
-Tier 6b & Opus > Sonnet, short & .016 & .078 & .686 &  \\
+Tier 6b & Opus > Sonnet, short & .016 & .078 & .733 &  \\
 Tier 8 & replication: scattered < clustered (Haiku) & .054 & .054 & 1 &  \\
 Pilot 15 & slope > 1, plain (Sonnet) & .093 & .465 & 1 &  \\
 Pilot 15 & fixed-k recal., plain (Sonnet) & .493 & 1 & 1 &  \\
 Pilot 15 & slope > 1, track (Sonnet) & .389 & 1 & 1 &  \\
 Pilot 15 & fixed-k recal., track (Sonnet) & .922 & 1 & 1 &  \\
-Pilot 15 & slope > 1, plain (Opus) & .002 & .012 & .075 & ($\checkmark$) \\
+Pilot 15 & slope > 1, plain (Opus) & .002 & .012 & .080 & ($\checkmark$) \\
 Pilot 15 & fixed-k recal., plain (Opus) & .056 & .394 & 1 &  \\
 Pilot 15 & slope > 1, track (Opus) & .074 & .443 & 1 &  \\
 Pilot 15 & fixed-k recal., track (Opus) & .703 & 1 & 1 &  \\
 Pilot 16 & editor question: slope > 1 (Sonnet) & .249 & .665 & 1 &  \\
-Pilot 16 & editor - truth question slope (Sonnet) & .024 & .094 & .916 &  \\
-Pilot 16 & editor question: slope > 1 (Opus) & $<.001$ & .001 & .013 & $\checkmark$ \\
+Pilot 16 & editor - truth question slope (Sonnet) & .024 & .094 & .987 &  \\
+Pilot 16 & editor question: slope > 1 (Opus) & $<.001$ & .001 & .015 & $\checkmark$ \\
 Pilot 16 & editor - truth question slope (Opus) & .236 & .665 & 1 &  \\
 Pilot 16 & editor question: slope > 1 (Haiku) & .222 & .665 & 1 &  \\
-Pilot 17 & revealed slope > grid-calibrated null (Opus) & .017 & .034 & .720 & ($\checkmark$) \\
+Pilot 17 & revealed slope > grid-calibrated null (Opus) & .017 & .034 & .771 & ($\checkmark$) \\
 Pilot 17 & said vs done bin sign test (Opus) & .551 & .551 & 1 &  \\
+Pilot 18 & feedback reduces slope (Opus) & $<.001$ & .001 & .015 & $\checkmark$ \\
+Pilot 18 & feedback improves log loss (Opus) & .217 & .606 & 1 &  \\
+Pilot 18 & scoring rule reduces slope (Opus) & .325 & .606 & 1 &  \\
+Pilot 18 & scoring rule improves log loss (Opus) & .202 & .606 & 1 &  \\
 \bottomrule
 \end{tabular}
 \end{table}

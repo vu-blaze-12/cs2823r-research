@@ -32,3 +32,26 @@ The paper should say whether this is correctable. This pilot tests two in-contex
 - If neither works, the underconfidence resists both an explicit proper scoring rule and the model's own calibration record.
 
 **Caveat.** The baseline was collected in an earlier session. Time and sampling differences are confounded with the condition. Both are the same model with the same documents and the same question.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 272/272, 0 duplicates, 0 audit failures, 0 parse failures. Baseline (Pilot 16, half B) slope: 3.19.
+
+| Condition | Slope | Change vs baseline [95% CI] | p (slope) | Log loss (baseline 0.414) | p (log loss) |
+|---|---|---|---|---|---|
+| feedback | **1.65** | **−1.54 [−3.17, −0.74]** | < .001 | 0.391 | .22 |
+| score | 2.81 | −0.38 [−1.72, +1.77] | .33 | 0.401 | .20 |
+
+- **Holm over the 4 tests:** only "feedback reduces the slope" survives (adjusted p ≤ .001).
+- Descriptive:
+
+  | | Hit rate | Mean confidence |
+  |---|---|---|
+  | baseline | 86.6% | 0.706 |
+  | feedback | 81.8% | 0.773 |
+  | score | 87.7% | 0.726 |
+
+  - Feedback changed the favoured side for 6/68 persons. The hit − confidence gap fell from +16 to +4.5 pp.
+
+**Interpretation, using the rule fixed in advance.**
+- Opus's compression is **correctable with its own calibration evidence** (the slope halves) and is **not a reporting convention**: an explicit proper scoring rule has no effect.
+- The log-loss gain from feedback is small and not significant. Feedback raised confidence by about 7 pp but cost about 5 pp of accuracy (side flips), so better calibration did not translate into reliably better scores.

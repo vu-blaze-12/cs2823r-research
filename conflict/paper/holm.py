@@ -66,6 +66,10 @@ T = [  # (experiment, test, p, source)
  ("Pilot 16", "editor question: slope > 1 (Haiku)", 0.22175, "pilot16/PLAN.md"),
  ("Pilot 17", "revealed slope > grid-calibrated null (Opus)", 0.01675, "pilot17/PLAN.md"),
  ("Pilot 17", "said vs done bin sign test (Opus)", 0.5515, "pilot17/PLAN.md"),
+ ("Pilot 18", "feedback reduces slope (Opus)", 0.00025, "pilot18/PLAN.md"),
+ ("Pilot 18", "feedback improves log loss (Opus)", 0.2166, "pilot18/PLAN.md"),
+ ("Pilot 18", "scoring rule reduces slope (Opus)", 0.3252, "pilot18/PLAN.md"),
+ ("Pilot 18", "scoring rule improves log loss (Opus)", 0.2021, "pilot18/PLAN.md"),
 ]
 p = np.array([t[2] for t in T]); m = len(p); order = np.argsort(p)
 adj = np.empty(m); run = 0
