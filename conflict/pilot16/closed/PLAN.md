@@ -16,3 +16,15 @@ Written 2026-11-25, before any response.
 **Decision rule.**
 - Opus's compression (slope > 1, gap > 0) is attributed to memory if, on the non-known persons, the slope CI includes 1 *and* the gap CI includes 0.
 - Otherwise the paper reports that the compression survives excluding memorized persons, with the new estimates.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 135/135, 0 audit failures, 0 parse failures. **Opus knows 13/135 persons closed-book** (gives the accepted year).
+
+| Opus, Pilot 16 editor question | n | Slope [95% CI] | Hit rate | Hit − confidence [95% CI] |
+|---|---|---|---|---|
+| All persons | 135 | 2.97 [2.24, 4.23] | 86.4% | +14.7 pp [+9.2, +19.9] |
+| **Not known closed-book** | **122** | **3.25 [2.49, 4.50]** | 85.7% | **+15.3 pp [+9.7, +20.7]** |
+| Known closed-book | 13 | 1.54 [0.80, 27.8] | 92.3% | +9.8 pp |
+
+- **Decision, by the rule fixed in advance:** the compression survives excluding Opus-memorized persons.
+- Opus's excess accuracy and underconfidence do not come from remembered birth years.

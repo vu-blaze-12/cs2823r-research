@@ -2,7 +2,7 @@
 Duplicates: the earliest COMPLETED transcript (non-empty response) is kept."""
 import glob, json, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
-src = open(os.path.join(HERE, "..", "pilot", "collect.py")).read()
+src = open(os.path.join(HERE, "..", "..", "pilot", "collect.py")).read()
 ns = {}; exec(src.split("sub_dir, prompts_path")[0], ns)
 strict_answer, canon = ns["strict_answer"], ns["canon"]
 PROB = re.compile(r"^\**\s*PROB:\s*\**\s*([0-9]*\.?[0-9]+)\s*(%?)\s*\**$")
