@@ -44,3 +44,5 @@ The Opus − Haiku gap is exploratory.
   - Consequence: persons Haiku knows may remain in stage 2. Haiku knew 2 of its 25 valid answers.
 - **Known closed-book:** Opus 26, Sonnet 14, Haiku 2 (of 25 valid); known by any model: 29. **Kept: 131 persons (262 editor prompts per model).**
 - Parse failures (counted as not known): Haiku 6, Sonnet 8+, Opus 0.
+
+**Interruption (recorded before any analysis).** The 5-hour usage limit stopped stage 2 (reset 10:50 ET, 2026-11-25). Completed so far: Haiku 46, Sonnet 49, Opus 44 of 262 each. Prompts without a completed transcript are re-queued per model (`todo_resume_{model}_*.json`). Duplicates are resolved by the earliest completed transcript.
