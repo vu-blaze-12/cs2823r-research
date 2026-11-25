@@ -27,3 +27,20 @@ The exact generator posterior is known, and Pilot 14 found that *stated* probabi
 - B significant: there is a systematic offset between decisions and words. Its direction is reported.
 
 **Interruption (recorded before any analysis).** The 5-hour usage limit stopped collection (reset 15:50 ET, 2026-11-25). Prompts without a completed transcript are re-queued (`todo_resume_{model}_*.json`). Duplicates are resolved by the earliest completed transcript.
+
+## Results (analysis run once per model, after collection was complete)
+
+| | Sonnet | Opus |
+|---|---|---|
+| Coverage | 400/400; 11 parse failures; 69/80 claims complete | 400/400; 0 parse failures; 80/80 claims complete |
+| Non-monotone sweeps | 1 | 3 |
+| **A:** revealed bin above / below exact | **28 / 1** (40 same), p = 5.6e-8 | **32 / 0** (48 same), p = 2.3e-10 |
+| Spearman(revealed, exact) | 0.95 | 0.95 |
+| **B:** revealed above / below verbal | 3 / **20** (46 same), p = .0005 | 4 / **14** (61 same), p = .031 |
+| Context: verbal above / below exact | 38 / 1 | 36 / 0 |
+
+- **Holm over the 4 tests:** all survive (largest adjusted p = .031).
+
+**Interpretation, using the rules fixed in advance.**
+- **A supported for both models.** With no stated posterior, menu decisions reveal the same closed-world overconfidence that the verbal answers show. They track the exact posterior's ordering (ρ = 0.95). This validates menus as a belief measure where gold is absent.
+- **B significant for both models, in the same direction.** Decisions sit slightly *below* words: the decisions are biased like the words but less so. This matches Pilot 11's real-data pattern, where decisions were below words 22 vs 10. The paper should therefore say that menus reveal beliefs with a small, consistent cautious offset relative to stated probabilities.

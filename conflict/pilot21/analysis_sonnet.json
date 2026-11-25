@@ -1,0 +1,24 @@
+{
+ "model": "sonnet",
+ "claims_complete": 69,
+ "nonmonotone": 1,
+ "A_revealed_above_exact": {
+  "same_bin": 40,
+  "above": 28,
+  "below": 1,
+  "p_one_sided": 5.588e-08,
+  "spearman_rev_exact": 0.952
+ },
+ "B_said_vs_done": {
+  "claims": 69,
+  "same_bin": 46,
+  "revealed_above_verbal": 3,
+  "revealed_below_verbal": 20,
+  "p_two_sided": 0.0004883
+ },
+ "context_verbal_vs_exact_bins": {
+  "above": 38,
+  "below": 1,
+  "same": 30
+ }
+}

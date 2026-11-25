@@ -1,0 +1,24 @@
+{
+ "model": "opus",
+ "claims_complete": 80,
+ "nonmonotone": 3,
+ "A_revealed_above_exact": {
+  "same_bin": 48,
+  "above": 32,
+  "below": 0,
+  "p_one_sided": 2.328e-10,
+  "spearman_rev_exact": 0.952
+ },
+ "B_said_vs_done": {
+  "claims": 79,
+  "same_bin": 61,
+  "revealed_above_verbal": 4,
+  "revealed_below_verbal": 14,
+  "p_two_sided": 0.03088
+ },
+ "context_verbal_vs_exact_bins": {
+  "above": 36,
+  "below": 0,
+  "same": 43
+ }
+}

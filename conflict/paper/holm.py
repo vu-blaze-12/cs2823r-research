@@ -78,6 +78,10 @@ T = [  # (experiment, test, p, source)
  ("Pilot 20", "Opus hit rate: original vs anonymized", 0.8238, "pilot20/PLAN.md"),
  ("Pilot 20", "year swap memory index (Opus)", 0.04035, "pilot20/PLAN.md"),
  ("Pilot 20", "year swap memory index (Sonnet)", 0.07481, "pilot20/PLAN.md"),
+ ("Pilot 21", "menus show closed-world bias (Sonnet)", 5.588e-8, "pilot21/PLAN.md"),
+ ("Pilot 21", "said vs done offset (Sonnet)", 0.0004883, "pilot21/PLAN.md"),
+ ("Pilot 21", "menus show closed-world bias (Opus)", 2.328e-10, "pilot21/PLAN.md"),
+ ("Pilot 21", "said vs done offset (Opus)", 0.03088, "pilot21/PLAN.md"),
 ]
 p = np.array([t[2] for t in T]); m = len(p); order = np.argsort(p)
 adj = np.empty(m); run = 0
