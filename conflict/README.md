@@ -23,17 +23,17 @@ When documents disagree, the best answer is usually neither "the" answer nor a r
 - **Binary menus.** A menu {N, ABSTAIN} swept over λ elicits p_N from decisions alone.
 
 ## Main results
-All results are pre-registered, with exact gold unless marked as a proxy. Over 20 experiments.
+Every confirmatory test was pre-registered (57 tests; Holm-corrected table in the paper). Exploratory results are labelled. Gold is exact unless marked as a proxy.
 
 | | Finding | Key numbers |
 |---|---|---|
-| **Aggregation** | With the evidence process stated, Sonnet is Bayes-optimal | 71/72 contested items; heuristics miss 25–80% |
+| **Aggregation** | With the evidence process stated, Sonnet is Bayes-optimal | 71/72 contested items; heuristics miss 10–74% |
 | **Beliefs from decisions** | Menu decisions recover the exact posterior; stated probabilities are exact | ρ = 0.98, 0/21 inconsistent menus; verbal error 0.0005. Validated against gold |
 | **Source assumptions** | Unstated credibility is ordered but compressed. Copies are ignored; independent corroboration is discounted | parish > registry > Bible ≈ obituary > wiki > forum, max 0.88; copies 0/48; revealed weight on independent papers ≈ 0–0.25 |
-| **Real Wikidata conflicts** (proxy: editors) | All three models favour the editor-accepted value but are underconfident. Provably not explained by editors' extra evidence or by editor errors unrelated to the shown documents. **Out of sample (95 fresh persons, pre-registered): replicates for Opus, not significant for Sonnet** | Slope ≈ 2 on the first 40 persons. Fresh 95: Opus 2.37 (p = .0015), Sonnet 1.52 (p = .093). Pooled 135: Opus 2.38 [1.69, 3.64], Sonnet 1.69 [1.10, 2.77]. Brier 0.188 → 0.161 → 0.137 (Haiku → Opus) |
-| **Provenance** | A stated track record is used and cuts Brier ~25%. On fresh persons it **largely removes** the compression (on the first 40 it did not). The models already contain all the information in the counts; a mechanical reader of the counts is calibrated | ρ with track record 0 → 0.75. Slope with track record, fresh 95: Sonnet 1.08, Opus 1.38 (both n.s.). A fixed stretch factor does not transfer across samples |
+| **Real Wikidata conflicts** (proxy: editors) | All three models favour the editor-accepted value, but their probabilities are compressed relative to editors. Editor errors independent of the shown documents cannot explain this (Prop. 9a). Editors who *commit* from the same documents can, but only if they are barely more accurate than the models (Prop. 9b). **Out of sample (95 fresh persons, pre-registered): replicates for Opus, not significant for Sonnet** | Slope ≈ 2 on the first 40 persons. Fresh 95: Opus 2.37 (p = .0015), Sonnet 1.52 (p = .093). Pooled (exploratory): Opus 2.38 [1.69, 3.64], Sonnet 1.69 [1.10, 2.77]. Brier 0.188 → 0.161 → 0.137 (Haiku → Opus) |
+| **Provenance** | A stated track record is used and improves Brier, and it reduces the compression. On fresh persons the compression with track records is no longer significant. A mechanical reader of the counts is calibrated or slightly overconfident (slope 0.64–0.79) and adds no significant information beyond the models | ρ with track record 0 → 0.75. Brier −24 to −27% (first 40), −9 to −12% (fresh 95). Slope with track record, fresh 95: Sonnet 1.08, Opus 1.38 (n.s.); pooled Opus 1.53 [1.15, 2.17] |
 | **Mechanism controls** | With a stated process, models are exact even with frequency-only reliabilities and real source names. An unstated process causes the *opposite* bias (closed-world) | error ≤ 0.001; unstated: P(A) + P(B) = 0.87–0.95 vs 0.69 |
-| **Long context** (≤ 125k tokens) | Haiku is hurt when dependent facts are **dispersed** (replication fell just short); Sonnet fails on deep rule chains at any length; Opus solves the hardest tiers tested | Haiku: discovery +22 pp; pre-registered replication +12 pp [−2, +26], p = .054 (not confirmed); pooled +16 pp [+4, +27]. Sonnet: T6 short = long ≈ 65–70%. Opus: 20/20 on T6 (short and 123k) and T7 short |
+| **Long context** (≤ 123k tokens) | Possibly: Haiku is hurt when dependent facts are **dispersed** (the replication fell just short). Sonnet fails on deep rule chains at any length. Opus solves the hardest fully tested tier | Haiku: discovery +23 pp (Tier 3c); pre-registered replication +12 pp [−2, +26], p = .054 (not confirmed); pooled +16 pp [+4, +27]. Sonnet Tier 6: 60–70% at every length. Opus: 20/20 on Tier 6 (short and 123k) and Tier 7 short |
 
 **Reading.** Frontier models no longer fail at Bayesian aggregation. What remains:
 - what they *assume* about sources they are not told about;
@@ -41,8 +41,12 @@ All results are pre-registered, with exact gold unless marked as a proxy. Over 2
 - possibly, for smaller models, *gathering* dispersed evidence (not confirmed).
 
 ## What did not hold up (reported in the paper)
-- **Two exploratory findings failed pre-registered replication:** a near-tie "margin effect", and "chance once memory is removed".
-- **Did not replicate on fresh persons:** "track records leave the underconfidence unchanged", and Sonnet's real-conflict compression (p = .093). Opus's compression did replicate. A post hoc "fixed ×2.2 stretch" correction did not transfer ([pilot15/PLAN.md](pilot15/PLAN.md)).
+- **Five findings failed pre-registered replication:**
+  - a near-tie "margin effect";
+  - "chance once memory is removed";
+  - "track records leave the compression unchanged";
+  - Sonnet's real-conflict compression on fresh persons;
+  - a fixed ×2.2 stretch correction ([pilot15/PLAN.md](pilot15/PLAN.md)).
 - **Not confirmed:** Haiku's dispersion effect. A pre-registered replication on fresh samples gave p = .054 ([longctx/PLAN8.md](longctx/PLAN8.md)).
 - **One trap label was wrong:** "last-in-file amendment" (list order ≠ file order). The claim built on it is withdrawn.
 - **Not established:** that dispersion matters less for Sonnet than for Haiku (interaction +17 pp, CI [−6, +39]).

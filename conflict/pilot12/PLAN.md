@@ -54,3 +54,6 @@ Written 2026-11-24, before any Pilot 12 response.
 
   - Brier changes by ≤ 0.005.
   - Reading: the real-conflict compression is a global confidence scale, not a failure to use provenance information.
+
+## Note added 2026-11-25 (superseded claims)
+Statements in this file that stated track records leave the real-conflict compression unchanged (or that it is a stable property or a pure scale defect) rest on the 40 Pilot 11 persons. They **did not replicate** on 95 fresh persons in the pre-registered Pilot 15 (`pilot15/PLAN.md`). With track records stated, slopes were 1.08 (Sonnet) and 1.38 (Opus), neither significant, and a fixed stretch factor did not transfer.

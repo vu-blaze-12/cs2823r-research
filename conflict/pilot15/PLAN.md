@@ -89,3 +89,12 @@ All of this was found on the same 40 persons. This pilot tests it on fresh perso
 | Opus | 2.38 [1.69, 3.64] | 1.53 [1.15, 2.17] |
 
 - The original 40 persons happened to show larger compression with track records (2.3) than the population does.
+
+## Exploratory (post hoc, existing data): granular decisions vs stated beliefs on real conflicts
+`granular_coherence.py`, `granular_coherence.json`.
+- **Data.** Sonnet's Pilot 9 answers at λ = 4 (year 1.00 / decade 0.62 / century 0.23 / ABSTAIN) for 131 of the 135 persons, against Sonnet's own stated P(A) and P(D) (Pilot 11 verbal for 40 persons, Pilot 15 plain for 95; different sessions).
+- **Belief bounds.** Beliefs about other years are unknown, so p_N is bounded by the claims N contains, plus at most the leftover mass 1 − P(A) − P(D).
+- **Coherence.** 118/131 answers (90%) are optimal under some belief consistent with the stated probabilities.
+- **Direction of deviations from the closed-world-optimal node.** 13 are less specific and 24 more specific (p = .10). There is no systematic direction.
+- **Editor-proxy score.** Acting on the stated beliefs would beat the actual answer for 15 persons and lose for 22 (p = .32). The mean is 0.448 vs 0.358, driven by a few wrong year commitments.
+- **Reading.** On real conflicts, Sonnet's granular decisions agree with its stated probabilities about as well as menus agreed with words in Pilot 11. Decisions and words share the same beliefs; the open question is whether those beliefs are calibrated.

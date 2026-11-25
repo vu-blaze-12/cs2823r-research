@@ -1,25 +1,25 @@
 {
- "transcripts": 238,
+ "transcripts": 159,
  "audit_fail": 0,
- "invalid": 20,
+ "invalid": 11,
  "units": 40,
  "transcripts_per_unit": {
-  "6": 38,
-  "5": 2
+  "4": 39,
+  "3": 1
  },
- "ideal_scattered": "81/120",
- "ideal_clustered": "98/118",
+ "ideal_scattered": "58/80",
+ "ideal_clustered": "67/79",
  "CONFIRMATORY_sign_test": {
-  "clustered_better": 19,
-  "scattered_better": 9,
-  "ties": 12,
-  "p_one_sided": 0.04358
+  "clustered_better": 17,
+  "scattered_better": 8,
+  "ties": 15,
+  "p_one_sided": 0.05388
  },
  "expl_diff_and_CI": [
-  0.156,
+  0.123,
   [
-   0.039,
-   0.272
+   -0.015,
+   0.262
   ]
  ],
  "partial_reads": 1

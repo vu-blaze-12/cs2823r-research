@@ -51,3 +51,6 @@ Written 2026-11-24, before any Pilot 14 response.
   - Answers sit closer to the two-claim renormalised posterior (MAE 0.056 and 0.079) than to the true one (0.119 and 0.102).
   - Some transcripts do reason about "both wrong", so this is a default, not a rule.
 - **Consequence.** The underconfidence on real conflicts (Pilots 11, 11b, 12) is not explained by an unstated process, by real source names, or by frequency evidence (Pilot 13). It requires real data: the models' distrust of real-world provenance, or editors using evidence beyond the documents.
+
+## Note added 2026-11-25 (superseded claims)
+Statements in this file that stated track records leave the real-conflict compression unchanged (or that it is a stable property or a pure scale defect) rest on the 40 Pilot 11 persons. They **did not replicate** on 95 fresh persons in the pre-registered Pilot 15 (`pilot15/PLAN.md`). With track records stated, slopes were 1.08 (Sonnet) and 1.38 (Opus), neither significant, and a fixed stretch factor did not transfer.

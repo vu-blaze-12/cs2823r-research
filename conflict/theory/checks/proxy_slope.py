@@ -9,7 +9,7 @@ documents. It requires underconfidence about T, or editor errors that follow the
 
 Checks: (1) the derivative bound on a grid; (2) the population logistic-MLE slope under the null for the
 empirical forecast distributions of each model (renormalised pairs, pilot11/followup/renorm.py) and
-r in [0.5, 1]; (3) Monte Carlo p-value of the observed slope under the most favourable null (r = 1)."""
+r in [0.5, 1]; (3) Monte Carlo p-value of the observed slope under the least favourable null (r = 1)."""
 import json, os, sys
 import numpy as np
 from scipy.optimize import minimize
@@ -23,6 +23,16 @@ for s in np.linspace(0, 1, 201):
     u = np.linspace(-0.4999, 0.4999, 2001); d = s * (0.25 - u**2) / (0.25 - s**2 * u**2)
     worst = max(worst, float((d - s).max()))
 print(f"(1) max over grid of [derivative - s] = {worst:.2e} (<= 0 up to float error)")
+# (1b) asymmetric accuracies r0 != r1 (r0 + r1 >= 1): slope of logit Q in logit q must be <= 1
+worst_a = 0.0; q = np.linspace(1e-4, 1 - 1e-4, 4001)
+for r0 in np.linspace(0, 1, 101):
+    for r1 in np.linspace(0, 1, 101):
+        if r0 + r1 < 1: continue
+        Q = r1 * q + (1 - r0) * (1 - q); c = r0 + r1 - 1
+        with np.errstate(divide="ignore", invalid="ignore"):
+            d = np.where(Q * (1 - Q) > 0, c * q * (1 - q) / (Q * (1 - Q)), 0.0)
+        worst_a = max(worst_a, float(np.nanmax(d)))
+print(f"(1b) asymmetric grid: max logit-slope = {worst_a:.6f} (<= 1)")
 def pop_slope(q, pE):  # expected-likelihood logistic MLE on both claims (symmetric design)
     x = np.concatenate([lg(q), lg(1 - q)]); w = np.concatenate([pE, 1 - pE])
     nll = lambda b: np.sum(np.logaddexp(0, b[0] + b[1] * x)) - np.sum(w * (b[0] + b[1] * x))

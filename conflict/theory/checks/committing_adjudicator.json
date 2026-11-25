@@ -1,0 +1,114 @@
+{
+ "sonnet": [
+  {
+   "mu": 0.05,
+   "slope": 5.66,
+   "editor_accuracy": 0.675,
+   "forecaster_accuracy": 0.657
+  },
+  {
+   "mu": 0.1,
+   "slope": 3.99,
+   "editor_accuracy": 0.687,
+   "forecaster_accuracy": 0.657
+  },
+  {
+   "mu": 0.25,
+   "slope": 2.59,
+   "editor_accuracy": 0.715,
+   "forecaster_accuracy": 0.657
+  },
+  {
+   "mu": 0.5,
+   "slope": 1.92,
+   "editor_accuracy": 0.751,
+   "forecaster_accuracy": 0.657
+  },
+  {
+   "mu": 1,
+   "slope": 1.48,
+   "editor_accuracy": 0.801,
+   "forecaster_accuracy": 0.657
+  },
+  {
+   "mu": 2,
+   "slope": 1.21,
+   "editor_accuracy": 0.866,
+   "forecaster_accuracy": 0.657
+  },
+  {
+   "mu": 4,
+   "slope": 1.07,
+   "editor_accuracy": 0.932,
+   "forecaster_accuracy": 0.657
+  },
+  {
+   "mu": 8,
+   "slope": 1.01,
+   "editor_accuracy": 0.98,
+   "forecaster_accuracy": 0.657
+  },
+  {
+   "mu": 16,
+   "slope": 1.0,
+   "editor_accuracy": 0.998,
+   "forecaster_accuracy": 0.657
+  }
+ ],
+ "opus": [
+  {
+   "mu": 0.05,
+   "slope": 5.75,
+   "editor_accuracy": 0.697,
+   "forecaster_accuracy": 0.687
+  },
+  {
+   "mu": 0.1,
+   "slope": 4.05,
+   "editor_accuracy": 0.706,
+   "forecaster_accuracy": 0.687
+  },
+  {
+   "mu": 0.25,
+   "slope": 2.59,
+   "editor_accuracy": 0.73,
+   "forecaster_accuracy": 0.687
+  },
+  {
+   "mu": 0.5,
+   "slope": 1.91,
+   "editor_accuracy": 0.762,
+   "forecaster_accuracy": 0.687
+  },
+  {
+   "mu": 1,
+   "slope": 1.47,
+   "editor_accuracy": 0.809,
+   "forecaster_accuracy": 0.687
+  },
+  {
+   "mu": 2,
+   "slope": 1.21,
+   "editor_accuracy": 0.87,
+   "forecaster_accuracy": 0.687
+  },
+  {
+   "mu": 4,
+   "slope": 1.07,
+   "editor_accuracy": 0.934,
+   "forecaster_accuracy": 0.687
+  },
+  {
+   "mu": 8,
+   "slope": 1.01,
+   "editor_accuracy": 0.981,
+   "forecaster_accuracy": 0.687
+  },
+  {
+   "mu": 16,
+   "slope": 1.0,
+   "editor_accuracy": 0.998,
+   "forecaster_accuracy": 0.687
+  }
+ ]
+}

@@ -52,3 +52,6 @@ Written 2026-11-24, before any Pilot 13 response.
   - (i) the models' prior distrust of real-world provenance, e.g. a belief that editorial track records transfer imperfectly to a new dispute, or that the documents omit evidence;
   - (ii) proxy mismatch: editors decide with information beyond the two documents.
 - Separating (i) from (ii) needs gold on real conflicts or a human anchor.
+
+## Note added 2026-11-25 (superseded claims)
+Statements in this file that stated track records leave the real-conflict compression unchanged (or that it is a stable property or a pure scale defect) rest on the 40 Pilot 11 persons. They **did not replicate** on 95 fresh persons in the pre-registered Pilot 15 (`pilot15/PLAN.md`). With track records stated, slopes were 1.08 (Sonnet) and 1.38 (Opus), neither significant, and a fixed stretch factor did not transfer.

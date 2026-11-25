@@ -1,5 +1,5 @@
 """Holm correction over all pre-registered confirmatory tests (p-values copied from PLAN.md / analysis*.json files).
-Upper bounds ('p < x') are entered at the bound. CI-only tests (Pilot 6 slope, Tier 4 slope, Pilot 13/14 slopes) are omitted."""
+Upper bounds ('p < x') are entered at the bound. CI-only tests (Pilot 6, Tier 4, Pilot 11b, 13 and 14 slopes) are omitted."""
 import numpy as np
 T = [  # (experiment, test, p, source)
  ("Pilot 2", "declared copies move answer (vs none)", 1.0, "pilot2/analysis.json"),
@@ -7,6 +7,10 @@ T = [  # (experiment, test, p, source)
  ("Pilot 2", "copies vs independent papers", 0.0009, "pilot2/analysis.json"),
  ("Pilot 3", "complexity vs regret (Spearman)", 0.2231, "pilot3/analysis.json"),
  ("Pilot 5", "distractor text: long < short", 0.5, "pilot5/PLAN.md"),
+ ("Pilot 5", "distractor text: long < short (Haiku)", 1.0, "pilot5/compare.json"),
+ ("Pilot 4", "log-odds additivity (Spearman)", 1e-6, "pilot4/analysis.json"),
+ ("Pilot 7", "side-taking: accepted vs deprecated", 0.0226, "pilot7/analysis.json"),
+ ("Pilot 7", "back-off at lambda = 4 (McNemar)", 1e-6, "pilot7/analysis.json"),
  ("Pilot 8", "revealed trust ~ editor record", 0.017, "pilot8/PLAN.md"),
  ("Pilot 8", "pairwise agreement", 0.077, "pilot8/PLAN.md"),
  ("Pilot 9", "rule > model accuracy", 0.72, "pilot9/PLAN.md"),
@@ -15,10 +19,14 @@ T = [  # (experiment, test, p, source)
  ("Pilot 10", "revealed vs verbal bin hits", 0.5, "pilot10/PLAN.md"),
  ("Pilot 10", "revealed signed bias", 0.66, "pilot10/PLAN.md"),
  ("Pilot 10", "verbal signed bias", 1.0, "pilot10/PLAN.md"),
+ ("Pilot 10", "verbal more precise than revealed (Wilcoxon)", 1e-3, "pilot10/PLAN.md"),
  ("Pilot 11", "discrimination, revealed", 0.0005, "pilot11/PLAN.md"),
  ("Pilot 11", "discrimination, verbal", 0.010, "pilot11/PLAN.md"),
  ("Pilot 11", "said vs done (bin sign test)", 0.0501, "pilot11/PLAN.md"),
  ("Pilot 11", "Brier revealed vs verbal", 0.27, "pilot11/PLAN.md"),
+ ("Pilot 11b", "discrimination, verbal (Haiku)", 0.002, "pilot11/PLAN.md"),
+ ("Pilot 11b", "discrimination, verbal (Opus)", 1e-5, "pilot11/PLAN.md"),
+ ("Authority", "authority files side with editors > 50%", 9.7e-5, "natural/authority/PLAN.md"),
  ("Pilot 12", "Brier improves (Sonnet)", 0.002, "pilot12/PLAN.md"),
  ("Pilot 12", "Brier improves (Opus)", 0.008, "pilot12/PLAN.md"),
  ("Pilot 12", "uses track record (Sonnet)", 1e-4, "pilot12/PLAN.md"),
@@ -29,6 +37,7 @@ T = [  # (experiment, test, p, source)
  ("Pilot 14", "real names vs generic error (Opus)", 0.091, "pilot14/PLAN.md"),
  ("Tier 1", "long < short (Haiku)", 0.9453, "longctx/analysis_haiku.json"),
  ("Tier 2", "long < short (Haiku)", 0.8555, "longctx/analysis2_haiku.json"),
+ ("Tier 2", "Tier 2 < Tier 1 (Haiku)", 0.66, "longctx/PLAN2.md"),
  ("Tier 3", "long < short (Haiku)", 0.021, "longctx/PLAN3.md"),
  ("Tier 3", "Tier 3 < Tier 2 (Haiku)", 0.0009, "longctx/PLAN3.md"),
  ("Tier 3c", "scattered < clustered (Haiku)", 0.035, "longctx/PLAN3c.md"),
@@ -69,8 +78,8 @@ for key, idx in fam.items():
 fmt = lambda x: "$<10^{-4}$" if x < 1e-4 else ("$<.001$" if x < 1e-3 else f"{x:.3f}".lstrip("0") if x < 1 else "1")
 CHECK, END = "$\\checkmark$", " \\\\"
 rows = [t[0] + " & " + t[1] + " & " + (fmt(t[2]) if t[2] > 1e-6 else "$<10^{-6}$") + " & " + fmt(b) + " & " + fmt(a) + " & " + (CHECK if a < .05 else ("($\\checkmark$)" if b < .05 else "")) + END for t, a, b in zip(T, adj, adj_s)]
-tex = ("\\begin{table}[h]\n\\centering\\scriptsize\n\\caption{All " + str(m) + " pre-registered confirmatory tests with Holm-adjusted $p$-values (family-wise $\\alpha = .05$), corrected within each pre-registration file and across all tests. $\\checkmark$: survives both; ($\\checkmark$): survives per study only. "
-       "Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4 and Pilot 13 slopes) are omitted.}\\label{tab:holm}\n"
+tex = ("\\begin{table}[h]\n\\centering\\scriptsize\n\\caption{All " + str(m) + " pre-registered confirmatory tests that report a $p$-value, with Holm-adjusted $p$-values (family-wise $\\alpha = .05$), corrected within each pre-registration file and across all tests. $\\checkmark$: survives both; ($\\checkmark$): survives per study only. "
+       "Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4, Pilot 11b, 13 and 14 slopes) are omitted.}\\label{tab:holm}\n"
        "\\begin{tabular}{@{}llrrrc@{}}\n\\toprule\nExperiment & Test & $p$ & Holm (per study) & Holm (all " + str(m) + ") & sig.\\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
 open("latex/holm_table.tex", "w").write(tex)
 print(m, "tests; Holm-significant:", [(t[0], t[1]) for t, a in zip(T, adj) if a < .05])

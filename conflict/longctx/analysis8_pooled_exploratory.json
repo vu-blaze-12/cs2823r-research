@@ -1,0 +1,27 @@
+{
+ "transcripts": 238,
+ "audit_fail": 0,
+ "invalid": 20,
+ "units": 40,
+ "transcripts_per_unit": {
+  "6": 38,
+  "5": 2
+ },
+ "ideal_scattered": "81/120",
+ "ideal_clustered": "98/118",
+ "expl_diff_and_CI": [
+  0.156,
+  [
+   0.039,
+   0.272
+  ]
+ ],
+ "partial_reads": 1,
+ "NOTE": "EXPLORATORY pooled run (discovery Tier 3/3c data + Tier 8 replication); not the confirmatory test. The confirmatory result is analysis8_haiku.json (p = .054).",
+ "pooled_sign_test_EXPLORATORY": {
+  "clustered_better": 19,
+  "scattered_better": 9,
+  "ties": 12,
+  "p_one_sided": 0.04358
+ }
+}
