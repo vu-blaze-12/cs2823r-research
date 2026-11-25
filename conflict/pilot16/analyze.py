@@ -8,6 +8,7 @@ src = open(ns["__file__"]).read().split("res = {")[0].replace('model = sys.argv[
 exec(src, ns); slope, boot, null_p, clip = ns["slope"], ns["boot"], ns["null_p"], ns["clip"]
 def pairs(path, suffix):
     rows = {}
+    if not os.path.exists(path): return {}
     for r in map(json.loads, open(path)):
         if r["audit_ok"] and r.get("prob") is not None and r["id"].endswith(suffix[1]) and r["id"].startswith(suffix[0]): rows.setdefault(r["id"], r["prob"])
     per = {}

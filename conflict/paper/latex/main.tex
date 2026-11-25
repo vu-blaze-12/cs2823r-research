@@ -186,35 +186,16 @@ Table~\ref{tab:r1} (Appendix~\ref{app:figs}) summarises the stated-process batte
 
 \paragraph{Side-taking on real conflicts.} From a census of 603 eligible persons whose Wikidata birth year has a reasoned deprecated value, we sampled 150 obscure people. Closed-book, Sonnet knows 12/150. On the other 138 at $\lambda=0$ it sides with the accepted value 59 times vs 21 ($p = 2.5\times10^{-5}$) and over all 150 persons covers both claims 54 times. A leave-one-out track-record rule picks the accepted value 44 times out of 61 decidable items and Sonnet 46 times (McNemar $p = .72$). At $\lambda = 4$ it backs off to a cover on 126/150.
 
-\begin{table}[t]
-\centering\small
-\caption{Real-conflict calibration (40 unknown persons, both claims, verbal probabilities; recalibration slope $b$ in $\mathrm{logit}\,P(\text{accepted}) = a + b\,\mathrm{logit}(p)$, person-cluster bootstrap 95\% CI; $b > 1$ = underconfident relative to editors). Pilot 15 rows use renormalised pairs without intercept; with that estimator the first 40 persons give Sonnet 2.13/2.31 and Opus 2.41/2.25.}
-\label{tab:real}
-\begin{tabular}{@{}lccc@{}}
-\toprule
- & Haiku & Sonnet & Opus \\
-\midrule
-Discrimination $P(A) > P(D)$ & 22 vs 6 & 26 vs 11 & 32 vs 6 \\
-Brier, documents only & 0.188 & 0.161 & 0.137 \\
-Slope $b$, documents only & 2.02 [1.04, 6.05] & 2.25 [1.48, 3.89] & 2.39 [1.63, 4.18] \\
-Brier, track record stated & --- & 0.118 ($p=.002$) & 0.102 ($p=.008$) \\
-Spearman(track-record margin, $P(A)-P(D)$): unstated $\to$ stated & --- & $-0.03 \to +0.76$ & $-0.07 \to +0.74$ \\
-Slope $b$, track record stated & --- & 2.39 [1.66, 4.52] & 2.16 [1.56, 4.06] \\
-\midrule
-\multicolumn{4}{@{}l}{\emph{Pre-registered replication on 95 fresh persons (Pilot 15)}} \\
-Slope $b$, documents only & --- & 1.52 [0.83, 3.01] & 2.37 [1.46, 4.07] \\
-Slope $b$, track record stated & --- & 1.08 [0.71, 1.73] & 1.38 [0.94, 2.13] \\
-\multicolumn{4}{@{}l}{\emph{Exact-gold target: P(editors kept the value), all 135 persons (Pilot 16)}} \\
-Slope $b$ & --- & 1.18 [0.76, 1.90] & 2.97 [2.24, 4.23] \\
-\bottomrule
-\end{tabular}
-\end{table}
+\paragraph{Calibration on real conflicts.} For 40 unknown persons we elicited both claims with 5 binary menus and one verbal probability each. Both measures favour the accepted year (revealed 21 vs 4, $p = .0005$; verbal 26 vs 11, $p = .01$) and are coherent: no person's menus commit to both claims and no verbal pair sums above 1. Against the editors, however, all three models are \emph{compressed} (slope $\approx 2$; Figure~\ref{fig:slopes}), while Brier improves with scale (0.188, 0.161, 0.137; Table~\ref{tab:real}, Appendix~\ref{app:figs}). Unprompted, confidence ignores the sources' public editorial track record ($\rho \approx 0$). When each source's leave-one-out record is stated, Sonnet and Opus use it ($\rho \approx 0.75$; Brier $-24$ to $-27\%$ on these persons, $-9$ to $-12\%$ on fresh ones). Part of this gain is learning the proxy's regularities, since the records are editors' decisions on other persons.
 
-\paragraph{Revealed vs stated beliefs, and calibration.} For 40 unknown persons we elicited both the accepted and the deprecated year with 5 binary menus and one verbal probability each. Both measures favour the accepted year (revealed 21 vs 4, $p = .0005$; verbal 26 vs 11, $p = .01$) and both are perfectly coherent: no person's menus commit to both claims and no verbal pair sums above 1. Unlike the stated-process control, revealed and verbal agree on only 47/79 threshold bins. Against the editorial proxy, both are compressed (exploratory: slope 1.9 revealed, 2.3 verbal, CIs excluding 1; Figure~\ref{fig:beliefs}b). Table~\ref{tab:real} shows that every model's slope exceeds 1 while Brier improves with scale (between-model slope differences are not significant): on these 40 persons, scale improves ranking but not commitment. Unprompted, the models' confidence ignores the sources' public editorial track record ($\rho \approx 0$); when each source's leave-one-out track record is stated, Sonnet and Opus use it ($\rho \approx 0.75$) and Brier improves by about 25\% (9--12\% on fresh persons). On these 40 persons the slope did not move; on fresh persons it is smaller and not significant (below). Because track records are the editors' own decisions on \emph{other} persons, part of this gain is the model learning the proxy's regularities.
+\paragraph{Is the compression real? Four pre-registered follow-ups.} (1)~\emph{Synthetic controls:} with reliability given only as track-record counts in a stated process, Sonnet and Opus are exact (mean $|$error$|$ $\le 0.0005$); real source names keep them exact; removing the process description produces the \emph{opposite} bias, a closed-world default ($P(A)+P(B) = 0.87$--$0.95$ vs $0.69$; logit shift $+0.5$ to $+0.7$). (2)~\emph{Fresh persons} (95; Pilot 15): Opus's slope replicates (2.37, $p = .0015$); Sonnet's does not (1.52, $p = .093$); with track records neither is significant (1.08, 1.38), and a stretch factor fitted on the first 40 transfers in no condition. (3)~\emph{Exact gold} (all 135; Pilot 16): because editors commit, compression against them need not mean underconfidence about the truth (Proposition~\ref{prop:proxy}b). Asked instead for the probability that \emph{editors kept} each value, a target with exact gold, Opus remains compressed (2.97 $[2.24, 4.23]$, $p < .001$); Sonnet does not (1.18 $[0.76, 1.90]$). (4)~\emph{Decisions} (60 persons; Pilot 17): Opus's bets on that target are compressed too (revealed slope 1.77 $[1.14, 3.57]$ against a grid-calibrated null of 0.91, $p = .017$) and agree with its words (75/120 claims in the same bin; 20 above vs 25 below). The tests in (2)--(4) that are named significant survive Holm within their studies. \textbf{Opus is underconfident, in words and decisions, about an exactly measured target.} Sonnet's weaker truth-question compression is consistent with separating truth from editors' commitments (editor-minus-truth slope $-0.50$, $p = .024$, not surviving Holm). Exploratory checks (mass on ``neither year'', the Proposition~\ref{prop:proxy}a test, authority files, a mechanical reader of the counts) are in Appendix~\ref{app:authority}.
 
-\paragraph{Where does the compression come from?} Two pre-registered controls on identical synthetic items narrow it down. (i)~In a \emph{stated} process where reliability is conveyed only as track-record counts (``correct in $a$ of $n$ checks''), Sonnet and Opus compute the exact Beta-posterior answer (mean $|$error$|$ 0.0002 and 0.0005; slope 1.00): the compression is not a failure to use frequency evidence. (ii)~A $2\times2$ crossing \{process stated, unstated\} $\times$ \{generic, real reference-work names\} shows that real names leave both models exact under a stated process, while removing the process description produces the \emph{opposite} of compression: probabilities above the generator's posterior (logit shift $+0.70$ Sonnet, $+0.51$ Opus), because models default to a closed world in which one claim is true ($P(A)+P(B) = 0.95$ and $0.87$, vs $0.69$). Neither factor reproduces the real-data compression. Post hoc checks (Appendix~\ref{app:authority}) rule out mass on ``neither year'' and editor errors independent of the shown documents (Proposition~\ref{prop:proxy}a). Editors who \emph{commit} to one value after reading the same documents plus private evidence do steepen the curve (Proposition~\ref{prop:proxy}b), but in a Gaussian-signal model only if barely more accurate than the models: slope 2.4 needs editors $\approx 73\%$ accurate (models: 66--69\%); at $\ge 87\%$ it is at most 1.2.
-
-\paragraph{Out-of-sample replication (Pilot 15, pre-registered).} On the 95 eligible persons not used above (Table~\ref{tab:real}, bottom), Opus's documents-only slope replicates (2.37, $p = .0015$, surviving Holm over the study's 8 tests); Sonnet's does not reach significance (1.52, $p = .093$); with track records neither model is significantly compressed. A stretch factor fitted on the first 40 persons transfers in no condition. As predicted, a mechanical reader of the stated counts is calibrated or slightly overconfident against editors (slope 0.64--0.79) and adds no significant information beyond either model. \emph{Exact-gold target (Pilot 16, pre-registered).} Asking all 135 persons' prompts for the probability that \emph{editors kept} each value makes the editors' decision exact gold, removing the Proposition~\ref{prop:proxy}b caveat. Opus is compressed (2.97 $[2.24, 4.23]$, $p < .001$, surviving Holm); Sonnet is not (1.18 $[0.76, 1.90]$), and its editor-question slope is lower than its truth-question slope ($-0.50$ $[-1.22, -0.06]$, $p = .024$, not surviving Holm). Opus is therefore underconfident about a measured target, while Sonnet's weaker truth-question compression is consistent with separating truth from editors' commitments. The compression is in Opus's \emph{decisions} too (Pilot 17, 60 persons, binary menus on the editor question): revealed slope 1.77 $[1.14, 3.57]$ against a grid-calibrated null of 0.91 ($p = .017$, surviving Holm), with menus and words in the same bin for 75/120 claims and no directional gap (20 vs 25). Pooled over up to 135 persons (exploratory): Opus 2.38 $[1.69, 3.64]$ and Sonnet 1.69 $[1.10, 2.77]$ documents only; 1.53 $[1.15, 2.17]$ and 1.29 $[0.91, 1.91]$ with track records.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\linewidth]{../figs/slopes.png}
+\caption{\textbf{Real-conflict calibration across experiments.} Recalibration slope against the target named on the left (renormalised pairs, person bootstrap 95\% CIs; $> 1$ = underconfident). Opus is compressed in every condition except with track records on fresh persons; Sonnet's compression does not replicate and vanishes for the exact-gold editor question.}
+\label{fig:slopes}
+\end{figure}
 
 \begin{figure}[t]
 \centering
@@ -341,6 +322,30 @@ Let $q$ be a forecast of a binary event $T$ that is calibrated, $P(T{=}1 \mid q)
 \paragraph{Authority files as a second adjudicator.} Pre-registered before any date was fetched (\texttt{natural/authority/PLAN.md}). For the 603 census persons we fetched birth years from the German National Library (GND, 286 identifiers) and the Library of Congress Name Authority File (201), excluding a file for a person whenever any statement cites it directly. Of the 220 persons whose authority years all match exactly one claim, 138 match the editor-accepted value (62.7\%, 95\% CI $[56, 69]$; $p < 10^{-4}$ against 50\%). Only 10 of the 40 Pilot 11 persons resolve, too few to recalibrate against (pre-registered threshold 25). Exploratory: disagreements concentrate where the deprecated value itself cites library-authority catalogues (German National Library catalogue, CERL, BnF, SNAC): 54/82 vs 36/138 (Fisher $p < 10^{-8}$). In those disagreements the accepted value cites primary records (birth certificates, civil and parish registers) more often (34/82 vs 22/138, $p < 10^{-4}$). When the deprecated value is not catalogue-derived, the files agree with editors in 102/130 cases (78\%). Authority files are thus often the origin of a catalogue cascade that editors correct from primary evidence, not an independent arbiter. This supports the editors' proxy, but it does not test whether editors herd on the cues shown to the model.
 
 \section{Additional figures and tables}\label{app:figs}
+\begin{table}[h]
+\centering\small
+\caption{Real-conflict calibration (40 unknown persons, both claims, verbal probabilities; recalibration slope $b$ in $\mathrm{logit}\,P(\text{accepted}) = a + b\,\mathrm{logit}(p)$, person-cluster bootstrap 95\% CI; $b > 1$ = underconfident relative to editors). Pilot 15 rows use renormalised pairs without intercept; with that estimator the first 40 persons give Sonnet 2.13/2.31 and Opus 2.41/2.25.}
+\label{tab:real}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Haiku & Sonnet & Opus \\
+\midrule
+Discrimination $P(A) > P(D)$ & 22 vs 6 & 26 vs 11 & 32 vs 6 \\
+Brier, documents only & 0.188 & 0.161 & 0.137 \\
+Slope $b$, documents only & 2.02 [1.04, 6.05] & 2.25 [1.48, 3.89] & 2.39 [1.63, 4.18] \\
+Brier, track record stated & --- & 0.118 ($p=.002$) & 0.102 ($p=.008$) \\
+Spearman(track-record margin, $P(A)-P(D)$): unstated $\to$ stated & --- & $-0.03 \to +0.76$ & $-0.07 \to +0.74$ \\
+Slope $b$, track record stated & --- & 2.39 [1.66, 4.52] & 2.16 [1.56, 4.06] \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Pre-registered replication on 95 fresh persons (Pilot 15)}} \\
+Slope $b$, documents only & --- & 1.52 [0.83, 3.01] & 2.37 [1.46, 4.07] \\
+Slope $b$, track record stated & --- & 1.08 [0.71, 1.73] & 1.38 [0.94, 2.13] \\
+\multicolumn{4}{@{}l}{\emph{Exact-gold target: P(editors kept the value), all 135 persons (Pilot 16)}} \\
+Slope $b$ & --- & 1.18 [0.76, 1.90] & 2.97 [2.24, 4.23] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \input{holm_table}
 \begin{table}[h]
 \centering\small
