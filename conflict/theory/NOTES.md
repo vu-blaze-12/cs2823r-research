@@ -233,3 +233,9 @@ Proposition H assumes deterministic best responses. Under random-utility noise, 
 - A pooled-τ logit MLE (per-item p, one shared τ) recovers slopes of 0.96 and 0.91 at τ = 0.2 and 0.4. τ is identified from non-monotone patterns and from how steep the switch is.
 - **Pilot 4 check** ✔ `checks/pilot4_noise_bound.py`. Take a subject whose true P(winner) is 0.97–0.99. For noise alone to stop it committing at λ = 9 even 10–17% of the time, τ must be ≥ 0.3. That τ makes 27–30% of λ-patterns non-monotone, while Sonnet shows ≤ 1/30. **So choice noise cannot explain Pilot 4's compression.**
 - What it cannot rule out is **over-caution**: risk aversion, or a miscalibrated mapping from belief to action. With the scoring rule stated, this is observationally the same as a lower belief. Pilot 10 measures it directly against an exact posterior: under over-caution, revealed p is below true p in R1, where beliefs are otherwise correct.
+
+## Proxy attenuation (added 2026-11-25; paper Proposition 9, Appendix D)
+- Setting: forecast q calibrated for the truth T (possibly with less information than the adjudicator); adjudicator verdict E with accuracies r1, r0 (r0 + r1 >= 1) and errors independent of q given T.
+- Claim: logit P(E=1|q) has slope <= 1 in logit q everywhere (<= 2r-1 in the symmetric case). Proof: Q = a + cq, and Q(1-Q) >= c q(1-q) because q, 1-q >= q(1-q).
+- Consequence: a recalibration slope > 1 against editors cannot come from editors' extra evidence or from document-independent editor error. The remaining alternatives are underconfidence about T, or editor errors that follow the cues the model sees.
+- Check: `checks/proxy_slope.py` (grid bound; population slope under the null for r in [0.5, 1]; Monte Carlo p under the least favourable null r = 1: Sonnet .043, Opus .010, Haiku .097).

@@ -118,3 +118,7 @@ Paired person-cluster bootstrap on the verbal arm:
 | Opus − Haiku | +0.37 | [−3.03, +1.51] |
 
 No difference is detected, but the CIs are wide. The paper says "each model is underconfident; no between-model difference detected", not "equally underconfident".
+
+## Follow-up checks (exploratory, post hoc, 2026-11-25; no new data)
+- **Open-world mass.** The verbal question asks for P(born in year X), so a model can keep mass on "neither year", while the editor-accepted year is always one of the two. That would look like underconfidence. Pair sums: mean 0.95 (Haiku), 0.93 (Sonnet), 0.99 (Opus). Renormalising each pair leaves the slope unchanged: Haiku 1.95 → 1.87, Sonnet 2.25 → 2.13, Opus 2.39 → 2.41 (`followup/renorm.py`, `followup/renorm.json`).
+- **Proxy attenuation.** Under a calibrated forecaster, editor errors independent of the shown documents, or extra editor evidence, can only flatten the calibration curve (theory/NOTES.md). Under the least favourable null, slopes this steep have parametric p = .043 (Sonnet), .010 (Opus) and .097 (Haiku) (`theory/checks/proxy_slope.py`).

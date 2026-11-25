@@ -41,6 +41,7 @@ T = [  # (experiment, test, p, source)
  ("Tier 6", "scattered < short (Haiku)", 0.3633, "longctx/PLAN6.md"),
  ("Tier 6", "scattered < clustered (Haiku)", 0.1445, "longctx/PLAN6.md"),
  ("Tier 6b", "Opus > Sonnet, short", 0.0156, "longctx/PLAN6.md"),
+ ("Tier 8", "replication: scattered < clustered (Haiku)", 0.05388, "longctx/PLAN8.md"),
 ]
 p = np.array([t[2] for t in T]); m = len(p); order = np.argsort(p)
 adj = np.empty(m); run = 0
@@ -62,9 +63,9 @@ CHECK, END = "$\\checkmark$", " \\\\"
 rows = [t[0] + " & " + t[1] + " & " + (fmt(t[2]) if t[2] > 1e-6 else "$<10^{-6}$") + " & " + fmt(b) + " & " + fmt(a) + " & " + (CHECK if a < .05 else ("($\\checkmark$)" if b < .05 else "")) + END for t, a, b in zip(T, adj, adj_s)]
 tex = ("\\begin{table}[h]\n\\centering\\scriptsize\n\\caption{All " + str(m) + " pre-registered confirmatory tests with Holm-adjusted $p$-values (family-wise $\\alpha = .05$), corrected within each pre-registration file and across all tests. $\\checkmark$: survives both; ($\\checkmark$): survives per study only. "
        "Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4 and Pilot 13 slopes) are omitted.}\\label{tab:holm}\n"
-       "\\begin{tabular}{@{}llrrrc@{}}\n\\toprule\nExperiment & Test & $p$ & Holm (per study) & Holm (all 39) & sig.\\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+       "\\begin{tabular}{@{}llrrrc@{}}\n\\toprule\nExperiment & Test & $p$ & Holm (per study) & Holm (all " + str(m) + ") & sig.\\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
 open("latex/holm_table.tex", "w").write(tex)
 print(m, "tests; Holm-significant:", [(t[0], t[1]) for t, a in zip(T, adj) if a < .05])
 print("not surviving (raw p < .05):", [(t[0], t[1], t[2], round(a, 3)) for t, a in zip(T, adj) if t[2] < .05 and a >= .05])
-print("per-study Holm significant:", sum(adj_s < .05), "| all-39 Holm significant:", sum(adj < .05))
+print("per-study Holm significant:", sum(adj_s < .05), "| all-tests Holm significant:", sum(adj < .05))
 print("raw p<.05 failing per-study Holm:", [(t[0], t[1]) for t, b in zip(T, adj_s) if t[2] < .05 and b >= .05])
