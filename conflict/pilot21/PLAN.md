@@ -25,3 +25,5 @@ The exact generator posterior is known, and Pilot 14 found that *stated* probabi
 - A supported and B not: decisions reveal the same (biased) beliefs that words state, even with no stated posterior. This validates menus as a belief measure where gold is absent.
 - A not supported: decisions do not show the bias that words show. Words and decisions dissociate, and revealed-belief conclusions in unstated settings need caution.
 - B significant: there is a systematic offset between decisions and words. Its direction is reported.
+
+**Interruption (recorded before any analysis).** The 5-hour usage limit stopped collection (reset 15:50 ET, 2026-11-25). Prompts without a completed transcript are re-queued (`todo_resume_{model}_*.json`). Duplicates are resolved by the earliest completed transcript.
