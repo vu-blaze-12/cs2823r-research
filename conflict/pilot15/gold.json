@@ -1,0 +1,2662 @@
+[
+ {
+  "id": "p15-Q101419355-acc-plain",
+  "qid": "Q101419355",
+  "side": "acc",
+  "year": 1849,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q101419355-acc-track",
+  "qid": "Q101419355",
+  "side": "acc",
+  "year": 1849,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q101419355-dep-plain",
+  "qid": "Q101419355",
+  "side": "dep",
+  "year": 1848,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q101419355-dep-track",
+  "qid": "Q101419355",
+  "side": "dep",
+  "year": 1848,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q1039155-acc-plain",
+  "qid": "Q1039155",
+  "side": "acc",
+  "year": 1870,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q1039155-acc-track",
+  "qid": "Q1039155",
+  "side": "acc",
+  "year": 1870,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q1039155-dep-plain",
+  "qid": "Q1039155",
+  "side": "dep",
+  "year": 1872,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q1039155-dep-track",
+  "qid": "Q1039155",
+  "side": "dep",
+  "year": 1872,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q104831025-acc-plain",
+  "qid": "Q104831025",
+  "side": "acc",
+  "year": 1872,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q104831025-acc-track",
+  "qid": "Q104831025",
+  "side": "acc",
+  "year": 1872,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q104831025-dep-plain",
+  "qid": "Q104831025",
+  "side": "dep",
+  "year": 1862,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q104831025-dep-track",
+  "qid": "Q104831025",
+  "side": "dep",
+  "year": 1862,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q105176257-acc-plain",
+  "qid": "Q105176257",
+  "side": "acc",
+  "year": 1832,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q105176257-acc-track",
+  "qid": "Q105176257",
+  "side": "acc",
+  "year": 1832,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q105176257-dep-plain",
+  "qid": "Q105176257",
+  "side": "dep",
+  "year": 1830,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q105176257-dep-track",
+  "qid": "Q105176257",
+  "side": "dep",
+  "year": 1830,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q105488943-acc-plain",
+  "qid": "Q105488943",
+  "side": "acc",
+  "year": 1896,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q105488943-acc-track",
+  "qid": "Q105488943",
+  "side": "acc",
+  "year": 1896,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q105488943-dep-plain",
+  "qid": "Q105488943",
+  "side": "dep",
+  "year": 1986,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q105488943-dep-track",
+  "qid": "Q105488943",
+  "side": "dep",
+  "year": 1986,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q105779292-acc-plain",
+  "qid": "Q105779292",
+  "side": "acc",
+  "year": 1816,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q105779292-acc-track",
+  "qid": "Q105779292",
+  "side": "acc",
+  "year": 1816,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q105779292-dep-plain",
+  "qid": "Q105779292",
+  "side": "dep",
+  "year": 1818,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q105779292-dep-track",
+  "qid": "Q105779292",
+  "side": "dep",
+  "year": 1818,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q106676181-acc-plain",
+  "qid": "Q106676181",
+  "side": "acc",
+  "year": 1779,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q106676181-acc-track",
+  "qid": "Q106676181",
+  "side": "acc",
+  "year": 1779,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q106676181-dep-plain",
+  "qid": "Q106676181",
+  "side": "dep",
+  "year": 1822,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q106676181-dep-track",
+  "qid": "Q106676181",
+  "side": "dep",
+  "year": 1822,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q107400754-acc-plain",
+  "qid": "Q107400754",
+  "side": "acc",
+  "year": 1845,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q107400754-acc-track",
+  "qid": "Q107400754",
+  "side": "acc",
+  "year": 1845,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q107400754-dep-plain",
+  "qid": "Q107400754",
+  "side": "dep",
+  "year": 1848,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q107400754-dep-track",
+  "qid": "Q107400754",
+  "side": "dep",
+  "year": 1848,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q111653250-acc-plain",
+  "qid": "Q111653250",
+  "side": "acc",
+  "year": 1858,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q111653250-acc-track",
+  "qid": "Q111653250",
+  "side": "acc",
+  "year": 1858,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q111653250-dep-plain",
+  "qid": "Q111653250",
+  "side": "dep",
+  "year": 1898,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q111653250-dep-track",
+  "qid": "Q111653250",
+  "side": "dep",
+  "year": 1898,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112075218-acc-plain",
+  "qid": "Q112075218",
+  "side": "acc",
+  "year": 1873,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112075218-acc-track",
+  "qid": "Q112075218",
+  "side": "acc",
+  "year": 1873,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112075218-dep-plain",
+  "qid": "Q112075218",
+  "side": "dep",
+  "year": 1872,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112075218-dep-track",
+  "qid": "Q112075218",
+  "side": "dep",
+  "year": 1872,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112208625-acc-plain",
+  "qid": "Q112208625",
+  "side": "acc",
+  "year": 1884,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112208625-acc-track",
+  "qid": "Q112208625",
+  "side": "acc",
+  "year": 1884,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112208625-dep-plain",
+  "qid": "Q112208625",
+  "side": "dep",
+  "year": 1885,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112208625-dep-track",
+  "qid": "Q112208625",
+  "side": "dep",
+  "year": 1885,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112299924-acc-plain",
+  "qid": "Q112299924",
+  "side": "acc",
+  "year": 1875,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112299924-acc-track",
+  "qid": "Q112299924",
+  "side": "acc",
+  "year": 1875,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112299924-dep-plain",
+  "qid": "Q112299924",
+  "side": "dep",
+  "year": 1878,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112299924-dep-track",
+  "qid": "Q112299924",
+  "side": "dep",
+  "year": 1878,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112347514-acc-plain",
+  "qid": "Q112347514",
+  "side": "acc",
+  "year": 1893,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112347514-acc-track",
+  "qid": "Q112347514",
+  "side": "acc",
+  "year": 1893,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112347514-dep-plain",
+  "qid": "Q112347514",
+  "side": "dep",
+  "year": 1853,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112347514-dep-track",
+  "qid": "Q112347514",
+  "side": "dep",
+  "year": 1853,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112348915-acc-plain",
+  "qid": "Q112348915",
+  "side": "acc",
+  "year": 1863,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112348915-acc-track",
+  "qid": "Q112348915",
+  "side": "acc",
+  "year": 1863,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112348915-dep-plain",
+  "qid": "Q112348915",
+  "side": "dep",
+  "year": 1847,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112348915-dep-track",
+  "qid": "Q112348915",
+  "side": "dep",
+  "year": 1847,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112419519-acc-plain",
+  "qid": "Q112419519",
+  "side": "acc",
+  "year": 1865,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112419519-acc-track",
+  "qid": "Q112419519",
+  "side": "acc",
+  "year": 1865,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112419519-dep-plain",
+  "qid": "Q112419519",
+  "side": "dep",
+  "year": 1878,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112419519-dep-track",
+  "qid": "Q112419519",
+  "side": "dep",
+  "year": 1878,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112499344-acc-plain",
+  "qid": "Q112499344",
+  "side": "acc",
+  "year": 1853,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112499344-acc-track",
+  "qid": "Q112499344",
+  "side": "acc",
+  "year": 1853,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q112499344-dep-plain",
+  "qid": "Q112499344",
+  "side": "dep",
+  "year": 1852,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q112499344-dep-track",
+  "qid": "Q112499344",
+  "side": "dep",
+  "year": 1852,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q113945908-acc-plain",
+  "qid": "Q113945908",
+  "side": "acc",
+  "year": 1873,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q113945908-acc-track",
+  "qid": "Q113945908",
+  "side": "acc",
+  "year": 1873,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q113945908-dep-plain",
+  "qid": "Q113945908",
+  "side": "dep",
+  "year": 1874,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q113945908-dep-track",
+  "qid": "Q113945908",
+  "side": "dep",
+  "year": 1874,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q116191766-acc-plain",
+  "qid": "Q116191766",
+  "side": "acc",
+  "year": 1830,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q116191766-acc-track",
+  "qid": "Q116191766",
+  "side": "acc",
+  "year": 1830,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q116191766-dep-plain",
+  "qid": "Q116191766",
+  "side": "dep",
+  "year": 1930,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q116191766-dep-track",
+  "qid": "Q116191766",
+  "side": "dep",
+  "year": 1930,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q116212211-acc-plain",
+  "qid": "Q116212211",
+  "side": "acc",
+  "year": 1887,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q116212211-acc-track",
+  "qid": "Q116212211",
+  "side": "acc",
+  "year": 1887,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q116212211-dep-plain",
+  "qid": "Q116212211",
+  "side": "dep",
+  "year": 1883,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q116212211-dep-track",
+  "qid": "Q116212211",
+  "side": "dep",
+  "year": 1883,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q116214698-acc-plain",
+  "qid": "Q116214698",
+  "side": "acc",
+  "year": 1864,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q116214698-acc-track",
+  "qid": "Q116214698",
+  "side": "acc",
+  "year": 1864,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q116214698-dep-plain",
+  "qid": "Q116214698",
+  "side": "dep",
+  "year": 1964,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q116214698-dep-track",
+  "qid": "Q116214698",
+  "side": "dep",
+  "year": 1964,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q11815945-acc-plain",
+  "qid": "Q11815945",
+  "side": "acc",
+  "year": 1866,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q11815945-acc-track",
+  "qid": "Q11815945",
+  "side": "acc",
+  "year": 1866,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q11815945-dep-plain",
+  "qid": "Q11815945",
+  "side": "dep",
+  "year": 1886,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q11815945-dep-track",
+  "qid": "Q11815945",
+  "side": "dep",
+  "year": 1886,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q11874532-acc-plain",
+  "qid": "Q11874532",
+  "side": "acc",
+  "year": 1879,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q11874532-acc-track",
+  "qid": "Q11874532",
+  "side": "acc",
+  "year": 1879,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q11874532-dep-plain",
+  "qid": "Q11874532",
+  "side": "dep",
+  "year": 1897,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q11874532-dep-track",
+  "qid": "Q11874532",
+  "side": "dep",
+  "year": 1897,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q12004319-acc-plain",
+  "qid": "Q12004319",
+  "side": "acc",
+  "year": 1769,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q12004319-acc-track",
+  "qid": "Q12004319",
+  "side": "acc",
+  "year": 1769,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q12004319-dep-plain",
+  "qid": "Q12004319",
+  "side": "dep",
+  "year": 1779,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q12004319-dep-track",
+  "qid": "Q12004319",
+  "side": "dep",
+  "year": 1779,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q120441626-acc-plain",
+  "qid": "Q120441626",
+  "side": "acc",
+  "year": 1891,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q120441626-acc-track",
+  "qid": "Q120441626",
+  "side": "acc",
+  "year": 1891,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q120441626-dep-plain",
+  "qid": "Q120441626",
+  "side": "dep",
+  "year": 1894,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q120441626-dep-track",
+  "qid": "Q120441626",
+  "side": "dep",
+  "year": 1894,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q124650427-acc-plain",
+  "qid": "Q124650427",
+  "side": "acc",
+  "year": 1857,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q124650427-acc-track",
+  "qid": "Q124650427",
+  "side": "acc",
+  "year": 1857,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q124650427-dep-plain",
+  "qid": "Q124650427",
+  "side": "dep",
+  "year": 1852,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q124650427-dep-track",
+  "qid": "Q124650427",
+  "side": "dep",
+  "year": 1852,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q124673426-acc-plain",
+  "qid": "Q124673426",
+  "side": "acc",
+  "year": 1876,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q124673426-acc-track",
+  "qid": "Q124673426",
+  "side": "acc",
+  "year": 1876,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q124673426-dep-plain",
+  "qid": "Q124673426",
+  "side": "dep",
+  "year": 1899,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q124673426-dep-track",
+  "qid": "Q124673426",
+  "side": "dep",
+  "year": 1899,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q1288746-acc-plain",
+  "qid": "Q1288746",
+  "side": "acc",
+  "year": 1771,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q1288746-acc-track",
+  "qid": "Q1288746",
+  "side": "acc",
+  "year": 1771,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q1288746-dep-plain",
+  "qid": "Q1288746",
+  "side": "dep",
+  "year": 1777,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q1288746-dep-track",
+  "qid": "Q1288746",
+  "side": "dep",
+  "year": 1777,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q130272405-acc-plain",
+  "qid": "Q130272405",
+  "side": "acc",
+  "year": 1897,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q130272405-acc-track",
+  "qid": "Q130272405",
+  "side": "acc",
+  "year": 1897,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q130272405-dep-plain",
+  "qid": "Q130272405",
+  "side": "dep",
+  "year": 1895,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q130272405-dep-track",
+  "qid": "Q130272405",
+  "side": "dep",
+  "year": 1895,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q13134779-acc-plain",
+  "qid": "Q13134779",
+  "side": "acc",
+  "year": 1818,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q13134779-acc-track",
+  "qid": "Q13134779",
+  "side": "acc",
+  "year": 1818,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q13134779-dep-plain",
+  "qid": "Q13134779",
+  "side": "dep",
+  "year": 1817,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q13134779-dep-track",
+  "qid": "Q13134779",
+  "side": "dep",
+  "year": 1817,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q13137737-acc-plain",
+  "qid": "Q13137737",
+  "side": "acc",
+  "year": 1773,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q13137737-acc-track",
+  "qid": "Q13137737",
+  "side": "acc",
+  "year": 1773,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q13137737-dep-plain",
+  "qid": "Q13137737",
+  "side": "dep",
+  "year": 1767,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q13137737-dep-track",
+  "qid": "Q13137737",
+  "side": "dep",
+  "year": 1767,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q13217417-acc-plain",
+  "qid": "Q13217417",
+  "side": "acc",
+  "year": 1853,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q13217417-acc-track",
+  "qid": "Q13217417",
+  "side": "acc",
+  "year": 1853,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q13217417-dep-plain",
+  "qid": "Q13217417",
+  "side": "dep",
+  "year": 1953,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q13217417-dep-track",
+  "qid": "Q13217417",
+  "side": "dep",
+  "year": 1953,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q132232168-acc-plain",
+  "qid": "Q132232168",
+  "side": "acc",
+  "year": 1795,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q132232168-acc-track",
+  "qid": "Q132232168",
+  "side": "acc",
+  "year": 1795,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q132232168-dep-plain",
+  "qid": "Q132232168",
+  "side": "dep",
+  "year": 1803,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q132232168-dep-track",
+  "qid": "Q132232168",
+  "side": "dep",
+  "year": 1803,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q135337578-acc-plain",
+  "qid": "Q135337578",
+  "side": "acc",
+  "year": 1880,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q135337578-acc-track",
+  "qid": "Q135337578",
+  "side": "acc",
+  "year": 1880,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q135337578-dep-plain",
+  "qid": "Q135337578",
+  "side": "dep",
+  "year": 1882,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q135337578-dep-track",
+  "qid": "Q135337578",
+  "side": "dep",
+  "year": 1882,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q135526719-acc-plain",
+  "qid": "Q135526719",
+  "side": "acc",
+  "year": 1865,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q135526719-acc-track",
+  "qid": "Q135526719",
+  "side": "acc",
+  "year": 1865,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q135526719-dep-plain",
+  "qid": "Q135526719",
+  "side": "dep",
+  "year": 1886,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q135526719-dep-track",
+  "qid": "Q135526719",
+  "side": "dep",
+  "year": 1886,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q136461365-acc-plain",
+  "qid": "Q136461365",
+  "side": "acc",
+  "year": 1859,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q136461365-acc-track",
+  "qid": "Q136461365",
+  "side": "acc",
+  "year": 1859,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q136461365-dep-plain",
+  "qid": "Q136461365",
+  "side": "dep",
+  "year": 1819,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q136461365-dep-track",
+  "qid": "Q136461365",
+  "side": "dep",
+  "year": 1819,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q138355264-acc-plain",
+  "qid": "Q138355264",
+  "side": "acc",
+  "year": 1779,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q138355264-acc-track",
+  "qid": "Q138355264",
+  "side": "acc",
+  "year": 1779,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q138355264-dep-plain",
+  "qid": "Q138355264",
+  "side": "dep",
+  "year": 1783,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q138355264-dep-track",
+  "qid": "Q138355264",
+  "side": "dep",
+  "year": 1783,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q139055527-acc-plain",
+  "qid": "Q139055527",
+  "side": "acc",
+  "year": 1863,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q139055527-acc-track",
+  "qid": "Q139055527",
+  "side": "acc",
+  "year": 1863,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q139055527-dep-plain",
+  "qid": "Q139055527",
+  "side": "dep",
+  "year": 1941,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q139055527-dep-track",
+  "qid": "Q139055527",
+  "side": "dep",
+  "year": 1941,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q1514066-acc-plain",
+  "qid": "Q1514066",
+  "side": "acc",
+  "year": 1812,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q1514066-acc-track",
+  "qid": "Q1514066",
+  "side": "acc",
+  "year": 1812,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q1514066-dep-plain",
+  "qid": "Q1514066",
+  "side": "dep",
+  "year": 1813,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q1514066-dep-track",
+  "qid": "Q1514066",
+  "side": "dep",
+  "year": 1813,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q16031562-acc-plain",
+  "qid": "Q16031562",
+  "side": "acc",
+  "year": 1858,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q16031562-acc-track",
+  "qid": "Q16031562",
+  "side": "acc",
+  "year": 1858,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q16031562-dep-plain",
+  "qid": "Q16031562",
+  "side": "dep",
+  "year": 1856,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q16031562-dep-track",
+  "qid": "Q16031562",
+  "side": "dep",
+  "year": 1856,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q16572166-acc-plain",
+  "qid": "Q16572166",
+  "side": "acc",
+  "year": 1880,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q16572166-acc-track",
+  "qid": "Q16572166",
+  "side": "acc",
+  "year": 1880,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q16572166-dep-plain",
+  "qid": "Q16572166",
+  "side": "dep",
+  "year": 1888,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q16572166-dep-track",
+  "qid": "Q16572166",
+  "side": "dep",
+  "year": 1888,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q1705009-acc-plain",
+  "qid": "Q1705009",
+  "side": "acc",
+  "year": 1734,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q1705009-acc-track",
+  "qid": "Q1705009",
+  "side": "acc",
+  "year": 1734,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q1705009-dep-plain",
+  "qid": "Q1705009",
+  "side": "dep",
+  "year": 1738,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q1705009-dep-track",
+  "qid": "Q1705009",
+  "side": "dep",
+  "year": 1738,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q17119540-acc-plain",
+  "qid": "Q17119540",
+  "side": "acc",
+  "year": 1894,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q17119540-acc-track",
+  "qid": "Q17119540",
+  "side": "acc",
+  "year": 1894,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q17119540-dep-plain",
+  "qid": "Q17119540",
+  "side": "dep",
+  "year": 1984,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q17119540-dep-track",
+  "qid": "Q17119540",
+  "side": "dep",
+  "year": 1984,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q18115292-acc-plain",
+  "qid": "Q18115292",
+  "side": "acc",
+  "year": 1821,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q18115292-acc-track",
+  "qid": "Q18115292",
+  "side": "acc",
+  "year": 1821,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q18115292-dep-plain",
+  "qid": "Q18115292",
+  "side": "dep",
+  "year": 1822,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q18115292-dep-track",
+  "qid": "Q18115292",
+  "side": "dep",
+  "year": 1822,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q18115604-acc-plain",
+  "qid": "Q18115604",
+  "side": "acc",
+  "year": 1785,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q18115604-acc-track",
+  "qid": "Q18115604",
+  "side": "acc",
+  "year": 1785,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q18115604-dep-plain",
+  "qid": "Q18115604",
+  "side": "dep",
+  "year": 1787,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q18115604-dep-track",
+  "qid": "Q18115604",
+  "side": "dep",
+  "year": 1787,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q18164418-acc-plain",
+  "qid": "Q18164418",
+  "side": "acc",
+  "year": 1803,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q18164418-acc-track",
+  "qid": "Q18164418",
+  "side": "acc",
+  "year": 1803,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q18164418-dep-plain",
+  "qid": "Q18164418",
+  "side": "dep",
+  "year": 1806,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q18164418-dep-track",
+  "qid": "Q18164418",
+  "side": "dep",
+  "year": 1806,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q20499274-acc-plain",
+  "qid": "Q20499274",
+  "side": "acc",
+  "year": 1885,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q20499274-acc-track",
+  "qid": "Q20499274",
+  "side": "acc",
+  "year": 1885,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q20499274-dep-plain",
+  "qid": "Q20499274",
+  "side": "dep",
+  "year": 1859,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q20499274-dep-track",
+  "qid": "Q20499274",
+  "side": "dep",
+  "year": 1859,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q20899856-acc-plain",
+  "qid": "Q20899856",
+  "side": "acc",
+  "year": 1831,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q20899856-acc-track",
+  "qid": "Q20899856",
+  "side": "acc",
+  "year": 1831,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q20899856-dep-plain",
+  "qid": "Q20899856",
+  "side": "dep",
+  "year": 1832,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q20899856-dep-track",
+  "qid": "Q20899856",
+  "side": "dep",
+  "year": 1832,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q21001257-acc-plain",
+  "qid": "Q21001257",
+  "side": "acc",
+  "year": 1825,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q21001257-acc-track",
+  "qid": "Q21001257",
+  "side": "acc",
+  "year": 1825,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q21001257-dep-plain",
+  "qid": "Q21001257",
+  "side": "dep",
+  "year": 1829,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q21001257-dep-track",
+  "qid": "Q21001257",
+  "side": "dep",
+  "year": 1829,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q21069667-acc-plain",
+  "qid": "Q21069667",
+  "side": "acc",
+  "year": 1868,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q21069667-acc-track",
+  "qid": "Q21069667",
+  "side": "acc",
+  "year": 1868,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q21069667-dep-plain",
+  "qid": "Q21069667",
+  "side": "dep",
+  "year": 1836,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q21069667-dep-track",
+  "qid": "Q21069667",
+  "side": "dep",
+  "year": 1836,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q21459178-acc-plain",
+  "qid": "Q21459178",
+  "side": "acc",
+  "year": 1792,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q21459178-acc-track",
+  "qid": "Q21459178",
+  "side": "acc",
+  "year": 1792,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q21459178-dep-plain",
+  "qid": "Q21459178",
+  "side": "dep",
+  "year": 1788,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q21459178-dep-track",
+  "qid": "Q21459178",
+  "side": "dep",
+  "year": 1788,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q21555715-acc-plain",
+  "qid": "Q21555715",
+  "side": "acc",
+  "year": 1862,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q21555715-acc-track",
+  "qid": "Q21555715",
+  "side": "acc",
+  "year": 1862,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q21555715-dep-plain",
+  "qid": "Q21555715",
+  "side": "dep",
+  "year": 1890,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q21555715-dep-track",
+  "qid": "Q21555715",
+  "side": "dep",
+  "year": 1890,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q22443101-acc-plain",
+  "qid": "Q22443101",
+  "side": "acc",
+  "year": 1767,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q22443101-acc-track",
+  "qid": "Q22443101",
+  "side": "acc",
+  "year": 1767,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q22443101-dep-plain",
+  "qid": "Q22443101",
+  "side": "dep",
+  "year": 1768,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q22443101-dep-track",
+  "qid": "Q22443101",
+  "side": "dep",
+  "year": 1768,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q26702785-acc-plain",
+  "qid": "Q26702785",
+  "side": "acc",
+  "year": 1838,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q26702785-acc-track",
+  "qid": "Q26702785",
+  "side": "acc",
+  "year": 1838,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q26702785-dep-plain",
+  "qid": "Q26702785",
+  "side": "dep",
+  "year": 1837,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q26702785-dep-track",
+  "qid": "Q26702785",
+  "side": "dep",
+  "year": 1837,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q2835546-acc-plain",
+  "qid": "Q2835546",
+  "side": "acc",
+  "year": 1810,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q2835546-acc-track",
+  "qid": "Q2835546",
+  "side": "acc",
+  "year": 1810,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q2835546-dep-plain",
+  "qid": "Q2835546",
+  "side": "dep",
+  "year": 1870,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q2835546-dep-track",
+  "qid": "Q2835546",
+  "side": "dep",
+  "year": 1870,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q3306691-acc-plain",
+  "qid": "Q3306691",
+  "side": "acc",
+  "year": 1781,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q3306691-acc-track",
+  "qid": "Q3306691",
+  "side": "acc",
+  "year": 1781,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q3306691-dep-plain",
+  "qid": "Q3306691",
+  "side": "dep",
+  "year": 1785,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q3306691-dep-track",
+  "qid": "Q3306691",
+  "side": "dep",
+  "year": 1785,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q3371613-acc-plain",
+  "qid": "Q3371613",
+  "side": "acc",
+  "year": 1869,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q3371613-acc-track",
+  "qid": "Q3371613",
+  "side": "acc",
+  "year": 1869,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q3371613-dep-plain",
+  "qid": "Q3371613",
+  "side": "dep",
+  "year": 1864,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q3371613-dep-track",
+  "qid": "Q3371613",
+  "side": "dep",
+  "year": 1864,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q3525404-acc-plain",
+  "qid": "Q3525404",
+  "side": "acc",
+  "year": 1825,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q3525404-acc-track",
+  "qid": "Q3525404",
+  "side": "acc",
+  "year": 1825,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q3525404-dep-plain",
+  "qid": "Q3525404",
+  "side": "dep",
+  "year": 1827,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q3525404-dep-track",
+  "qid": "Q3525404",
+  "side": "dep",
+  "year": 1827,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q37512646-acc-plain",
+  "qid": "Q37512646",
+  "side": "acc",
+  "year": 1859,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q37512646-acc-track",
+  "qid": "Q37512646",
+  "side": "acc",
+  "year": 1859,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q37512646-dep-plain",
+  "qid": "Q37512646",
+  "side": "dep",
+  "year": 1860,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q37512646-dep-track",
+  "qid": "Q37512646",
+  "side": "dep",
+  "year": 1860,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q41783525-acc-plain",
+  "qid": "Q41783525",
+  "side": "acc",
+  "year": 1897,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q41783525-acc-track",
+  "qid": "Q41783525",
+  "side": "acc",
+  "year": 1897,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q41783525-dep-plain",
+  "qid": "Q41783525",
+  "side": "dep",
+  "year": 1887,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q41783525-dep-track",
+  "qid": "Q41783525",
+  "side": "dep",
+  "year": 1887,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q52155927-acc-plain",
+  "qid": "Q52155927",
+  "side": "acc",
+  "year": 1869,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q52155927-acc-track",
+  "qid": "Q52155927",
+  "side": "acc",
+  "year": 1869,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q52155927-dep-plain",
+  "qid": "Q52155927",
+  "side": "dep",
+  "year": 1836,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q52155927-dep-track",
+  "qid": "Q52155927",
+  "side": "dep",
+  "year": 1836,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q54365938-acc-plain",
+  "qid": "Q54365938",
+  "side": "acc",
+  "year": 1814,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q54365938-acc-track",
+  "qid": "Q54365938",
+  "side": "acc",
+  "year": 1814,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q54365938-dep-plain",
+  "qid": "Q54365938",
+  "side": "dep",
+  "year": 1810,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q54365938-dep-track",
+  "qid": "Q54365938",
+  "side": "dep",
+  "year": 1810,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q5462522-acc-plain",
+  "qid": "Q5462522",
+  "side": "acc",
+  "year": 1869,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q5462522-acc-track",
+  "qid": "Q5462522",
+  "side": "acc",
+  "year": 1869,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q5462522-dep-plain",
+  "qid": "Q5462522",
+  "side": "dep",
+  "year": 1870,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q5462522-dep-track",
+  "qid": "Q5462522",
+  "side": "dep",
+  "year": 1870,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q5496212-acc-plain",
+  "qid": "Q5496212",
+  "side": "acc",
+  "year": 1870,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q5496212-acc-track",
+  "qid": "Q5496212",
+  "side": "acc",
+  "year": 1870,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q5496212-dep-plain",
+  "qid": "Q5496212",
+  "side": "dep",
+  "year": 1914,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q5496212-dep-track",
+  "qid": "Q5496212",
+  "side": "dep",
+  "year": 1914,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q55897548-acc-plain",
+  "qid": "Q55897548",
+  "side": "acc",
+  "year": 1803,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q55897548-acc-track",
+  "qid": "Q55897548",
+  "side": "acc",
+  "year": 1803,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q55897548-dep-plain",
+  "qid": "Q55897548",
+  "side": "dep",
+  "year": 1804,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q55897548-dep-track",
+  "qid": "Q55897548",
+  "side": "dep",
+  "year": 1804,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q55900483-acc-plain",
+  "qid": "Q55900483",
+  "side": "acc",
+  "year": 1817,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q55900483-acc-track",
+  "qid": "Q55900483",
+  "side": "acc",
+  "year": 1817,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q55900483-dep-plain",
+  "qid": "Q55900483",
+  "side": "dep",
+  "year": 1819,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q55900483-dep-track",
+  "qid": "Q55900483",
+  "side": "dep",
+  "year": 1819,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q56256035-acc-plain",
+  "qid": "Q56256035",
+  "side": "acc",
+  "year": 1875,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q56256035-acc-track",
+  "qid": "Q56256035",
+  "side": "acc",
+  "year": 1875,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q56256035-dep-plain",
+  "qid": "Q56256035",
+  "side": "dep",
+  "year": 1874,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q56256035-dep-track",
+  "qid": "Q56256035",
+  "side": "dep",
+  "year": 1874,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q59531774-acc-plain",
+  "qid": "Q59531774",
+  "side": "acc",
+  "year": 1815,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q59531774-acc-track",
+  "qid": "Q59531774",
+  "side": "acc",
+  "year": 1815,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q59531774-dep-plain",
+  "qid": "Q59531774",
+  "side": "dep",
+  "year": 1825,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q59531774-dep-track",
+  "qid": "Q59531774",
+  "side": "dep",
+  "year": 1825,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q60738741-acc-plain",
+  "qid": "Q60738741",
+  "side": "acc",
+  "year": 1866,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q60738741-acc-track",
+  "qid": "Q60738741",
+  "side": "acc",
+  "year": 1866,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q60738741-dep-plain",
+  "qid": "Q60738741",
+  "side": "dep",
+  "year": 1896,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q60738741-dep-track",
+  "qid": "Q60738741",
+  "side": "dep",
+  "year": 1896,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q64689797-acc-plain",
+  "qid": "Q64689797",
+  "side": "acc",
+  "year": 1827,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q64689797-acc-track",
+  "qid": "Q64689797",
+  "side": "acc",
+  "year": 1827,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q64689797-dep-plain",
+  "qid": "Q64689797",
+  "side": "dep",
+  "year": 1897,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q64689797-dep-track",
+  "qid": "Q64689797",
+  "side": "dep",
+  "year": 1897,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q7412444-acc-plain",
+  "qid": "Q7412444",
+  "side": "acc",
+  "year": 1840,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q7412444-acc-track",
+  "qid": "Q7412444",
+  "side": "acc",
+  "year": 1840,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q7412444-dep-plain",
+  "qid": "Q7412444",
+  "side": "dep",
+  "year": 1841,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q7412444-dep-track",
+  "qid": "Q7412444",
+  "side": "dep",
+  "year": 1841,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q75551983-acc-plain",
+  "qid": "Q75551983",
+  "side": "acc",
+  "year": 1857,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q75551983-acc-track",
+  "qid": "Q75551983",
+  "side": "acc",
+  "year": 1857,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q75551983-dep-plain",
+  "qid": "Q75551983",
+  "side": "dep",
+  "year": 1858,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q75551983-dep-track",
+  "qid": "Q75551983",
+  "side": "dep",
+  "year": 1858,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q75572926-acc-plain",
+  "qid": "Q75572926",
+  "side": "acc",
+  "year": 1887,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q75572926-acc-track",
+  "qid": "Q75572926",
+  "side": "acc",
+  "year": 1887,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q75572926-dep-plain",
+  "qid": "Q75572926",
+  "side": "dep",
+  "year": 1946,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q75572926-dep-track",
+  "qid": "Q75572926",
+  "side": "dep",
+  "year": 1946,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q75863753-acc-plain",
+  "qid": "Q75863753",
+  "side": "acc",
+  "year": 1870,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q75863753-acc-track",
+  "qid": "Q75863753",
+  "side": "acc",
+  "year": 1870,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q75863753-dep-plain",
+  "qid": "Q75863753",
+  "side": "dep",
+  "year": 1867,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q75863753-dep-track",
+  "qid": "Q75863753",
+  "side": "dep",
+  "year": 1867,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q76315096-acc-plain",
+  "qid": "Q76315096",
+  "side": "acc",
+  "year": 1825,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q76315096-acc-track",
+  "qid": "Q76315096",
+  "side": "acc",
+  "year": 1825,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q76315096-dep-plain",
+  "qid": "Q76315096",
+  "side": "dep",
+  "year": 1827,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q76315096-dep-track",
+  "qid": "Q76315096",
+  "side": "dep",
+  "year": 1827,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q7792138-acc-plain",
+  "qid": "Q7792138",
+  "side": "acc",
+  "year": 1813,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q7792138-acc-track",
+  "qid": "Q7792138",
+  "side": "acc",
+  "year": 1813,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q7792138-dep-plain",
+  "qid": "Q7792138",
+  "side": "dep",
+  "year": 1817,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q7792138-dep-track",
+  "qid": "Q7792138",
+  "side": "dep",
+  "year": 1817,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q8019311-acc-plain",
+  "qid": "Q8019311",
+  "side": "acc",
+  "year": 1788,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q8019311-acc-track",
+  "qid": "Q8019311",
+  "side": "acc",
+  "year": 1788,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q8019311-dep-plain",
+  "qid": "Q8019311",
+  "side": "dep",
+  "year": 1789,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q8019311-dep-track",
+  "qid": "Q8019311",
+  "side": "dep",
+  "year": 1789,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q8019808-acc-plain",
+  "qid": "Q8019808",
+  "side": "acc",
+  "year": 1887,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q8019808-acc-track",
+  "qid": "Q8019808",
+  "side": "acc",
+  "year": 1887,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q8019808-dep-plain",
+  "qid": "Q8019808",
+  "side": "dep",
+  "year": 1886,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q8019808-dep-track",
+  "qid": "Q8019808",
+  "side": "dep",
+  "year": 1886,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q88300045-acc-plain",
+  "qid": "Q88300045",
+  "side": "acc",
+  "year": 1834,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q88300045-acc-track",
+  "qid": "Q88300045",
+  "side": "acc",
+  "year": 1834,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q88300045-dep-plain",
+  "qid": "Q88300045",
+  "side": "dep",
+  "year": 1835,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q88300045-dep-track",
+  "qid": "Q88300045",
+  "side": "dep",
+  "year": 1835,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q88388627-acc-plain",
+  "qid": "Q88388627",
+  "side": "acc",
+  "year": 1858,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q88388627-acc-track",
+  "qid": "Q88388627",
+  "side": "acc",
+  "year": 1858,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q88388627-dep-plain",
+  "qid": "Q88388627",
+  "side": "dep",
+  "year": 1860,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q88388627-dep-track",
+  "qid": "Q88388627",
+  "side": "dep",
+  "year": 1860,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q88388653-acc-plain",
+  "qid": "Q88388653",
+  "side": "acc",
+  "year": 1861,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q88388653-acc-track",
+  "qid": "Q88388653",
+  "side": "acc",
+  "year": 1861,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q88388653-dep-plain",
+  "qid": "Q88388653",
+  "side": "dep",
+  "year": 1865,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q88388653-dep-track",
+  "qid": "Q88388653",
+  "side": "dep",
+  "year": 1865,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q91212519-acc-plain",
+  "qid": "Q91212519",
+  "side": "acc",
+  "year": 1821,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q91212519-acc-track",
+  "qid": "Q91212519",
+  "side": "acc",
+  "year": 1821,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q91212519-dep-plain",
+  "qid": "Q91212519",
+  "side": "dep",
+  "year": 1822,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q91212519-dep-track",
+  "qid": "Q91212519",
+  "side": "dep",
+  "year": 1822,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q94693789-acc-plain",
+  "qid": "Q94693789",
+  "side": "acc",
+  "year": 1818,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q94693789-acc-track",
+  "qid": "Q94693789",
+  "side": "acc",
+  "year": 1818,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q94693789-dep-plain",
+  "qid": "Q94693789",
+  "side": "dep",
+  "year": 1918,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q94693789-dep-track",
+  "qid": "Q94693789",
+  "side": "dep",
+  "year": 1918,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q94903357-acc-plain",
+  "qid": "Q94903357",
+  "side": "acc",
+  "year": 1881,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q94903357-acc-track",
+  "qid": "Q94903357",
+  "side": "acc",
+  "year": 1881,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q94903357-dep-plain",
+  "qid": "Q94903357",
+  "side": "dep",
+  "year": 1882,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q94903357-dep-track",
+  "qid": "Q94903357",
+  "side": "dep",
+  "year": 1882,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q94934958-acc-plain",
+  "qid": "Q94934958",
+  "side": "acc",
+  "year": 1874,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q94934958-acc-track",
+  "qid": "Q94934958",
+  "side": "acc",
+  "year": 1874,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q94934958-dep-plain",
+  "qid": "Q94934958",
+  "side": "dep",
+  "year": 1784,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q94934958-dep-track",
+  "qid": "Q94934958",
+  "side": "dep",
+  "year": 1784,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q94987621-acc-plain",
+  "qid": "Q94987621",
+  "side": "acc",
+  "year": 1828,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q94987621-acc-track",
+  "qid": "Q94987621",
+  "side": "acc",
+  "year": 1828,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q94987621-dep-plain",
+  "qid": "Q94987621",
+  "side": "dep",
+  "year": 1830,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q94987621-dep-track",
+  "qid": "Q94987621",
+  "side": "dep",
+  "year": 1830,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95165008-acc-plain",
+  "qid": "Q95165008",
+  "side": "acc",
+  "year": 1878,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95165008-acc-track",
+  "qid": "Q95165008",
+  "side": "acc",
+  "year": 1878,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95165008-dep-plain",
+  "qid": "Q95165008",
+  "side": "dep",
+  "year": 1879,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95165008-dep-track",
+  "qid": "Q95165008",
+  "side": "dep",
+  "year": 1879,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95171911-acc-plain",
+  "qid": "Q95171911",
+  "side": "acc",
+  "year": 1850,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95171911-acc-track",
+  "qid": "Q95171911",
+  "side": "acc",
+  "year": 1850,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95171911-dep-plain",
+  "qid": "Q95171911",
+  "side": "dep",
+  "year": 1830,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95171911-dep-track",
+  "qid": "Q95171911",
+  "side": "dep",
+  "year": 1830,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95375924-acc-plain",
+  "qid": "Q95375924",
+  "side": "acc",
+  "year": 1884,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95375924-acc-track",
+  "qid": "Q95375924",
+  "side": "acc",
+  "year": 1884,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95375924-dep-plain",
+  "qid": "Q95375924",
+  "side": "dep",
+  "year": 1984,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95375924-dep-track",
+  "qid": "Q95375924",
+  "side": "dep",
+  "year": 1984,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95396730-acc-plain",
+  "qid": "Q95396730",
+  "side": "acc",
+  "year": 1864,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95396730-acc-track",
+  "qid": "Q95396730",
+  "side": "acc",
+  "year": 1864,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95396730-dep-plain",
+  "qid": "Q95396730",
+  "side": "dep",
+  "year": 1964,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95396730-dep-track",
+  "qid": "Q95396730",
+  "side": "dep",
+  "year": 1964,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95402405-acc-plain",
+  "qid": "Q95402405",
+  "side": "acc",
+  "year": 1849,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95402405-acc-track",
+  "qid": "Q95402405",
+  "side": "acc",
+  "year": 1849,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95402405-dep-plain",
+  "qid": "Q95402405",
+  "side": "dep",
+  "year": 1848,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95402405-dep-track",
+  "qid": "Q95402405",
+  "side": "dep",
+  "year": 1848,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95453608-acc-plain",
+  "qid": "Q95453608",
+  "side": "acc",
+  "year": 1888,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95453608-acc-track",
+  "qid": "Q95453608",
+  "side": "acc",
+  "year": 1888,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q95453608-dep-plain",
+  "qid": "Q95453608",
+  "side": "dep",
+  "year": 1880,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q95453608-dep-track",
+  "qid": "Q95453608",
+  "side": "dep",
+  "year": 1880,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q96749033-acc-plain",
+  "qid": "Q96749033",
+  "side": "acc",
+  "year": 1794,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q96749033-acc-track",
+  "qid": "Q96749033",
+  "side": "acc",
+  "year": 1794,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q96749033-dep-plain",
+  "qid": "Q96749033",
+  "side": "dep",
+  "year": 1795,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q96749033-dep-track",
+  "qid": "Q96749033",
+  "side": "dep",
+  "year": 1795,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q97065249-acc-plain",
+  "qid": "Q97065249",
+  "side": "acc",
+  "year": 1880,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q97065249-acc-track",
+  "qid": "Q97065249",
+  "side": "acc",
+  "year": 1880,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q97065249-dep-plain",
+  "qid": "Q97065249",
+  "side": "dep",
+  "year": 1870,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q97065249-dep-track",
+  "qid": "Q97065249",
+  "side": "dep",
+  "year": 1870,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q97095676-acc-plain",
+  "qid": "Q97095676",
+  "side": "acc",
+  "year": 1864,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q97095676-acc-track",
+  "qid": "Q97095676",
+  "side": "acc",
+  "year": 1864,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q97095676-dep-plain",
+  "qid": "Q97095676",
+  "side": "dep",
+  "year": 1884,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q97095676-dep-track",
+  "qid": "Q97095676",
+  "side": "dep",
+  "year": 1884,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q99438718-acc-plain",
+  "qid": "Q99438718",
+  "side": "acc",
+  "year": 1855,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q99438718-acc-track",
+  "qid": "Q99438718",
+  "side": "acc",
+  "year": 1855,
+  "cond": "track"
+ },
+ {
+  "id": "p15-Q99438718-dep-plain",
+  "qid": "Q99438718",
+  "side": "dep",
+  "year": 1850,
+  "cond": "plain"
+ },
+ {
+  "id": "p15-Q99438718-dep-track",
+  "qid": "Q99438718",
+  "side": "dep",
+  "year": 1850,
+  "cond": "track"
+ }
+]
