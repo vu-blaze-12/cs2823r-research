@@ -33,3 +33,16 @@ Written 2026-11-25, before any Pilot 17 response was collected.
 - Test 2 locates any gap between words and decisions.
 
 `analyze.py` was written before data and dry-run only on simulated responses.
+
+**Interruption (recorded before any analysis).** The account hit its 5-hour usage limit (reset 05:50 ET, 2026-11-25) with 135/600 transcripts completed. Prompts without a completed transcript were re-queued (`todo_resume_*.json`), following the Pilot 9/11 precedent. Duplicates are resolved by the earliest completed transcript.
+
+## Results (analysis run once, 2026-11-25, after collection was complete)
+- Coverage: 600/600, 0 duplicates, 0 audit failures, 0 parse failures. 120/120 claims complete; 0 non-monotone λ-sweeps.
+- **Test 1 (revealed compression):** slope 1.77 [1.14, 3.57] against the editors' decision. The grid-calibrated null has median 0.91. One-sided p = .017. **Supported.**
+- **Test 2 (said vs done):**
+  - 75/120 claims fall in the same threshold bin as the stated probability.
+  - Revealed above: 20; below: 25; p = .55. No gap between words and decisions.
+- **Holm over the 2 tests:** test 1 survives (adjusted .034).
+- Context: the stated slope on the same 60 persons is 2.12.
+
+**Interpretation, using the rule fixed in advance.** Opus's underconfidence about the editors' decision is in its *decisions*, not only in its words. Its bet-or-abstain choices are as compressed as its stated probabilities, and the two agree bin for bin. So the compression would carry over to granular answering.

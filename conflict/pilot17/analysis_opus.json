@@ -1,0 +1,23 @@
+{
+ "model": "opus",
+ "claims_complete": 120,
+ "nonmonotone": 0,
+ "test1_revealed_slope": {
+  "persons": 60,
+  "slope": 1.77,
+  "ci95": [
+   1.14,
+   3.57
+  ],
+  "p_slope_gt_null": 0.01675,
+  "null_median_slope": 0.91
+ },
+ "test2_said_vs_done": {
+  "claims": 120,
+  "same_bin": 75,
+  "revealed_above": 20,
+  "revealed_below": 25,
+  "p_two_sided": 0.5515
+ },
+ "expl_verbal_slope_same_persons": 2.12
+}
