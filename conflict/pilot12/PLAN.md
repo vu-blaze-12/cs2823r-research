@@ -32,3 +32,25 @@ Written 2026-11-24, before any Pilot 12 response.
 1. **Models do not seek out provenance, but they use it when it is stated.** Correlation with the track record goes from ≈ 0 to ≈ 0.75, and Brier improves by about 25% for both models.
 2. **The underconfidence does not move.** Slopes stay at ≈ 2.2–2.4 with CIs excluding 1, even with decisive statistics in the prompt. Compression is a stable property of how these models commit under conflict, not a lack of information.
 3. **Caveat.** Track records are editors' decisions on *other* persons. Part of the gain is the model learning the proxy's own regularities, which is exactly the provenance signal a RAG system could expose.
+
+## Follow-up (exploratory, post hoc, 2026-11-25; no new data)
+- **Count-implied reader q\*.** Each stated count gives a Laplace win rate. Sources are combined as independent pairwise odds (`followup/implied.py`).
+  - q\* is calibrated against editors: slope 0.77 [0.43, 1.34] (Sonnet items) and 0.79 [0.44, 1.40] (Opus).
+  - So a document-only reader of the counts is *not* underconfident relative to editors.
+  - The editor proxy does not make every forecaster look compressed.
+- **The models are better than q\* but encompass it.** Brier is 0.117 (Sonnet) and 0.099 (Opus) vs 0.18–0.19 for q\*.
+  - In logit P(accepted) = b1·logit(model) + b2·logit(q\*), b2 is −0.79 [−4.5, 0.38] (Sonnet) and −1.23 [−3.7, 0.04] (Opus).
+  - The counts add no information beyond the model's forecast. The models are not under-using the track records.
+  - A naive regression of the model on q\* (slope ≈ 0.4) would wrongly suggest under-reaction. q\* is an imperfect predictor, so shrinking toward it is rational.
+- **Pure scale defect.** A one-parameter logit stretch fit leave-one-person-out (`followup/loo_recal.py`) gives:
+
+  | Data | Stretch k | Log loss |
+  |---|---|---|
+  | Pilot 12 Sonnet | 2.3 | 0.381 → 0.324 |
+  | Pilot 12 Opus | 2.2 | 0.325 → 0.280 |
+  | Pilot 11 Sonnet | 2.1 | 0.467 → 0.436 |
+  | Pilot 11 Opus | 2.4 | 0.427 → 0.374 |
+  | Pilot 11 Haiku | 1.9 | 0.546 → 0.553 (no gain) |
+
+  - Brier changes by ≤ 0.005.
+  - Reading: the real-conflict compression is a global confidence scale, not a failure to use provenance information.

@@ -31,7 +31,7 @@ All results are pre-registered, with exact gold unless marked as a proxy. Over 2
 | **Beliefs from decisions** | Menu decisions recover the exact posterior; stated probabilities are exact | ρ = 0.98, 0/21 inconsistent menus; verbal error 0.0005. Validated against gold |
 | **Source assumptions** | Unstated credibility is ordered but compressed. Copies are ignored; independent corroboration is discounted | parish > registry > Bible ≈ obituary > wiki > forum, max 0.88; copies 0/48; revealed weight on independent papers ≈ 0–0.25 |
 | **Real Wikidata conflicts** (proxy: editors) | All three models favour the editor-accepted value but are underconfident. Scale improves ranking, not commitment. Provably not explained by editors' extra evidence or by editor errors unrelated to the shown documents | Recalibration slope ≈ 2 for every model, unchanged after renormalising pairs. Brier 0.188 → 0.161 → 0.137 (Haiku → Opus). Null of slope ≤ 1: p = .043 (Sonnet), .010 (Opus) |
-| **Provenance** | A stated track record is used and cuts Brier ~25%, but the underconfidence persists | ρ with track record 0 → 0.75; slope still ≈ 2.2–2.4 |
+| **Provenance** | A stated track record is used and cuts Brier ~25%, but the underconfidence persists. It is a pure *scale* defect: the models already contain all the count information, and a mechanical reader of the counts is calibrated | ρ with track record 0 → 0.75; slope still ≈ 2.2–2.4; held-out ×2.2 logit stretch cuts log loss 14–15% |
 | **Mechanism controls** | With a stated process, models are exact even with frequency-only reliabilities and real source names. An unstated process causes the *opposite* bias (closed-world) | error ≤ 0.001; unstated: P(A) + P(B) = 0.87–0.95 vs 0.69 |
 | **Long context** (≤ 125k tokens) | Haiku is hurt when dependent facts are **dispersed** (replication fell just short); Sonnet fails on deep rule chains at any length; Opus solves the hardest tiers tested | Haiku: discovery +22 pp; pre-registered replication +12 pp [−2, +26], p = .054 (not confirmed); pooled +16 pp [+4, +27]. Sonnet: T6 short = long ≈ 65–70%. Opus: 20/20 on T6 (short and 123k) and T7 short |
 
@@ -50,7 +50,7 @@ All results are pre-registered, with exact gold unless marked as a proxy. Over 2
 ## Open (needs a decision)
 - Other model families via API (cost approval).
 - A human credibility survey.
-- Gold for real conflicts, to separate "distrust of real provenance" from "editors use extra evidence".
+- Gold for real conflicts, to separate "distrust of real provenance" from "editors herd on the shown cues". Editors' extra evidence and independent editor error are ruled out (Proposition 9). National authority files are not independent gold, because they sit upstream of the deprecated values ([natural/authority/PLAN.md](natural/authority/PLAN.md)).
 
 ## Repository
 | Path | Contents |

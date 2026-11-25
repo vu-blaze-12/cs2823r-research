@@ -1,0 +1,47 @@
+{
+ "pilot11/haiku": {
+  "n": 38,
+  "k_median": 1.85,
+  "brier_raw": 0.185,
+  "brier_loo_recal": 0.185,
+  "wilcoxon_p": 0.0272,
+  "logloss_raw": 0.546,
+  "logloss_loo_recal": 0.553
+ },
+ "pilot11/sonnet": {
+  "n": 40,
+  "k_median": 2.12,
+  "brier_raw": 0.154,
+  "brier_loo_recal": 0.154,
+  "wilcoxon_p": 0.137,
+  "logloss_raw": 0.467,
+  "logloss_loo_recal": 0.436
+ },
+ "pilot11/opus": {
+  "n": 40,
+  "k_median": 2.39,
+  "brier_raw": 0.135,
+  "brier_loo_recal": 0.13,
+  "wilcoxon_p": 0.0215,
+  "logloss_raw": 0.427,
+  "logloss_loo_recal": 0.374
+ },
+ "pilot12/sonnet": {
+  "n": 39,
+  "k_median": 2.3,
+  "brier_raw": 0.117,
+  "brier_loo_recal": 0.113,
+  "wilcoxon_p": 0.0131,
+  "logloss_raw": 0.381,
+  "logloss_loo_recal": 0.324
+ },
+ "pilot12/opus": {
+  "n": 40,
+  "k_median": 2.24,
+  "brier_raw": 0.099,
+  "brier_loo_recal": 0.097,
+  "wilcoxon_p": 0.00548,
+  "logloss_raw": 0.325,
+  "logloss_loo_recal": 0.28
+ }
+}
