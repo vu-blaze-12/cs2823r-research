@@ -46,3 +46,8 @@ Written 2026-11-25, before any Pilot 16 response was collected.
 - **Opus is underconfident about a target with exact gold.** Its probabilities that editors kept each value are compressed (slope 3.0). The Proposition 9(b) caveat therefore cannot explain Opus's compression.
   - Across three samples and two questions, Opus is consistently compressed: 2.41 (first 40), 2.37 (fresh 95), 2.97 (editor question, all 135).
 - **Sonnet is calibrated about editors' decisions** (slope 1.18, n.s.). Its editor-question forecasts are steeper than its truth-question ones: unadjusted p = .024, not significant after Holm. This is consistent with Sonnet separating "what is true" from "what editors decided", as the committing-editor account predicts. It is not confirmed.
+
+## Addendum: Haiku (pre-registered 2026-11-25, before any Haiku Pilot 16 response)
+- Same 270 prompts, Haiku 5.5, 1 sample, same channel, collector and `analyze.py haiku`.
+- **One confirmatory test:** test 1 (slope > 1 against editors' decision, exact parametric null), one-sided α = .05. Test 2 is computed but exploratory for Haiku: its truth-question data are Pilot 11b for 38 persons only. Pilot 15 has no Haiku arm, so `analyze.py` will use only the 38 persons with both.
+- **Exploratory:** the ordering of slopes across Haiku, Sonnet and Opus, with CIs. No ordering is predicted.
