@@ -59,6 +59,10 @@ T = [  # (experiment, test, p, source)
  ("Pilot 15", "fixed-k recal., plain (Opus)", 0.0563, "pilot15/PLAN.md"),
  ("Pilot 15", "slope > 1, track (Opus)", 0.07375, "pilot15/PLAN.md"),
  ("Pilot 15", "fixed-k recal., track (Opus)", 0.7028, "pilot15/PLAN.md"),
+ ("Pilot 16", "editor question: slope > 1 (Sonnet)", 0.249, "pilot16/PLAN.md"),
+ ("Pilot 16", "editor - truth question slope (Sonnet)", 0.0235, "pilot16/PLAN.md"),
+ ("Pilot 16", "editor question: slope > 1 (Opus)", 0.00025, "pilot16/PLAN.md"),
+ ("Pilot 16", "editor - truth question slope (Opus)", 0.2365, "pilot16/PLAN.md"),
 ]
 p = np.array([t[2] for t in T]); m = len(p); order = np.argsort(p)
 adj = np.empty(m); run = 0

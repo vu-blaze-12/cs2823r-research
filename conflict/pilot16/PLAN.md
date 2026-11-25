@@ -30,3 +30,19 @@ Written 2026-11-25, before any Pilot 16 response was collected.
 - Test 2 is reported with its CI regardless.
 
 `analyze.py` was written before data and dry-run only on simulated responses.
+
+## Results (analysis run once per model, 2026-11-25, after collection was complete)
+- Coverage: 270/270 per model, 0 duplicates, 0 audit failures. Parse failures: Sonnet 1, Opus 0. Mean pair sum: Sonnet 0.97, Opus 1.00.
+
+| | Sonnet | Opus |
+|---|---|---|
+| Test 1: slope against editors' decision (exact gold) | 1.18 [0.76, 1.90], p = .25 | **2.97 [2.24, 4.23], p < .001** (0/4000 null draws) |
+| Brier, editor question | 0.196 | 0.123 |
+| Test 2: editor-question slope − truth-question slope (same persons) | −0.50 [−1.22, −0.06], p = .024 | +0.58 [−0.38, 1.59], p = .24 |
+
+- **Holm over the 4 tests:** Opus test 1 survives (adjusted p ≤ .001). Sonnet test 2 does not (adjusted .07). The other two tests are not significant.
+
+**Interpretation, using the rules fixed in advance.**
+- **Opus is underconfident about a target with exact gold.** Its probabilities that editors kept each value are compressed (slope 3.0). The Proposition 9(b) caveat therefore cannot explain Opus's compression.
+  - Across three samples and two questions, Opus is consistently compressed: 2.41 (first 40), 2.37 (fresh 95), 2.97 (editor question, all 135).
+- **Sonnet is calibrated about editors' decisions** (slope 1.18, n.s.). Its editor-question forecasts are steeper than its truth-question ones: unadjusted p = .024, not significant after Holm. This is consistent with Sonnet separating "what is true" from "what editors decided", as the committing-editor account predicts. It is not confirmed.

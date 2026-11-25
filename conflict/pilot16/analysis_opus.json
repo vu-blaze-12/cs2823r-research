@@ -1,0 +1,26 @@
+{
+ "model": "opus",
+ "persons_editor_q": 135,
+ "mean_pair_sum_editor_q": 0.996,
+ "test1_editor_question": {
+  "slope": 2.97,
+  "ci95": [
+   2.24,
+   4.23
+  ],
+  "p_slope_gt_1": 0.0,
+  "brier": 0.1231
+ },
+ "test2_editor_minus_truth_slope": {
+  "persons": 135,
+  "slope_editor_q": 2.97,
+  "slope_truth_q": 2.38,
+  "diff": 0.58,
+  "ci95": [
+   -0.38,
+   1.59
+  ],
+  "p_two_sided": 0.2365
+ },
+ "exploratory_logit_shift_editor_vs_truth": 0.156
+}
