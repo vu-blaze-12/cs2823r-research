@@ -22,7 +22,7 @@
    "mcnemar_p": 0.5,
    "mae_revealed": 0.0279,
    "mae_verbal": 0.0004,
-   "wilcoxon_p": 0.0
+   "wilcoxon_p": 9.54e-07
   },
   "t3_bias": {
    "revealed": {

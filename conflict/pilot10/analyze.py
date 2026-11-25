@@ -47,7 +47,7 @@ ea = [abs(r["revealed"] - r["p"]) for r in B]; eb = [abs(r["verbal"] - r["p"]) f
 out["t2_revealed_vs_verbal"] = {"pairs": len(B), "revealed_only_hit": a, "verbal_only_hit": b,
                                 "mcnemar_p": round(binomtest(a, a + b, 0.5).pvalue, 4) if a + b else None,
                                 "mae_revealed": round(float(np.mean(ea)), 4), "mae_verbal": round(float(np.mean(eb)), 4),
-                                "wilcoxon_p": round(float(wilcoxon(ea, eb).pvalue), 4) if any(x != y for x, y in zip(ea, eb)) else None}
+                                "wilcoxon_p": float(f"{wilcoxon(ea, eb).pvalue:.3g}") if any(x != y for x, y in zip(ea, eb)) else None}
 def sign(xs):
     pos = sum(x > 0 for x in xs); neg = sum(x < 0 for x in xs)
     return {"above": pos, "below": neg, "mean": round(float(np.mean(xs)), 4), "p": round(binomtest(pos, pos + neg, 0.5).pvalue, 4) if pos + neg else None}

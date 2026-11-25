@@ -16,6 +16,6 @@ for cell in ("unstated", "realnames"):
     pr = [(abs(rows[i]["prob"] - gold[i]["p"]), abs(r13[gold[i]["p13_id"]]["prob"] - gold[i]["p"])) for i in ids if gold[i]["p13_id"] in r13]
     out[cell] = {"n": len(ids), "slope": round(sl(ids), 3), "slope_CI": [round(np.percentile(bs, 2.5), 3), round(np.percentile(bs, 97.5), 3)],
                  "mae": round(float(np.mean([a for a, _ in pr])), 4), "mae_p13_same_claims": round(float(np.mean([b for _, b in pr])), 4),
-                 "wilcoxon_vs_p13": round(float(wilcoxon([a for a, _ in pr], [b for _, b in pr]).pvalue), 5) if any(a != b for a, b in pr) else None,
+                 "wilcoxon_vs_p13": float(f"{wilcoxon([a for a, _ in pr], [b for _, b in pr]).pvalue:.3g}") if any(a != b for a, b in pr) else None,
                  "mean_signed_logit_shift": round(float(np.mean([lg(rows[i]["prob"]) - lg(gold[i]["p"]) for i in ids])), 3)}
 json.dump(out, open(os.path.join(HERE, f"analysis_{model}.json"), "w"), indent=1); print(json.dumps(out, indent=1))

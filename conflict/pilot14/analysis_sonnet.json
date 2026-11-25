@@ -9,7 +9,7 @@
   ],
   "mae": 0.1357,
   "mae_p13_same_claims": 0.0002,
-  "wilcoxon_vs_p13": 0.0,
+  "wilcoxon_vs_p13": 7.85e-15,
   "mean_signed_logit_shift": 0.698
  },
  "realnames": {
@@ -21,7 +21,7 @@
   ],
   "mae": 0.0009,
   "mae_p13_same_claims": 0.0002,
-  "wilcoxon_vs_p13": 0.04995,
+  "wilcoxon_vs_p13": 0.0499,
   "mean_signed_logit_shift": 0.001
  }
 }
