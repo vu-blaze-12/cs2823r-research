@@ -63,6 +63,7 @@ T = [  # (experiment, test, p, source)
  ("Pilot 16", "editor - truth question slope (Sonnet)", 0.0235, "pilot16/PLAN.md"),
  ("Pilot 16", "editor question: slope > 1 (Opus)", 0.00025, "pilot16/PLAN.md"),
  ("Pilot 16", "editor - truth question slope (Opus)", 0.2365, "pilot16/PLAN.md"),
+ ("Pilot 16", "editor question: slope > 1 (Haiku)", 0.22175, "pilot16/PLAN.md"),
  ("Pilot 17", "revealed slope > grid-calibrated null (Opus)", 0.01675, "pilot17/PLAN.md"),
  ("Pilot 17", "said vs done bin sign test (Opus)", 0.5515, "pilot17/PLAN.md"),
 ]

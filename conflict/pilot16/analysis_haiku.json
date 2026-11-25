@@ -1,0 +1,26 @@
+{
+ "model": "haiku",
+ "persons_editor_q": 133,
+ "mean_pair_sum_editor_q": 0.943,
+ "test1_editor_question": {
+  "slope": 1.2,
+  "ci95": [
+   0.8,
+   1.79
+  ],
+  "p_slope_gt_1": 0.22175,
+  "brier": 0.1927
+ },
+ "test2_editor_minus_truth_slope": {
+  "persons": 38,
+  "slope_editor_q": 1.33,
+  "slope_truth_q": 1.87,
+  "diff": -0.54,
+  "ci95": [
+   -5.25,
+   0.27
+  ],
+  "p_two_sided": 0.1665
+ },
+ "exploratory_logit_shift_editor_vs_truth": 0.136
+}

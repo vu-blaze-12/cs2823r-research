@@ -51,3 +51,17 @@ Written 2026-11-25, before any Pilot 16 response was collected.
 - Same 270 prompts, Haiku 5.5, 1 sample, same channel, collector and `analyze.py haiku`.
 - **One confirmatory test:** test 1 (slope > 1 against editors' decision, exact parametric null), one-sided α = .05. Test 2 is computed but exploratory for Haiku: its truth-question data are Pilot 11b for 38 persons only. Pilot 15 has no Haiku arm, so `analyze.py` will use only the 38 persons with both.
 - **Exploratory:** the ordering of slopes across Haiku, Sonnet and Opus, with CIs. No ordering is predicted.
+
+## Results: Haiku addendum (analysis run once, after Haiku collection was complete)
+- Coverage: 270/270, 0 duplicates, 0 audit failures, 2 parse failures. Mean pair sum 0.94.
+- **Confirmatory test 1:** slope 1.20 [0.80, 1.79] against the editors' decision, one-sided p = .22. **Not compressed:** Haiku is calibrated about editors' decisions, like Sonnet.
+- Exploratory test 2 (38 persons): editor-question slope − truth-question slope = −0.54 [−5.25, 0.27].
+- **Exploratory, post hoc** (`model_diff.py`): between-model slope differences on the editor question, same persons.
+
+| Comparison | Difference [95% CI] | p |
+|---|---|---|
+| Opus − Sonnet | +1.77 [0.89, 3.02] | < .001 |
+| Opus − Haiku | +1.73 [0.89, 2.99] | < .001 |
+| Sonnet − Haiku | −0.02 [−0.55, 0.58] | — |
+
+- **Reading:** on a target with exact gold, Haiku and Sonnet are calibrated. Only Opus, the largest model tested, is underconfident.
