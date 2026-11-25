@@ -46,3 +46,34 @@ The Opus − Haiku gap is exploratory.
 - Parse failures (counted as not known): Haiku 6, Sonnet 8+, Opus 0.
 
 **Interruption (recorded before any analysis).** The 5-hour usage limit stopped stage 2 (reset 10:50 ET, 2026-11-25). Completed so far: Haiku 46, Sonnet 49, Opus 44 of 262 each. Prompts without a completed transcript are re-queued per model (`todo_resume_{model}_*.json`). Duplicates are resolved by the earliest completed transcript.
+
+## Results (analysis run once, after collection was complete)
+- Coverage (stage 2): 262/262 per model.
+  - Audit failures: Haiku 2 (stray tool calls), Sonnet 0, Opus 0.
+  - Parse failures: Haiku 7, Sonnet 2, Opus 0.
+  - Persons with both claims: Haiku 122, Sonnet 129, Opus 131.
+
+| Test | Result | p (one-sided) | Holm (4 tests) |
+|---|---|---|---|
+| 1. Opus slope > 1 | **1.59** | .010 | **.040, supported** |
+| 2. Opus − Sonnet slope > 0 | +0.24 [−0.26, +0.78] | .16 | not supported |
+| 3. Opus − Haiku slope > 0 | +0.49 [−0.01, +1.14] | .027 | .080, not supported |
+| 4. Opus − Sonnet gap > 0 | −0.008 [−0.083, +0.067] | .60 | not supported |
+
+- Descriptive:
+
+  | | Hit rate | Mean confidence | Gap |
+  |---|---|---|---|
+  | Haiku | 76.1% | 69.8% | +4.8 pp |
+  | Sonnet | 78.4% | 67.8% | +10.0 pp |
+  | Opus | 80.6% | 70.6% | +9.7 pp |
+
+- Exploratory (`explore_null.py`, post hoc) slopes:
+  - Haiku 1.04 [0.66, 1.63], p(> 1) = .45;
+  - Sonnet 1.34 [0.86, 2.15], p = .10;
+  - Opus 1.59 [1.09, 2.36], p = .01.
+
+**Interpretation, using the rules fixed in advance.**
+- **Opus's compression about editors' decisions replicates on fresh, unmemorized persons**, though at a smaller size than in Pilot 16 (1.59 vs 2.97).
+- **Neither the claim that Opus differs from Sonnet and Haiku nor the claim that Opus is more accurate without being more confident is confirmed.** Sonnet's gap equals Opus's here, and the ordering Haiku < Sonnet < Opus is not significant.
+- Both cross-model claims are reported as failed replications. The Pilot 16 between-model differences were partly sample-specific.

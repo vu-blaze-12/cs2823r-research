@@ -70,6 +70,10 @@ T = [  # (experiment, test, p, source)
  ("Pilot 18", "feedback improves log loss (Opus)", 0.2166, "pilot18/PLAN.md"),
  ("Pilot 18", "scoring rule reduces slope (Opus)", 0.3252, "pilot18/PLAN.md"),
  ("Pilot 18", "scoring rule improves log loss (Opus)", 0.2021, "pilot18/PLAN.md"),
+ ("Pilot 19", "Opus slope > 1 (fresh persons)", 0.01, "pilot19/PLAN.md"),
+ ("Pilot 19", "Opus - Sonnet slope", 0.163, "pilot19/PLAN.md"),
+ ("Pilot 19", "Opus - Haiku slope", 0.0265, "pilot19/PLAN.md"),
+ ("Pilot 19", "Opus - Sonnet accuracy-confidence gap", 0.5975, "pilot19/PLAN.md"),
 ]
 p = np.array([t[2] for t in T]); m = len(p); order = np.argsort(p)
 adj = np.empty(m); run = 0
