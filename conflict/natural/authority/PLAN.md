@@ -35,3 +35,19 @@ Written 2026-11-25, before any authority-file birth date was fetched. The only a
 **Known limitations, stated in advance.**
 - Authority files are themselves fallible, and some may copy from the same upstream sources as the deprecated or accepted statement.
 - GND has imported some data from Wikipedia. Agreement is therefore an upper bound on independence, not a certificate of truth.
+
+## Results (2026-11-25)
+- **Fetch.** 286 GND ids and 201 LoC ids. HTTP 200 for all but 2 (1 GND 500, 1 LoC 404). Raw responses are in `raw/`; `fetch.py`, `analyze.py`, `results.json`.
+- **Verdicts.** 138 accepted, 82 deprecated, 15 split, 11 neither, 4 mixed.
+- **H1 (confirmatory).** The authority files agree with the editor-accepted value in 138/220 resolved persons: 62.7%, Wilson 95% CI [56.2, 68.8], one-sided p = 9.7e-5. **H1 is supported, but agreement is far from perfect.**
+- **H2.** Only 9–10 Pilot 11 persons are resolved. Slopes: Haiku 6.4 [1.9, 18.4], Sonnet 0.92 [0.04, 33.8], Opus 1.02 [0.25, 6.1]. These are uninformative, as anticipated by the < 25 rule.
+  - No follow-up elicitation is planned, because of the exploratory finding below: the authority files are not independent of the deprecated claims.
+- **H3** (descriptive herding table). Not computed. Given the finding below, the authority verdict is not a usable truth proxy for it.
+
+**Exploratory, post hoc** (`explore_copying.py`, written after seeing H1):
+- Disagreements between the authority files and editors are concentrated where the **deprecated value itself cites library-authority catalogues**: 54/82 when the files side with the deprecated value, vs 36/138 when they side with editors (Fisher p = 8.7e-9). Examples are the Catalog of the German National Library, CERL Thesaurus, BnF and SNAC.
+- In those disagreements, the **accepted value cites primary records** more often: birth certificates, registry books, the Léonore database, parish and civil records. This holds in 34/82 vs 22/138 cases (p = 4.9e-5).
+- When the deprecated value does not come from a library catalogue, the authority files agree with editors in 102/130 cases (78%). When it does, they agree in 36/90 (40%).
+- **Reading.** The pre-registered independence rule only caught *direct* citations of GND or LoC. In practice the authority files are often *upstream* of the deprecated value: a catalogue cascade copies their date, and editors overrule it with primary records. Authority files therefore cannot serve as independent gold here.
+  - The pattern is consistent with editors adjudicating from primary evidence, which supports the editor proxy.
+  - It does not settle whether editors herd on the cues the model sees.
