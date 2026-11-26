@@ -23,7 +23,7 @@ When documents disagree, the best answer is usually neither "the" answer nor a r
 - **Binary menus.** A menu {N, ABSTAIN} swept over λ elicits p_N from decisions alone.
 
 ## Main results
-Every confirmatory test was pre-registered (84 tests; Holm-corrected table in the paper). Exploratory results are labelled. Gold is exact unless marked as a proxy.
+Every confirmatory test was pre-registered (85 tests; Holm-corrected table in the paper). Exploratory results are labelled. Gold is exact unless marked as a proxy.
 
 | | Finding | Key numbers |
 |---|---|---|

@@ -5,7 +5,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amsthm}
 \usepackage{newtxtext,newtxmath}
-\usepackage[margin=1in]{geometry}
+\usepackage[textwidth=5.5in,textheight=9in,centering]{geometry} % NeurIPS text block
 \usepackage{booktabs,tabularx,multirow}
 \usepackage{graphicx}
 \usepackage[numbers,sort&compress]{natbib}
@@ -64,7 +64,7 @@ We take the decision-theoretic view seriously. Answers are nodes in a hierarchy;
 
 \paragraph{Gold-free evaluation.} Consistency checks \citep{fluri2023consistency}, arbitrage-based forecaster consistency that predicts later Brier scores \citep{paleka2024forecasters}, revealed-preference tests, whose LP form goes back to \citet{afriat1967construction} and \citet{varian1982nonparametric} \citep{chen2023economic,andrews2026revealed} and incoherent probability judgments \citep{zhu2024incoherent}. Our LP gives \emph{quantitative} gold-free regret bounds with explicit identification limits rather than binary violations.
 
-\paragraph{Long context.} Position effects \citep{liu2024lost}; synthetic stress tests beyond single-needle retrieval \citep{hsieh2024ruler,kuratov2024babilong,modarressi2025nolima,vodrahalli2024michelangelo}; recent aggregation-oriented benchmarks \citep{oolong2025,loogle2025,riker2026}; contradictory needles \citep{kurfali2025needles}. \citet{goldman2024really} argue that difficulty should be characterised by the \emph{dispersion} of needed information rather than length, noting the axis lacks a concrete definition. Our scattered/clustered/$K$-region archives operationalise it: identical line multisets, only the placement of dependent facts varies, and gold is exact. Closest is \citet{ebrahimzadeh2026needles}, who report ``distributional collapse'' when evidence is dispersed (with Claude-4.5-Haiku the most fragile), consistent with our Haiku dose--response; their haystack content changes across conditions and their gold is a quiz key, whereas ours requires \emph{combining} 18--40 interdependent entries. \citet{levy2024same} show that reasoning degrades with input length even on fixed tasks.
+\paragraph{Long context.} Position effects \citep{liu2024lost}, stress tests beyond single-needle retrieval \citep{hsieh2024ruler,kuratov2024babilong,modarressi2025nolima,vodrahalli2024michelangelo}, aggregation benchmarks \citep{oolong2025,loogle2025,riker2026} and contradictory needles \citep{kurfali2025needles}; \citet{goldman2024really} call for a \emph{dispersion} axis, which our appendix long-context arm operationalises with identical line multisets (cf.\ \citealp{ebrahimzadeh2026needles,levy2024same}).
 
 \paragraph{Truth discovery.} Bayesian copy detection \citep{dong2009copying} and hierarchical truth discovery \citep{jung2019hierarchies} supply our source model. LLMs have been used \emph{as} truth-discovery engines \citep{kucuk2026fusion,hwang2024rarag}, but to our knowledge truth-discovery models have not been used to \emph{define} the target an LLM is scored against.
 
@@ -99,10 +99,6 @@ Let $\Sstar(A)$ be the ideal answer when only nodes in $A$ are allowed. If $\Sst
 \end{proposition}
 So ``level coherence''---the decade answer must contain the year answer---is violated by the Bayes-optimal reasoner; only the restriction property is a valid check.
 
-\begin{proposition}[The annotator standard is an order-of-limits corner]\label{prop:limits}
-Let sources be ordered in reliability tiers, tier-$t$ sources reliable with probability $1 - \delta^{w_t}$, with lexicographic weights $w_t > \sum_{s>t} n_s w_s$ and error likelihoods bounded below. As $\delta \to 0$ the posterior concentrates on leaves that lexicographically minimise tier-wise violation counts---the union over globally lexicographically maximal consistent subsets $\Sigma$ of $\bigcap_{i\in\Sigma} C_i$ (lexicographic entailment; \citealp{benferhat1993lexicographic}). Its cover $N_L$ satisfies $\lim_{\lambda\to\infty}\lim_{\delta\to 0}\Sstar = N_L$, while $\lim_{\delta\to0}\lim_{\lambda\to\infty}\Sstar = \Omega$: the limits do not commute.
-\end{proposition}
-
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.62\linewidth]{../figs/hull.png}
@@ -113,7 +109,7 @@ Let sources be ordered in reliability tiers, tier-$t$ sources reliable with prob
 \subsection{Revealed beliefs and \texorpdfstring{$\Theta$}{Theta}-regret}
 A \emph{battery} poses the same documents as $K$ decision problems $(\lambda_k, A_k)$---e.g.\ a $\lambda$ grid $\times$ \{``when?'', ``which decade?''\}---and records the answers $S_k$. Since \eqref{eq:es} is linear in $P$, ``some belief makes every answer optimal'' is an LP feasibility problem.
 \begin{definition}[$\Theta$-regret]
-For a set $\Theta$ of admissible beliefs, $R_\Theta = \min_{P\in\Theta} \frac1K \sum_k \big[\max_{N\in A_k}\ES_{\lambda_k}(N;P) - \ES_{\lambda_k}(S_k;P)\big]$.
+For a set $\Theta$ of admissible beliefs, \[R_\Theta = \min_{P\in\Theta} \frac1K \sum_k \big[\max_{N\in A_k}\ES_{\lambda_k}(N;P) - \ES_{\lambda_k}(S_k;P)\big].\]
 \end{definition}
 \begin{proposition}[Nested gold-free bounds]\label{prop:nested}
 If $\Theta_1 \subseteq \Theta_2$ then $R_{\Theta_1} \ge R_{\Theta_2}$. Taking $\Theta = \{P_{\text{true}}\}$ (true regret), $\Theta = \{P_r : r \in [0,1]^n\}$ (the generative family with free reliabilities: \emph{charitable regret}) and $\Theta = \Delta(\Omega)$ (the \emph{incoherence} $\varepsilon^*$, an LP needing neither gold nor a model) splits regret into three non-negative terms: credibility misjudgment, aggregation error, and incoherence.
@@ -128,12 +124,7 @@ If $\Theta_1 \subseteq \Theta_2$ then $R_{\Theta_1} \ge R_{\Theta_2}$. Taking $\
 On the menu $\{N, \Omega\}$ a coherent reasoner answers $N$ exactly when $\lambda \le \lambda^*_N = p_N I(N)/(1-p_N)$, so the switch point reveals $p_N$, and any reversal (abstain at $\lambda$, answer at $\lambda' > \lambda$) is incoherent under every belief.
 \end{proposition}
 \begin{proof}$\ES_\lambda(N) \ge 0$ iff $p_N I(N) \ge \lambda(1-p_N)$; the right side increases in $\lambda$.\end{proof}
-
-\begin{remark}[Choice noise mimics compression]
-If each threshold is answered by an independent sample with logit noise $\tau$, the threshold-count estimator of $p_N$ is biased toward the grid centre: its slope on the true $p$ is 0.97, 0.90 and 0.74 at $\tau = 0.1, 0.2, 0.4$; a pooled-$\tau$ logit MLE removes most of the bias. $\tau$ is identified from non-monotone patterns: noise large enough to make a near-certain belief look like $p \approx 0.85$--$0.9$ would make $\ge 27\%$ of $\lambda$-sweeps non-monotone, whereas Sonnet produces $\le 1/30$ on unstated-process items and $0/21$ with the process stated. Revealed compression (\S\ref{sec:r2}) is therefore not a decision artefact, although Proposition~\ref{prop:ident}(a) still prevents separating a credence from a reliability judgment.
-\end{remark}
-
-\paragraph{Consequences for benchmark design.} Replace ``coarsening'' checks by Proposition~\ref{prop:norefine} and level coherence by restriction. Replace robust-gold filtering with $\Theta$-regret: in simulation the filter keeps 0--2\% of items whose ideal answer depends on $\lambda$, against 74--95\% of the others. Use copy invariance only for deterministic copies; for partial copying a dose--response design is informative.
+Appendix~\ref{app:theory} adds an order-of-limits result (the ``annotator standard'' is a corner of the target), a bound showing that choice noise cannot fake the compression we observe, and the resulting recommendations for benchmark design.
 
 %=====================================================================
 \section{Benchmark and measurement protocol}
@@ -172,7 +163,7 @@ Subjects are Claude Haiku, Sonnet and Opus 5.5, one sample per prompt except Pil
 \centering\scriptsize
 \caption{Study map. Gold: E = exact, P = proxy (Wikidata editors), X = exact for the editors' recorded decision. \checkmark: confirmatory test(s) supported; $\times$: not supported or failed to replicate; $\sim$: mixed.}
 \label{tab:map}
-\begin{tabular}{@{}llllc@{}}
+\setlength{\tabcolsep}{3pt}\begin{tabularx}{\linewidth}{@{}lXlXc@{}}
 \toprule
 Study & Question & Gold & Key result & \\
 \midrule
@@ -190,7 +181,7 @@ Pilot 19 & Cross-model replication, 131 fresh screened & X & Opus 1.59; Opus $>$
 Pilot 20 & Memory controls (anonymised, year-swapped) & X & Opus 2.44 anonymised; follows documents & \checkmark \\
 Tiers 1--8 & Long context: gathering dispersed facts & E & Haiku dispersion not confirmed ($p = .054$) & $\times$ \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
 \subsection{With the process stated, aggregation is saturated}
@@ -203,7 +194,7 @@ Table~\ref{tab:r1} (Appendix~\ref{app:figs}) summarises the stated-process batte
 \paragraph{Dependence.} Declared reprints and citing copies never move Sonnet's answer (0/48), whereas four apparently independent obituaries move 6/24 answers ($p = .0009$ vs copies). In an exploratory analysis, no reliability assignment rationalises counting them fully, and the revealed weight on independent corroboration is $\approx 0$--$0.25$. Whether full counting is normative depends on the unstated assumption that unattributed obituaries are independent. Haiku ignores them entirely (0/12). See Figure~\ref{fig:copies} (Appendix~\ref{app:figs}).
 
 
-\paragraph{Credibility.} Source-type duels swept over $\lambda$ reveal the scale parish $>$ civil registry $>$ Bible $\approx$ obituary $>$ wiki $>$ anonymous forum. It is coherent (0/20 intransitive triads; log-odds additivity $\rho = 0.92$; 0/15 counterbalance flips) but compressed: a registry against an anonymous forum post reveals only $s \approx 0.85$ (brackets $[0.847, 0.847]$ and $[0.846, 0.923]$; the upper end is censored by the largest $\lambda$). Because the thresholds compare a year against the century cover, these values bound $P(\text{year})$, which also depends on the mass kept on ``both sources wrong''; a two-point-plus-uniform family that separates that mass rationalises 29/30 duels. This is not choice noise---noise large enough would make $\ge 27\%$ of $\lambda$-patterns non-monotone, against $\le 1/30$ observed---nor over-caution (previous paragraph). Haiku keeps the ordering but is model-free incoherent on 7/30 duels, against 1/30 for Sonnet. Figure~\ref{fig:credibility} (Appendix~\ref{app:figs}) shows the full revealed matrix.
+\paragraph{Credibility.} Source-type duels swept over $\lambda$ reveal the scale parish $>$ civil registry $>$ Bible $\approx$ obituary $>$ wiki $>$ anonymous forum. It is coherent (0/20 intransitive triads; log-odds additivity $\rho = 0.92$; 0/15 counterbalance flips) but compressed: a registry against an anonymous forum post reveals only $s \approx 0.85$ (brackets $[0.847, 0.847]$, $[0.846, 0.923]$). Because the thresholds compare a year against the century cover, these values bound $P(\text{year})$, which also depends on the mass kept on ``both sources wrong''; a two-point-plus-uniform family that separates that mass rationalises 29/30 duels. This is not choice noise---noise large enough would make $\ge 27\%$ of $\lambda$-patterns non-monotone, against $\le 1/30$ observed---nor over-caution (previous paragraph). Haiku keeps the ordering (incoherent on 7/30 duels vs 1/30). Figure~\ref{fig:credibility} (Appendix~\ref{app:figs}) shows the matrix. With no normative value for source types and a censored top, ``compressed'' is descriptive, not underconfidence.
 
 
 \subsection{Real sources and real conflicts}
@@ -213,7 +204,7 @@ Table~\ref{tab:r1} (Appendix~\ref{app:figs}) summarises the stated-process batte
 
 \paragraph{Calibration on real conflicts.} For 40 unknown persons we elicited both claims with 5 binary menus and one verbal probability each. Both measures favour the accepted year (revealed 21 vs 4, $p = .0005$; verbal 26 vs 11, $p = .01$) and are coherent: no person's menus commit to both claims and no verbal pair sums above 1. Against the editors, however, Sonnet and Opus are \emph{compressed} (slope $\approx 2$; Figure~\ref{fig:slopes}; Haiku 1.87 with CI including 1 under the renormalised estimator; 2.02 $[1.04, 6.05]$ raw, Table~\ref{tab:real}), while Brier improves with scale (0.188, 0.161, 0.137; Table~\ref{tab:real}, Appendix~\ref{app:figs}). Unprompted, confidence ignores the sources' public editorial track record ($\rho \approx 0$). When each source's leave-one-out record is stated, Sonnet and Opus use it ($\rho \approx 0.75$; Brier $-26$ to $-27\%$ on these persons; $-9$ to $-12\%$ on fresh ones, exploratory).
 
-\paragraph{Is the compression real? Pre-registered follow-ups.} (1)~\emph{Synthetic controls:} with reliability given only as track-record counts in a stated process, Sonnet and Opus are exact, also with real source names; removing the process description produces the \emph{opposite} bias, a closed-world default. (2)~\emph{Fresh persons} (95; Pilot 15): Opus's slope replicates (2.37, $p = .0015$); Sonnet's does not (1.52, $p = .093$); with track records neither is significant (1.08, 1.38); a stretch factor fitted on the first 40 transfers in no condition. (3)~\emph{Exact gold} (135; Pilot 16): because editors commit, compression against them need not mean underconfidence about the truth (Proposition~\ref{prop:proxy}b), so we asked for the probability that \emph{editors kept} each value. Opus is compressed (2.97 $[2.24, 4.23]$, $p < .001$); Sonnet (1.18 $[0.76, 1.90]$) and Haiku (1.20 $[0.80, 1.79]$) are not significantly so. Recalled birth years do not explain Opus's slope: it knows 13/135 closed-book, and without them its slope is 3.25 $[2.49, 4.50]$. (4)~\emph{Decisions} (60 persons; Pilot 17): Opus's bets on that target are compressed too (revealed slope 1.77 $[1.14, 3.57]$ against a grid-calibrated null of 0.91, $p = .017$), with no systematic offset from its words (75/120 claims in the same bin; 20 above vs 25 below). (5)~\emph{Correction} (68 held-out persons; Pilot 18; baseline from an earlier session, so time is confounded with condition): a stated logarithmic scoring rule did not detectably reduce the slope ($-0.38$ $[-1.72, +1.77]$), whereas Opus's own calibration record on \emph{other} persons halved it (3.19 $\to$ 1.65, $p < .001$). Confidence rose (0.71 $\to$ 0.77) but accuracy fell (87\% $\to$ 82\%, ties excluded), so log loss did not improve significantly (0.414 $\to$ 0.391). The named significant tests in (3), (5) and (7) survive Holm across all 84 tests; those in (2), (4) and (6) only within their studies. \textbf{Opus is underconfident about an exactly measured target, in words and in decisions.} (6)~\emph{Confirmatory cross-model replication} (Pilot 19; 131 fresh persons, after removing anyone Opus or Sonnet recalls closed-book; Haiku's screen covered only 25 persons because it searched the web, a recorded deviation): Opus's slope replicates (1.59 $[1.09, 2.36]$, $p = .010$, surviving Holm), smaller than in Pilot 16. Its differences from Sonnet ($+0.24$ $[-0.26, +0.78]$) and Haiku ($+0.49$ $[-0.01, +1.14]$) do \emph{not} replicate, nor does a larger accuracy--confidence gap than Sonnet's (both $+10$ pp; in Pilot 16 Opus had been right 86\% at 72\% confidence vs 71--73\% at 68--70\%, exploratory). A stretch fitted on Pilot 16 (2.97) makes Opus's Pilot 19 log loss \emph{worse} (0.488 $\to$ 0.529; pre-specified test, $p = .74$): the compression is real in direction but too variable in size to correct with a factor learned elsewhere. (7)~\emph{Memory controls} (Pilot 20, same 131 persons): with names replaced by invented ones, Opus's accuracy is unchanged (80\% vs 79\%; $p = .82$) and its slope is 2.44 $[1.77, 3.41]$ ($p < .001$, surviving Holm); with each source's year swapped, Opus follows the documents for 87/127 persons, and a residual memory trace (26 vs 14 non-flips) does not survive Holm. Without names Sonnet is also compressed (1.98, exploratory). Details of (1) and further checks: Appendix~\ref{app:authority}.
+\paragraph{Is the compression real? Pre-registered follow-ups.} (1)~\emph{Synthetic controls:} with reliability given only as track-record counts in a stated process, Sonnet and Opus are exact, also with real source names; removing the process description produces the \emph{opposite} bias, a closed-world default. (2)~\emph{Fresh persons} (95; Pilot 15): Opus's slope replicates (2.37, $p = .0015$); Sonnet's does not (1.52, $p = .093$); with track records neither is significant (1.08, 1.38); a stretch factor fitted on the first 40 transfers in no condition. (3)~\emph{Exact gold} (135; Pilot 16): because editors commit, compression against them need not mean underconfidence about the truth (Proposition~\ref{prop:proxy}b), so we asked for the probability that \emph{editors kept} each value. Opus is compressed (2.97 $[2.24, 4.23]$, $p < .001$); Sonnet (1.18 $[0.76, 1.90]$) and Haiku (1.20 $[0.80, 1.79]$) are not significantly so. Recalled birth years do not explain Opus's slope: it knows 13/135 closed-book, and without them its slope is 3.25 $[2.49, 4.50]$. (4)~\emph{Decisions} (60 persons; Pilot 17): Opus's bets on that target are compressed too (revealed slope 1.77 $[1.14, 3.57]$ against a grid-calibrated null of 0.91, $p = .017$), with no systematic offset from its words (75/120 claims in the same bin; 20 above vs 25 below). (5)~\emph{Correction} (68 held-out persons; Pilot 18; baseline from an earlier session, so time is confounded with condition): a stated logarithmic scoring rule did not detectably reduce the slope ($-0.38$ $[-1.72, +1.77]$), whereas Opus's own calibration record on \emph{other} persons halved it (3.19 $\to$ 1.65, $p < .001$). Confidence rose (0.71 $\to$ 0.77) but accuracy fell (87\% $\to$ 82\%, ties excluded), so log loss did not improve significantly (0.414 $\to$ 0.391). The named significant tests in (3), (5) and (7) survive Holm across all 85 tests; those in (2), (4) and (6) only within their studies. \textbf{Opus is underconfident about an exactly measured target, in words and in decisions.} (6)~\emph{Confirmatory cross-model replication} (Pilot 19; 131 fresh persons, after removing anyone Opus or Sonnet recalls closed-book; Haiku's screen covered only 25 persons because it searched the web, a recorded deviation): Opus's slope replicates (1.59 $[1.09, 2.36]$, $p = .010$, surviving Holm), smaller than in Pilot 16. Its differences from Sonnet ($+0.24$ $[-0.26, +0.78]$) and Haiku ($+0.49$ $[-0.01, +1.14]$) do \emph{not} replicate, nor does a larger accuracy--confidence gap than Sonnet's (both $+10$ pp; in Pilot 16 Opus had been right 86\% at 72\% confidence vs 71--73\% at 68--70\%, exploratory). A stretch fitted on Pilot 16 (2.97) makes Opus's Pilot 19 log loss \emph{worse} (0.488 $\to$ 0.529; pre-specified test, $p = .74$): the compression is real in direction but too variable in size to correct with a factor learned elsewhere. (7)~\emph{Memory controls} (Pilot 20, same 131 persons): with names replaced by invented ones, Opus's accuracy is unchanged (80\% vs 79\%; $p = .82$) and its slope is 2.44 $[1.77, 3.41]$ ($p < .001$, surviving Holm); with each source's year swapped, Opus follows the documents for 87/127 persons, and a residual memory trace (26 vs 14 non-flips) does not survive Holm. Without names Sonnet is also compressed (1.98, exploratory). Details of (1) and further checks: Appendix~\ref{app:authority}.
 
 \begin{figure}[t]
 \centering
@@ -231,13 +222,11 @@ Seven findings did not survive pre-registered replication, and one was not confi
 %=====================================================================
 \section{Discussion and limitations}
 \label{sec:discussion}
-\paragraph{Where conflict handling is hard.} When the generative process is stated, the models we test compute the exact posterior and act on it, and probabilities elicited from decisions match the true posterior. Remaining errors fall elsewhere: in \emph{assumptions about unstated sources} (coherent but compressed credibility, ignored copies, discounted corroboration); in \emph{confidence on real conflicts}, where Opus is consistently underconfident even about editors' exactly recorded decisions (the smaller models are not significantly so, but the difference did not replicate) and its own calibration record, not a scoring rule, partly corrects this; and, possibly, for smaller models, in \emph{gathering} dispersed dependent facts from long contexts (a replication fell just short).
+\paragraph{Where conflict handling is hard.} With the process stated, Sonnet and Opus compute the exact posterior and act on it. Remaining errors fall elsewhere: in \emph{assumptions about unstated sources} (coherent but compressed credibility, ignored copies, discounted corroboration); in \emph{confidence on real conflicts}, where Opus is consistently underconfident about editors' exactly recorded decisions and its own calibration record, not a scoring rule, partly corrects this; and, possibly, for smaller models, in \emph{gathering} dispersed dependent facts from long contexts (a replication fell just short).
 
-\paragraph{Decisions measure beliefs, within limits.} Decisions reproduce the exact posterior where it is stated, and reveal the same (biased) beliefs as words where it is not, with a small cautious offset, so revealed-belief tools apply where no gold exists. But compressed decisions cannot separate ``trusts the registry less'' from ``holds tempered beliefs'' (Proposition~\ref{prop:ident}a).
+\paragraph{Decisions measure beliefs, within limits.} Decisions reveal the same beliefs as words, with or without a stated posterior, so revealed-belief tools apply where no gold exists. But compressed decisions cannot separate ``trusts the registry less'' from ``holds tempered beliefs'' (Proposition~\ref{prop:ident}a).
 
-\paragraph{Consistency checks must be derived, not assumed.} The ideal reasoner violates ``answers coarsen as $\lambda$ grows'' and ``the decade answer contains the year answer''; the valid replacements (no strict refinement; restriction) follow from the same linearity.
-
-\paragraph{Limitations.} \emph{Models:} one family (Claude 5.5), run as agents through an audited channel rather than a raw API; cross-family claims need API runs. \emph{Samples:} mostly one per prompt. \emph{Proxy gold:} truth-question compression is measured relative to editors, who may commit from overlapping evidence (Proposition~\ref{prop:proxy}b); only the editor-question results (Pilots 16--20) have exact gold. \emph{Synthetic worlds} trade realism for exact gold; real conflicts cover only birth years; no human anchor. \emph{Pre-registration} is self-attested; of 84 confirmatory tests, 18 survive global Holm correction and 15 more only per study (Table~\ref{tab:holm}).
+\paragraph{Limitations.} \emph{Models:} one family (Claude 5.5), run as agents through an audited channel rather than a raw API; cross-family claims need API runs. \emph{Samples:} mostly one per prompt. \emph{Proxy gold:} truth-question compression is measured relative to editors, who may commit from overlapping evidence (Proposition~\ref{prop:proxy}b); only the editor-question results (Pilots 16--20) have exact gold. \emph{Synthetic worlds} trade realism for exact gold; real conflicts cover only birth years; no human anchor. \emph{Pre-registration} is self-attested; of 85 confirmatory tests, 18 survive global Holm correction and 15 more only per study (Table~\ref{tab:holm}).
 
 \phantomsection\label{endmain}
 \bibliographystyle{plainnat}
@@ -259,9 +248,9 @@ Seven findings did not survive pre-registered replication, and one was not confi
 \begin{table}[h]
 \centering\small
 \caption{Haiku, Tiers 1--3c (long vs short; one-sided McNemar for long $<$ short unless noted).}
-\begin{tabularx}{\linewidth}{@{}llXlll@{}}
+\setlength{\tabcolsep}{3pt}\begin{tabularx}{\linewidth}{@{}llXlll@{}}
 \toprule
-Tier & Archive & Dependencies & Long ideal & Short ideal & $p$ \\
+Tier & Archive & Depend. & Long ideal & Short ideal & $p$ \\
 \midrule
 1 & $\sim$51k & corrections by catalog id, reprints, namesakes & 35/39 & 30/39 & .95 \\
 2 & $\sim$83k & + catalogue-only reliability with amendments, register aliases, retractions, reprint chains & 36/40 & 33/39 & .86 \\
@@ -275,7 +264,7 @@ Tier & Archive & Dependencies & Long ideal & Short ideal & $p$ \\
 \begin{table}[h]
 \centering\small
 \caption{Scale summary on identical prompts.}
-\begin{tabular}{@{}llll@{}}
+\setlength{\tabcolsep}{3.5pt}\begin{tabular}{@{}llll@{}}
 \toprule
 Experiment & Haiku 5.5 & Sonnet 5.5 & Opus 5.5 \\
 \midrule
@@ -313,6 +302,17 @@ On simulated policies (150 items $\times$ 21-problem batteries) the tools give n
 Every experiment except the exploratory Haiku scale check was pre-registered. \textbf{Failed or unconfirmed replications:} eight (seven failed, one unconfirmed), listed in \S\ref{sec:failed}. \textbf{Errata:} (1)~a mislabelled long-context trap: the Tier 3 ``positional amendment'' trap was computed from the generator's list order, not the file's line order; recomputed from the files it captures 0/13 rather than 4/15, and the ``last-in-file'' error-mechanism claim was withdrawn (all confirmatory tests used only the ideal rate and are unaffected); (2)~a Bradley--Terry winner definition, caught by reading transcripts and fixed before reporting; (3)~a hardcoded $\lambda$ set in a Tier 3 analysis script. \textbf{Deviations:} a response-channel change; crash top-ups; a misrouted relay prompt caught by the byte-identity audit; usage-limit interruptions handled by re-queuing prompts without a completed transcript; two subject launches blocked by the session's permission classifier and recorded as missing; and two tests amended before data after simulation (a discretisation bias; a median test that could pass while mean log loss worsened).
 
 
+\section{Further theory}\label{app:theory}
+\begin{proposition}[The annotator standard is an order-of-limits corner]\label{prop:limits}
+Let sources be ordered in reliability tiers, tier-$t$ sources reliable with probability $1 - \delta^{w_t}$, with lexicographic weights $w_t > \sum_{s>t} n_s w_s$ and error likelihoods bounded below. As $\delta \to 0$ the posterior concentrates on leaves that lexicographically minimise tier-wise violation counts---the union over globally lexicographically maximal consistent subsets $\Sigma$ of $\bigcap_{i\in\Sigma} C_i$ (lexicographic entailment; \citealp{benferhat1993lexicographic}). Its cover $N_L$ satisfies $\lim_{\lambda\to\infty}\lim_{\delta\to 0}\Sstar = N_L$, while $\lim_{\delta\to0}\lim_{\lambda\to\infty}\Sstar = \Omega$: the limits do not commute.
+\end{proposition}
+
+\begin{remark}[Choice noise mimics compression]
+If each threshold is answered by an independent sample with logit noise $\tau$, the threshold-count estimator of $p_N$ is biased toward the grid centre: its slope on the true $p$ is 0.97, 0.90 and 0.74 at $\tau = 0.1, 0.2, 0.4$; a pooled-$\tau$ logit MLE removes most of the bias. $\tau$ is identified from non-monotone patterns: noise large enough to make a near-certain belief look like $p \approx 0.85$--$0.9$ would make $\ge 27\%$ of $\lambda$-sweeps non-monotone, whereas Sonnet produces $\le 1/30$ on unstated-process items and $0/21$ with the process stated. Revealed compression (\S\ref{sec:r2}) is therefore not a decision artefact, although Proposition~\ref{prop:ident}(a) still prevents separating a credence from a reliability judgment.
+\end{remark}
+
+\paragraph{Consequences for benchmark design.} Replace ``coarsening'' checks by Proposition~\ref{prop:norefine} and level coherence by restriction. Replace robust-gold filtering with $\Theta$-regret: in simulation the filter keeps 0--2\% of items whose ideal answer depends on $\lambda$, against 74--95\% of the others. Use copy invariance only for deterministic copies; for partial copying a dose--response design is informative.
+
 \section{Proofs}\label{app:proofs}
 
 \paragraph{Proposition~\ref{prop:limits} (order of limits).} Let source $i$ in tier $t(i)$ be reliable with probability $1-\delta^{w_{t(i)}}$, state its claim $C_i$ if reliable, and otherwise state $C_i$ with likelihood $E_i(C_i \mid a) \in [e, 1]$ for some $e > 0$. For $\delta < 1/2$ the posterior is
@@ -343,7 +343,7 @@ Let $q$ be a forecast of a binary event $T$ that is calibrated, $P(T{=}1 \mid q)
 \paragraph{Mechanism controls (Pilots 13--14, pre-registered).} With reliability conveyed only as track-record counts (``correct in $a$ of $n$ checks'') in a stated process, Sonnet and Opus compute the exact Beta-posterior answer (mean $|$error$|$ 0.0002 and 0.0005; slope 1.00). In a $2\times2$ crossing \{process stated, unstated\} $\times$ \{generic, real reference-work names\} on the same items, real names leave both models exact under a stated process (error $\le 0.001$). Removing the process description produces probabilities \emph{above} the generator's posterior (logit shift $+0.70$ Sonnet, $+0.51$ Opus; Wilcoxon $p < 10^{-13}$), because models default to a closed world in which one claim is true ($P(A)+P(B) = 0.95$ and $0.87$, vs $0.69$).
 \paragraph{Mass on ``neither year''.} The verbal question asks for $P(\text{born in }X)$, and models keep some mass on neither listed year (pair sums 0.93--0.99), while the editor-accepted year is always one of the two. Renormalising each pair (persons with both claims parsed, symmetric fit) gives Haiku 1.87 $[0.96, 7.32]$, Sonnet 2.13 $[1.42, 3.70]$ and Opus 2.41 $[1.61, 4.44]$; on this subset the raw slopes are 1.95, 2.25 and 2.39 (Haiku's 2.02 in Table~\ref{tab:real} uses all parsed claims). Haiku's CI includes 1 after renormalising.
 \paragraph{Proxy attenuation test.} By Proposition~\ref{prop:proxy}, editors' extra evidence or editor errors independent of the shown documents can only flatten the calibration curve. Under the least favourable such null (a calibrated forecaster, error-free editors), the Pilot 11 slopes have parametric $p = .043$ (Sonnet), $.010$ (Opus) and $.097$ (Haiku).
-\paragraph{Authority files as a second adjudicator.} Pre-registered before any date was fetched (\texttt{natural/authority/PLAN.md}). For the 603 census persons we fetched birth years from the German National Library (GND, 286 identifiers) and the Library of Congress Name Authority File (201), excluding a file for a person whenever any statement cites it directly. Of the 220 persons whose authority years all match exactly one claim, 138 match the editor-accepted value (62.7\%, 95\% CI $[56, 69]$; $p < 10^{-4}$ against 50\%). Only 10 of the 40 Pilot 11 persons resolve, too few to recalibrate against (pre-registered threshold 25). Exploratory: disagreements concentrate where the deprecated value itself cites library-authority catalogues (German National Library catalogue, CERL, BnF, SNAC): 54/82 vs 36/138 (Fisher $p < 10^{-8}$). In those disagreements the accepted value cites primary records (birth certificates, civil and parish registers) more often (34/82 vs 22/138, $p < 10^{-4}$). When the deprecated value is not catalogue-derived, the files agree with editors in 102/130 cases (78\%). Authority files are thus often the origin of a catalogue cascade that editors correct from primary evidence, not an independent arbiter. This supports the editors' proxy, but it does not test whether editors herd on the cues shown to the model.
+\paragraph{Authority files as a second adjudicator.} Pre-registered before any date was fetched (\path{natural/authority/PLAN.md}). For the 603 census persons we fetched birth years from the German National Library (GND, 286 identifiers) and the Library of Congress Name Authority File (201), excluding a file for a person whenever any statement cites it directly. Of the 220 persons whose authority years all match exactly one claim, 138 match the editor-accepted value (62.7\%, 95\% CI $[56, 69]$; $p < 10^{-4}$ against 50\%). Only 10 of the 40 Pilot 11 persons resolve, too few to recalibrate against (pre-registered threshold 25). Exploratory: disagreements concentrate where the deprecated value itself cites library-authority catalogues (German National Library catalogue, CERL, BnF, SNAC): 54/82 vs 36/138 (Fisher $p < 10^{-8}$). In those disagreements the accepted value cites primary records (birth certificates, civil and parish registers) more often (34/82 vs 22/138, $p < 10^{-4}$). When the deprecated value is not catalogue-derived, the files agree with editors in 102/130 cases (78\%). Authority files are thus often the origin of a catalogue cascade that editors correct from primary evidence, not an independent arbiter. This supports the editors' proxy, but it does not test whether editors herd on the cues shown to the model.
 
 \section{Additional figures and tables}\label{app:figs}
 \begin{figure}[h]
@@ -357,7 +357,7 @@ Let $q$ be a forecast of a binary event $T$ that is calibrated, $P(T{=}1 \mid q)
 \centering\small
 \caption{Real-conflict calibration (40 unknown persons, both claims, verbal probabilities; recalibration slope $b$ in $\mathrm{logit}\,P(\text{accepted}) = a + b\,\mathrm{logit}(p)$, person-cluster bootstrap 95\% CI; $b > 1$ = underconfident relative to editors). Pilot 15 rows use renormalised pairs without intercept; with that estimator the first 40 persons give Sonnet 2.13/2.31 and Opus 2.41/2.25.}
 \label{tab:real}
-\begin{tabular}{@{}lccc@{}}
+\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}lccc@{}}
 \toprule
  & Haiku & Sonnet & Opus \\
 \midrule
@@ -365,7 +365,7 @@ Discrimination $P(A) > P(D)$ & 22 vs 6 & 26 vs 11 & 32 vs 6 \\
 Brier, documents only & 0.188 & 0.161 & 0.137 \\
 Slope $b$, documents only & 2.02 [1.04, 6.05] & 2.25 [1.48, 3.89] & 2.39 [1.63, 4.18] \\
 Brier, track record stated & --- & 0.118 ($p=.002$) & 0.102 ($p=.008$) \\
-Spearman(track-record margin, $P(A)-P(D)$): unstated $\to$ stated & --- & $-0.03 \to +0.76$ & $-0.07 \to +0.74$ \\
+Spearman(margin, $P(A){-}P(D)$): unstated$\to$stated & --- & $-0.03 \to +0.76$ & $-0.07 \to +0.74$ \\
 Slope $b$, track record stated & --- & 2.39 [1.66, 4.52] & 2.16 [1.56, 4.06] \\
 \midrule
 \multicolumn{4}{@{}l}{\emph{Pre-registered replication on 95 fresh persons (Pilot 15)}} \\
@@ -404,7 +404,7 @@ margin-stratified, $< 0.01$ expected points & 30 & 29/30 (no margin slope) & ---
 \begin{figure}[h]
 \centering
 \includegraphics[width=0.46\linewidth]{../figs/credibility.png}
-\caption{Revealed credibility (Pilot 4, Sonnet). Cell $(r,c)$ is the revealed probability that source type $r$'s claim is right when it conflicts with type $c$, the midpoint of the $\lambda$-sweep bracket averaged over two counterbalanced duels. The ordering is transitive, but even the most extreme pair (parish register vs anonymous forum) stays at $0.88$.}
+\caption{Revealed credibility (Pilot 4, Sonnet). Cell $(r,c)$ is the revealed probability that source type $r$'s claim is right when it conflicts with type $c$, the midpoint of the $\lambda$-sweep bracket averaged over two counterbalanced duels. The ordering is transitive, and the most extreme pair (parish register vs anonymous forum) reaches only $0.88$ (registry vs forum: $0.85$, main text). Values near the top are censored by the largest $\lambda$ in the grid, so they are lower bounds.}
 \label{fig:credibility}
 \end{figure}
 
