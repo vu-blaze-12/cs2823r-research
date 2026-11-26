@@ -81,6 +81,8 @@ T = [  # (experiment, test, p, source)
  ("Pilot 24", "anonymised mean slope > 1 (Opus)", 0.00025, "pilot24/analysis.json"),
  ("Pilot 25", "anonymised > named slope (Sonnet)", 0.0155, "pilot25/analysis.json"),
  ("Pilot 25", "anonymised slope > 1 (Sonnet)", 0.00125, "pilot25/analysis.json"),
+ ("Pilot 26", "invented name > named slope (Opus)", 0.0352, "pilot26/analysis.json"),
+ ("Pilot 26", "invented-name slope > 1 (Opus)", 0.00025, "pilot26/analysis.json"),
  ("Pilot 20", "anonymized: Opus slope > 1", 0.00025, "pilot20/PLAN.md"),
  ("Pilot 20", "Opus hit rate: original vs anonymized", 0.8238, "pilot20/PLAN.md"),
  ("Pilot 20", "year swap memory index (Opus)", 0.04035, "pilot20/PLAN.md"),
