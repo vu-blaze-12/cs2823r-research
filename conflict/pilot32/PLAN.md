@@ -30,3 +30,19 @@ It was checked to run on Pilot 18's existing data before any Pilot 32 response.
 - neither works: the compression resists both.
 
 A clean result that differs from Pilot 18 is reported as such, and the paper follows the clean result.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 272/272 clean transcripts. 0 unclean, 0 audit failures, 0 parse failures. Clean baseline (Pilot 30, half B, 68 persons): slope 2.54.
+
+| Test | Clean (this pilot) | Exposed (Pilot 18) | p (one-sided) | Holm (4) |
+|---|---|---|---|---|
+| 1. Feedback reduces slope | 2.54 → **1.77** (−0.77 [−3.08, −0.11]) | 3.19 → 1.65 | .003 | **.013, supported** |
+| 2. Feedback improves log loss | 0.424 → 0.389 | 0.414 → 0.391 | .032 | .096, not supported |
+| 3. Score reduces slope | 2.54 → 3.35 (+0.82 [−1.25, +2.06]) | n.s. | .85 | not supported |
+| 4. Score improves log loss | 0.424 → 0.396 | n.s. | .060 | .12, not supported |
+
+- Feedback: confidence rises (0.712 → 0.765, ties excluded), and accuracy is essentially unchanged (88.1% → 86.6%). The large accuracy drop seen in Pilot 18 (87% → 82%) does not recur with a same-day baseline.
+
+**Interpretation, using the rule fixed in advance.**
+- Feedback works and score does not. The compression is correctable with calibration evidence and is not a reporting convention, as in Pilot 18, now with the session confound removed.
+- The log-loss gain is not significant after Holm correction.

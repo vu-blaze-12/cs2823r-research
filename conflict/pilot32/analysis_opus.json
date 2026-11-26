@@ -1,0 +1,46 @@
+{
+ "baseline_persons": 68,
+ "baseline_slope": 2.54,
+ "feedback": {
+  "persons": 68,
+  "slope": 1.77,
+  "slope_baseline_same_persons": 2.54,
+  "slope_change": -0.77,
+  "ci95": [
+   -3.08,
+   -0.11
+  ],
+  "p_slope_reduced_one_sided": 0.0032,
+  "logloss": 0.389,
+  "logloss_baseline": 0.4235,
+  "p_logloss_improved_one_sided": 0.032,
+  "hit_rate": 0.853,
+  "mean_conf": 0.761,
+  "mean_conf_baseline": 0.709,
+  "hit_rate_excl_ties": 0.866,
+  "hit_rate_baseline_excl_ties": 0.881,
+  "mean_conf_excl_ties": 0.765,
+  "mean_conf_baseline_excl_ties": 0.712
+ },
+ "score": {
+  "persons": 68,
+  "slope": 3.35,
+  "slope_baseline_same_persons": 2.54,
+  "slope_change": 0.82,
+  "ci95": [
+   -1.25,
+   2.06
+  ],
+  "p_slope_reduced_one_sided": 0.8525,
+  "logloss": 0.3955,
+  "logloss_baseline": 0.4235,
+  "p_logloss_improved_one_sided": 0.0597,
+  "hit_rate": 0.853,
+  "mean_conf": 0.713,
+  "mean_conf_baseline": 0.709,
+  "hit_rate_excl_ties": 0.892,
+  "hit_rate_baseline_excl_ties": 0.881,
+  "mean_conf_excl_ties": 0.723,
+  "mean_conf_baseline_excl_ties": 0.712
+ }
+}
