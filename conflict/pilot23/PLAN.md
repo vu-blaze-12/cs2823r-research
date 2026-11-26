@@ -27,3 +27,4 @@ Written 2026-11-25, before any Pilot 23 response. Prompted by a second mock revi
 - Collection stopped partway: the 5-hour usage limit hit (reset 20:50 ET) while the first 3 of 18 batches were running, and the user then ended the research loop.
 - No Pilot 23 result has been examined.
 - To resume: re-queue prompts without enough completed transcripts (assign replicates by start order, as specified), then analyse once.
+- **Resumed 2026-11-26 01:10 ET.** 64/786 transcripts were complete. The 722 still needed are re-queued (`todo_r_*.json`). Replicates are still assigned by start order.

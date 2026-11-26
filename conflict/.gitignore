@@ -14,3 +14,6 @@ paper/latex/*.synctex.gz
 .venv/
 __pycache__/
 .DS_Store
+# Relay queues (operational, regenerable by each make_prompts.py)
+**/todo*.json
+**/*resume*.json
