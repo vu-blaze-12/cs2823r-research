@@ -26,3 +26,23 @@ Written 2026-11-26, before computing any quantity below. Pilot 17's decisions ar
 - Otherwise: the compression is statistically real but its decision cost on this grid is too small to detect. The paper will say so.
 
 Exploratory: this is a secondary analysis of collected data. It is not added to the Holm family of confirmatory tests.
+
+## Result (`cost.py` → `cost.json`, run once)
+
+60 persons; 600 menus. Mean score per menu (hindsight maximum 0.5; always abstaining 0):
+
+| Policy | Score |
+|---|---|
+| A. Opus's actual bets | 0.301 |
+| B. Its stated probabilities, uncorrected | 0.278 |
+| C. Stated, corrected with k = 1.65 from disjoint persons | 0.303 |
+| C′. Stated, corrected with leave-one-out k | 0.292 |
+
+- **Primary, C − A: +0.002 [−0.032, +0.032], p = .43. Not supported.**
+- B − A: −0.023 [−0.051, +0.006]. Its bets do slightly better than its own words would.
+- C − B: +0.025 [−0.002, +0.049], p = .032 (exploratory).
+
+**Interpretation, using the rule fixed before computing.**
+- The compression is statistically real, but its decision cost on this 5-threshold grid is too small to detect.
+- Opus's actual bets already score as well as its corrected stated beliefs. The correction recovers the gap between its *words* and the stretched optimum, not between its *decisions* and it.
+- The paper should therefore not claim that Opus's underconfidence is costly for granular answering at these stakes.
