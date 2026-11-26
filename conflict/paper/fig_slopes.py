@@ -27,12 +27,15 @@ f19 = os.path.join(ROOT, "pilot19", "explore_null.json")
 if os.path.exists(f19):
     e = json.load(open(f19))
     for m in ("haiku", "sonnet", "opus"): rows.append(("Did editors keep X?\n131 fresh, unmemorized*", m, e[m]["slope"], *e[m]["ci95"]))
+f23 = os.path.join(ROOT, "pilot23", "analysis.json")
+if os.path.exists(f23):
+    v = json.load(open(f23))["T1_mean_forecast_slope"]; rows.append(("Did editors keep X? same 131,\nmean of 4 Opus samples*", "opus", v["slope"], *v["ci95"]))
 v = J("pilot17", "analysis_opus.json")["test1_revealed_slope"]; rows.append(("Did editors keep X? (bets)\nexact gold, 60 persons*", "opus", v["slope"], *v["ci95"]))
 for m in ("sonnet", "opus"):
     v = J("pilot15", f"analysis_{m}.json"); rows.append(("Mechanical reader of the\nstated counts (no model)", "reader", v["qstar_slope_vs_editors"], *v["qstar_slope_ci95"]))
 rows = rows[:-1]  # the reader is identical across the two models' item sets up to missing items; show one
 groups = list(dict.fromkeys(r[0] for r in rows))
-fig, ax = plt.subplots(figsize=(5.0, 4.9), dpi=200)
+fig, ax = plt.subplots(figsize=(6.2, 4.4), dpi=200)
 y, yt, yl = 0, [], []
 for g in groups:
     rs = [r for r in rows if r[0] == g]; ys = []

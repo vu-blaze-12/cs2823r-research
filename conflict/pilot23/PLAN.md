@@ -31,3 +31,26 @@ Written 2026-11-25, before any Pilot 23 response. Prompted by a second mock revi
 - **Analysis script written 2026-11-26, before any Pilot 23 response was examined.** `analyze.py` was dry-run only on simulated forecasts (`analyze.py simulate`: true stretch 1.8, recovered 1.81). It will be run once on real data after collection is complete. Implementation details fixed now:
   - Replicates with an audit or parse failure are excluded, and the mean forecast uses the available replicates.
   - Test 2 bootstraps persons (4,000 draws) and averages the 6 pairwise correlations over persons present in both replicates.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 786/786 transcripts (3 per prompt). Audit failures 0, parse failures 0. All 131 persons have both claims in all 4 replicates (r0 = Pilot 19).
+- Collection notes: 23 launches were refused at the concurrent-subagent cap and re-queued once (`todo_final.json`). Replicates were assigned by start order, as specified.
+
+| Test | Result | p (one-sided) | Holm (2 tests) |
+|---|---|---|---|
+| 1. Slope of the mean forecast > 1 | **1.65 [1.15, 2.38]** | .006 | **.006, supported** |
+| 2. Mean pairwise r of logit q > 0.5 | **0.94 [0.91, 0.96]** (pairs 0.93–0.96) | < .00025 (0/4000) | **supported** |
+
+**Per replicate (descriptive).**
+
+| | r0 (Pilot 19) | r1 | r2 | r3 |
+|---|---|---|---|---|
+| Slope [95% CI] | 1.59 [1.09, 2.36] | 1.70 [1.20, 2.46] | 1.53 [1.05, 2.24] | 1.50 [1.05, 2.16] |
+| Hit rate | 80.6% | 80.2% | 78.9% | 75.8% |
+| Mean confidence | 70.6% | 70.4% | 70.8% | 71.0% |
+
+**Interpretation, using the rule fixed in advance.**
+- Per-replicate slopes on the same persons span 1.50–1.70, well inside ±0.3, and Opus's forecasts are highly repeatable (r = 0.94).
+- So the Pilot 16 / 19 gap (2.97 vs 1.59) is **not** resampling noise. It reflects the person sample (or session differences).
+- Opus's compression replicates in every one of the 4 independent samples, and in their mean.
+- Averaging 4 samples barely changes the slope (1.65), so the compression is not a by-product of single-sample noise.

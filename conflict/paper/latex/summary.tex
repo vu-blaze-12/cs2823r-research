@@ -29,7 +29,7 @@
 \item \emph{Proxy attenuation (Prop.~9).} Against an adjudicator whose errors are independent of the forecaster's evidence, a calibrated forecast can only look \emph{flatter}; adjudicators who \emph{commit} to one value from the same evidence can make it look steeper. This motivates measuring calibration on a target with exact gold.
 \end{itemize}
 
-\paragraph{Protocol.} 23 experiments, each pre-registered before data (plans committed to the repository), run on Claude Code subagents through an audited relay: the subject's first turn must equal the prompt byte for byte, no tools may be used, answers are strictly parsed. Holm correction across all 85 confirmatory tests (18 survive globally). Seven claims failed pre-registered replication and are reported.
+\paragraph{Protocol.} 23 experiments, each pre-registered before data (plans committed to the repository), run on Claude Code subagents through an audited relay: the subject's first turn must equal the prompt byte for byte, no tools may be used, answers are strictly parsed. Holm correction across all 87 confirmatory tests (19 survive globally). Seven claims failed pre-registered replication and are reported.
 
 \paragraph{Finding 1: aggregation is not the bottleneck (for Sonnet).}
 \begin{itemize}
@@ -59,9 +59,9 @@
 \paragraph{Finding 4: Opus is underconfident about an exactly measured real-world target.}
 \begin{itemize}
 \item On real Wikidata birth-year conflicts, all three models favour the editor-accepted value but their probabilities are compressed relative to editors. Because editors commit to one value, this alone does not establish underconfidence (Prop.~9).
-\item Asking instead for the probability that \emph{editors kept} each value makes the target exact. Opus is compressed in every pre-registered test of this question: slope 2.97 (135 persons), 1.59 on 131 fresh persons screened for closed-book recall, 2.44 with names replaced by invented ones, and 1.77 in its bet-or-abstain decisions.
+\item Asking instead for the probability that \emph{editors kept} each value makes the target exact. Opus is compressed in every pre-registered test of this question: slope 2.97 (135 persons), 1.59 on 131 fresh persons screened for closed-book recall, 2.44 with names replaced by invented ones, and 1.77 in its bet-or-abstain decisions. Its forecasts are highly repeatable: three new samples of every Pilot 19 prompt agree with the first (mean pairwise $r = 0.94$), give slopes 1.50--1.70, and their mean is still compressed (1.65, $p = .006$).
 \item It is not memory: with names anonymised its accuracy is unchanged (80\% vs 79\%), and with each source's year swapped it follows the documents for 69\% of persons.
-\item It is partly correctable: showing Opus its own calibration record on other persons halves the slope (3.19 $\to$ 1.65, $p < .001$), though log loss does not improve and accuracy falls; a stated log scoring rule has no detectable effect. A stretch factor learned on one sample does not transfer to the next: the size of the compression varies across samples.
+\item It is partly correctable: showing Opus its own calibration record on other persons halves the slope (3.19 $\to$ 1.65, $p < .001$), though log loss does not improve and accuracy falls; a stated log scoring rule has no detectable effect. A stretch factor learned on one set of persons does not transfer to another: the size of the compression depends on the person sample, not on sampling noise.
 \end{itemize}
 
 \paragraph{What did not hold up (reported).}
@@ -75,7 +75,7 @@
 \begin{itemize}
 \item One model family, run as agents rather than through an API; cross-family runs are prepared (dry-run harness) but need funding approval.
 \item Real conflicts are birth years with stub documents; ``underconfident'' is measured against editors' recorded decisions, not ground truth, and no human forecaster baseline exists yet.
-\item Mostly one sample per prompt; a pre-registered test--retest study of Opus's slope (Pilot 23) is in progress.
+\item Mostly one sample per prompt (repeatability checked only for Opus on the editor question).
 \item Pre-registration is self-attested in a public repository, not deposited with a third party.
 \end{itemize}
 
