@@ -19,3 +19,19 @@ This is the last exposed result the paper relies on that has not been re-run.
 - **B:** revealed vs verbal bin (two-sided sign test).
 
 **Interpretation, fixed in advance.** As in Pilot 21. The paper follows the clean result where it differs.
+
+## Results (analysis run once per model, after collection was complete)
+- Coverage: 400/400 clean transcripts per model. 0 unclean, 0 audit failures. Unparsed menu answers: Sonnet 5, so 76/80 claims are complete; Opus 0, so 80/80. Non-monotone sweeps: 2 each.
+
+| | Sonnet (clean) | Sonnet (Pilot 21) | Opus (clean) | Opus (Pilot 21) |
+|---|---|---|---|---|
+| **A:** revealed above / below exact | **27 / 2**, p = 8e-7 | 28 / 1 | **33 / 0**, p = 1e-10 | 32 / 0 |
+| Spearman(revealed, exact) | 0.93 | 0.95 | 0.95 | 0.95 |
+| **B:** revealed above / below verbal | 2 / **25**, p = 6e-6 | 3 / 20 | 6 / 14, p = .12 | 4 / 14 (p = .031) |
+
+- Holm over the 4 tests: A (both models) and B (Sonnet) supported. B (Opus) is not significant.
+
+**Interpretation, using the rule fixed in advance.**
+- Without a stated posterior, decisions reveal the same closed-world bias as words, for both models. This replicates in the clean channel.
+- Sonnet's decisions sit below its words, which replicates.
+- Opus's offset points the same way but is not significant in the clean run, so the paper reports a cautious offset for Sonnet and only a non-significant tendency for Opus.
