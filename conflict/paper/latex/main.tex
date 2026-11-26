@@ -1,14 +1,12 @@
-% Swap in the official neurips_2026.sty before submission.
-% Draft assembled from paper/draft_sec1..6 (every number traceable to a PLAN.md in the repository).
-\documentclass[10pt]{article}
+% NeurIPS 2025 style (anonymous submission mode); swap in neurips_2026.sty when released.
+\documentclass{article}
+\usepackage{neurips_2025}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amsthm}
 \usepackage{newtxtext,newtxmath}
-\usepackage[textwidth=5.5in,textheight=9in,centering]{geometry} % NeurIPS text block
 \usepackage{booktabs,tabularx,multirow,longtable}
 \usepackage{graphicx}
-\usepackage[numbers,sort&compress]{natbib}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xcolor}
 \usepackage{enumitem}
@@ -27,8 +25,7 @@
 
 \title{What Do Language Models Believe About Their Sources? Evidence from Claude Models\\
 \large Bayes-Optimal Granular Answers and Revealed Beliefs Under Conflicting Evidence}
-\author{Anonymous Authors\\Paper under double-blind review}
-\date{}
+\author{Anonymous Authors}
 
 \begin{document}
 \maketitle
@@ -452,4 +449,5 @@ margin-stratified, $< 0.01$ expected points & 30 & 29/30 (no margin slope) & ---
 \label{fig:credibility}
 \end{figure}
 
+\input{checklist}
 \end{document}
