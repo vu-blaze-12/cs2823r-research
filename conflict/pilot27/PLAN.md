@@ -31,3 +31,25 @@ Written 2026-11-26 07:30 UTC, before any Pilot 27 response.
 **Descriptive.** Confidence and hit rate per arm, and the swapped slope's CI.
 
 `analyze.py` is written before data and dry-run only on simulated data.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 524/524 (2 per prompt). Audit failures 0, parse failures 0, no re-queue needed.
+
+| Test | Result | p (one-sided) | Holm (2 tests) |
+|---|---|---|---|
+| 1. Identity: slope(swapped) − slope(named) | 1.98 − 1.66 = +0.32 [−0.46, +1.10] | .20 | .20, not supported |
+| 2. Fiction cue: slope(invented) − slope(swapped) | 2.39 − 1.98 = +0.40 [−0.10, +1.02] | .062 | .12, not supported |
+
+**Descriptive (2-sample means, 131 persons).**
+
+| Arm | Slope [95% CI] | Hit rate | Mean confidence |
+|---|---|---|---|
+| Named | 1.66 [1.16, 2.43] | 79.7% | 0.705 |
+| Invented name | 2.39 [1.76, 3.33] | 77.3% | 0.667 |
+| Swapped real name | 1.98 [1.38, 2.86] | **72.1%** | **0.662** |
+
+**Interpretation, using the rule fixed in advance.**
+- Neither test is supported. The swapped arm is intermediate, and **the explanation (identity vs fiction cue) is not resolved**.
+- Exploratory, not tested: with a borrowed real name, confidence drops exactly as much as with an invented name (0.66 vs 0.67). But accuracy also falls (72% vs 77–80%), and that pulls the slope down.
+- A plausible reading is that a wrong name that mismatches the sources (for example an English name on Italian archives) misleads Opus about which source to trust. It also stops trusting its documents as much.
+- So the slope alone cannot separate the two explanations here.
