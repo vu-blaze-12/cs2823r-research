@@ -43,3 +43,8 @@ From Pilot 15 on, those commit messages named the hypotheses and earlier results
 - Clean estimates far outside the earlier CIs indicate that the channel mattered. The paper reports both.
 
 `analyze.py` is written before data and dry-run only on simulated data.
+
+**Interruption (recorded before any analysis).** The 5-hour usage limit stopped collection at 06:50 ET, 2026-11-26.
+- Clean transcripts kept so far: Opus 172/1048, Sonnet 88/524; 0 excluded as unclean.
+- The remaining prompts were re-queued from the collector's lists (`todo_resume_{opus,sonnet}.json` → `todo_r{o,s}_NN.json`, shuffled, seed 283). They run in the same clean channel. Replicates are still assigned by start order.
+- No Pilot 28 response has been examined.
