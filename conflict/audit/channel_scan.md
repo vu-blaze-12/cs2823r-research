@@ -25,3 +25,5 @@
 | pilot22 | 720 | 720 | 720 | 555 |
 | pilot26 | 1004 | 1004 | 1004 | 1004 |
 | pilot27 | 524 | 524 | 524 | 524 |
+
+**Coverage note.** Transcripts are mapped to studies by their first prompt. Pilots that reuse an earlier pilot's prompts are counted under the original: Pilot 23 under Pilot 19, Pilot 24 under Pilot 20, and Pilot 25 under 19 and 20. Pilots 28 and 29 ran in the clean channel. Their collectors checked every transcript: the git snapshot had to list only "checkpoint" commits, and 0 were excluded as unclean. The memory index was still attached in all pilots, including Pilots 1–14 and 28–29. Its link titles were neutral from Pilot 28 on; before that they included "Conflict project" and "Eval subject channel".

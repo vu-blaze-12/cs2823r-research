@@ -118,12 +118,16 @@ for i, t in enumerate(T):
 adj_s = np.empty(m)
 for key, idx in fam.items():
     for i, a in zip(idx, holm(p[idx])): adj_s[i] = a
-fmt = lambda x: "$<10^{-4}$" if x < 1e-4 else ("$<.001$" if x < 1e-3 else f"{x:.3f}".lstrip("0") if x < 1 else "1")
+from decimal import Decimal, ROUND_HALF_UP
+_r3 = lambda x: str(Decimal(repr(float(x))).quantize(Decimal("0.001"), rounding=ROUND_HALF_UP))  # half-up, as in the text
+fmt = lambda x: "$<10^{-4}$" if x < 1e-4 else ("$<.001$" if x < 1e-3 else _r3(x).lstrip("0") if x < 1 else "1")
 CHECK, END = "$\\checkmark$", " \\\\"
 rows = [t[0] + " & " + t[1] + " & " + (fmt(t[2]) if t[2] > 1e-6 else "$<10^{-6}$") + " & " + fmt(b) + " & " + fmt(a) + " & " + (CHECK if a < .05 else ("($\\checkmark$)" if b < .05 else "")) + END for t, a, b in zip(T, adj, adj_s)]
-tex = ("\\begin{table}[h]\n\\centering\\scriptsize\n\\caption{All " + str(m) + " pre-registered (or, for Pilot 19r, pre-specified on collected data) confirmatory tests that report a $p$-value, with Holm-adjusted $p$-values (family-wise $\\alpha = .05$), corrected within each pre-registration file and across all tests. $\\checkmark$: survives both; ($\\checkmark$): survives per study only. "
-       "Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4, Pilot 11b, 13 and 14 slopes) are omitted.}\\label{tab:holm}\n"
-       "\\begin{tabular}{@{}llrrrc@{}}\n\\toprule\nExperiment & Test & $p$ & Holm (per study) & Holm (all " + str(m) + ") & sig.\\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+CAP = ("All " + str(m) + " pre-registered (or, for Pilot 19r, pre-specified on collected data) confirmatory tests that report a $p$-value, with Holm-adjusted $p$-values (family-wise $\\alpha = .05$), corrected within each pre-registration file and across all tests. $\\checkmark$: survives both; ($\\checkmark$): survives per study only. "
+       "Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4, Pilot 11b, 13 and 14 slopes) are omitted. Pilots 15--27 ran in the exposed channel (\\S\\ref{sec:clean}).")
+HEAD = "\\toprule\nExperiment & Test & $p$ & Holm (per study) & Holm (all " + str(m) + ") & sig.\\\\\n\\midrule\n"
+tex = ("{\\scriptsize\n\\begin{longtable}{@{}llrrrc@{}}\n\\caption{" + CAP + "}\\label{tab:holm}\\\\\n" + HEAD + "\\endfirsthead\n" + HEAD + "\\endhead\n\\bottomrule\n\\endfoot\n"
+       + "\n".join(rows) + "\n\\end{longtable}\n}\n")
 open("latex/holm_table.tex", "w").write(tex)
 print(m, "tests; Holm-significant:", [(t[0], t[1]) for t, a in zip(T, adj) if a < .05])
 print("not surviving (raw p < .05):", [(t[0], t[1], t[2], round(a, 3)) for t, a in zip(T, adj) if t[2] < .05 and a >= .05])
