@@ -24,3 +24,9 @@ It was checked to run on Pilot 17's existing data before any Pilot 31 response.
 - Test 1 supported: Opus's compression in decisions holds in a clean channel.
 - Not supported: the paper says the bets result did not survive the clean channel and stops relying on it.
 - Test 2 is reported as in Pilot 17.
+
+**Deviations and interruption (recorded before any analysis).**
+- One relay coordinator mis-copied one prompt (p17-Q21459178-acc-T4: an extra blank line). The byte-identity audit excludes that transcript, so the prompt is re-queued.
+- The 5-hour usage limit stopped collection at about 16:00 ET. 514/600 clean transcripts were kept, 0 unclean.
+- The remaining 86 prompts were re-queued from `todo_resume_opus.json` into `todo_r_NN.json` (same clean channel).
+- No Pilot 31 response has been examined.
