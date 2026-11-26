@@ -1,0 +1,66 @@
+{
+ "simulated": false,
+ "n": {
+  "haiku/named": [
+   126
+  ],
+  "haiku/invented": [
+   126
+  ]
+ },
+ "persons": 121,
+ "T1_haiku_invented_minus_named": {
+  "a": 1.0235,
+  "b": 0.8254,
+  "diff": 0.1981,
+  "ci95": [
+   -0.0217,
+   0.4684
+  ],
+  "p_one_sided": 0.0382
+ },
+ "desc_haiku_named_slope_gt_1": {
+  "slope": 0.825,
+  "ci95": [
+   0.502,
+   1.317
+  ],
+  "p_one_sided": 0.81975
+ },
+ "desc": {
+  "named": {
+   "n": 121,
+   "slope": 0.825,
+   "ci95": [
+    0.502,
+    1.317
+   ],
+   "hit": 0.707,
+   "conf": 0.71,
+   "logloss": 0.5959,
+   "brier": 0.2033
+  },
+  "invented": {
+   "n": 121,
+   "slope": 1.024,
+   "ci95": [
+    0.647,
+    1.563
+   ],
+   "hit": 0.685,
+   "conf": 0.691,
+   "logloss": 0.5737,
+   "brier": 0.1962
+  },
+  "logloss_invented_minus_named": {
+   "a": 0.5737,
+   "b": 0.5959,
+   "diff": -0.0221,
+   "ci95": [
+    -0.0657,
+    0.0156
+   ],
+   "p_one_sided": 0.8668
+  }
+ }
+}
