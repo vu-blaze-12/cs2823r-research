@@ -14,7 +14,7 @@
 \newcommand{\ES}{\mathrm{ES}}
 \begin{document}
 \begin{center}
-{\Large\bfseries What Do Language Models Believe About Their Sources?}\\[2pt]
+{\Large\bfseries What Do Language Models Believe About Their Sources?}\\[1pt]{\large Evidence from Claude Models}\\[2pt]
 {\large Executive summary}\\[2pt]
 {\small Full write-up: \texttt{main.tex}. Every number traces to a pre-registration (\texttt{PLAN.md}) in the repository.}
 \end{center}
@@ -29,7 +29,7 @@
 \item \emph{Proxy attenuation (Prop.~9).} Against an adjudicator whose errors are independent of the forecaster's evidence, a calibrated forecast can only look \emph{flatter}; adjudicators who \emph{commit} to one value from the same evidence can make it look steeper. This motivates measuring calibration on a target with exact gold.
 \end{itemize}
 
-\paragraph{Protocol.} 23 numbered experiments plus eight long-context tiers, all but one exploratory check pre-registered before data (plans committed to the repository), run on Claude Code subagents through a relay whose subjects' first turn must equal the prompt byte for byte (but which, we found late, also exposed subjects to recent commit messages naming hypotheses and results from Pilot 15 on; Pilot 28 re-runs the key contrasts in a clean channel), no tools may be used (long-context runs may only read the archive), answers are strictly parsed. Holm correction across all 95 confirmatory tests (21 survive globally). Seven claims failed pre-registered replication and one was not confirmed; all are reported.
+\paragraph{Protocol.} 24 numbered experiments plus eight long-context tiers, all but one exploratory check pre-registered before data (plans committed to the repository). Subjects are Claude Code subagents launched through a relay. A subject's first turn must equal the prompt byte for byte, no tools may be used (long-context runs may only read the archive), and answers are strictly parsed. \textbf{Channel flaw, found late:} from Pilot 15 to Pilot 27, subjects also saw recent commit messages naming hypotheses and results. Pilot 28 re-runs the central real-conflict contrasts in a clean channel and reproduces them. Holm correction across all 98 confirmatory tests (21 survive globally). Seven claims failed pre-registered replication and one was not confirmed; all are reported.
 
 \paragraph{Finding 1: aggregation is not the bottleneck (for Sonnet).}
 \begin{itemize}
@@ -53,15 +53,22 @@
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.78\linewidth]{../figs/slopes.png}
-\caption{Recalibration slopes on real Wikidata conflicts ($>1$ = underconfident). ``Did editors keep X?'' has exact gold. Opus is compressed in every editor-question test; Sonnet's and Haiku's slopes are not significantly above 1 with real names (anonymised, Sonnet is 1.99, replicated), and a pre-registered test that Opus differs from them did not replicate. The ``same 131'' rows change only the name.}
+\caption{Recalibration slopes on real Wikidata conflicts ($>1$ = underconfident). ``Did editors keep X?'' has exact gold. Opus is compressed in every editor-question test; Sonnet's and Haiku's slopes are not significantly above 1 with real names and a pre-registered test that Opus differs from them did not replicate. The ``same 131'' rows change only the name, in a clean channel.}
 \end{figure}
 
 \paragraph{Finding 4: Opus is underconfident about an exactly measured real-world target.}
 \begin{itemize}
-\item On real Wikidata birth-year conflicts, all three models favour the editor-accepted value; Sonnet's and Opus's probabilities are compressed relative to editors (Opus's replicates on fresh persons, Sonnet's does not; Haiku's CI includes 1). Because editors commit to one value, this alone does not establish underconfidence (Prop.~9).
-\item Asking instead for the probability that \emph{editors kept} each value makes the target exact. Opus is compressed in every pre-registered test of this question: slope 2.97 (135 persons), 1.59 on 131 fresh persons screened for closed-book recall, 2.44 with names replaced by invented ones, and 1.77 in its bet-or-abstain decisions. Its forecasts are highly repeatable: three new samples of every Pilot 19 prompt agree with the first (mean pairwise $r = 0.94$), give slopes 1.50--1.70, and their mean is still compressed (1.65, $p = .006$).
-\item Identity-linked memory does not explain it: with names anonymised its accuracy is unchanged (80\% vs 79\%), and with each source's year swapped it follows the documents for 69\% of persons (a weak residual memory trace, 26 vs 14, does not survive Holm). Identity does affect \emph{confidence}: on the same persons, anonymising raises the slope from 1.65 to 2.38 (pre-registered replication, $p = .023$), and confidence falls (0.71 $\to$ 0.67) while accuracy is unchanged (79\% vs 78\%). Sonnet replicates this in a same-session test (1.35 $\to$ 1.99, $p = .016$): identity cues raise both models' confidence, not their accuracy. The name alone carries the effect: an invented name with documents unchanged reproduces the full anonymisation (2.39 vs 2.38), while dropping the description does nothing. Whether the cue is unfamiliarity or fictionality is unresolved: another real person's name gives an intermediate slope (1.98; neither pre-registered contrast significant).
-\item Its decision cost is not detectable at these stakes (pre-specified, exploratory): correcting Opus's stated beliefs with a slope learned on other persons does not beat its actual bets (0.303 vs 0.301 points per menu). It is partly correctable: showing Opus its own calibration record on other persons halves the slope (3.19 $\to$ 1.65, $p < .001$), though log loss does not improve significantly and accuracy falls; a stated log scoring rule has no detectable effect. A stretch factor learned on one set of persons does not transfer to another: the size of the compression varies with the person sample and the prompt, not with sampling noise.
+\item On real Wikidata birth-year conflicts all three models favour the editor-accepted value, but because editors commit to one value, compression against them alone does not establish underconfidence (Prop.~9). Asking for the probability that \emph{editors kept} each value makes the target exact.
+\item Opus is compressed in every test of this question: 2.97 (135 persons), 1.59 on 131 fresh persons screened for closed-book recall, 1.77 in its bets, 2.44 with invented names, 1.65 for the mean of four samples (test--retest $r = 0.94$), and \textbf{1.65 $[1.16, 2.39]$ in the clean-channel replication} ($p = .006$). The size varies across person samples but not across resamples of the same persons.
+\item It is not memory (years swapped: it follows the documents for 69\% of persons) and not a ceiling hedge (at 75\% stated confidence it is right 94\% of the time). But two thirds of the conflicts are one-digit typos, and on the rest the slope (1.5) is not significantly above 1.
+\item Its own calibration record halves the slope; a stated scoring rule does not. Neither the compression nor the fix has a detectable cost by log loss or in its bets.
+\end{itemize}
+
+\paragraph{Finding 5: a non-evidential cue, the subject's name, moves confidence.}
+\begin{itemize}
+\item On the same 131 persons with documents unchanged, an invented name lowers confidence without changing accuracy, for both models. Clean channel, interleaved: Opus 2.46 vs 1.65 ($+0.81$, $p = .016$), Sonnet 2.01 vs 1.51 ($+0.50$, $p = .032$, CI just includes 0); earlier exposed runs agree.
+\item The name alone carries it: full anonymisation adds nothing. Proper scores do not detectably change.
+\item Anonymisation is therefore not a neutral memory control, and invented-person benchmarks may understate confidence. Unfamiliarity vs fictionality is unresolved (another real person's name: intermediate, 1.98).
 \end{itemize}
 
 \paragraph{What did not hold up (reported).}
@@ -75,10 +82,10 @@
 \begin{itemize}
 \item One model family, run as agents rather than through an API; cross-family runs are prepared (dry-run harness) but need funding approval.
 \item Real conflicts are birth years with stub documents; ``underconfident'' is measured against editors' recorded decisions, not ground truth, and no human forecaster baseline exists yet.
-\item Mostly one sample per prompt (repeatability checked only for Opus on the editor question).
+\item Mostly one sample per prompt (repeatability checked only for Opus on the editor question). Exposed-channel results other than the central contrasts were not re-run.
 \item Pre-registration is self-attested in a public repository, not deposited with a third party.
 \end{itemize}
 
-\paragraph{Contribution in one sentence.} An exact, decision-theoretic target for answering under conflicting evidence, a validated revealed-belief toolkit, and pre-registered evidence that for frontier models the remaining errors lie not in Bayesian aggregation but in what they assume about sources, including repeatable underconfidence in Opus about editors' recorded decisions (whether it exceeds the smaller models' did not replicate).
+\paragraph{Contribution in one sentence.} An exact, decision-theoretic target for answering under conflicting evidence, a validated revealed-belief toolkit, and pre-registered evidence that for frontier models the remaining errors lie not in Bayesian aggregation but in what they assume about sources, including repeatable underconfidence in Opus about editors' recorded decisions and a name cue that moves both models' confidence but not their accuracy.
 
 \end{document}

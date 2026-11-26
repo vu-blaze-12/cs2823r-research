@@ -23,14 +23,15 @@ f19 = os.path.join(ROOT, "pilot19", "explore_null.json")
 if os.path.exists(f19):
     e = json.load(open(f19))
     for m in ("haiku", "sonnet", "opus"): rows.append(("Did editors keep X?\n131 fresh, unmemorized*", m, e[m]["slope"], *e[m]["ci95"]))
-# identity cues on the same 131 persons (Pilots 23-26)
-if os.path.exists(os.path.join(ROOT, "pilot26", "analysis.json")):
-    G1, G2 = "Did editors keep X? same 131,\nreal names*", "Did editors keep X? same 131,\ninvented names*"
-    v = J("pilot25", "named_ci.json")["named_new"]; rows.append((G1, "sonnet", v["slope"], *v["ci95"]))
-    v = J("pilot23", "analysis.json")["T1_mean_forecast_slope"]; rows.append((G1, "opus", v["slope"], *v["ci95"]))
-    v = J("pilot25", "analysis.json")["T2_anon_new_slope_gt_1"]; rows.append((G2, "sonnet", v["slope"], *v["ci95"]))
-    v = J("pilot24", "analysis.json")["T2_anon_mean_slope_gt_1"]; rows.append((G2, "opus", v["slope"], *v["ci95"]))
-    v = J("pilot26", "analysis.json")["T2_noname_slope_gt_1"]; rows.append(("Did editors keep X? same 131,\nname only changed*", "opus", v["slope"], *v["ci95"]))
+# identity cue on the same 131 persons, clean channel (Pilot 28)
+if os.path.exists(os.path.join(ROOT, "pilot28", "analysis.json")):
+    A = J("pilot28", "analysis.json")
+    G1, G2 = "Did editors keep X? same 131,\nreal names, clean*", "Did editors keep X? same 131,\ninvented names, clean*"
+    for g, arm in ((G1, "named"), (G2, "invented")):
+        for m in ("sonnet", "opus"):
+            v = A[f"desc_{m}"][arm]; sl = v["slope"]
+            if arm == "invented": sl = A["T2_opus_invented_minus_named" if m == "opus" else "T3_sonnet_invented_minus_named"]["a"]  # 4-decimal value
+            rows.append((g, m, sl, *v["ci95"]))
 v = J("pilot17", "analysis_opus.json")["test1_revealed_slope"]; rows.append(("Did editors keep X? (bets)\nexact gold, 60 persons*", "opus", v["slope"], *v["ci95"]))
 for m in ("sonnet", "opus"):
     v = J("pilot15", f"analysis_{m}.json"); rows.append(("Mechanical reader of the\nstated counts (no model)", "reader", v["qstar_slope_vs_editors"], *v["qstar_slope_ci95"]))

@@ -26,7 +26,7 @@ T = [  # (experiment, test, p, source)
  ("Pilot 11", "Brier revealed vs verbal", 0.27, "pilot11/PLAN.md"),
  ("Pilot 11b", "discrimination, verbal (Haiku)", 0.002, "pilot11/PLAN.md"),
  ("Pilot 11b", "discrimination, verbal (Opus)", 1e-5, "pilot11/PLAN.md"),
- ("Authority", "authority files side with editors > 50%", 9.7e-5, "natural/authority/PLAN.md"),
+ ("Authority", "authority files side with editors > 50 percent", 9.7e-5, "natural/authority/PLAN.md"),
  ("Pilot 12", "Brier improves (Sonnet)", 0.002, "pilot12/PLAN.md"),
  ("Pilot 12", "Brier improves (Opus)", 0.008, "pilot12/PLAN.md"),
  ("Pilot 12", "uses track record (Sonnet)", 1e-4, "pilot12/PLAN.md"),
