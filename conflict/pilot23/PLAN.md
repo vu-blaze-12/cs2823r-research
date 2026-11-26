@@ -22,3 +22,8 @@ Written 2026-11-25, before any Pilot 23 response. Prompted by a second mock revi
 **Interpretation, fixed in advance.**
 - If per-replicate slopes on the *same* persons vary as much as 1.6 vs 3.0, the Pilot 16 / 19 gap is plausibly sampling noise.
 - If they are tight (e.g. all within ±0.3), the gap reflects person samples or session differences.
+
+**Status (2026-11-25, before any analysis).**
+- Collection stopped partway: the 5-hour usage limit hit (reset 20:50 ET) while the first 3 of 18 batches were running, and the user then ended the research loop.
+- No Pilot 23 result has been examined.
+- To resume: re-queue prompts without enough completed transcripts (assign replicates by start order, as specified), then analyse once.

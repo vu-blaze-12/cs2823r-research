@@ -1,15 +1,15 @@
 """Figure 1: the lambda-path is the upper convex hull of (p_N, p_N I(N)); it jumps from a year to a disjoint decade.
-Posterior: 0.4 on 1957, 0.06 on each year of the 1960s; years 1600-2009, uniform prior (theory/NOTES.md Prop. B)."""
+Posterior: 0.4 on 1957, 0.06 on each year of the 1960s; years 1600-1999 (the benchmark range), uniform prior (theory/NOTES.md Prop. B)."""
 import math
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-YEARS = list(range(1600, 2010)); n = len(YEARS); H = math.log2(n)
+YEARS = list(range(1600, 2000)); n = len(YEARS); H = math.log2(n)
 post = {1957: 0.4, **{y: 0.06 for y in range(1960, 1970)}}
-nodes = [("root", YEARS)] + [(f"{c}s (century)", range(c, min(c + 100, 2010))) for c in range(1600, 2010, 100)] \
-      + [(f"{d}s", range(d, d + 10)) for d in range(1600, 2010, 10)] + [(str(y), [y]) for y in YEARS]
+nodes = [("root", YEARS)] + [(f"{c}s (century)", range(c, min(c + 100, 2000))) for c in range(1600, 2000, 100)] \
+      + [(f"{d}s", range(d, d + 10)) for d in range(1600, 2000, 10)] + [(str(y), [y]) for y in YEARS]
 pts = []
 for name, S in nodes:
     p = sum(post.get(y, 0) for y in S)
