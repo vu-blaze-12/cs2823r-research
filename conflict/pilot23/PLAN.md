@@ -28,3 +28,6 @@ Written 2026-11-25, before any Pilot 23 response. Prompted by a second mock revi
 - No Pilot 23 result has been examined.
 - To resume: re-queue prompts without enough completed transcripts (assign replicates by start order, as specified), then analyse once.
 - **Resumed 2026-11-26 01:10 ET.** 64/786 transcripts were complete. The 722 still needed are re-queued (`todo_r_*.json`). Replicates are still assigned by start order.
+- **Analysis script written 2026-11-26, before any Pilot 23 response was examined.** `analyze.py` was dry-run only on simulated forecasts (`analyze.py simulate`: true stretch 1.8, recovered 1.81). It will be run once on real data after collection is complete. Implementation details fixed now:
+  - Replicates with an audit or parse failure are excluded, and the mean forecast uses the available replicates.
+  - Test 2 bootstraps persons (4,000 draws) and averages the 6 pairwise correlations over persons present in both replicates.
