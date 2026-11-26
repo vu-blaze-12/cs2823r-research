@@ -1,0 +1,26 @@
+# Pilot 31: clean-channel re-run of Pilot 17 (Opus's bets) (pre-registered)
+
+Written 2026-11-26 17:45 UTC, before any Pilot 31 response.
+
+**Why.** Pilot 17 found that Opus's compression about editors' decisions also shows in its decisions: the revealed slope from bet-or-abstain menus is 1.77 against a grid-calibrated null of 0.91 (p = .017). That pilot ran in the exposed channel. This pilot re-runs it unchanged in the clean channel of Pilots 28–30.
+
+**Design.**
+- Pilot 17's 600 byte-identical menu prompts: 60 persons × 2 claims × 5 thresholds.
+- Opus 5.5, 1 sample.
+- Clean channel: worktree coordinators with "checkpoint" commits and a neutral memory index. The collector keeps only clean transcripts. Only transcripts started after T0 = 2026-11-26T17:40:36Z count.
+
+**Analysis.** `analyze.py` is Pilot 17's analysis with only its paths changed:
+- gold from Pilot 17;
+- responses from this pilot;
+- the stated beliefs used for the null and for test 2 come from **Pilot 30's clean Opus answers** to the same Pilot 16 prompts, instead of the exposed Pilot 16 answers.
+
+It was checked to run on Pilot 17's existing data before any Pilot 31 response.
+
+**Confirmatory tests** (as Pilot 17; 2, Holm within this study):
+1. The revealed slope exceeds the grid-calibrated null. Calibrated decisions are simulated from the stated beliefs, 4,000 draws, one-sided.
+2. Said vs done: revealed vs stated bin, sign test, two-sided.
+
+**Interpretation, fixed in advance.**
+- Test 1 supported: Opus's compression in decisions holds in a clean channel.
+- Not supported: the paper says the bets result did not survive the clean channel and stops relying on it.
+- Test 2 is reported as in Pilot 17.
