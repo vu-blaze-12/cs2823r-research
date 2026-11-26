@@ -32,3 +32,8 @@ Pilot 27 failed because swapped real names also lowered accuracy.
 **Descriptive.** Mean confidence and hit rate per arm, log loss, and the new invented arm vs Pilot 28's invented arm (replication of the name effect).
 
 `analyze.py` is written before data and dry-run only on simulated data.
+
+**Interruption (recorded before any analysis).** The 5-hour usage limit stopped collection at about 11:00 ET, 2026-11-26.
+- Clean transcripts kept so far: 436/1048; 0 unclean.
+- The remaining 612 prompts were re-queued from `todo_resume_opus.json` into `todo_q_NN.json` (shuffled, seed 291). They run in the same clean channel, and replicates are still assigned by start order.
+- No Pilot 29 response has been examined.
