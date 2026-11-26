@@ -61,3 +61,8 @@ The anonymised slope lies outside the range of the named resamples. That suggest
 - Its confidence drops by about 4 points; its accuracy is essentially unchanged.
 - So Opus's confidence, but not its accuracy, depends on recognising who the record is about, even for persons no model recalls closed-book.
 - Caveat: the CI's lower bound is close to 0 (+0.02). The effect's size is uncertain, though its sign replicates on new data, and every anonymised sample is above every named sample.
+
+## Post hoc robustness check (2026-11-26, after the analysis; prompted by the Pilot 26 dry run)
+The primary test compared 2 anonymised samples with 4 named samples. Averaging more samples can lower a slope by reducing forecast noise, so `sensitivity_2v2.py` repeats the contrast with 2 named samples, for each of the 6 named pairs.
+- Results (`sensitivity_2v2.json`): the difference is +0.68 to +0.81 in all six pairs, one-sided p = .009–.043. Named 2-sample means are 1.57–1.70.
+- In these data, averaging barely changes the slope, and the conclusion does not depend on the sample-count asymmetry.
