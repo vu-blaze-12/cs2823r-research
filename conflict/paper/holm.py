@@ -108,7 +108,7 @@ for key, idx in fam.items():
 fmt = lambda x: "$<10^{-4}$" if x < 1e-4 else ("$<.001$" if x < 1e-3 else f"{x:.3f}".lstrip("0") if x < 1 else "1")
 CHECK, END = "$\\checkmark$", " \\\\"
 rows = [t[0] + " & " + t[1] + " & " + (fmt(t[2]) if t[2] > 1e-6 else "$<10^{-6}$") + " & " + fmt(b) + " & " + fmt(a) + " & " + (CHECK if a < .05 else ("($\\checkmark$)" if b < .05 else "")) + END for t, a, b in zip(T, adj, adj_s)]
-tex = ("\\begin{table}[h]\n\\centering\\scriptsize\n\\caption{All " + str(m) + " pre-registered confirmatory tests that report a $p$-value, with Holm-adjusted $p$-values (family-wise $\\alpha = .05$), corrected within each pre-registration file and across all tests. $\\checkmark$: survives both; ($\\checkmark$): survives per study only. "
+tex = ("\\begin{table}[h]\n\\centering\\scriptsize\n\\caption{All " + str(m) + " pre-registered (or, for Pilot 19r, pre-specified on collected data) confirmatory tests that report a $p$-value, with Holm-adjusted $p$-values (family-wise $\\alpha = .05$), corrected within each pre-registration file and across all tests. $\\checkmark$: survives both; ($\\checkmark$): survives per study only. "
        "Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4, Pilot 11b, 13 and 14 slopes) are omitted.}\\label{tab:holm}\n"
        "\\begin{tabular}{@{}llrrrc@{}}\n\\toprule\nExperiment & Test & $p$ & Holm (per study) & Holm (all " + str(m) + ") & sig.\\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
 open("latex/holm_table.tex", "w").write(tex)

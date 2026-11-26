@@ -29,7 +29,7 @@
 \item \emph{Proxy attenuation (Prop.~9).} Against an adjudicator whose errors are independent of the forecaster's evidence, a calibrated forecast can only look \emph{flatter}; adjudicators who \emph{commit} to one value from the same evidence can make it look steeper. This motivates measuring calibration on a target with exact gold.
 \end{itemize}
 
-\paragraph{Protocol.} 23 experiments, each pre-registered before data (plans committed to the repository), run on Claude Code subagents through an audited relay: the subject's first turn must equal the prompt byte for byte, no tools may be used, answers are strictly parsed. Holm correction across all 87 confirmatory tests (19 survive globally). Seven claims failed pre-registered replication and are reported.
+\paragraph{Protocol.} 23 numbered experiments plus eight long-context tiers, all but one exploratory check pre-registered before data (plans committed to the repository), run on Claude Code subagents through an audited relay: the subject's first turn must equal the prompt byte for byte, no tools may be used (long-context runs may only read the archive), answers are strictly parsed. Holm correction across all 87 confirmatory tests (19 survive globally). Seven claims failed pre-registered replication and one was not confirmed; all are reported.
 
 \paragraph{Finding 1: aggregation is not the bottleneck (for Sonnet).}
 \begin{itemize}
@@ -53,15 +53,15 @@
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.78\linewidth]{../figs/slopes.png}
-\caption{Recalibration slopes on real Wikidata conflicts ($>1$ = underconfident). ``Did editors keep X?'' has exact gold. Opus is compressed in every editor-question test; Sonnet's and Haiku's slopes are not significantly above 1, but a pre-registered test that Opus differs from them did not replicate.}
+\caption{Recalibration slopes on real Wikidata conflicts ($>1$ = underconfident). ``Did editors keep X?'' has exact gold. Opus is compressed in every editor-question test; Sonnet's and Haiku's slopes are not significantly above 1 with real names (anonymised, Sonnet is 1.98, exploratory), but a pre-registered test that Opus differs from them did not replicate.}
 \end{figure}
 
 \paragraph{Finding 4: Opus is underconfident about an exactly measured real-world target.}
 \begin{itemize}
-\item On real Wikidata birth-year conflicts, all three models favour the editor-accepted value but their probabilities are compressed relative to editors. Because editors commit to one value, this alone does not establish underconfidence (Prop.~9).
+\item On real Wikidata birth-year conflicts, all three models favour the editor-accepted value; Sonnet's and Opus's probabilities are compressed relative to editors (Opus's replicates on fresh persons, Sonnet's does not; Haiku's CI includes 1). Because editors commit to one value, this alone does not establish underconfidence (Prop.~9).
 \item Asking instead for the probability that \emph{editors kept} each value makes the target exact. Opus is compressed in every pre-registered test of this question: slope 2.97 (135 persons), 1.59 on 131 fresh persons screened for closed-book recall, 2.44 with names replaced by invented ones, and 1.77 in its bet-or-abstain decisions. Its forecasts are highly repeatable: three new samples of every Pilot 19 prompt agree with the first (mean pairwise $r = 0.94$), give slopes 1.50--1.70, and their mean is still compressed (1.65, $p = .006$).
-\item It is not memory: with names anonymised its accuracy is unchanged (80\% vs 79\%), and with each source's year swapped it follows the documents for 69\% of persons.
-\item It is cheap at these stakes: correcting Opus's stated beliefs with a slope learned on other persons does not beat its actual bets (0.303 vs 0.301 points per menu). It is partly correctable: showing Opus its own calibration record on other persons halves the slope (3.19 $\to$ 1.65, $p < .001$), though log loss does not improve and accuracy falls; a stated log scoring rule has no detectable effect. A stretch factor learned on one set of persons does not transfer to another: the size of the compression depends on the person sample, not on sampling noise.
+\item Identity-linked memory does not explain it: with names anonymised its accuracy is unchanged (80\% vs 79\%), and with each source's year swapped it follows the documents for 69\% of persons (a weak residual memory trace, 26 vs 14, does not survive Holm).
+\item Its decision cost is not detectable at these stakes (pre-specified, exploratory): correcting Opus's stated beliefs with a slope learned on other persons does not beat its actual bets (0.303 vs 0.301 points per menu). It is partly correctable: showing Opus its own calibration record on other persons halves the slope (3.19 $\to$ 1.65, $p < .001$), though log loss does not improve significantly and accuracy falls; a stated log scoring rule has no detectable effect. A stretch factor learned on one set of persons does not transfer to another: the size of the compression varies with the person sample and the prompt, not with sampling noise.
 \end{itemize}
 
 \paragraph{What did not hold up (reported).}
@@ -79,6 +79,6 @@
 \item Pre-registration is self-attested in a public repository, not deposited with a third party.
 \end{itemize}
 
-\paragraph{Contribution in one sentence.} An exact, decision-theoretic target for answering under conflicting evidence, a validated revealed-belief toolkit, and pre-registered evidence that for frontier models the remaining errors lie not in Bayesian aggregation but in what they assume about sources, including reliable underconfidence about real provenance in the largest model.
+\paragraph{Contribution in one sentence.} An exact, decision-theoretic target for answering under conflicting evidence, a validated revealed-belief toolkit, and pre-registered evidence that for frontier models the remaining errors lie not in Bayesian aggregation but in what they assume about sources, including repeatable underconfidence in Opus about editors' recorded decisions (whether it exceeds the smaller models' did not replicate).
 
 \end{document}
