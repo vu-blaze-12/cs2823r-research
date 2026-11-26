@@ -25,3 +25,15 @@ This pilot re-runs both, unchanged, in the clean channel of Pilots 28–29.
 - A clean estimate outside the exposed CI is reported as a channel or session difference.
 
 `analyze.py` is written before data and dry-run only on simulated data.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: Sonnet 180/180 and Opus 270/270 clean transcripts. 0 unclean, 0 audit failures. Parse failures: Sonnet 3, counted non-ideal as in Pilot 22; Opus 0. Opus has all 135 persons.
+
+| Test | Clean result | Exposed (original) | p (one-sided) | Holm (2 tests) |
+|---|---|---|---|---|
+| A. Sonnet ideal > best heuristic (146/180) | **162/180** (26 vs 10 discordant) | 170/180 (Pilot 22) | .006 | **.006, supported** |
+| B. Opus editor-question slope > 1 | **2.71 [1.88, 4.32]** | 2.97 [2.24, 4.23] (Pilot 16) | < .00025 | **supported** |
+
+- Sonnet by stratum: corrections 52/60, namesakes 55/60, reliability 55/60. Opus: hit rate 87.9%, mean confidence 0.717.
+
+**Interpretation, using the rule fixed in advance.** Both results hold in the clean channel. Opus's clean slope lies inside the exposed CI. Sonnet's ideal count is 8 lower than the exposed run but still well above the best heuristic. The paper marks both as clean-replicated.

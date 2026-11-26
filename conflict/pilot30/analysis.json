@@ -1,0 +1,33 @@
+{
+ "simulated": false,
+ "A_sonnet": {
+  "answered": 180,
+  "invalid": 3,
+  "ideal": 162,
+  "n": 180,
+  "best_heuristic_ideal": 146,
+  "model_only": 26,
+  "heuristic_only": 10,
+  "p_one_sided": 0.005665,
+  "by_stratum": {
+   "corrections": "52/60",
+   "namesakes": "55/60",
+   "reliability": "55/60"
+  }
+ },
+ "B_opus": {
+  "persons": 135,
+  "slope": 2.712,
+  "ci95": [
+   1.884,
+   4.315
+  ],
+  "p_one_sided": 0.0,
+  "hit": 0.879,
+  "conf": 0.717
+ },
+ "holm_adjusted": {
+  "A": 0.0057,
+  "B": 0.0
+ }
+}

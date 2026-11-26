@@ -90,6 +90,8 @@ T = [  # (experiment, test, p, source)
  ("Pilot 28", "clean: invented > named slope (Sonnet)", 0.0318, "pilot28/analysis.json"),
  ("Pilot 29", "pseudonym note restores slope (Opus)", 0.5865, "pilot29/analysis.json"),
  ("Pilot 29", "note arm > named slope (Opus)", 0.008, "pilot29/analysis.json"),
+ ("Pilot 30", "clean: Sonnet ideal > best heuristic (P22 items)", 0.005665, "pilot30/analysis.json"),
+ ("Pilot 30", "clean: Opus editor slope > 1 (P16 persons)", 0.00025, "pilot30/analysis.json"),
  ("Pilot 20", "anonymized: Opus slope > 1", 0.00025, "pilot20/PLAN.md"),
  ("Pilot 20", "Opus hit rate: original vs anonymized", 0.8238, "pilot20/PLAN.md"),
  ("Pilot 20", "year swap memory index (Opus)", 0.04035, "pilot20/PLAN.md"),
