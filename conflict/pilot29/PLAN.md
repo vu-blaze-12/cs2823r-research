@@ -37,3 +37,25 @@ Pilot 27 failed because swapped real names also lowered accuracy.
 - Clean transcripts kept so far: 436/1048; 0 unclean.
 - The remaining 612 prompts were re-queued from `todo_resume_opus.json` into `todo_q_NN.json` (shuffled, seed 291). They run in the same clean channel, and replicates are still assigned by start order.
 - No Pilot 29 response has been examined.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 1048/1048 clean transcripts (2 per prompt and arm). 0 unclean, 0 audit failures, 0 parse failures. All 131 persons are complete. Named reference: Pilot 28 clean Opus named arm.
+
+| Test | Result | p (one-sided) | Holm (2 tests) |
+|---|---|---|---|
+| 1. Note restores confidence: slope(invented) − slope(note) | 2.49 − 2.52 = **−0.03 [−0.41, +0.33]** | .59 | .59, **not supported** |
+| 2. Residual name effect: slope(note) − slope(named) | 2.52 − 1.65 = **+0.87 [+0.16, +1.70]** | .008 | **.016, supported** |
+
+**Descriptive.**
+
+| Arm | Slope [95% CI] | Hit | Confidence | Log loss |
+|---|---|---|---|---|
+| Named (Pilot 28) | 1.65 [1.16, 2.39] | 78.1% | 0.707 | 0.481 |
+| Invented (new) | 2.49 [1.84, 3.45] | 79.8% | 0.668 | 0.491 |
+| Invented + pseudonym note | 2.52 [1.87, 3.51] | 79.1% | 0.677 | 0.472 |
+
+- The invented-name effect replicates a third time (2.49 vs 2.46 in Pilot 28 and 2.39 in Pilot 26).
+
+**Interpretation, using the rule fixed in advance (1 no, 2 yes).**
+- The effect is **unfamiliarity, not a fiction cue**: telling Opus that the person is real and the name a pseudonym does not restore its confidence.
+- Caveat: we cannot verify that the note was believed. The note changed neither confidence (0.677 vs 0.668) nor slope, so it had no detectable effect.

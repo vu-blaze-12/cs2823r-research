@@ -29,7 +29,7 @@
 \item \emph{Proxy attenuation (Prop.~9).} Against an adjudicator whose errors are independent of the forecaster's evidence, a calibrated forecast can only look \emph{flatter}; adjudicators who \emph{commit} to one value from the same evidence can make it look steeper. This motivates measuring calibration on a target with exact gold.
 \end{itemize}
 
-\paragraph{Protocol.} 24 numbered experiments plus eight long-context tiers, all but one exploratory check pre-registered before data (plans committed to the repository). Subjects are Claude Code subagents launched through a relay. A subject's first turn must equal the prompt byte for byte, no tools may be used (long-context runs may only read the archive), and answers are strictly parsed. \textbf{Channel flaw, found late:} from Pilot 15 to Pilot 27, subjects also saw recent commit messages naming hypotheses and results. Pilot 28 re-runs the central real-conflict contrasts in a clean channel and reproduces them. Holm correction across all 98 confirmatory tests (21 survive globally). Seven claims failed pre-registered replication and one was not confirmed; all are reported.
+\paragraph{Protocol.} 25 numbered experiments plus eight long-context tiers, all but one exploratory check pre-registered before data (plans committed to the repository). Subjects are Claude Code subagents launched through a relay. A subject's first turn must equal the prompt byte for byte, no tools may be used (long-context runs may only read the archive), and answers are strictly parsed. \textbf{Channel flaw, found late:} from Pilot 15 to Pilot 27, subjects also saw recent commit messages naming hypotheses and results. Pilot 28 re-runs the central real-conflict contrasts in a clean channel and reproduces them. Holm correction across all 100 confirmatory tests (21 survive globally). Seven claims failed pre-registered replication and one was not confirmed; all are reported.
 
 \paragraph{Finding 1: aggregation is not the bottleneck (for Sonnet).}
 \begin{itemize}
@@ -68,7 +68,7 @@
 \begin{itemize}
 \item On the same 131 persons with documents unchanged, an invented name lowers confidence without changing accuracy, for both models. Clean channel, interleaved: Opus 2.46 vs 1.65 ($+0.81$, $p = .016$), Sonnet 2.01 vs 1.51 ($+0.50$, $p = .032$, CI just includes 0); earlier exposed runs agree.
 \item The name alone carries it: full anonymisation adds nothing. Proper scores do not detectably change.
-\item Anonymisation is therefore not a neutral memory control, and invented-person benchmarks may understate confidence. Unfamiliarity vs fictionality is unresolved (another real person's name: intermediate, 1.98).
+\item Anonymisation is therefore not a neutral memory control, and invented-person benchmarks may understate confidence. It is unfamiliarity, not a fiction cue: telling Opus the person is real and the name a pseudonym changes nothing (2.52 vs 2.49) and leaves the slope above the named level ($+0.87$, $p = .008$; clean channel).
 \end{itemize}
 
 \paragraph{What did not hold up (reported).}

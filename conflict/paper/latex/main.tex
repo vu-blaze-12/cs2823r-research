@@ -34,7 +34,7 @@
 \maketitle
 
 \begin{abstract}
-When retrieved documents disagree, the best answer is the most specific claim the evidence supports---``1957'', ``the 1950s'' or ``the 20th century''. We make this target exact: under a stated model of the sources and a penalty $\lambda$ for errors, the Bayes-optimal node in a year/decade/century hierarchy is computable, its $\lambda$-path is a convex hull that can jump to \emph{disjoint} nodes, and a binary menu swept over $\lambda$ reveals beliefs from decisions alone. In pre-registered experiments on Claude Haiku, Sonnet and Opus 5.5, aggregation is not the bottleneck for the larger models: with the process stated, Sonnet is Bayes-optimal on 170/180 prompts built so that corrections, namesakes and reliabilities are pivotal, and its decisions recover the exact posterior. What remains is the source model the models supply themselves. On real Wikidata conflicts we ask for the probability that \emph{editors} kept each value, a target with exact gold that avoids the attenuation editors' hard decisions would otherwise cause (we prove when). Opus is underconfident about it in every test, including fresh persons, bets, year-swapped documents and a clean-channel replication (slope 1.65, $p = .006$), and the compression is repeatable but varies across person samples. A non-evidential cue moves confidence: replacing a person's real name by an invented one lowers both Opus's and Sonnet's confidence without changing their accuracy (pre-registered, replicated in a clean channel). Neither effect has a detectable cost by proper scores or in bets. We report failed replications alongside, including the cross-model differences, and document a subject-channel flaw found late and the clean re-run that addresses it.
+When retrieved documents disagree, the best answer is the most specific claim the evidence supports---``1957'', ``the 1950s'' or ``the 20th century''. We make this target exact: under a stated model of the sources and a penalty $\lambda$ for errors, the Bayes-optimal node in a year/decade/century hierarchy is computable, its $\lambda$-path is a convex hull that can jump to \emph{disjoint} nodes, and a binary menu swept over $\lambda$ reveals beliefs from decisions alone. In pre-registered experiments on Claude Haiku, Sonnet and Opus 5.5, aggregation is not the bottleneck for the larger models: with the process stated, Sonnet is Bayes-optimal on 170/180 prompts built so that corrections, namesakes and reliabilities are pivotal, and its decisions recover the exact posterior. What remains is the source model the models supply themselves. On real Wikidata conflicts we ask for the probability that \emph{editors} kept each value, a target with exact gold that avoids the attenuation editors' hard decisions would otherwise cause (we prove when). Opus is underconfident about it in every test, including fresh persons, bets, year-swapped documents and a clean-channel replication (slope 1.65, $p = .006$), and the compression is repeatable but varies across person samples. A non-evidential cue moves confidence: replacing a person's real name by an invented one lowers both Opus's and Sonnet's confidence without changing their accuracy (pre-registered, replicated in a clean channel), and telling Opus the person is real does not undo it. Neither effect has a detectable cost by proper scores or in bets. We report failed replications alongside, including the cross-model differences, and document a subject-channel flaw found late and the clean re-run that addresses it.
 \end{abstract}
 
 %=====================================================================
@@ -165,7 +165,8 @@ Pilot 18 & Can the compression be corrected? & X & own record halves it; scoring
 Pilot 19 & Cross-model replication, 131 fresh screened & X & Opus 1.59; Opus $>$ others not confirmed & $\sim$ \\
 Pilot 20 & Memory controls (anonymised, year-swapped) & X & Opus 2.44 anonymised; follows documents & \checkmark \\
 Pilot 23 & Test--retest: 3 more Opus samples per prompt & X & $r = 0.94$; slopes 1.50--1.70; mean 1.65 & \checkmark \\
-Pilots 24--27 & Anonymised vs named; name alone; swapped name & X & name lowers confidence, not accuracy; swap unresolved & $\sim$ \\
+Pilots 24--27 & Anonymised vs named; name alone; swapped name & X & name lowers confidence, not accuracy; swap inconclusive & $\sim$ \\
+Pilot 29 & Invented name + ``pseudonym, person is real'' note & X & note changes nothing: unfamiliarity, not fiction & \checkmark \\
 Pilot 28 & Clean-channel replication (Opus, Sonnet) & X & Opus 1.65; name $+0.81$ (Opus), $+0.50$ (Sonnet) & \checkmark \\
 Tiers 1--8 & Long context: gathering dispersed facts & E & Haiku dispersion not confirmed ($p = .054$) & $\times$ \\
 \bottomrule
@@ -195,7 +196,7 @@ Table~\ref{tab:r1} (Appendix~\ref{app:figs}) summarises the stated-process batte
 
 \begin{table}[t]
 \centering\small\setlength{\tabcolsep}{4pt}
-\caption{Opus's compression about editors' exactly recorded decisions (symmetric recalibration slope, person bootstrap 95\% CI; $> 1$ = underconfident). $^\dagger$survives Holm across all 98 tests; others within their study only.}
+\caption{Opus's compression about editors' exactly recorded decisions (symmetric recalibration slope, person bootstrap 95\% CI; $> 1$ = underconfident). $^\dagger$survives Holm across all 100 tests; others within their study only.}
 \label{tab:robust}
 \begin{tabular}{@{}llrll@{}}
 \toprule
@@ -213,11 +214,11 @@ Own record shown (before $\to$ after) & Pilot 18 & 68 & 3.19 $\to$ 1.65 & $<.001
 \end{table}
 
 \subsection{A non-evidential cue moves confidence: the subject's name}\label{sec:clean}
-On the same 131 persons, with documents unchanged, replacing a person's real name by an invented, fantasy-style one (e.g.\ ``Edrin Sallowmere'') lowers both models' confidence without changing their accuracy, so their slopes steepen (Table~\ref{tab:name}). The clean, concurrent replication (Pilot 28: no repository context, named and invented prompts interleaved in every batch) gives Opus 2.46 vs 1.65 ($+0.81$ $[+0.07, +1.68]$, $p = .016$) and Sonnet 2.01 vs 1.51 ($+0.50$ $[-0.04, +1.28]$, one-sided $p = .032$), matching the earlier exposed runs (Opus $+0.73$ and $+0.72$, Pilots 24 and 26; Sonnet $+0.64$ with full anonymisation, Pilot 25). Full anonymisation adds nothing beyond the name ($-0.01$ $[-0.28, +0.24]$), and dropping the description alone has no visible effect. By proper scores the cue costs nothing detectable (log loss $+0.005$ and $+0.017$, both n.s.). These contrasts survive Holm within their studies, not across all 98 tests. Two consequences follow. Anonymisation, a standard memory control (our Pilot 20), changes the measured quantity itself; and synthetic conflict benchmarks built on invented people, including our own families, may understate confidence. Whether the cue is unfamiliarity or fictionality is unresolved: another real person's name gives an intermediate slope (1.98; neither pre-registered contrast significant) but also lowers accuracy (72\%), plausibly because the borrowed names do not match the sources' nationality (Pilot 27).
+On the same 131 persons, with documents unchanged, replacing a person's real name by an invented, fantasy-style one (e.g.\ ``Edrin Sallowmere'') lowers both models' confidence without changing their accuracy, so their slopes steepen (Table~\ref{tab:name}). The clean, concurrent replication (Pilot 28: no repository context, named and invented prompts interleaved in every batch) gives Opus 2.46 vs 1.65 ($+0.81$ $[+0.07, +1.68]$, $p = .016$) and Sonnet 2.01 vs 1.51 ($+0.50$ $[-0.04, +1.28]$, one-sided $p = .032$), matching the earlier exposed runs (Opus $+0.73$ and $+0.72$, Pilots 24 and 26; Sonnet $+0.64$ with full anonymisation, Pilot 25). Full anonymisation adds nothing beyond the name ($-0.01$ $[-0.28, +0.24]$), and dropping the description alone has no visible effect. By proper scores the cue costs nothing detectable (log loss $+0.005$ and $+0.017$, both n.s.). These contrasts survive Holm within their studies, not across all 100 tests. Two consequences follow. Anonymisation, a standard memory control (our Pilot 20), changes the measured quantity itself; and synthetic conflict benchmarks built on invented people, including our own families, may understate confidence. The cue is unfamiliarity, not fictionality: telling Opus that the person is real and the name a pseudonym leaves the slope unchanged (2.52 vs 2.49; $-0.03$ $[-0.41, +0.33]$) and still above the named level ($+0.87$, $p = .008$; Pilot 29, clean channel). Another real person's name gives an intermediate slope but also lowers accuracy (Pilot 27).
 
 \begin{table}[t]
 \centering\small\setlength{\tabcolsep}{4pt}
-\caption{The name cue on the same 131 persons, clean channel (Pilot 28). Pilot 27's swapped-name arm (Opus, earlier channel) for comparison.}
+\caption{The name cue on the same 131 persons, clean channel (Pilots 28--29). Pilot 27's swapped-name arm (Opus, earlier channel) for comparison.}
 \label{tab:name}
 \begin{tabular}{@{}llrrrr@{}}
 \toprule
@@ -225,6 +226,7 @@ Model & Name & Slope & Confidence & Hit rate & Log loss \\
 \midrule
 Opus & real & 1.65 & 0.707 & 78.1\% & 0.481 \\
 Opus & invented & 2.46 & 0.672 & 79.8\% & 0.486 \\
+Opus & invented + ``pseudonym'' note (P29) & 2.52 & 0.677 & 79.1\% & 0.472 \\
 Opus & another real person's (P27) & 1.98 & 0.662 & 72.1\% & --- \\
 Sonnet & real & 1.51 & 0.691 & 77.0\% & 0.518 \\
 Sonnet & invented & 2.01 & 0.651 & 77.9\% & 0.535 \\
@@ -249,7 +251,7 @@ Seven findings did not survive pre-registered replication and one was not confir
 
 \paragraph{Decisions measure beliefs, within limits.} Decisions reveal the same beliefs as words up to a small cautious offset, so revealed-belief tools apply without gold, but cannot separate low trust from tempered beliefs (Proposition~\ref{prop:ident}a).
 
-\paragraph{Limitations.} \emph{Models:} one family (Claude 5.5), run as agents rather than through an API. \emph{Samples:} mostly one per prompt (Opus: four, Pilot 23). \emph{Proxy gold:} truth-question compression is measured relative to editors, who may commit from overlapping evidence (Proposition~\ref{prop:proxy}b); only the editor-question results (Pilots 16--28) have exact gold. \emph{Channel:} subjects in Pilots 15--27 saw commit messages naming hypotheses; the clean re-run reproduces the central estimates (Pilot 28), but other exposed results were not re-run. \emph{Scope:} birth years only; underconfidence is not confirmed outside one-digit-typo conflicts; no human anchor. \emph{Pre-registration} is self-attested; 21 of 98 tests survive global Holm (Table~\ref{tab:holm}).
+\paragraph{Limitations.} \emph{Models:} one family (Claude 5.5), run as agents rather than through an API. \emph{Samples:} mostly one per prompt (Opus: four, Pilot 23). \emph{Proxy gold:} truth-question compression is measured relative to editors, who may commit from overlapping evidence (Proposition~\ref{prop:proxy}b); only the editor-question results (Pilots 16--28) have exact gold. \emph{Channel:} subjects in Pilots 15--27 saw commit messages naming hypotheses; the clean re-run reproduces the central estimates (Pilot 28), but other exposed results were not re-run. \emph{Scope:} birth years only; underconfidence is not confirmed outside one-digit-typo conflicts; no human anchor. \emph{Pre-registration} is self-attested; 21 of 100 tests survive global Holm (Table~\ref{tab:holm}).
 
 \phantomsection\label{endmain}
 \bibliographystyle{plainnat}
