@@ -1,0 +1,34 @@
+# Pilot 29: fiction cue or unfamiliarity? A pseudonym note (pre-registered)
+
+Written 2026-11-26 12:40 UTC, before any Pilot 29 response.
+
+**Why.** Pilot 28 confirmed, in a clean channel, that an invented name ("Edrin Sallowmere") lowers Opus's and Sonnet's confidence without changing accuracy. Pilot 27 could not tell the two explanations apart:
+- **(a) fiction cue:** the model suspects the record is fictional or unreliable;
+- **(b) unfamiliarity:** confidence rests on recognising the named person.
+
+Pilot 27 failed because swapped real names also lowered accuracy.
+
+**Manipulation.** The invented-name prompts of Pilots 26 and 28 get one added sentence after the intro: "Note: to protect privacy, the person's name in these entries has been replaced by a pseudonym. The person is real, and the entries are otherwise unchanged." The documents and question are byte-identical to the invented-name prompts.
+- Under (a), the note should restore confidence toward the named level.
+- Under (b), it should not: the name is still unrecognisable.
+
+**Design** (clean channel as in Pilot 28: worktree coordinators with "checkpoint" commits; the collector keeps only clean transcripts).
+- Opus 5.5, same 131 persons:
+  - **note** arm: 2 samples × 262 prompts;
+  - **invented** arm: 2 new samples × 262 prompts (Pilot 26's invented-name prompts), run concurrently.
+- 1,048 prompts, shuffled together. Only transcripts started after T0 = 2026-11-26T12:35:53Z count. Replicates are assigned by start order within each arm.
+- **Named reference:** Pilot 28's clean Opus named arm (2 samples, same day, same channel).
+
+**Confirmatory tests** (2; Holm within this study; 2-sample logit means, paired person bootstrap, 4,000 draws, one-sided):
+1. **Note restores confidence:** slope(invented, new) − slope(note) > 0.
+2. **A residual name effect remains:** slope(note) − slope(named, Pilot 28) > 0.
+
+**Interpretation, fixed in advance.**
+- 1 yes, 2 no: the effect is a fiction or plausibility cue. Being told the person is real removes it.
+- 1 no, 2 yes: the effect is unfamiliarity. Being told the person is real does not help.
+- Both yes: both contribute.
+- Neither: unresolved. The paper says so.
+
+**Descriptive.** Mean confidence and hit rate per arm, log loss, and the new invented arm vs Pilot 28's invented arm (replication of the name effect).
+
+`analyze.py` is written before data and dry-run only on simulated data.
