@@ -30,3 +30,17 @@ It was checked to run on Pilot 17's existing data before any Pilot 31 response.
 - The 5-hour usage limit stopped collection at about 16:00 ET. 514/600 clean transcripts were kept, 0 unclean.
 - The remaining 86 prompts were re-queued from `todo_resume_opus.json` into `todo_r_NN.json` (same clean channel).
 - No Pilot 31 response has been examined.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 600/600 clean transcripts. 0 unclean, 0 audit failures, all menu answers parsed. 120/120 claims are complete; 0 non-monotone λ-sweeps.
+
+| Test | Clean (this pilot) | Exposed (Pilot 17) | p | Holm (2 tests) |
+|---|---|---|---|---|
+| 1. Revealed slope > grid-calibrated null | **2.29 [1.42, 5.03]**, null median 0.96 | 1.77 [1.14, 3.57], null 0.91 | .0035 (one-sided) | **.007, supported** |
+| 2. Said vs done (revealed above vs below stated bin) | 16 vs 27 (77/120 same bin) | 20 vs 25 | .13 (two-sided) | .13, not significant |
+
+- Exploratory: on the same 60 persons, the slope of the clean stated beliefs (Pilot 30) is 2.44.
+
+**Interpretation, using the rule fixed in advance.**
+- Opus's compression in its decisions holds in the clean channel, and is larger than in the exposed run.
+- Decisions and words agree: there is no significant offset, as in Pilot 17.

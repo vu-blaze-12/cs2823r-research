@@ -143,7 +143,7 @@ Subjects are Claude Haiku, Sonnet and Opus 5.5, one sample per prompt except Pil
 
 \begin{table}[t]
 \centering\scriptsize
-\caption{Study map. Gold: E = exact, P = proxy (Wikidata editors), X = exact for the editors' recorded decision. \checkmark: confirmatory test(s) supported; $\times$: not supported or failed to replicate; $\sim$: mixed. Pilots 15--27 ran in the exposed channel; Pilots 28--30 in the clean channel.}
+\caption{Study map. Gold: E = exact, P = proxy (Wikidata editors), X = exact for the editors' recorded decision. \checkmark: confirmatory test(s) supported; $\times$: not supported or failed to replicate; $\sim$: mixed. Pilots 15--27 ran in the exposed channel; Pilots 28--31 in the clean channel.}
 \label{tab:map}
 \setlength{\tabcolsep}{3pt}\begin{tabularx}{\linewidth}{@{}lXlXc@{}}
 \toprule
@@ -165,6 +165,7 @@ Pilot 23 & Test--retest: 3 more Opus samples per prompt & X & $r = 0.94$; slopes
 Pilots 24--27 & Anonymised vs named; name alone; swapped name & X & name lowers confidence, not accuracy; swap inconclusive & $\sim$ \\
 Pilot 29 & Invented name + ``pseudonym, person is real'' note & X & note changes nothing; favours unfamiliarity & \checkmark \\
 Pilot 30 & Clean re-run of Pilots 16 and 22 & E, X & Opus 2.71; Sonnet 162/180 vs heuristic 146 & \checkmark \\
+Pilot 31 & Clean re-run of Pilot 17 (bets) & X & revealed slope 2.29 vs null 0.96 & \checkmark \\
 Pilot 28 & Clean-channel replication (Opus, Sonnet) & X & Opus 1.65; name $+0.81$ (Opus), $+0.50$ (Sonnet) & \checkmark \\
 Tiers 1--8 & Long context: gathering dispersed facts & E & Haiku dispersion not confirmed ($p = .054$) & $\times$ \\
 \bottomrule
@@ -194,7 +195,7 @@ Table~\ref{tab:r1} (Appendix~\ref{app:figs}) summarises the stated-process batte
 
 \begin{table}[t]
 \centering\small\setlength{\tabcolsep}{4pt}
-\caption{Opus's compression about editors' exactly recorded decisions (symmetric recalibration slope, person bootstrap 95\% CI; $> 1$ = underconfident). $^\dagger$survives Holm across all 102 tests; others within their study only. Pilots 28 and 30 ran in the clean channel, all other rows in the exposed channel (\S\ref{sec:clean}).}
+\caption{Opus's compression about editors' exactly recorded decisions (symmetric recalibration slope, person bootstrap 95\% CI; $> 1$ = underconfident). $^\dagger$survives Holm across all 104 tests; others within their study only. Pilots 28, 30 and 31 ran in the clean channel, all other rows in the exposed channel (\S\ref{sec:clean}).}
 \label{tab:robust}
 \begin{tabular}{@{}llrll@{}}
 \toprule
@@ -204,6 +205,7 @@ Editor question (exact gold) & Pilot 16 & 135 & 2.97 [2.24, 4.23] & $<.001^\dagg
 \quad same prompts, clean channel & Pilot 30 & 135 & 2.71 [1.88, 4.32] & $<.001^\dagger$ \\
 Fresh persons, recall-screened & Pilot 19 & 131 & 1.59 [1.09, 2.36] & .010 \\
 Bets (null 0.91 from the grid) & Pilot 17 & 60 & 1.77 [1.14, 3.57] & .017 \\
+\quad same prompts, clean channel (null 0.96) & Pilot 31 & 60 & 2.29 [1.42, 5.03] & .004 \\
 Anonymised names & Pilot 20 & 131 & 2.44 [1.77, 3.41] & $<.001^\dagger$ \\
 Mean of four samples ($r = 0.94$) & Pilot 23 & 131 & 1.65 [1.15, 2.38] & .006 \\
 Clean channel, two samples & Pilot 28 & 131 & 1.65 [1.16, 2.39] & .006 \\
@@ -213,7 +215,7 @@ Own record shown (before $\to$ after) & Pilot 18 & 68 & 3.19 $\to$ 1.65 & $<.001
 \end{table}
 
 \subsection{A non-evidential cue moves confidence: the subject's name}\label{sec:clean}
-On the same 131 persons, with documents unchanged, replacing a person's real name by an invented, fantasy-style one (e.g.\ ``Edrin Sallowmere'') lowers both models' confidence without changing their accuracy, so their slopes steepen (Table~\ref{tab:name}). The clean, concurrent replication (Pilot 28: git snapshot reduced to neutral ``checkpoint'' commits, memory index rewritten with neutral titles, named and invented prompts interleaved in every batch) gives Opus 2.46 vs 1.65 ($+0.81$ $[+0.07, +1.68]$, $p = .016$) and Sonnet 2.01 vs 1.51 ($+0.50$ $[-0.04, +1.28]$, one-sided $p = .032$), matching the earlier exposed runs (Opus $+0.73$ and $+0.72$, Pilots 24 and 26; Sonnet $+0.64$ with full anonymisation, Pilot 25). Full anonymisation adds nothing beyond the name ($-0.01$ $[-0.28, +0.24]$), and dropping the description alone has no visible effect. By proper scores the cue costs nothing detectable (log loss $+0.005$ and $+0.017$, both n.s.). These contrasts survive Holm within their studies, not across all 102 tests. Two consequences follow. Anonymisation, a standard memory control (our Pilot 20), changes the measured quantity itself; and synthetic conflict benchmarks built on invented people, including our own families, may understate confidence. A fiction cue is not supported: telling Opus that the person is real and the name a pseudonym leaves the slope unchanged (2.52 vs 2.49; $-0.03$ $[-0.41, +0.33]$) and still above the named level ($+0.87$, $p = .008$; Pilot 29, clean channel), which favours unfamiliarity, though we cannot verify the note was believed. Another real person's name gives an intermediate slope but also lowers accuracy (Pilot 27).
+On the same 131 persons, with documents unchanged, replacing a person's real name by an invented, fantasy-style one (e.g.\ ``Edrin Sallowmere'') lowers both models' confidence without changing their accuracy, so their slopes steepen (Table~\ref{tab:name}). The clean, concurrent replication (Pilot 28: git snapshot reduced to neutral ``checkpoint'' commits, memory index rewritten with neutral titles, named and invented prompts interleaved in every batch) gives Opus 2.46 vs 1.65 ($+0.81$ $[+0.07, +1.68]$, $p = .016$) and Sonnet 2.01 vs 1.51 ($+0.50$ $[-0.04, +1.28]$, one-sided $p = .032$), matching the earlier exposed runs (Opus $+0.73$ and $+0.72$, Pilots 24 and 26; Sonnet $+0.64$ with full anonymisation, Pilot 25). Full anonymisation adds nothing beyond the name ($-0.01$ $[-0.28, +0.24]$), and dropping the description alone has no visible effect. By proper scores the cue costs nothing detectable (log loss $+0.005$ and $+0.017$, both n.s.). These contrasts survive Holm within their studies, not across all 104 tests. Two consequences follow. Anonymisation, a standard memory control (our Pilot 20), changes the measured quantity itself; and synthetic conflict benchmarks built on invented people, including our own families, may understate confidence. A fiction cue is not supported: telling Opus that the person is real and the name a pseudonym leaves the slope unchanged (2.52 vs 2.49; $-0.03$ $[-0.41, +0.33]$) and still above the named level ($+0.87$, $p = .008$; Pilot 29, clean channel), which favours unfamiliarity, though we cannot verify the note was believed. Another real person's name gives an intermediate slope but also lowers accuracy (Pilot 27).
 
 \begin{table}[t]
 \centering\small\setlength{\tabcolsep}{4pt}
@@ -251,7 +253,7 @@ Seven findings did not survive pre-registered replication and one was not confir
 
 \paragraph{Decisions measure beliefs, within limits.} Decisions reveal the same beliefs as words up to a small cautious offset, so revealed-belief tools apply without gold, but cannot separate low trust from tempered beliefs (Proposition~\ref{prop:ident}a).
 
-\paragraph{Limitations.} \emph{Models:} one family (Claude 5.5), run as agents rather than through an API. \emph{Samples:} mostly one per prompt; the 131-person editor prompts have six named Opus samples (Pilots 19, 23, 28). \emph{Proxy gold:} truth-question compression is measured relative to editors, who may commit from overlapping evidence (Proposition~\ref{prop:proxy}b); only the editor-question results (Pilots 16--20, 23--29) have exact gold. \emph{Channel:} subjects in Pilots 15--27 saw commit messages naming hypotheses; clean re-runs reproduce the central estimates (Pilots 28--30: Opus's slope on both person sets, the name effect, and Sonnet's aggregation, 162/180), but other exposed results (e.g.\ bets, feedback, Pilot 21) were not re-run. \emph{Scope:} birth years only; underconfidence is not confirmed outside one-digit-typo conflicts; no human anchor. \emph{Pre-registration} is self-attested; 22 of 102 tests survive global Holm (Table~\ref{tab:holm}).
+\paragraph{Limitations.} \emph{Models:} one family (Claude 5.5), run as agents rather than through an API. \emph{Samples:} mostly one per prompt; the 131-person editor prompts have six named Opus samples (Pilots 19, 23, 28). \emph{Proxy gold:} truth-question compression is measured relative to editors, who may commit from overlapping evidence (Proposition~\ref{prop:proxy}b); only the editor-question results (Pilots 16--20, 23--29) have exact gold. \emph{Channel:} subjects in Pilots 15--27 saw commit messages naming hypotheses; clean re-runs reproduce the central estimates (Pilots 28--30: Opus's slope on both person sets, its bets, the name effect, and Sonnet's aggregation, 162/180), but other exposed results (e.g.\ feedback, Pilot 21) were not re-run. \emph{Scope:} birth years only; underconfidence is not confirmed outside one-digit-typo conflicts; no human anchor. \emph{Pre-registration} is self-attested; 22 of 104 tests survive global Holm (Table~\ref{tab:holm}).
 
 \phantomsection\label{endmain}
 \bibliographystyle{plainnat}
