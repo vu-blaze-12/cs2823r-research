@@ -29,7 +29,7 @@
 \item \emph{Proxy attenuation (Prop.~9).} Against an adjudicator whose errors are independent of the forecaster's evidence, a calibrated forecast can only look \emph{flatter}; adjudicators who \emph{commit} to one value from the same evidence can make it look steeper. This motivates measuring calibration on a target with exact gold.
 \end{itemize}
 
-\paragraph{Protocol.} 33 numbered experiments plus eight long-context tiers, all but one exploratory check pre-registered before data (plans committed to the repository). Subjects are Claude Code subagents launched through a relay. A subject's first turn must equal the prompt byte for byte, no tools may be used (long-context runs may only read the archive), and answers are strictly parsed. \textbf{Channel flaw, found late:} from Pilot 15 to Pilot 27, subjects also saw recent commit messages naming hypotheses and results. Pilots 28--30 re-run the central contrasts (Opus's slope on both person sets, its bets, the feedback fix, the name effect, Sonnet's aggregation, menus without a stated posterior) in a clean channel and reproduce them. Holm correction across all 112 confirmatory tests (25 survive globally). Seven claims failed pre-registered replication and one was not confirmed; all are reported.
+\paragraph{Protocol.} 33 numbered experiments plus eight long-context tiers, all but one exploratory check pre-registered before data (plans committed to the repository). Subjects are Claude Code subagents launched through a relay. A subject's first turn must equal the prompt byte for byte, no tools may be used (long-context runs may only read the archive), and answers are strictly parsed. \textbf{Channel flaw, found late:} from Pilot 15 to Pilot 27, subjects also saw recent commit messages naming hypotheses and results. Pilots 28--33 re-run the central contrasts (Opus's slope on both person sets, its bets, the feedback fix, the name effect, Sonnet's aggregation, menus without a stated posterior) in a clean channel and reproduce them, except Opus's small words--decisions offset (not significant in the clean re-run). Holm correction across all 112 confirmatory tests (25 survive globally). Seven claims failed pre-registered replication and one was not confirmed; all are reported.
 
 \paragraph{Finding 1: aggregation is not the bottleneck (for Sonnet).}
 \begin{itemize}
@@ -53,13 +53,13 @@
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.78\linewidth]{../figs/slopes.png}
-\caption{Recalibration slopes on real Wikidata conflicts ($>1$ = underconfident). ``Did editors keep X?'' has exact gold. Opus is compressed in every editor-question test; Sonnet's and Haiku's slopes are not significantly above 1 with real names and a pre-registered test that Opus differs from them did not replicate. The ``same 131'' rows change only the name, in a clean channel.}
+\caption{Recalibration slopes on real Wikidata conflicts ($>1$ = underconfident). ``Did editors keep X?'' has exact gold. Opus is compressed in every editor-question test; Sonnet's and Haiku's slopes are not significantly above 1 with real names in Pilots 16 and 19 (Sonnet's clean-channel interval only just excludes 1) and a pre-registered test that Opus differs from them did not replicate. The ``same 131'' rows change only the name, in a clean channel.}
 \end{figure}
 
 \paragraph{Finding 4: Opus is underconfident about an exactly measured real-world target.}
 \begin{itemize}
 \item On real Wikidata birth-year conflicts all three models favour the editor-accepted value, but because editors commit to one value, compression against them alone does not establish underconfidence (Prop.~9). Asking for the probability that \emph{editors kept} each value makes the target exact.
-\item Opus is compressed in every test of this question: 2.97 (135 persons; 2.71 in a clean re-run), 1.59 on 131 fresh persons screened for closed-book recall, 1.77 in its bets (2.29 in a clean re-run), 2.44 with invented names, 1.65 for the mean of four samples (test--retest $r = 0.94$), and \textbf{1.65 $[1.16, 2.39]$ in the clean-channel replication} ($p = .006$). The size varies across person samples but not across resamples of the same persons.
+\item Opus is compressed in every test of this question: 2.97 (135 persons; 2.71 in a clean re-run), 1.59 on 131 fresh persons screened for closed-book recall, 1.77 in its bets (2.29 in a clean re-run), 2.44 with anonymised records, 1.65 for the mean of four samples (test--retest $r = 0.94$), and \textbf{1.65 $[1.16, 2.39]$ in the clean-channel replication} ($p = .006$). The size varies across person samples but not across resamples of the same persons.
 \item It is not memory (years swapped: it follows the documents for 69\% of persons) and not a ceiling hedge (at 75\% stated confidence it is right 94\% of the time). But two thirds of the conflicts are one-digit typos, and on the rest the slope (1.5) is not significantly above 1.
 \item Its own calibration record reduces the slope (clean re-run against a same-day baseline: 2.54 $\to$ 1.77, $p = .003$); a stated scoring rule does not. Neither the compression nor the fix has a detectable cost by log loss (after correction) or in its bets.
 \end{itemize}
@@ -86,6 +86,6 @@
 \item Pre-registration is self-attested in a public repository, not deposited with a third party.
 \end{itemize}
 
-\paragraph{Contribution in one sentence.} An exact, decision-theoretic target for answering under conflicting evidence, a validated revealed-belief toolkit, and pre-registered evidence that for frontier models the remaining errors lie not in Bayesian aggregation but in what they assume about sources, including repeatable underconfidence in Opus about editors' recorded decisions and a name cue that moves both models' confidence but not their accuracy.
+\paragraph{Contribution in one sentence.} An exact, decision-theoretic target for answering under conflicting evidence, a validated revealed-belief toolkit, and pre-registered evidence that for Sonnet (and Opus's tool-free answers) the remaining errors lie not in Bayesian aggregation but in what they assume about sources, including repeatable underconfidence in Opus about editors' recorded decisions and a name cue that moves both models' confidence but not their accuracy.
 
 \end{document}
