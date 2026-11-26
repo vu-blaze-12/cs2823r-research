@@ -64,3 +64,5 @@ Found by my audit plus an independent one ([theory/audit_independent.md](theory/
 | Ties (T7) | "Ideal" is a set, so the four-way classification is ill-defined | Use argmax sets |
 | Conflict types | Simple rules have zero regret on T7, T3 and T6; random namesakes never matter | Make each heuristic fail somewhere; use adversarial namesakes |
 | R2b "convention from a survey" | E[TS] ≠ ES when the convention differs from the generator; dependence is unstated | Charitable regret, plus a stated dependence structure |
+
+**Channel disclosure.** All subjects in Pilots 1–27 also saw the repository's git status (recent commit messages) and the memory index. From Pilot 15 on, the commit messages named hypotheses and results (see `audit/channel_scan.md`). Pilot 28 is the clean-channel replication.

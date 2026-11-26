@@ -23,6 +23,8 @@ When documents disagree, the best answer is usually neither "the" answer nor a r
 - **Binary menus.** A menu {N, ABSTAIN} swept over λ elicits p_N from decisions alone.
 
 ## Main results
+**Channel disclosure (2026-11-26).** A post hoc scan (`audit/channel_scan.py`, `audit/channel_scan.md`) found that every subject transcript also received the repository's git status, including the 5 most recent commit messages, and the user's memory index. From Pilot 15 on, those commit messages named hypotheses and earlier results, so demand effects cannot be excluded for Pilots 15–27. Pilot 28 re-runs the central real-conflict contrasts in a clean channel: worktree coordinators with neutral commits, and a neutral memory index.
+
 Every confirmatory test was pre-registered (95 tests; Holm-corrected table in the paper). Exploratory results are labelled. Gold is exact unless marked as a proxy.
 
 | | Finding | Key numbers |
