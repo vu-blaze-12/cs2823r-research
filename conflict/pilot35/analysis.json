@@ -1,0 +1,46 @@
+{
+ "simulated": false,
+ "persons": 134,
+ "T1_invented_minus_named": {
+  "a": 2.6532,
+  "b": 2.7528,
+  "diff": -0.0996,
+  "ci95": [
+   -1.2264,
+   0.9537
+  ],
+  "p_one_sided": 0.5713
+ },
+ "named": {
+  "n": 134,
+  "slope": 2.753,
+  "ci95": [
+   2.08,
+   3.855
+  ],
+  "hit": 0.856,
+  "conf": 0.723,
+  "logloss": 0.3937
+ },
+ "invented": {
+  "n": 134,
+  "slope": 2.653,
+  "ci95": [
+   1.989,
+   3.59
+  ],
+  "hit": 0.826,
+  "conf": 0.652,
+  "logloss": 0.5085
+ },
+ "logloss_invented_minus_named": {
+  "a": 0.5085,
+  "b": 0.3937,
+  "diff": 0.1148,
+  "ci95": [
+   0.0751,
+   0.1541
+  ],
+  "p_one_sided": 0.0
+ }
+}

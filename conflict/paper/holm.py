@@ -103,6 +103,7 @@ T = [  # (experiment, test, p, source)
  ("Pilot 33", "clean: said vs done offset (Sonnet)", 5.648e-06, "pilot33/analysis_sonnet.json"),
  ("Pilot 33", "clean: said vs done offset (Opus)", 0.1153, "pilot33/analysis_opus.json"),
  ("Pilot 34", "clean: invented > named slope (Haiku)", 0.0382, "pilot34/analysis.json"),
+ ("Pilot 35", "clean: invented > named slope, unscreened persons (Opus)", 0.5713, "pilot35/analysis.json"),
  ("Pilot 20", "anonymized: Opus slope > 1", 0.00025, "pilot20/PLAN.md"),
  ("Pilot 20", "Opus hit rate: original vs anonymized", 0.8238, "pilot20/PLAN.md"),
  ("Pilot 20", "year swap memory index (Opus)", 0.04035, "pilot20/PLAN.md"),
