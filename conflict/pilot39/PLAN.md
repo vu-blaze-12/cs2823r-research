@@ -30,3 +30,8 @@ Written 2026-11-27 09:13 UTC, before any Pilot 39 response.
 - **Not supported:** the paper reports the cost only as inferred from stated probabilities (exploratory) and says that Opus's actual decisions do not show it.
 
 `analyze.py` was dry-run only on simulated data.
+
+**Interruption (recorded before any analysis).**
+- The 5-hour usage limit stopped the last two relay batches (g_09, g_10) at about 04:37 ET on 2026-11-27. The limit reset at 07:50 ET.
+- The remaining prompts were re-queued from `todo_resume_opus.json`, in the same clean channel.
+- No Pilot 39 response has been examined.
