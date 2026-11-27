@@ -22,3 +22,8 @@ Written 2026-11-26 23:10 UTC, before any Pilot 35 response.
 - Not supported: the paper says the effect is shown on one person set only.
 
 `analyze.py` was dry-run only on simulated data.
+
+**Interruption (recorded before any analysis).**
+- The 5-hour usage limit stopped three relay batches (n_03–n_05) partway, at about 18:30 ET. At that point 260/540 clean transcripts were kept, with 0 unclean, 0 audit failures and 0 parse failures.
+- The remaining 280 prompts were re-queued from `todo_resume_opus.json` into `todo_q_NN.json`, in the same clean channel.
+- No Pilot 35 response has been examined.
