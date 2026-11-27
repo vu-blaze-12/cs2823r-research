@@ -27,3 +27,10 @@ Candidates came from a basename/stem grep of all 1,247 tracked files against eve
 
 ## Superseded results that stay, by design
 Exposed-channel pilots (15–27) and failed or superseded analyses stay in the repository and in the paper's appendix. The paper reports them as failed replications or channel-exposed results, and removing them would hide that record.
+
+## Final pass (2026-11-27, research loop ended)
+- Removed all relay worktrees and every `todo_*` queue (pilots 36–43).
+- Removed LaTeX build intermediates (`paper/latex/*.aux/.log/.fls/.out/.blg/.fdb_latexmk`; regenerable with `latexmk -pdf`), `sim/.hypothesis/`, `sim/.pytest_cache/` and `.DS_Store`.
+- README: the channel-disclosure paragraph had grown into a running log (767 words). It is condensed into a short disclosure plus one line per clean-channel pilot (28–43).
+- Kept, but marked superseded: `paper/decision_cost.py` (an exploratory cost estimate replaced by pre-registered Pilots 39–41; Pilot 39's plan cites it as motivation).
+- Pilot 43 was stopped at 150/680 and not analysed; its plan, collector, analysis code and partial raw file are kept so it can be completed.

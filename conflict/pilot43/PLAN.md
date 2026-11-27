@@ -18,3 +18,9 @@ Written 2026-11-27 14:25 UTC, before any Pilot 43 response.
 - **Not supported:** the paper says Sonnet's effect is shown on one set only.
 
 `analyze.py` was dry-run only on simulated data.
+
+**Stopped (recorded before any analysis), 2026-11-27.**
+- The 5-hour usage limit interrupted collection at 150 of 680 transcripts. The user then ended the research loop.
+- Pilot 43 was **not completed and was not analysed**. No response was examined, and no result is reported.
+- The paper keeps its statement that Sonnet's name cue is shown on one person set only (Pilot 28).
+- The partial raw file is kept for the record. Re-running the remaining prompts with `collect.py`'s resume queue would complete the pre-registered design.
