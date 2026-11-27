@@ -139,7 +139,7 @@ Appendix~\ref{app:theory} adds an order-of-limits result (the ``annotator standa
 %=====================================================================
 \section{Experiments}
 \label{sec:experiments}
-Subjects are Claude Haiku, Sonnet and Opus 5.5, one sample per prompt except Pilots 2 and 6 and Tier 8 (two samples), Pilots 24 and 26--29 (two Opus samples per arm; Pilot 28 one Sonnet sample per arm) and Pilot 23 (three further Opus samples). Confirmatory analyses were pre-registered; exploratory ones are labelled.
+Subjects are Claude Haiku, Sonnet and Opus 5.5, one sample per prompt except where noted (Pilots 2, 6, 23, 24, 26--29; Tier 8). Confirmatory analyses were pre-registered; exploratory ones are labelled.
 
 
 \begin{figure}[t]
@@ -174,9 +174,9 @@ Let $q$ be a forecast of a binary event $T$ that is calibrated, $P(T{=}1 \mid q)
 
 \paragraph{Is the compression real?} Because editors commit, compression against them need not mean underconfidence about the truth (Proposition~\ref{prop:proxy}b). We therefore asked for the probability that \emph{editors kept} each value, a target with exact gold (Table~\ref{tab:robust}).
 \begin{itemize}
-\item \emph{Robust.} It survives fresh recall-screened persons, bets, invented names, sample averaging and the clean channel; with years swapped Opus follows the documents (87/127). It varies across person samples (2.97 vs 1.59; no transferable stretch, $p = .74$), not resamples ($r = 0.94$), and is no ceiling hedge: at 75\% stated confidence Opus is right 94\% of the time; without the top bin, 1.63 $[1.09, 2.44]$.
+\item \emph{Robust.} It survives fresh screened persons, bets, invented names, averaging and the clean channel; with years swapped Opus follows the documents (87/127). It varies across person samples (2.97 vs 1.59; no transferable stretch, $p = .74$), not resamples ($r = 0.94$), and is no ceiling hedge: at 75\% stated confidence Opus is right 94\%; without the top bin, 1.63 $[1.09, 2.44]$.
 \item \emph{Not only typos.} Two thirds of the earlier conflicts are one-digit discrepancies (on the other 44 persons, 1.51, n.s.). On 171 non-typo conflicts (20th-century persons) the slope is 2.58 $[2.05, 3.49]$, and 2.46 on the 139 Opus cannot recall (both $p < .001$; Pilot 38); pooled pre-1900 non-typo persons give 1.67 $[1.18, 2.45]$ (exploratory).
-\item \emph{Correctable, but costless.} Opus's own calibration record lowers the slope (clean: 2.54 $\to$ 1.77, $p = .003$; exposed: 3.19 $\to$ 1.65); a stated scoring rule does not. Neither the fixes nor the compression has a detectable cost by log loss after Holm (clean feedback 0.424 $\to$ 0.389, unadjusted $p = .032$) or in bets (0.301 vs 0.303 points per menu).
+\item \emph{Correctable, and costly in granular answers.} Opus's own calibration record lowers the slope (clean: 2.54 $\to$ 1.77, $p = .003$; exposed: 3.19 $\to$ 1.65); a stated scoring rule does not. Feedback's log-loss gain is n.s.\ after Holm (0.424 $\to$ 0.389), and bets show no cost (0.301 vs 0.303 per menu). But in our own task it costs: on 607 clean persons, picking the $\lambda$-optimal node from cross-fitted recalibrated probabilities raises the realised score by 0.036 $[0.012, 0.060]$ at $\lambda = 1$ and 0.073 $[0.020, 0.124]$ at $\lambda = 4$; every changed answer is a year where Opus hedged (exploratory).
 \item \emph{Other models.} Sonnet is compressed on the truth question for 40 persons (not 95 fresh ones) but not significantly on the editor question in Pilots 16 and 19 (clean CI $[1.02, 2.28]$); tests that Opus differs from Sonnet and Haiku failed. Stated track records are used exactly; without a stated process the bias is closed-world (Appendix~\ref{app:authority}).
 \end{itemize}
 
