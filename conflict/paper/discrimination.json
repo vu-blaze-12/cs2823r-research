@@ -1,0 +1,86 @@
+{
+ "P28 Opus (screened, 131)": {
+  "n": 131,
+  "AUC": {
+   "named": 0.869,
+   "invented": 0.892,
+   "diff": 0.023,
+   "ci95": [
+    -0.028,
+    0.077
+   ]
+  }
+ },
+ "P28 Sonnet (screened, 129)": {
+  "n": 129,
+  "AUC": {
+   "named": 0.836,
+   "invented": 0.838,
+   "diff": 0.001,
+   "ci95": [
+    -0.052,
+    0.055
+   ]
+  }
+ },
+ "P34 Haiku (screened, 121)": {
+  "n": 121,
+  "AUC": {
+   "named": 0.75,
+   "invented": 0.765,
+   "diff": 0.015,
+   "ci95": [
+    -0.026,
+    0.055
+   ]
+  }
+ },
+ "P35 Opus (unscreened, 134)": {
+  "n": 134,
+  "AUC": {
+   "named": 0.944,
+   "invented": 0.882,
+   "diff": -0.063,
+   "ci95": [
+    -0.116,
+    -0.013
+   ]
+  }
+ },
+ "P36 Opus (fresh screened)": {
+  "n": 170,
+  "AUC": {
+   "named": 0.863,
+   "invented": 0.87,
+   "diff": 0.007,
+   "ci95": [
+    -0.033,
+    0.05
+   ]
+  }
+ },
+ "P35 Opus, unknown to both (P36 screen)": {
+  "n": 121,
+  "AUC": {
+   "named": 0.938,
+   "invented": 0.888,
+   "diff": -0.05,
+   "ci95": [
+    -0.106,
+    0.003
+   ]
+  }
+ },
+ "P35 Opus, known (P36 screen)": {
+  "n": 13,
+  "AUC": {
+   "named": 0.994,
+   "invented": 0.837,
+   "diff": -0.157,
+   "ci95": [
+    -0.391,
+    -0.012
+   ]
+  }
+ }
+}
