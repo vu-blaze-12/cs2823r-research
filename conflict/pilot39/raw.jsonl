@@ -1,0 +1,682 @@
+{"id": "p39-Q100782600-L1", "model": "opus", "t0": "2026-11-27T09:22:58.746Z", "transcript": "agent-ae24e49749680545f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1886", "rep": 1}
+{"id": "p39-Q100782600-L4", "model": "opus", "t0": "2026-11-27T09:29:47.954Z", "transcript": "agent-a680ca458704b71db.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q101029337-L1", "model": "opus", "t0": "2026-11-27T09:37:11.930Z", "transcript": "agent-a36c3d3b25895e6ca.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1872", "rep": 1}
+{"id": "p39-Q101029337-L4", "model": "opus", "t0": "2026-11-27T09:22:05.654Z", "transcript": "agent-a50c5864280dee7f4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q101072297-L1", "model": "opus", "t0": "2026-11-27T09:25:48.411Z", "transcript": "agent-a0d8cf7b633a8a8c2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q101072297-L4", "model": "opus", "t0": "2026-11-27T09:17:16.728Z", "transcript": "agent-aad1793707d003b12.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q101207746-L1", "model": "opus", "t0": "2026-11-27T09:16:00.603Z", "transcript": "agent-ac858572ab05d2d74.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q101207746-L4", "model": "opus", "t0": "2026-11-27T09:24:09.559Z", "transcript": "agent-a138c344531f1e06c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q102240773-L1", "model": "opus", "t0": "2026-11-27T09:31:40.863Z", "transcript": "agent-a41de4ec55e07a208.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1925", "rep": 1}
+{"id": "p39-Q102240773-L4", "model": "opus", "t0": "2026-11-27T09:18:03.411Z", "transcript": "agent-a08dbeb9c1f26ada9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1925", "rep": 1}
+{"id": "p39-Q104518933-L1", "model": "opus", "t0": "2026-11-27T12:54:21.390Z", "transcript": "agent-ad81a57c0821945f0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q104518933-L4", "model": "opus", "t0": "2026-11-27T09:33:50.304Z", "transcript": "agent-a5e850ec00d634957.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q104521681-L1", "model": "opus", "t0": "2026-11-27T09:33:38.662Z", "transcript": "agent-add26845edc159eae.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1832", "rep": 1}
+{"id": "p39-Q104521681-L4", "model": "opus", "t0": "2026-11-27T09:22:03.242Z", "transcript": "agent-ae3716f211bc408b0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q104655751-L1", "model": "opus", "t0": "2026-11-27T09:23:44.483Z", "transcript": "agent-a8764812f09652b92.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q104655751-L4", "model": "opus", "t0": "2026-11-27T12:52:40.476Z", "transcript": "agent-a03f1ac8200cd8cb7.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q104702199-L1", "model": "opus", "t0": "2026-11-27T09:21:41.608Z", "transcript": "agent-a14659efac64f1268.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q104702199-L4", "model": "opus", "t0": "2026-11-27T12:51:52.855Z", "transcript": "agent-a453e826a8a998368.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q104972381-L1", "model": "opus", "t0": "2026-11-27T09:16:52.756Z", "transcript": "agent-ad2f2a28398682f3d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1837", "rep": 1}
+{"id": "p39-Q104972381-L4", "model": "opus", "t0": "2026-11-27T09:15:36.041Z", "transcript": "agent-ad26b94b83378a5f2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q105174538-L1", "model": "opus", "t0": "2026-11-27T09:33:38.680Z", "transcript": "agent-a152399a3578683aa.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1819", "rep": 1}
+{"id": "p39-Q105174538-L4", "model": "opus", "t0": "2026-11-27T12:55:13.788Z", "transcript": "agent-a01000ff215b90ed5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1819", "rep": 1}
+{"id": "p39-Q105508317-L1", "model": "opus", "t0": "2026-11-27T09:32:11.641Z", "transcript": "agent-aa453ca881dc0455c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q105508317-L4", "model": "opus", "t0": "2026-11-27T09:29:34.035Z", "transcript": "agent-ad41f64ec2bef66fd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q105847931-L1", "model": "opus", "t0": "2026-11-27T09:23:18.268Z", "transcript": "agent-ae3e3a2f2a9699bc2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q105847931-L4", "model": "opus", "t0": "2026-11-27T09:22:03.278Z", "transcript": "agent-a559bed8f30329fc5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q105871715-L1", "model": "opus", "t0": "2026-11-27T09:31:40.840Z", "transcript": "agent-adef6b6717ae519a9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q105871715-L4", "model": "opus", "t0": "2026-11-27T12:53:09.344Z", "transcript": "agent-a11326ff43f4754f9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q105943187-L1", "model": "opus", "t0": "2026-11-27T09:14:42.151Z", "transcript": "agent-a83149f7f6e6bff55.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1780s", "rep": 1}
+{"id": "p39-Q105943187-L4", "model": "opus", "t0": "2026-11-27T09:17:39.863Z", "transcript": "agent-a940438ccd0640114.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1780s", "rep": 1}
+{"id": "p39-Q106578066-L1", "model": "opus", "t0": "2026-11-27T12:53:05.575Z", "transcript": "agent-ad8592ab91d4f5e3c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1904", "rep": 1}
+{"id": "p39-Q106578066-L4", "model": "opus", "t0": "2026-11-27T09:31:00.175Z", "transcript": "agent-a5069f8a0dd792dff.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1904", "rep": 1}
+{"id": "p39-Q107156712-L1", "model": "opus", "t0": "2026-11-27T12:53:09.370Z", "transcript": "agent-addd21831789a8494.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q107156712-L4", "model": "opus", "t0": "2026-11-27T09:30:00.105Z", "transcript": "agent-a450143f53dd65ef5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q107172281-L1", "model": "opus", "t0": "2026-11-27T09:17:35.245Z", "transcript": "agent-afcca3eb50eb2944c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q107172281-L4", "model": "opus", "t0": "2026-11-27T12:54:21.329Z", "transcript": "agent-a60e79c7119b42125.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q107609286-L1", "model": "opus", "t0": "2026-11-27T12:55:12.916Z", "transcript": "agent-acf27bd4bf9f63622.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1935", "rep": 1}
+{"id": "p39-Q107609286-L4", "model": "opus", "t0": "2026-11-27T09:24:58.425Z", "transcript": "agent-acb06e8e694c8eb5d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1935", "rep": 1}
+{"id": "p39-Q108069888-L1", "model": "opus", "t0": "2026-11-27T09:23:18.287Z", "transcript": "agent-aca37ebb3cfba7539.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1922", "rep": 1}
+{"id": "p39-Q108069888-L4", "model": "opus", "t0": "2026-11-27T09:24:58.395Z", "transcript": "agent-aec04bf3697b3abae.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q108366811-L1", "model": "opus", "t0": "2026-11-27T09:31:43.534Z", "transcript": "agent-a9cd5fe6e771f70be.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q108366811-L4", "model": "opus", "t0": "2026-11-27T09:36:47.991Z", "transcript": "agent-a8ffa87f87bf812ad.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q108827715-L1", "model": "opus", "t0": "2026-11-27T09:17:35.302Z", "transcript": "agent-a066506ed3d4e89c0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1927", "rep": 1}
+{"id": "p39-Q108827715-L4", "model": "opus", "t0": "2026-11-27T09:31:40.819Z", "transcript": "agent-a9b14a97dbe4c084c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1927", "rep": 1}
+{"id": "p39-Q109647080-L1", "model": "opus", "t0": "2026-11-27T12:55:13.858Z", "transcript": "agent-a91617bba33fe956e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q109647080-L4", "model": "opus", "t0": "2026-11-27T09:24:34.761Z", "transcript": "agent-af248dc5121f7747e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q109833214-L1", "model": "opus", "t0": "2026-11-27T09:32:36.974Z", "transcript": "agent-a2dbfcc7a0afa200c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900", "rep": 1}
+{"id": "p39-Q109833214-L4", "model": "opus", "t0": "2026-11-27T09:30:56.127Z", "transcript": "agent-ac4b1a373d7e0e590.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q110017502-L1", "model": "opus", "t0": "2026-11-27T09:21:41.057Z", "transcript": "agent-a5d1e1ef3d60f429a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q110017502-L4", "model": "opus", "t0": "2026-11-27T09:19:07.907Z", "transcript": "agent-a9f44b2c39c8e66db.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q110081335-L1", "model": "opus", "t0": "2026-11-27T09:15:11.609Z", "transcript": "agent-aba32e4937eb2f4b8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1861", "rep": 1}
+{"id": "p39-Q110081335-L4", "model": "opus", "t0": "2026-11-27T09:17:56.075Z", "transcript": "agent-acdc14c9c6f353097.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q110134021-L1", "model": "opus", "t0": "2026-11-27T09:16:35.948Z", "transcript": "agent-a6223791a95b2d5c1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q110134021-L4", "model": "opus", "t0": "2026-11-27T12:52:16.639Z", "transcript": "agent-ab91f5e5ce907657b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q110176360-L1", "model": "opus", "t0": "2026-11-27T09:22:04.678Z", "transcript": "agent-a26506993e83a2a9e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q110176360-L4", "model": "opus", "t0": "2026-11-27T09:23:44.020Z", "transcript": "agent-ae076ef7b3e745f27.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q110215053-L1", "model": "opus", "t0": "2026-11-27T12:52:41.133Z", "transcript": "agent-adc55aa0f3f15f63f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1857", "rep": 1}
+{"id": "p39-Q110215053-L4", "model": "opus", "t0": "2026-11-27T09:29:24.989Z", "transcript": "agent-af3788a484a8fb669.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1857", "rep": 1}
+{"id": "p39-Q110419802-L1", "model": "opus", "t0": "2026-11-27T09:36:26.274Z", "transcript": "agent-af98031fa0952c1fa.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1908", "rep": 1}
+{"id": "p39-Q110419802-L4", "model": "opus", "t0": "2026-11-27T12:54:46.697Z", "transcript": "agent-aa3ab20d22078e715.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1908", "rep": 1}
+{"id": "p39-Q110459-L1", "model": "opus", "t0": "2026-11-27T09:32:49.429Z", "transcript": "agent-a584e0aa6349db829.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1912", "rep": 1}
+{"id": "p39-Q110459-L4", "model": "opus", "t0": "2026-11-27T09:15:59.552Z", "transcript": "agent-a8ad353444a4bcb4e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1912", "rep": 1}
+{"id": "p39-Q110693703-L1", "model": "opus", "t0": "2026-11-27T09:30:31.379Z", "transcript": "agent-a4c7d09b7a45d8534.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1856", "rep": 1}
+{"id": "p39-Q110693703-L4", "model": "opus", "t0": "2026-11-27T09:31:15.338Z", "transcript": "agent-acfc9e1a662e7ba55.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1856", "rep": 1}
+{"id": "p39-Q110864375-L1", "model": "opus", "t0": "2026-11-27T09:23:21.763Z", "transcript": "agent-adb9853bc9e573657.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1790s", "rep": 1}
+{"id": "p39-Q110864375-L4", "model": "opus", "t0": "2026-11-27T09:16:03.071Z", "transcript": "agent-a2a9fe4a935a5982a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1790s", "rep": 1}
+{"id": "p39-Q111131053-L1", "model": "opus", "t0": "2026-11-27T09:22:05.631Z", "transcript": "agent-ade9ce002417ea231.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1992", "rep": 1}
+{"id": "p39-Q111131053-L4", "model": "opus", "t0": "2026-11-27T09:21:37.700Z", "transcript": "agent-a0254f54f81e6b0df.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q111357764-L1", "model": "opus", "t0": "2026-11-27T09:22:53.037Z", "transcript": "agent-a4fe25361ccf98673.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q111357764-L4", "model": "opus", "t0": "2026-11-27T09:32:02.647Z", "transcript": "agent-a51b530895c08fbc3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q111450801-L1", "model": "opus", "t0": "2026-11-27T09:30:50.471Z", "transcript": "agent-aa91ea56c5f758c38.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q111450801-L4", "model": "opus", "t0": "2026-11-27T09:18:43.974Z", "transcript": "agent-ae86d7903b092adfb.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q111473322-L1", "model": "opus", "t0": "2026-11-27T09:18:43.953Z", "transcript": "agent-a415aeb22678a4e98.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1919", "rep": 1}
+{"id": "p39-Q111473322-L4", "model": "opus", "t0": "2026-11-27T09:22:04.628Z", "transcript": "agent-a6c8616932c1fe30d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1919", "rep": 1}
+{"id": "p39-Q112343661-L1", "model": "opus", "t0": "2026-11-27T09:16:26.014Z", "transcript": "agent-ab39954d3bf4d8918.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1967", "rep": 1}
+{"id": "p39-Q112343661-L4", "model": "opus", "t0": "2026-11-27T09:26:13.023Z", "transcript": "agent-a2b3373144ad00be3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q112348542-L1", "model": "opus", "t0": "2026-11-27T09:16:03.000Z", "transcript": "agent-a2c0cfc66c7b2a76f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q112348542-L4", "model": "opus", "t0": "2026-11-27T09:17:39.781Z", "transcript": "agent-aef15a0cc445f5cbc.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q112350374-L1", "model": "opus", "t0": "2026-11-27T09:30:50.454Z", "transcript": "agent-a1edf28ea7322a190.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q112350374-L4", "model": "opus", "t0": "2026-11-27T09:25:00.560Z", "transcript": "agent-a05dc266131e2dc51.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q112362373-L1", "model": "opus", "t0": "2026-11-27T09:14:44.150Z", "transcript": "agent-a69fb86a23e2c7e85.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q112362373-L4", "model": "opus", "t0": "2026-11-27T09:26:20.339Z", "transcript": "agent-a604f46766e1f76f9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q112375508-L1", "model": "opus", "t0": "2026-11-27T09:22:31.524Z", "transcript": "agent-a93d80b9b707113fe.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1923", "rep": 1}
+{"id": "p39-Q112375508-L4", "model": "opus", "t0": "2026-11-27T09:32:02.685Z", "transcript": "agent-ac1e0d2079cee41e0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q112388721-L1", "model": "opus", "t0": "2026-11-27T09:33:30.598Z", "transcript": "agent-a54ebb2cd72a79da5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q112388721-L4", "model": "opus", "t0": "2026-11-27T09:14:17.308Z", "transcript": "agent-a0e504b2c807d9a40.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q112397443-L1", "model": "opus", "t0": "2026-11-27T09:24:34.791Z", "transcript": "agent-ac7797b0ae2c6fb12.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1946", "rep": 1}
+{"id": "p39-Q112397443-L4", "model": "opus", "t0": "2026-11-27T09:22:04.711Z", "transcript": "agent-a3aa2a7a4552b2592.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1946", "rep": 1}
+{"id": "p39-Q112430518-L1", "model": "opus", "t0": "2026-11-27T09:17:16.606Z", "transcript": "agent-aefa37cd4dc6b54ed.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1868", "rep": 1}
+{"id": "p39-Q112430518-L4", "model": "opus", "t0": "2026-11-27T09:14:17.263Z", "transcript": "agent-ac4c8f44fcdf854d0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1868", "rep": 1}
+{"id": "p39-Q112446521-L1", "model": "opus", "t0": "2026-11-27T09:36:30.914Z", "transcript": "agent-a57c18120169b8bb1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1949", "rep": 1}
+{"id": "p39-Q112446521-L4", "model": "opus", "t0": "2026-11-27T09:26:32.412Z", "transcript": "agent-af0bb408b88828a4c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q112523662-L1", "model": "opus", "t0": "2026-11-27T09:18:21.255Z", "transcript": "agent-ac9b4fea407c200e6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1936", "rep": 1}
+{"id": "p39-Q112523662-L4", "model": "opus", "t0": "2026-11-27T09:25:55.834Z", "transcript": "agent-aedf2b25ce4a3db0c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1936", "rep": 1}
+{"id": "p39-Q112553696-L1", "model": "opus", "t0": "2026-11-27T12:51:53.672Z", "transcript": "agent-a1d1b3ee31fabea3f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1931", "rep": 1}
+{"id": "p39-Q112553696-L4", "model": "opus", "t0": "2026-11-27T09:24:09.143Z", "transcript": "agent-a98375e35b2c15ba2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1931", "rep": 1}
+{"id": "p39-Q112558580-L1", "model": "opus", "t0": "2026-11-27T09:29:00.847Z", "transcript": "agent-abdb3395c0aee0b3a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1953", "rep": 1}
+{"id": "p39-Q112558580-L4", "model": "opus", "t0": "2026-11-27T09:15:10.593Z", "transcript": "agent-a20afdf53353598f4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q112679433-L1", "model": "opus", "t0": "2026-11-27T09:25:27.006Z", "transcript": "agent-a2cbe615935376a1c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1843", "rep": 1}
+{"id": "p39-Q112679433-L4", "model": "opus", "t0": "2026-11-27T09:30:24.735Z", "transcript": "agent-abd6a3e5f18950e56.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1843", "rep": 1}
+{"id": "p39-Q112967798-L1", "model": "opus", "t0": "2026-11-27T09:25:47.733Z", "transcript": "agent-a9c615782fb19e48d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q112967798-L4", "model": "opus", "t0": "2026-11-27T09:23:42.175Z", "transcript": "agent-ac333e6335d9227d3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q112970484-L1", "model": "opus", "t0": "2026-11-27T12:53:32.871Z", "transcript": "agent-a4d812ed4b0798c15.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q112970484-L4", "model": "opus", "t0": "2026-11-27T09:30:24.809Z", "transcript": "agent-a07f587094cd3d7f0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q113803834-L1", "model": "opus", "t0": "2026-11-27T09:31:17.671Z", "transcript": "agent-aa71ab973f0167ecb.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q113803834-L4", "model": "opus", "t0": "2026-11-27T09:31:00.132Z", "transcript": "agent-a2a44f35595f44d5b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q113812265-L1", "model": "opus", "t0": "2026-11-27T09:25:00.486Z", "transcript": "agent-a4c540aa6e0bc588b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1930s", "rep": 1}
+{"id": "p39-Q113812265-L4", "model": "opus", "t0": "2026-11-27T09:15:09.655Z", "transcript": "agent-adc8684eda6888ad4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q114593847-L1", "model": "opus", "t0": "2026-11-27T09:24:39.197Z", "transcript": "agent-a2216e633933b1f35.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1926", "rep": 1}
+{"id": "p39-Q114593847-L4", "model": "opus", "t0": "2026-11-27T12:54:46.940Z", "transcript": "agent-abb102b3b2e16ac2d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q115492427-L1", "model": "opus", "t0": "2026-11-27T09:33:04.625Z", "transcript": "agent-a45ac06235fae8e2f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1974", "rep": 1}
+{"id": "p39-Q115492427-L4", "model": "opus", "t0": "2026-11-27T09:23:42.191Z", "transcript": "agent-af2fd40f10b186d53.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q116450714-L1", "model": "opus", "t0": "2026-11-27T09:22:28.952Z", "transcript": "agent-a38ffb90f3dbb9f1a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1936", "rep": 1}
+{"id": "p39-Q116450714-L4", "model": "opus", "t0": "2026-11-27T09:29:05.855Z", "transcript": "agent-ada3b28225de6b257.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q11725854-L1", "model": "opus", "t0": "2026-11-27T09:24:09.114Z", "transcript": "agent-aa4102ac39a6b526f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q11725854-L4", "model": "opus", "t0": "2026-11-27T09:14:44.170Z", "transcript": "agent-a2aa83d6e1247aa87.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q117477255-L1", "model": "opus", "t0": "2026-11-27T09:18:30.564Z", "transcript": "agent-a3cb953583f61e326.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1920", "rep": 1}
+{"id": "p39-Q117477255-L4", "model": "opus", "t0": "2026-11-27T09:25:00.594Z", "transcript": "agent-ab0211608ca3aef31.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1920", "rep": 1}
+{"id": "p39-Q11770623-L1", "model": "opus", "t0": "2026-11-27T09:22:55.537Z", "transcript": "agent-a35a0d88309bb97f4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1949", "rep": 1}
+{"id": "p39-Q11770623-L4", "model": "opus", "t0": "2026-11-27T09:33:02.609Z", "transcript": "agent-af3f1aaa5609cd14f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q118746716-L1", "model": "opus", "t0": "2026-11-27T09:16:02.980Z", "transcript": "agent-a2a2305345c20ae41.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q118746716-L4", "model": "opus", "t0": "2026-11-27T09:26:28.907Z", "transcript": "agent-a16c25a822d0d6111.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q11961396-L1", "model": "opus", "t0": "2026-11-27T09:19:26.048Z", "transcript": "agent-a689b5e7b76305579.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1991", "rep": 1}
+{"id": "p39-Q11961396-L4", "model": "opus", "t0": "2026-11-27T09:14:19.460Z", "transcript": "agent-af9b578d12df95dd2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q12008987-L1", "model": "opus", "t0": "2026-11-27T09:18:00.325Z", "transcript": "agent-ac10c2bd138f31c8a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1690s", "rep": 1}
+{"id": "p39-Q12008987-L4", "model": "opus", "t0": "2026-11-27T09:15:10.612Z", "transcript": "agent-a3c611e66bf8dc286.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1690s", "rep": 1}
+{"id": "p39-Q12022852-L1", "model": "opus", "t0": "2026-11-27T09:14:19.484Z", "transcript": "agent-a1b5463a5ae01ab48.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1841", "rep": 1}
+{"id": "p39-Q12022852-L4", "model": "opus", "t0": "2026-11-27T09:22:31.384Z", "transcript": "agent-a3c3cfe452b65355b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q12025512-L1", "model": "opus", "t0": "2026-11-27T09:23:18.249Z", "transcript": "agent-a02de50bd0fa6f254.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q12025512-L4", "model": "opus", "t0": "2026-11-27T09:24:09.508Z", "transcript": "agent-ab1e3c55fe3e05431.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q12028370-L1", "model": "opus", "t0": "2026-11-27T09:16:22.315Z", "transcript": "agent-abe5b50d10005c82d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q12028370-L4", "model": "opus", "t0": "2026-11-27T09:36:55.976Z", "transcript": "agent-aa01010b4fa379ac7.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q12035876-L1", "model": "opus", "t0": "2026-11-27T12:53:05.563Z", "transcript": "agent-a2cb5ac327c2b624c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1954", "rep": 1}
+{"id": "p39-Q12035876-L4", "model": "opus", "t0": "2026-11-27T09:14:44.115Z", "transcript": "agent-ab5ea458d2e276211.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1954", "rep": 1}
+{"id": "p39-Q12043946-L1", "model": "opus", "t0": "2026-11-27T09:23:44.494Z", "transcript": "agent-a28d539566651be9f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1970", "rep": 1}
+{"id": "p39-Q12043946-L4", "model": "opus", "t0": "2026-11-27T09:30:50.434Z", "transcript": "agent-a717215e6c34832f1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1970", "rep": 1}
+{"id": "p39-Q12302596-L1", "model": "opus", "t0": "2026-11-27T12:51:52.837Z", "transcript": "agent-ab3092741f665e2c4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q12302596-L4", "model": "opus", "t0": "2026-11-27T09:31:48.949Z", "transcript": "agent-a6e23239ec7aa1a01.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q12310305-L1", "model": "opus", "t0": "2026-11-27T09:31:49.001Z", "transcript": "agent-a19f43b99010552e4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1936", "rep": 1}
+{"id": "p39-Q12310305-L4", "model": "opus", "t0": "2026-11-27T09:22:05.672Z", "transcript": "agent-ae4a0cc6fa43dffc1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1936", "rep": 1}
+{"id": "p39-Q123505607-L1", "model": "opus", "t0": "2026-11-27T09:29:06.718Z", "transcript": "agent-a052740f01b858c57.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q123505607-L4", "model": "opus", "t0": "2026-11-27T09:22:28.912Z", "transcript": "agent-a5a3c6c4806733ad7.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q12352280-L1", "model": "opus", "t0": "2026-11-27T09:30:33.635Z", "transcript": "agent-a57cb1473e5062111.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q12352280-L4", "model": "opus", "t0": "2026-11-27T09:14:42.134Z", "transcript": "agent-ac428de4ee5a94be8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q12353534-L1", "model": "opus", "t0": "2026-11-27T09:15:35.598Z", "transcript": "agent-ab45b8888d52f98a0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1943", "rep": 1}
+{"id": "p39-Q12353534-L4", "model": "opus", "t0": "2026-11-27T12:51:53.728Z", "transcript": "agent-a292fa105f15c1e79.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q12403618-L1", "model": "opus", "t0": "2026-11-27T12:51:53.656Z", "transcript": "agent-af2675f060ba733b5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q12403618-L4", "model": "opus", "t0": "2026-11-27T09:30:11.541Z", "transcript": "agent-a76107545bc5daac9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q124412635-L1", "model": "opus", "t0": "2026-11-27T09:31:25.782Z", "transcript": "agent-aaa0494b6727df489.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1930s", "rep": 1}
+{"id": "p39-Q124412635-L4", "model": "opus", "t0": "2026-11-27T09:30:11.576Z", "transcript": "agent-a9bd06acb67c26ecf.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1930s", "rep": 1}
+{"id": "p39-Q124634441-L1", "model": "opus", "t0": "2026-11-27T09:14:19.594Z", "transcript": "agent-a66e9a1897fc370ef.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q124634441-L4", "model": "opus", "t0": "2026-11-27T09:14:19.544Z", "transcript": "agent-ac5f2913df92f682b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q124683694-L1", "model": "opus", "t0": "2026-11-27T09:18:58.071Z", "transcript": "agent-ab8b9516e98608e99.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1967", "rep": 1}
+{"id": "p39-Q124683694-L4", "model": "opus", "t0": "2026-11-27T12:53:05.551Z", "transcript": "agent-a9656370256bde3ff.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1967", "rep": 1}
+{"id": "p39-Q1253972-L1", "model": "opus", "t0": "2026-11-27T12:55:34.979Z", "transcript": "agent-a66218c9b1b05e5e1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1934", "rep": 1}
+{"id": "p39-Q1253972-L4", "model": "opus", "t0": "2026-11-27T12:52:16.608Z", "transcript": "agent-a4cc1523690c96f38.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1934", "rep": 1}
+{"id": "p39-Q125516734-L1", "model": "opus", "t0": "2026-11-27T09:17:16.643Z", "transcript": "agent-aeb1c6bfd884e3236.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q125516734-L4", "model": "opus", "t0": "2026-11-27T12:55:34.961Z", "transcript": "agent-ad9ffc10050bd59d9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q125870025-L1", "model": "opus", "t0": "2026-11-27T09:32:11.710Z", "transcript": "agent-aa32398a71c8918af.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1985", "rep": 1}
+{"id": "p39-Q125870025-L4", "model": "opus", "t0": "2026-11-27T09:16:25.992Z", "transcript": "agent-a92cf09e62c35a2f3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q126365723-L1", "model": "opus", "t0": "2026-11-27T09:32:11.626Z", "transcript": "agent-a5ac7a183dfe5e209.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q126365723-L4", "model": "opus", "t0": "2026-11-27T09:29:25.016Z", "transcript": "agent-ae43b7a33395af44a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q12752265-L1", "model": "opus", "t0": "2026-11-27T12:53:30.426Z", "transcript": "agent-acbaa9113711f53a0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q12752265-L4", "model": "opus", "t0": "2026-11-27T09:31:43.575Z", "transcript": "agent-a9e1f472ce2ff93be.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q12792253-L1", "model": "opus", "t0": "2026-11-27T09:31:48.911Z", "transcript": "agent-a9a8819c56121b997.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q12792253-L4", "model": "opus", "t0": "2026-11-27T09:30:56.109Z", "transcript": "agent-a61660d2366be66af.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q1297041-L1", "model": "opus", "t0": "2026-11-27T09:23:42.157Z", "transcript": "agent-a86118cb0483aaa91.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q1297041-L4", "model": "opus", "t0": "2026-11-27T12:54:46.679Z", "transcript": "agent-a4c93db8ad411cb05.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q129925182-L1", "model": "opus", "t0": "2026-11-27T09:26:40.473Z", "transcript": "agent-a8d7f76bd68d00fdd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q129925182-L4", "model": "opus", "t0": "2026-11-27T09:33:12.672Z", "transcript": "agent-a3f3d8eaf21ac2816.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q130271932-L1", "model": "opus", "t0": "2026-11-27T12:52:16.880Z", "transcript": "agent-afe4e1b62ac8aab5a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1966", "rep": 1}
+{"id": "p39-Q130271932-L4", "model": "opus", "t0": "2026-11-27T09:15:09.677Z", "transcript": "agent-a680ca5f3961513ca.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1966", "rep": 1}
+{"id": "p39-Q130387487-L1", "model": "opus", "t0": "2026-11-27T09:17:02.876Z", "transcript": "agent-ac80e9f78265f7fd9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q130387487-L4", "model": "opus", "t0": "2026-11-27T09:23:43.959Z", "transcript": "agent-ae450b09b1c9d292e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q130813091-L1", "model": "opus", "t0": "2026-11-27T09:29:06.684Z", "transcript": "agent-ac5ea8df86740f8db.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q130813091-L4", "model": "opus", "t0": "2026-11-27T09:33:29.254Z", "transcript": "agent-a4f6bd315ca1f010f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q131424475-L1", "model": "opus", "t0": "2026-11-27T09:25:48.337Z", "transcript": "agent-a110aebd93b99bf0e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q131424475-L4", "model": "opus", "t0": "2026-11-27T09:18:00.376Z", "transcript": "agent-a43165ac39e493475.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q131551680-L1", "model": "opus", "t0": "2026-11-27T12:53:55.897Z", "transcript": "agent-ac233e5d7132e65e1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1895", "rep": 1}
+{"id": "p39-Q131551680-L4", "model": "opus", "t0": "2026-11-27T09:22:55.501Z", "transcript": "agent-ab76e77ad9f3a1991.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q131928006-L1", "model": "opus", "t0": "2026-11-27T09:36:48.013Z", "transcript": "agent-a0f3b27cceadc1385.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1946", "rep": 1}
+{"id": "p39-Q131928006-L4", "model": "opus", "t0": "2026-11-27T09:32:37.021Z", "transcript": "agent-ab44dc18f99aa1191.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1946", "rep": 1}
+{"id": "p39-Q132188722-L1", "model": "opus", "t0": "2026-11-27T09:29:05.893Z", "transcript": "agent-a6789d66a46482032.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q132188722-L4", "model": "opus", "t0": "2026-11-27T09:19:26.036Z", "transcript": "agent-a007712480fc3476e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q132948265-L1", "model": "opus", "t0": "2026-11-27T12:52:40.516Z", "transcript": "agent-a6920fe26b4725b63.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q132948265-L4", "model": "opus", "t0": "2026-11-27T09:25:55.891Z", "transcript": "agent-aa7104ef04600f38f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1960s", "rep": 1}
+{"id": "p39-Q133371428-L1", "model": "opus", "t0": "2026-11-27T09:17:02.820Z", "transcript": "agent-a4aaabb4f0786cdf2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q133371428-L4", "model": "opus", "t0": "2026-11-27T12:52:16.844Z", "transcript": "agent-aa50cb0319e2b467d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q133539321-L1", "model": "opus", "t0": "2026-11-27T09:24:35.214Z", "transcript": "agent-a469858a173d0a6cc.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1896", "rep": 1}
+{"id": "p39-Q133539321-L4", "model": "opus", "t0": "2026-11-27T09:15:35.024Z", "transcript": "agent-a309661c9f9222b11.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q133574280-L1", "model": "opus", "t0": "2026-11-27T09:25:31.725Z", "transcript": "agent-ab6c8e2b8ed8dbbd3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q133574280-L4", "model": "opus", "t0": "2026-11-27T12:53:05.592Z", "transcript": "agent-a7556aeaa6a4a293b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q133703971-L1", "model": "opus", "t0": "2026-11-27T09:18:58.105Z", "transcript": "agent-a795990b32f469afd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q133703971-L4", "model": "opus", "t0": "2026-11-27T09:29:34.050Z", "transcript": "agent-a4acbe1b84fd9532c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q13421023-L1", "model": "opus", "t0": "2026-11-27T12:54:46.957Z", "transcript": "agent-aa2966688e39f387b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1770s", "rep": 1}
+{"id": "p39-Q13421023-L4", "model": "opus", "t0": "2026-11-27T09:26:32.424Z", "transcript": "agent-aad7065ac1f696e9c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1770s", "rep": 1}
+{"id": "p39-Q134693179-L1", "model": "opus", "t0": "2026-11-27T09:31:00.159Z", "transcript": "agent-a40d3f37346492d0d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1917", "rep": 1}
+{"id": "p39-Q134693179-L4", "model": "opus", "t0": "2026-11-27T09:29:06.653Z", "transcript": "agent-a919675c1810d04f7.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1917", "rep": 1}
+{"id": "p39-Q1351812-L1", "model": "opus", "t0": "2026-11-27T09:24:08.871Z", "transcript": "agent-a0ab8edc790906ef2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q1351812-L4", "model": "opus", "t0": "2026-11-27T09:36:31.015Z", "transcript": "agent-a01f0284b0d1663df.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q136261086-L1", "model": "opus", "t0": "2026-11-27T09:31:43.504Z", "transcript": "agent-a0b2720fb355fe162.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q136261086-L4", "model": "opus", "t0": "2026-11-27T09:23:18.307Z", "transcript": "agent-aaa2780f64db080cd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q137383923-L1", "model": "opus", "t0": "2026-11-27T09:15:11.591Z", "transcript": "agent-a5aca80e2d21aad64.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q137383923-L4", "model": "opus", "t0": "2026-11-27T09:18:21.287Z", "transcript": "agent-a29fef196fe55e008.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q137620994-L1", "model": "opus", "t0": "2026-11-27T09:22:28.873Z", "transcript": "agent-a71d471f18125f73f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1889", "rep": 1}
+{"id": "p39-Q137620994-L4", "model": "opus", "t0": "2026-11-27T09:17:56.102Z", "transcript": "agent-a8b429aa3732fbce1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q138473594-L1", "model": "opus", "t0": "2026-11-27T09:31:40.882Z", "transcript": "agent-aa638f31efb0e5c0d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q138473594-L4", "model": "opus", "t0": "2026-11-27T09:15:35.064Z", "transcript": "agent-ab85d7ad491960d81.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q138474195-L1", "model": "opus", "t0": "2026-11-27T09:29:28.402Z", "transcript": "agent-a8292a9c936636c2f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q138474195-L4", "model": "opus", "t0": "2026-11-27T12:54:46.752Z", "transcript": "agent-a23bfc2710cfca17e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q138787757-L1", "model": "opus", "t0": "2026-11-27T09:34:10.739Z", "transcript": "agent-ac3452a2ea692c0c5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q138787757-L4", "model": "opus", "t0": "2026-11-27T09:26:20.408Z", "transcript": "agent-a2cfd614686342831.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q139204258-L1", "model": "opus", "t0": "2026-11-27T09:21:37.750Z", "transcript": "agent-ac052f66eb1fefc58.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q139204258-L4", "model": "opus", "t0": "2026-11-27T09:17:10.032Z", "transcript": "agent-ad3169443ba3280fc.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q139411558-L1", "model": "opus", "t0": "2026-11-27T09:24:35.192Z", "transcript": "agent-aa97e8d1b7ef004e0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q139411558-L4", "model": "opus", "t0": "2026-11-27T09:22:58.779Z", "transcript": "agent-a30127acdb09c8a34.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q139780221-L1", "model": "opus", "t0": "2026-11-27T09:31:25.796Z", "transcript": "agent-a172a17d604459d84.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1978", "rep": 1}
+{"id": "p39-Q139780221-L4", "model": "opus", "t0": "2026-11-27T09:31:17.688Z", "transcript": "agent-a7d162fb31f96236e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q140274759-L1", "model": "opus", "t0": "2026-11-27T09:29:47.943Z", "transcript": "agent-a42ab68eb1b503b5e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q140274759-L4", "model": "opus", "t0": "2026-11-27T09:29:25.050Z", "transcript": "agent-ac9b39e52dfb6989a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q141210570-L1", "model": "opus", "t0": "2026-11-27T09:16:52.734Z", "transcript": "agent-a3f99309a6727d1e9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1979", "rep": 1}
+{"id": "p39-Q141210570-L4", "model": "opus", "t0": "2026-11-27T09:36:26.322Z", "transcript": "agent-a8d2811291ca5b6e8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q141667099-L1", "model": "opus", "t0": "2026-11-27T09:17:02.839Z", "transcript": "agent-adce16bc1c2469b07.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1975", "rep": 1}
+{"id": "p39-Q141667099-L4", "model": "opus", "t0": "2026-11-27T09:30:31.401Z", "transcript": "agent-a7e92a5214edb2bed.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q15477158-L1", "model": "opus", "t0": "2026-11-27T09:31:15.263Z", "transcript": "agent-a1284bcbbdafb217b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q15477158-L4", "model": "opus", "t0": "2026-11-27T09:32:34.721Z", "transcript": "agent-a42beea2e74cafa92.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q15831392-L1", "model": "opus", "t0": "2026-11-27T09:29:47.929Z", "transcript": "agent-ac7f153850caf0e55.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q15831392-L4", "model": "opus", "t0": "2026-11-27T09:31:25.826Z", "transcript": "agent-ada0744ffd0de778d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q15875983-L1", "model": "opus", "t0": "2026-11-27T09:30:50.404Z", "transcript": "agent-aef527634f097ab58.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1959", "rep": 1}
+{"id": "p39-Q15875983-L4", "model": "opus", "t0": "2026-11-27T09:18:03.472Z", "transcript": "agent-a690f6f9d60eec952.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q15994538-L1", "model": "opus", "t0": "2026-11-27T09:36:30.986Z", "transcript": "agent-a9fd3c09f6faebcbf.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1903", "rep": 1}
+{"id": "p39-Q15994538-L4", "model": "opus", "t0": "2026-11-27T09:19:07.887Z", "transcript": "agent-afa83b8b7e2a91337.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1903", "rep": 1}
+{"id": "p39-Q16012745-L1", "model": "opus", "t0": "2026-11-27T09:25:31.702Z", "transcript": "agent-a6f3d354ceafc9ddc.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1910", "rep": 1}
+{"id": "p39-Q16012745-L4", "model": "opus", "t0": "2026-11-27T09:18:21.265Z", "transcript": "agent-ae97c4d6aad89d9c6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1910", "rep": 1}
+{"id": "p39-Q16031317-L1", "model": "opus", "t0": "2026-11-27T09:33:02.569Z", "transcript": "agent-ae122f3102581b002.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1846", "rep": 1}
+{"id": "p39-Q16031317-L4", "model": "opus", "t0": "2026-11-27T09:32:25.918Z", "transcript": "agent-a1228b90aac1735ea.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q16145700-L1", "model": "opus", "t0": "2026-11-27T12:54:20.564Z", "transcript": "agent-aacb764acefc2210c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1947", "rep": 1}
+{"id": "p39-Q16145700-L4", "model": "opus", "t0": "2026-11-27T09:29:28.354Z", "transcript": "agent-a98fc4ae6aa8ef7a3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1940s", "rep": 1}
+{"id": "p39-Q16551372-L1", "model": "opus", "t0": "2026-11-27T12:53:05.607Z", "transcript": "agent-a9386ed152125dfa6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1878", "rep": 1}
+{"id": "p39-Q16551372-L4", "model": "opus", "t0": "2026-11-27T09:17:39.818Z", "transcript": "agent-ad768a3a7f9f3cd8c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q16730265-L1", "model": "opus", "t0": "2026-11-27T09:26:12.986Z", "transcript": "agent-a89d5ccc59e9fafa9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1940", "rep": 1}
+{"id": "p39-Q16730265-L4", "model": "opus", "t0": "2026-11-27T09:32:34.707Z", "transcript": "agent-a25723e62fd31fce8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1940", "rep": 1}
+{"id": "p39-Q16826335-L1", "model": "opus", "t0": "2026-11-27T09:37:11.906Z", "transcript": "agent-a1e537c4c4d12c9d1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1740s", "rep": 1}
+{"id": "p39-Q16826335-L4", "model": "opus", "t0": "2026-11-27T09:22:52.981Z", "transcript": "agent-aa4d8b9ca80226056.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1740s", "rep": 1}
+{"id": "p39-Q1705788-L1", "model": "opus", "t0": "2026-11-27T09:24:58.410Z", "transcript": "agent-aefc22d104d835cc4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q1705788-L4", "model": "opus", "t0": "2026-11-27T09:18:03.394Z", "transcript": "agent-a102a05b8c64ea018.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1838", "rep": 1}
+{"id": "p39-Q18115127-L1", "model": "opus", "t0": "2026-11-27T09:24:08.830Z", "transcript": "agent-a1b0f16b6b6bf862d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1838", "rep": 1}
+{"id": "p39-Q18115127-L4", "model": "opus", "t0": "2026-11-27T09:21:41.678Z", "transcript": "agent-af4fb46d364e6c242.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1838", "rep": 1}
+{"id": "p39-Q18115226-L1", "model": "opus", "t0": "2026-11-27T09:33:30.649Z", "transcript": "agent-aef4d524bfaaec223.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1790s", "rep": 1}
+{"id": "p39-Q18115226-L4", "model": "opus", "t0": "2026-11-27T12:53:56.086Z", "transcript": "agent-adfeec782371a4338.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": null, "rep": 1}
+{"id": "p39-Q18197678-L1", "model": "opus", "t0": "2026-11-27T09:30:56.145Z", "transcript": "agent-a579f17c88025fc35.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q18197678-L4", "model": "opus", "t0": "2026-11-27T09:37:11.881Z", "transcript": "agent-aa5fe4005f7a5d975.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q18197701-L1", "model": "opus", "t0": "2026-11-27T09:25:27.025Z", "transcript": "agent-aa876b9a3b3ca4978.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1760s", "rep": 1}
+{"id": "p39-Q18197701-L4", "model": "opus", "t0": "2026-11-27T09:25:26.986Z", "transcript": "agent-ac2a049530197fed3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1760s", "rep": 1}
+{"id": "p39-Q18222042-L1", "model": "opus", "t0": "2026-11-27T12:54:46.762Z", "transcript": "agent-a904b58e7ced5321e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1932", "rep": 1}
+{"id": "p39-Q18222042-L4", "model": "opus", "t0": "2026-11-27T09:25:24.042Z", "transcript": "agent-aaf6a48b9478cd9e5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1932", "rep": 1}
+{"id": "p39-Q18249442-L1", "model": "opus", "t0": "2026-11-27T09:26:12.542Z", "transcript": "agent-a7ab7bf818e85e24e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1904", "rep": 1}
+{"id": "p39-Q18249442-L4", "model": "opus", "t0": "2026-11-27T09:23:21.745Z", "transcript": "agent-a4d32597c80eb8903.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1904", "rep": 1}
+{"id": "p39-Q18413612-L1", "model": "opus", "t0": "2026-11-27T09:17:10.021Z", "transcript": "agent-a341cf1a656712600.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q18413612-L4", "model": "opus", "t0": "2026-11-27T12:53:55.881Z", "transcript": "agent-a86c132581932adb1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q18530990-L1", "model": "opus", "t0": "2026-11-27T09:24:34.856Z", "transcript": "agent-a93853b7aa262e488.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1770s", "rep": 1}
+{"id": "p39-Q18530990-L4", "model": "opus", "t0": "2026-11-27T12:54:46.918Z", "transcript": "agent-a9f6296fbb896a1b9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1770s", "rep": 1}
+{"id": "p39-Q18810994-L1", "model": "opus", "t0": "2026-11-27T09:33:29.313Z", "transcript": "agent-a9e48b7bee3493823.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q18810994-L4", "model": "opus", "t0": "2026-11-27T09:29:00.799Z", "transcript": "agent-a8eb8eec1c6d5fcb2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q18821764-L1", "model": "opus", "t0": "2026-11-27T09:29:00.830Z", "transcript": "agent-a0e56b484a9ec79ba.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q18821764-L4", "model": "opus", "t0": "2026-11-27T09:16:35.910Z", "transcript": "agent-a681a586dda8f94e6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q1896530-L1", "model": "opus", "t0": "2026-11-27T09:30:11.594Z", "transcript": "agent-ac56532cb2bcfe00a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1901", "rep": 1}
+{"id": "p39-Q1896530-L4", "model": "opus", "t0": "2026-11-27T09:29:25.003Z", "transcript": "agent-a5049f04e36fe6f42.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1901", "rep": 1}
+{"id": "p39-Q19057290-L1", "model": "opus", "t0": "2026-11-27T09:16:25.974Z", "transcript": "agent-a77bb8409303f1a7c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1764", "rep": 1}
+{"id": "p39-Q19057290-L4", "model": "opus", "t0": "2026-11-27T09:14:42.212Z", "transcript": "agent-a4b085744f920ded7.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1764", "rep": 1}
+{"id": "p39-Q19601878-L1", "model": "opus", "t0": "2026-11-27T09:26:20.359Z", "transcript": "agent-a30b529ffde85a8ba.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q19601878-L4", "model": "opus", "t0": "2026-11-27T09:18:50.918Z", "transcript": "agent-a7e4a5ac75ce07b5d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q19670724-L1", "model": "opus", "t0": "2026-11-27T09:16:00.492Z", "transcript": "agent-ad02b45c989581a39.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q19670724-L4", "model": "opus", "t0": "2026-11-27T09:22:52.966Z", "transcript": "agent-a1b1a80a71009edb3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q20031974-L1", "model": "opus", "t0": "2026-11-27T09:31:15.282Z", "transcript": "agent-a5c09cefd3dde972f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q20031974-L4", "model": "opus", "t0": "2026-11-27T09:18:43.930Z", "transcript": "agent-a74f26d12abba50f4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q2013885-L1", "model": "opus", "t0": "2026-11-27T09:25:04.144Z", "transcript": "agent-a6358b493018ea373.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q2013885-L4", "model": "opus", "t0": "2026-11-27T09:25:24.060Z", "transcript": "agent-a51c4589e0b20b66a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q20436130-L1", "model": "opus", "t0": "2026-11-27T09:26:12.561Z", "transcript": "agent-a3c168a2180a5bcb2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1941", "rep": 1}
+{"id": "p39-Q20436130-L4", "model": "opus", "t0": "2026-11-27T09:17:56.127Z", "transcript": "agent-ab4ac41a8ad97189b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1941", "rep": 1}
+{"id": "p39-Q20751822-L1", "model": "opus", "t0": "2026-11-27T12:54:20.592Z", "transcript": "agent-ad9049489bcd1c6f3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1856", "rep": 1}
+{"id": "p39-Q20751822-L4", "model": "opus", "t0": "2026-11-27T09:16:22.380Z", "transcript": "agent-af9c4f81b3bc38a82.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q21001253-L1", "model": "opus", "t0": "2026-11-27T09:19:07.923Z", "transcript": "agent-a36afc9189204dd1f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1782", "rep": 1}
+{"id": "p39-Q21001253-L4", "model": "opus", "t0": "2026-11-27T09:24:39.206Z", "transcript": "agent-a851d2382efc53c28.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1782", "rep": 1}
+{"id": "p39-Q21063215-L1", "model": "opus", "t0": "2026-11-27T09:37:11.980Z", "transcript": "agent-a9c481f81c4f4738c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1960s", "rep": 1}
+{"id": "p39-Q21063215-L4", "model": "opus", "t0": "2026-11-27T09:26:12.965Z", "transcript": "agent-ac715d6f83fc01f43.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q21198388-L1", "model": "opus", "t0": "2026-11-27T09:23:44.518Z", "transcript": "agent-a1cc8ef716cd8b004.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q21198388-L4", "model": "opus", "t0": "2026-11-27T09:25:31.739Z", "transcript": "agent-ab0e2bd360859819d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q21289459-L1", "model": "opus", "t0": "2026-11-27T09:29:34.013Z", "transcript": "agent-ad802b8d07df16b9f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q21289459-L4", "model": "opus", "t0": "2026-11-27T09:15:35.979Z", "transcript": "agent-ab62efbf02d4f1ea4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q21293102-L1", "model": "opus", "t0": "2026-11-27T12:53:09.382Z", "transcript": "agent-a2e0d59113e78fedd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1929", "rep": 1}
+{"id": "p39-Q21293102-L4", "model": "opus", "t0": "2026-11-27T09:18:23.602Z", "transcript": "agent-a2445da7100202ff1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1929", "rep": 1}
+{"id": "p39-Q21338667-L1", "model": "opus", "t0": "2026-11-27T09:17:31.871Z", "transcript": "agent-a52580415dceb333c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q21338667-L4", "model": "opus", "t0": "2026-11-27T09:30:56.087Z", "transcript": "agent-ade30a1dcf3eff1b9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q21518081-L1", "model": "opus", "t0": "2026-11-27T09:22:31.402Z", "transcript": "agent-a4ee6b05a6bb60f87.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1965", "rep": 1}
+{"id": "p39-Q21518081-L4", "model": "opus", "t0": "2026-11-27T12:55:13.834Z", "transcript": "agent-ac2590b0e372e462c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1965", "rep": 1}
+{"id": "p39-Q21531735-L1", "model": "opus", "t0": "2026-11-27T09:36:56.024Z", "transcript": "agent-aba918ce3ea9f7601.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1758", "rep": 1}
+{"id": "p39-Q21531735-L4", "model": "opus", "t0": "2026-11-27T09:22:03.235Z", "transcript": "agent-ae8a1eddacc3318ad.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1750s", "rep": 1}
+{"id": "p39-Q21538596-L1", "model": "opus", "t0": "2026-11-27T09:25:26.974Z", "transcript": "agent-aec907bcbc2ec1554.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1790s", "rep": 1}
+{"id": "p39-Q21538596-L4", "model": "opus", "t0": "2026-11-27T09:25:04.123Z", "transcript": "agent-ad49cb6dc55975def.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1790s", "rep": 1}
+{"id": "p39-Q21539304-L1", "model": "opus", "t0": "2026-11-27T09:22:05.617Z", "transcript": "agent-a94fa4451cdcb7b28.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q21539304-L4", "model": "opus", "t0": "2026-11-27T09:15:35.656Z", "transcript": "agent-ade09d08ddd156442.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q21554923-L1", "model": "opus", "t0": "2026-11-27T12:52:16.916Z", "transcript": "agent-a5d757536c7788338.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q21554923-L4", "model": "opus", "t0": "2026-11-27T09:18:00.303Z", "transcript": "agent-a49e2e875b7cad902.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q21682567-L1", "model": "opus", "t0": "2026-11-27T09:29:05.913Z", "transcript": "agent-a851bf4108853d8d5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1878", "rep": 1}
+{"id": "p39-Q21682567-L4", "model": "opus", "t0": "2026-11-27T09:15:59.571Z", "transcript": "agent-a29dd96914c189071.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q21717741-L1", "model": "opus", "t0": "2026-11-27T09:30:07.256Z", "transcript": "agent-a6d0e8a3c15e6e321.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1920", "rep": 1}
+{"id": "p39-Q21717741-L4", "model": "opus", "t0": "2026-11-27T12:54:20.545Z", "transcript": "agent-ace0b047381f09997.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q22003266-L1", "model": "opus", "t0": "2026-11-27T09:24:35.165Z", "transcript": "agent-ad8fed6d9693d0a63.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1906", "rep": 1}
+{"id": "p39-Q22003266-L4", "model": "opus", "t0": "2026-11-27T09:15:35.044Z", "transcript": "agent-aa9727bdbb5deec73.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1906", "rep": 1}
+{"id": "p39-Q22005680-L1", "model": "opus", "t0": "2026-11-27T09:19:07.856Z", "transcript": "agent-a0a7932ba02b47332.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1967", "rep": 1}
+{"id": "p39-Q22005680-L4", "model": "opus", "t0": "2026-11-27T09:17:16.625Z", "transcript": "agent-a11af6cd08daeaf5b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1967", "rep": 1}
+{"id": "p39-Q22939028-L1", "model": "opus", "t0": "2026-11-27T09:24:39.217Z", "transcript": "agent-a066b5b6e6b736061.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q22939028-L4", "model": "opus", "t0": "2026-11-27T09:16:47.568Z", "transcript": "agent-ad3ae4f8b6dfb4df0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q22981883-L1", "model": "opus", "t0": "2026-11-27T09:17:02.860Z", "transcript": "agent-aa07ff9ddd0a89bf9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q22981883-L4", "model": "opus", "t0": "2026-11-27T09:33:52.261Z", "transcript": "agent-a2ca68d8ef2fa94ff.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q23022123-L1", "model": "opus", "t0": "2026-11-27T12:53:30.454Z", "transcript": "agent-a898ed35eb9b02d6c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900", "rep": 1}
+{"id": "p39-Q23022123-L4", "model": "opus", "t0": "2026-11-27T09:23:42.141Z", "transcript": "agent-a403a905659b06700.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q23846694-L1", "model": "opus", "t0": "2026-11-27T09:14:45.885Z", "transcript": "agent-a83f47078250b0777.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q23846694-L4", "model": "opus", "t0": "2026-11-27T09:30:07.214Z", "transcript": "agent-a38a19234008493e0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q24059333-L1", "model": "opus", "t0": "2026-11-27T09:36:55.958Z", "transcript": "agent-ad6b6771891265808.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q24059333-L4", "model": "opus", "t0": "2026-11-27T09:33:02.550Z", "transcript": "agent-a870cc9ead99dd833.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q25009283-L1", "model": "opus", "t0": "2026-11-27T09:16:52.688Z", "transcript": "agent-ac2071a491cf1ea58.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1822", "rep": 1}
+{"id": "p39-Q25009283-L4", "model": "opus", "t0": "2026-11-27T09:29:00.819Z", "transcript": "agent-ab621c6849cfaf8ed.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1822", "rep": 1}
+{"id": "p39-Q25484273-L1", "model": "opus", "t0": "2026-11-27T09:24:09.154Z", "transcript": "agent-aa5b6701e3121d2d5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1923", "rep": 1}
+{"id": "p39-Q25484273-L4", "model": "opus", "t0": "2026-11-27T09:30:31.362Z", "transcript": "agent-a93e3937893dfd7f6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1923", "rep": 1}
+{"id": "p39-Q26720828-L1", "model": "opus", "t0": "2026-11-27T09:16:25.959Z", "transcript": "agent-a6bde0c5778ce9d16.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1857", "rep": 1}
+{"id": "p39-Q26720828-L4", "model": "opus", "t0": "2026-11-27T09:32:34.735Z", "transcript": "agent-a554c30af86ec0edd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1857", "rep": 1}
+{"id": "p39-Q27580062-L1", "model": "opus", "t0": "2026-11-27T09:36:56.047Z", "transcript": "agent-ab3aeba89065b0ede.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1968", "rep": 1}
+{"id": "p39-Q27580062-L4", "model": "opus", "t0": "2026-11-27T09:25:04.114Z", "transcript": "agent-a1c7bd8d5b331ae99.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q27824875-L1", "model": "opus", "t0": "2026-11-27T09:14:19.516Z", "transcript": "agent-abe4cde6de91eedd9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q27824875-L4", "model": "opus", "t0": "2026-11-27T09:14:17.654Z", "transcript": "agent-a93d7b3ac8d248e58.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q27996686-L1", "model": "opus", "t0": "2026-11-27T09:14:17.338Z", "transcript": "agent-a771191b7fb9a0756.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1780s", "rep": 1}
+{"id": "p39-Q27996686-L4", "model": "opus", "t0": "2026-11-27T09:15:10.490Z", "transcript": "agent-a36e6188a73ad2011.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1780s", "rep": 1}
+{"id": "p39-Q28033742-L1", "model": "opus", "t0": "2026-11-27T12:53:56.104Z", "transcript": "agent-a70b1a33836c174ad.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1926", "rep": 1}
+{"id": "p39-Q28033742-L4", "model": "opus", "t0": "2026-11-27T12:53:55.889Z", "transcript": "agent-a12528a7e0acb2869.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1926", "rep": 1}
+{"id": "p39-Q28042701-L1", "model": "opus", "t0": "2026-11-27T12:52:16.932Z", "transcript": "agent-a452da9731252135d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1867", "rep": 1}
+{"id": "p39-Q28042701-L4", "model": "opus", "t0": "2026-11-27T09:25:26.959Z", "transcript": "agent-af9359093c89ef09b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q28064191-L1", "model": "opus", "t0": "2026-11-27T09:16:22.327Z", "transcript": "agent-a7becc6ccf88bf2e1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q28064191-L4", "model": "opus", "t0": "2026-11-27T12:53:32.842Z", "transcript": "agent-a556391dc847bd734.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q2853748-L1", "model": "opus", "t0": "2026-11-27T09:31:48.930Z", "transcript": "agent-ad329172c40a1596e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1978", "rep": 1}
+{"id": "p39-Q2853748-L4", "model": "opus", "t0": "2026-11-27T09:36:48.067Z", "transcript": "agent-a48e5c98c3d0039be.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1978", "rep": 1}
+{"id": "p39-Q2884027-L1", "model": "opus", "t0": "2026-11-27T12:53:32.828Z", "transcript": "agent-a6cae7c05705497ba.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1938", "rep": 1}
+{"id": "p39-Q2884027-L4", "model": "opus", "t0": "2026-11-27T09:18:50.866Z", "transcript": "agent-afa67fc44e1d4df5d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q29349685-L1", "model": "opus", "t0": "2026-11-27T09:14:44.187Z", "transcript": "agent-a9f63f2aa3b17e18c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q29349685-L4", "model": "opus", "t0": "2026-11-27T09:26:12.929Z", "transcript": "agent-a1b6376db0d75954c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q29877271-L1", "model": "opus", "t0": "2026-11-27T09:17:31.831Z", "transcript": "agent-af6bc7f40a2ca3f2a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1907", "rep": 1}
+{"id": "p39-Q29877271-L4", "model": "opus", "t0": "2026-11-27T09:18:03.433Z", "transcript": "agent-ad650f1008418ed67.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q30077568-L1", "model": "opus", "t0": "2026-11-27T09:14:17.626Z", "transcript": "agent-a1a137ec2ca87a829.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1949", "rep": 1}
+{"id": "p39-Q30077568-L4", "model": "opus", "t0": "2026-11-27T09:25:47.712Z", "transcript": "agent-af176143ef5058e0b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1949", "rep": 1}
+{"id": "p39-Q30114602-L1", "model": "opus", "t0": "2026-11-27T09:16:47.555Z", "transcript": "agent-ad5c38a96b85e1e00.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1952", "rep": 1}
+{"id": "p39-Q30114602-L4", "model": "opus", "t0": "2026-11-27T09:30:33.652Z", "transcript": "agent-acee72453c63ab043.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1952", "rep": 1}
+{"id": "p39-Q30321622-L1", "model": "opus", "t0": "2026-11-27T09:25:24.021Z", "transcript": "agent-a1fb80dbc3fe4d1ca.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1939", "rep": 1}
+{"id": "p39-Q30321622-L4", "model": "opus", "t0": "2026-11-27T12:55:39.006Z", "transcript": "agent-ab5c6cd2080dcee03.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q3063626-L1", "model": "opus", "t0": "2026-11-27T09:18:58.046Z", "transcript": "agent-a46e34bd97317d592.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q3063626-L4", "model": "opus", "t0": "2026-11-27T12:54:21.302Z", "transcript": "agent-a251d83acb0b1df50.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q30725261-L1", "model": "opus", "t0": "2026-11-27T09:23:20.829Z", "transcript": "agent-a254f780746c63601.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1879", "rep": 1}
+{"id": "p39-Q30725261-L4", "model": "opus", "t0": "2026-11-27T12:52:41.157Z", "transcript": "agent-a4b451f54b3424cc0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1879", "rep": 1}
+{"id": "p39-Q30727873-L1", "model": "opus", "t0": "2026-11-27T09:14:17.725Z", "transcript": "agent-a779f33d909832f69.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1948", "rep": 1}
+{"id": "p39-Q30727873-L4", "model": "opus", "t0": "2026-11-27T09:25:55.861Z", "transcript": "agent-a34c7a84f3dd0cce3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1948", "rep": 1}
+{"id": "p39-Q3129299-L1", "model": "opus", "t0": "2026-11-27T09:15:35.681Z", "transcript": "agent-a141a43ff43780afd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1811", "rep": 1}
+{"id": "p39-Q3129299-L4", "model": "opus", "t0": "2026-11-27T09:33:30.580Z", "transcript": "agent-a136d5b8260126a3c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q3131282-L1", "model": "opus", "t0": "2026-11-27T09:21:41.020Z", "transcript": "agent-ad3806a259b2e634c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1848", "rep": 1}
+{"id": "p39-Q3131282-L4", "model": "opus", "t0": "2026-11-27T09:17:35.262Z", "transcript": "agent-a39c440520e11f4df.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1848", "rep": 1}
+{"id": "p39-Q3156513-L1", "model": "opus", "t0": "2026-11-27T09:23:43.986Z", "transcript": "agent-a2b01d99548a3960c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1906", "rep": 1}
+{"id": "p39-Q3156513-L4", "model": "opus", "t0": "2026-11-27T09:14:42.169Z", "transcript": "agent-a4772fa708332ce79.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1906", "rep": 1}
+{"id": "p39-Q3261810-L1", "model": "opus", "t0": "2026-11-27T12:53:30.434Z", "transcript": "agent-a9da17c47727053dd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1896", "rep": 1}
+{"id": "p39-Q3261810-L4", "model": "opus", "t0": "2026-11-27T09:17:35.280Z", "transcript": "agent-a1fc0c8236d3e8cd1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1896", "rep": 1}
+{"id": "p39-Q3288067-L1", "model": "opus", "t0": "2026-11-27T12:54:20.582Z", "transcript": "agent-a2b38b69bb1857774.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1955", "rep": 1}
+{"id": "p39-Q3288067-L4", "model": "opus", "t0": "2026-11-27T09:33:29.282Z", "transcript": "agent-aa709c25a3a5d27fd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q3318971-L1", "model": "opus", "t0": "2026-11-27T09:30:50.418Z", "transcript": "agent-aed6a776bcc85298a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1979", "rep": 1}
+{"id": "p39-Q3318971-L4", "model": "opus", "t0": "2026-11-27T12:55:38.974Z", "transcript": "agent-a7e243babf678f178.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q3411739-L1", "model": "opus", "t0": "2026-11-27T09:30:00.113Z", "transcript": "agent-a8ee1490388888162.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1784", "rep": 1}
+{"id": "p39-Q3411739-L4", "model": "opus", "t0": "2026-11-27T09:25:47.753Z", "transcript": "agent-a8a40b1c074c92717.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q3586234-L1", "model": "opus", "t0": "2026-11-27T09:30:11.557Z", "transcript": "agent-a4c7a6ec84e024945.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1985", "rep": 1}
+{"id": "p39-Q3586234-L4", "model": "opus", "t0": "2026-11-27T09:16:22.365Z", "transcript": "agent-a46599bf1592835dd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1985", "rep": 1}
+{"id": "p39-Q36578883-L1", "model": "opus", "t0": "2026-11-27T09:33:12.635Z", "transcript": "agent-acb3f0a1547748c03.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q36578883-L4", "model": "opus", "t0": "2026-11-27T09:31:48.975Z", "transcript": "agent-aae1bd996ae4b3d83.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q36696596-L1", "model": "opus", "t0": "2026-11-27T09:36:26.303Z", "transcript": "agent-abcc60a76cc606c1e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1874", "rep": 1}
+{"id": "p39-Q36696596-L4", "model": "opus", "t0": "2026-11-27T09:25:04.104Z", "transcript": "agent-ac5abc1c714e5cb8f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1874", "rep": 1}
+{"id": "p39-Q3701325-L1", "model": "opus", "t0": "2026-11-27T09:24:09.521Z", "transcript": "agent-ab0a373c62cc97a51.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1949", "rep": 1}
+{"id": "p39-Q3701325-L4", "model": "opus", "t0": "2026-11-27T09:15:35.089Z", "transcript": "agent-a833ad478bc9ddd77.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1949", "rep": 1}
+{"id": "p39-Q3725944-L1", "model": "opus", "t0": "2026-11-27T12:54:46.971Z", "transcript": "agent-aa998bb7eed28411d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q3725944-L4", "model": "opus", "t0": "2026-11-27T09:14:45.908Z", "transcript": "agent-ad700a76a276758bb.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q3810183-L1", "model": "opus", "t0": "2026-11-27T09:32:49.483Z", "transcript": "agent-a9a1140d577cbcf5d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q3810183-L4", "model": "opus", "t0": "2026-11-27T12:55:13.770Z", "transcript": "agent-a448940b6cbd2d580.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q38620548-L1", "model": "opus", "t0": "2026-11-27T09:15:10.635Z", "transcript": "agent-aa2b8316ff55b6dba.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1760s", "rep": 1}
+{"id": "p39-Q38620548-L4", "model": "opus", "t0": "2026-11-27T09:18:21.275Z", "transcript": "agent-a25466eb7e0d914c9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1760s", "rep": 1}
+{"id": "p39-Q39378109-L1", "model": "opus", "t0": "2026-11-27T09:18:23.571Z", "transcript": "agent-a26447dcc18c20310.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1901", "rep": 1}
+{"id": "p39-Q39378109-L4", "model": "opus", "t0": "2026-11-27T09:29:34.064Z", "transcript": "agent-a71b91b75ac945e1d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1901", "rep": 1}
+{"id": "p39-Q4020216-L1", "model": "opus", "t0": "2026-11-27T09:33:12.654Z", "transcript": "agent-ac0d17c93ccd9d59d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1956", "rep": 1}
+{"id": "p39-Q4020216-L4", "model": "opus", "t0": "2026-11-27T09:18:44.016Z", "transcript": "agent-a29f146d663c3c06a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q41618802-L1", "model": "opus", "t0": "2026-11-27T12:53:32.857Z", "transcript": "agent-a6718439d621991f5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1750s", "rep": 1}
+{"id": "p39-Q41618802-L4", "model": "opus", "t0": "2026-11-27T12:53:55.868Z", "transcript": "agent-a7ecb89a483e89fe2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q4182026-L1", "model": "opus", "t0": "2026-11-27T09:31:15.320Z", "transcript": "agent-ac8ebb79c6adacea8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q4182026-L4", "model": "opus", "t0": "2026-11-27T09:32:34.769Z", "transcript": "agent-a7101f58aaecad09c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q4253720-L1", "model": "opus", "t0": "2026-11-27T09:32:25.971Z", "transcript": "agent-aa1fc1041a85bb55f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1947", "rep": 1}
+{"id": "p39-Q4253720-L4", "model": "opus", "t0": "2026-11-27T12:51:52.800Z", "transcript": "agent-a7c6ecce089e18f90.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1947", "rep": 1}
+{"id": "p39-Q44531939-L1", "model": "opus", "t0": "2026-11-27T09:17:09.958Z", "transcript": "agent-a3486f9460a7730e8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1944", "rep": 1}
+{"id": "p39-Q44531939-L4", "model": "opus", "t0": "2026-11-27T09:37:11.962Z", "transcript": "agent-afa272e84528abc65.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1944", "rep": 1}
+{"id": "p39-Q47007978-L1", "model": "opus", "t0": "2026-11-27T09:18:23.661Z", "transcript": "agent-a9a0e343b68746531.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1955", "rep": 1}
+{"id": "p39-Q47007978-L4", "model": "opus", "t0": "2026-11-27T09:14:45.869Z", "transcript": "agent-ad9e8300c620f3f0f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q47068260-L1", "model": "opus", "t0": "2026-11-27T09:25:23.988Z", "transcript": "agent-a876899ad2f4b4913.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q47068260-L4", "model": "opus", "t0": "2026-11-27T09:25:31.752Z", "transcript": "agent-aff74ebc6b73592db.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q4710988-L1", "model": "opus", "t0": "2026-11-27T12:54:21.370Z", "transcript": "agent-a6a59be2ea227a3a3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q4710988-L4", "model": "opus", "t0": "2026-11-27T09:32:36.957Z", "transcript": "agent-a0845573a0692521c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q47156098-L1", "model": "opus", "t0": "2026-11-27T09:22:31.366Z", "transcript": "agent-a8e799805d2873269.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1957", "rep": 1}
+{"id": "p39-Q47156098-L4", "model": "opus", "t0": "2026-11-27T09:22:58.803Z", "transcript": "agent-adc7b06efe9bc4770.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1957", "rep": 1}
+{"id": "p39-Q4964012-L1", "model": "opus", "t0": "2026-11-27T09:26:40.482Z", "transcript": "agent-a53fc79010be25e60.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1950s", "rep": 1}
+{"id": "p39-Q4964012-L4", "model": "opus", "t0": "2026-11-27T09:30:31.350Z", "transcript": "agent-ad882b8b8f9728b0c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1957", "rep": 1}
+{"id": "p39-Q4979154-L1", "model": "opus", "t0": "2026-11-27T09:31:25.812Z", "transcript": "agent-aced67e5a3bc67ee1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1886", "rep": 1}
+{"id": "p39-Q4979154-L4", "model": "opus", "t0": "2026-11-27T09:23:42.127Z", "transcript": "agent-a4936ab9797750874.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q50398726-L1", "model": "opus", "t0": "2026-11-27T09:23:21.726Z", "transcript": "agent-ad87969d26e1c4598.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1929", "rep": 1}
+{"id": "p39-Q50398726-L4", "model": "opus", "t0": "2026-11-27T09:18:58.059Z", "transcript": "agent-afbaa3ef605fba320.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q50772465-L1", "model": "opus", "t0": "2026-11-27T09:14:17.362Z", "transcript": "agent-aec1ef43f40c91536.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q50772465-L4", "model": "opus", "t0": "2026-11-27T09:22:58.823Z", "transcript": "agent-a21e42cf08c7f1461.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q5085959-L1", "model": "opus", "t0": "2026-11-27T12:52:16.832Z", "transcript": "agent-ac1f31c487e4f1384.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1962", "rep": 1}
+{"id": "p39-Q5085959-L4", "model": "opus", "t0": "2026-11-27T09:33:29.267Z", "transcript": "agent-a432063c673fc20fa.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1962", "rep": 1}
+{"id": "p39-Q5132867-L1", "model": "opus", "t0": "2026-11-27T12:53:56.063Z", "transcript": "agent-af48b3cb301325656.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1896", "rep": 1}
+{"id": "p39-Q5132867-L4", "model": "opus", "t0": "2026-11-27T09:22:31.477Z", "transcript": "agent-ab3822e76ec7c8810.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1896", "rep": 1}
+{"id": "p39-Q51527398-L1", "model": "opus", "t0": "2026-11-27T12:55:12.902Z", "transcript": "agent-a164d6b22d1cf75de.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1762", "rep": 1}
+{"id": "p39-Q51527398-L4", "model": "opus", "t0": "2026-11-27T09:32:49.462Z", "transcript": "agent-a33b754a308c5b77b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q51548467-L1", "model": "opus", "t0": "2026-11-27T09:30:33.666Z", "transcript": "agent-a3537483af7a192a3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1899", "rep": 1}
+{"id": "p39-Q51548467-L4", "model": "opus", "t0": "2026-11-27T12:52:41.112Z", "transcript": "agent-ab553f9897d2b71df.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q51563445-L1", "model": "opus", "t0": "2026-11-27T09:14:17.283Z", "transcript": "agent-a8740be38f04c55e9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1902", "rep": 1}
+{"id": "p39-Q51563445-L4", "model": "opus", "t0": "2026-11-27T09:30:07.263Z", "transcript": "agent-ae93949d09f956a42.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1902", "rep": 1}
+{"id": "p39-Q5248303-L1", "model": "opus", "t0": "2026-11-27T09:14:17.602Z", "transcript": "agent-a28778ad49fdcad12.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1973", "rep": 1}
+{"id": "p39-Q5248303-L4", "model": "opus", "t0": "2026-11-27T12:51:52.820Z", "transcript": "agent-a2d9d7021ef5e0151.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1973", "rep": 1}
+{"id": "p39-Q53500206-L1", "model": "opus", "t0": "2026-11-27T09:32:11.663Z", "transcript": "agent-a70bd6f12d393ddf5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1833", "rep": 1}
+{"id": "p39-Q53500206-L4", "model": "opus", "t0": "2026-11-27T09:36:30.889Z", "transcript": "agent-a2f20a3109a96c4da.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1833", "rep": 1}
+{"id": "p39-Q5441680-L1", "model": "opus", "t0": "2026-11-27T09:23:21.714Z", "transcript": "agent-ab9799e7eaa19027b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1945", "rep": 1}
+{"id": "p39-Q5441680-L4", "model": "opus", "t0": "2026-11-27T09:24:39.230Z", "transcript": "agent-a493455d211ec737a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1945", "rep": 1}
+{"id": "p39-Q5461049-L1", "model": "opus", "t0": "2026-11-27T09:25:55.847Z", "transcript": "agent-ae061c97bbf9c102e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1918", "rep": 1}
+{"id": "p39-Q5461049-L4", "model": "opus", "t0": "2026-11-27T09:29:28.419Z", "transcript": "agent-a6945fa393bd2a3f4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1918", "rep": 1}
+{"id": "p39-Q5482450-L1", "model": "opus", "t0": "2026-11-27T09:22:55.560Z", "transcript": "agent-a60617750166104aa.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q5482450-L4", "model": "opus", "t0": "2026-11-27T09:16:52.708Z", "transcript": "agent-a64495fba8df8578e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q55286370-L1", "model": "opus", "t0": "2026-11-27T09:33:30.625Z", "transcript": "agent-a09b067a09f6c2f32.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q55286370-L4", "model": "opus", "t0": "2026-11-27T09:22:31.346Z", "transcript": "agent-a1b12ae1b203954c6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q55401475-L1", "model": "opus", "t0": "2026-11-27T09:30:33.607Z", "transcript": "agent-a33ab6b5bbc55ba29.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q55401475-L4", "model": "opus", "t0": "2026-11-27T09:23:43.943Z", "transcript": "agent-a56a98e7ef337d1a8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q5541144-L1", "model": "opus", "t0": "2026-11-27T09:32:37.006Z", "transcript": "agent-ae28114d39d0149ae.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1986", "rep": 1}
+{"id": "p39-Q5541144-L4", "model": "opus", "t0": "2026-11-27T09:24:08.785Z", "transcript": "agent-a357cc211bb102c6d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q5544380-L1", "model": "opus", "t0": "2026-11-27T09:32:10.293Z", "transcript": "agent-a3eb9e0e666172537.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1952", "rep": 1}
+{"id": "p39-Q5544380-L4", "model": "opus", "t0": "2026-11-27T09:15:35.623Z", "transcript": "agent-ab24e3cfc59d34b97.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1952", "rep": 1}
+{"id": "p39-Q55671830-L1", "model": "opus", "t0": "2026-11-27T09:26:20.383Z", "transcript": "agent-affd1c81ab78b25b4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q55671830-L4", "model": "opus", "t0": "2026-11-27T09:17:31.798Z", "transcript": "agent-ada0970a241e4c206.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q55677150-L1", "model": "opus", "t0": "2026-11-27T12:52:40.538Z", "transcript": "agent-a60cd0b8dad67b25d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1836", "rep": 1}
+{"id": "p39-Q55677150-L4", "model": "opus", "t0": "2026-11-27T12:52:16.630Z", "transcript": "agent-a41c763d7186cbe5d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1836", "rep": 1}
+{"id": "p39-Q55836816-L1", "model": "opus", "t0": "2026-11-27T09:23:44.545Z", "transcript": "agent-a9413ac5305ffc775.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1806", "rep": 1}
+{"id": "p39-Q55836816-L4", "model": "opus", "t0": "2026-11-27T09:18:30.538Z", "transcript": "agent-a33afb188a1c19f1a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1806", "rep": 1}
+{"id": "p39-Q55854316-L1", "model": "opus", "t0": "2026-11-27T12:54:21.235Z", "transcript": "agent-af6429b12bec087fd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q55854316-L4", "model": "opus", "t0": "2026-11-27T09:30:00.096Z", "transcript": "agent-ad3f068e4e3d9781a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1832", "rep": 1}
+{"id": "p39-Q55860785-L1", "model": "opus", "t0": "2026-11-27T09:14:42.193Z", "transcript": "agent-a230d646b4c97b47b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1795", "rep": 1}
+{"id": "p39-Q55860785-L4", "model": "opus", "t0": "2026-11-27T12:55:12.884Z", "transcript": "agent-af1e2ab8f2bef459e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q55901640-L1", "model": "opus", "t0": "2026-11-27T09:29:05.841Z", "transcript": "agent-a26cadbf85eadb747.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1693", "rep": 1}
+{"id": "p39-Q55901640-L4", "model": "opus", "t0": "2026-11-27T09:33:02.518Z", "transcript": "agent-ae6f0d018c56ff02f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1693", "rep": 1}
+{"id": "p39-Q55998366-L1", "model": "opus", "t0": "2026-11-27T09:29:47.907Z", "transcript": "agent-abbd99db19ff36e9b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1950", "rep": 1}
+{"id": "p39-Q55998366-L4", "model": "opus", "t0": "2026-11-27T09:15:35.577Z", "transcript": "agent-a1f844992d8d6643f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1950", "rep": 1}
+{"id": "p39-Q56000249-L1", "model": "opus", "t0": "2026-11-27T09:21:37.769Z", "transcript": "agent-a883b6684549421e3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1933", "rep": 1}
+{"id": "p39-Q56000249-L4", "model": "opus", "t0": "2026-11-27T09:15:36.101Z", "transcript": "agent-a8835c1e485b0f201.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1933", "rep": 1}
+{"id": "p39-Q56071844-L1", "model": "opus", "t0": "2026-11-27T09:15:59.513Z", "transcript": "agent-a1c0251f470123cbf.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q56071844-L4", "model": "opus", "t0": "2026-11-27T09:22:58.761Z", "transcript": "agent-ad0a1e937c40533a3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q5622219-L1", "model": "opus", "t0": "2026-11-27T09:16:00.510Z", "transcript": "agent-a7184e6a767c78794.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1914", "rep": 1}
+{"id": "p39-Q5622219-L4", "model": "opus", "t0": "2026-11-27T12:53:09.359Z", "transcript": "agent-acde78328ed99702b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q56390356-L1", "model": "opus", "t0": "2026-11-27T09:21:41.706Z", "transcript": "agent-a964e471e58d3d4f2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q56390356-L4", "model": "opus", "t0": "2026-11-27T09:26:12.489Z", "transcript": "agent-a0496d063bba697c9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q5666814-L1", "model": "opus", "t0": "2026-11-27T09:17:31.851Z", "transcript": "agent-a077fe21c58443f57.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q5666814-L4", "model": "opus", "t0": "2026-11-27T09:14:45.954Z", "transcript": "agent-abac64dad2104026d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q56755369-L1", "model": "opus", "t0": "2026-11-27T09:18:58.090Z", "transcript": "agent-a80844be4ad07a13c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1964", "rep": 1}
+{"id": "p39-Q56755369-L4", "model": "opus", "t0": "2026-11-27T09:22:31.467Z", "transcript": "agent-ae0b76e090bd2247e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q5706790-L1", "model": "opus", "t0": "2026-11-27T09:31:25.770Z", "transcript": "agent-a9d733c531ee4a56d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q5706790-L4", "model": "opus", "t0": "2026-11-27T12:54:46.928Z", "transcript": "agent-a8984ab40889b984a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q5713827-L1", "model": "opus", "t0": "2026-11-27T09:21:41.036Z", "transcript": "agent-a1c8dfa0dfe5d6e93.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1859", "rep": 1}
+{"id": "p39-Q5713827-L4", "model": "opus", "t0": "2026-11-27T09:21:41.008Z", "transcript": "agent-a15a47b1de0a2cbf2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1859", "rep": 1}
+{"id": "p39-Q57314981-L1", "model": "opus", "t0": "2026-11-27T09:23:44.043Z", "transcript": "agent-a25f645f4f3e2303e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q57314981-L4", "model": "opus", "t0": "2026-11-27T12:53:56.073Z", "transcript": "agent-a0fd1c96cccb1eb38.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q58154031-L1", "model": "opus", "t0": "2026-11-27T09:18:03.454Z", "transcript": "agent-a6191a3c7e39b60db.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1968", "rep": 1}
+{"id": "p39-Q58154031-L4", "model": "opus", "t0": "2026-11-27T09:25:55.878Z", "transcript": "agent-a54c6892b18bc1c64.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1968", "rep": 1}
+{"id": "p39-Q58779481-L1", "model": "opus", "t0": "2026-11-27T09:34:10.725Z", "transcript": "agent-a64e8abc49a3eb56c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1962", "rep": 1}
+{"id": "p39-Q58779481-L4", "model": "opus", "t0": "2026-11-27T09:22:55.520Z", "transcript": "agent-aea45ed194e4c820f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q5938523-L1", "model": "opus", "t0": "2026-11-27T09:22:53.017Z", "transcript": "agent-a96241bf2df67ba6b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q5938523-L4", "model": "opus", "t0": "2026-11-27T09:30:33.619Z", "transcript": "agent-a255020f10ebfb0e0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q59628318-L1", "model": "opus", "t0": "2026-11-27T09:19:07.871Z", "transcript": "agent-a7e84c11cc4923cfd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1911", "rep": 1}
+{"id": "p39-Q59628318-L4", "model": "opus", "t0": "2026-11-27T09:23:20.899Z", "transcript": "agent-aedeb8eb2087cf2d0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1911", "rep": 1}
+{"id": "p39-Q6009719-L1", "model": "opus", "t0": "2026-11-27T09:24:08.859Z", "transcript": "agent-a080d586446280371.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q6009719-L4", "model": "opus", "t0": "2026-11-27T09:18:21.297Z", "transcript": "agent-a399da1fc08089f14.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q60240307-L1", "model": "opus", "t0": "2026-11-27T09:30:24.638Z", "transcript": "agent-a82acf2f542f220e1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q60240307-L4", "model": "opus", "t0": "2026-11-27T09:17:31.813Z", "transcript": "agent-a05799b8ad7dd947e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q6067235-L1", "model": "opus", "t0": "2026-11-27T09:18:43.998Z", "transcript": "agent-a8ec999d3950665be.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1945", "rep": 1}
+{"id": "p39-Q6067235-L4", "model": "opus", "t0": "2026-11-27T09:32:02.616Z", "transcript": "agent-a1190f8dcb15dc101.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1945", "rep": 1}
+{"id": "p39-Q6127496-L1", "model": "opus", "t0": "2026-11-27T09:15:11.524Z", "transcript": "agent-ad77e8431b8c82ae8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1931", "rep": 1}
+{"id": "p39-Q6127496-L4", "model": "opus", "t0": "2026-11-27T09:14:44.131Z", "transcript": "agent-a54385c98f5261d6f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1931", "rep": 1}
+{"id": "p39-Q61823412-L1", "model": "opus", "t0": "2026-11-27T09:29:34.023Z", "transcript": "agent-a3a014259f3e086a3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1953", "rep": 1}
+{"id": "p39-Q61823412-L4", "model": "opus", "t0": "2026-11-27T09:22:52.998Z", "transcript": "agent-a86985beaae465e02.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1953", "rep": 1}
+{"id": "p39-Q6182708-L1", "model": "opus", "t0": "2026-11-27T12:55:38.951Z", "transcript": "agent-a4889978d3b5059bf.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1952", "rep": 1}
+{"id": "p39-Q6182708-L4", "model": "opus", "t0": "2026-11-27T09:31:17.736Z", "transcript": "agent-a6fb19516983e9f76.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1952", "rep": 1}
+{"id": "p39-Q6321085-L1", "model": "opus", "t0": "2026-11-27T09:26:12.899Z", "transcript": "agent-ae6b9721e39deb195.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1917", "rep": 1}
+{"id": "p39-Q6321085-L4", "model": "opus", "t0": "2026-11-27T09:23:20.875Z", "transcript": "agent-ac0ff074649413621.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1917", "rep": 1}
+{"id": "p39-Q63220534-L1", "model": "opus", "t0": "2026-11-27T09:25:00.507Z", "transcript": "agent-ad7ad943f73f5936c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1959", "rep": 1}
+{"id": "p39-Q63220534-L4", "model": "opus", "t0": "2026-11-27T09:16:00.542Z", "transcript": "agent-ac1f9ee56ab9b5d3f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q63481258-L1", "model": "opus", "t0": "2026-11-27T09:15:09.720Z", "transcript": "agent-ae13539f919b5b9f2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q63481258-L4", "model": "opus", "t0": "2026-11-27T09:19:10.675Z", "transcript": "agent-abc1385ccf641952c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q6466727-L1", "model": "opus", "t0": "2026-11-27T09:33:55.273Z", "transcript": "agent-a3868df7897d897e8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1969", "rep": 1}
+{"id": "p39-Q6466727-L4", "model": "opus", "t0": "2026-11-27T09:15:09.692Z", "transcript": "agent-adfc06a5e42248a9e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q6469226-L1", "model": "opus", "t0": "2026-11-27T09:24:34.835Z", "transcript": "agent-a9eadfb966fcebbd0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1947", "rep": 1}
+{"id": "p39-Q6469226-L4", "model": "opus", "t0": "2026-11-27T12:55:12.867Z", "transcript": "agent-a0de4adf68fe1e217.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q64795912-L1", "model": "opus", "t0": "2026-11-27T09:14:17.690Z", "transcript": "agent-ad9831dd804114c74.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q64795912-L4", "model": "opus", "t0": "2026-11-27T09:17:09.923Z", "transcript": "agent-ac9cc9531b76ae6f7.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q65571452-L1", "model": "opus", "t0": "2026-11-27T09:32:34.752Z", "transcript": "agent-a9666dbf515f1b5ca.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q65571452-L4", "model": "opus", "t0": "2026-11-27T09:16:03.049Z", "transcript": "agent-a47e7c1cd74597b51.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q65595763-L1", "model": "opus", "t0": "2026-11-27T09:29:06.669Z", "transcript": "agent-a382d415cc6ebe65e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1947", "rep": 1}
+{"id": "p39-Q65595763-L4", "model": "opus", "t0": "2026-11-27T09:22:05.602Z", "transcript": "agent-ac204c51ab08be64a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q65597938-L1", "model": "opus", "t0": "2026-11-27T09:25:04.135Z", "transcript": "agent-ab2d31f6ae9c6dc2a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1946", "rep": 1}
+{"id": "p39-Q65597938-L4", "model": "opus", "t0": "2026-11-27T09:18:30.587Z", "transcript": "agent-abc0d234049ea835a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q66133236-L1", "model": "opus", "t0": "2026-11-27T09:15:36.025Z", "transcript": "agent-a0af42cb54e8f1902.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q66133236-L4", "model": "opus", "t0": "2026-11-27T12:51:52.871Z", "transcript": "agent-a7f3348c8c4fc1907.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q66818923-L1", "model": "opus", "t0": "2026-11-27T09:29:06.705Z", "transcript": "agent-abcac61195a4fac72.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q66818923-L4", "model": "opus", "t0": "2026-11-27T09:30:11.524Z", "transcript": "agent-ab5e1427596e053e3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q66947920-L1", "model": "opus", "t0": "2026-11-27T09:23:44.568Z", "transcript": "agent-a407498c4e4c5baec.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1895", "rep": 1}
+{"id": "p39-Q66947920-L4", "model": "opus", "t0": "2026-11-27T09:24:09.132Z", "transcript": "agent-a717e57b09e787b48.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q671591-L1", "model": "opus", "t0": "2026-11-27T12:55:12.930Z", "transcript": "agent-af8c3ad59a1a7bd1d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1934", "rep": 1}
+{"id": "p39-Q671591-L4", "model": "opus", "t0": "2026-11-27T09:22:03.266Z", "transcript": "agent-a180d1dfa9984160d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q67390363-L1", "model": "opus", "t0": "2026-11-27T09:26:12.473Z", "transcript": "agent-a92bfcb18a0a0cca5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1953", "rep": 1}
+{"id": "p39-Q67390363-L4", "model": "opus", "t0": "2026-11-27T09:33:12.597Z", "transcript": "agent-ac288028227fab7fc.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1953", "rep": 1}
+{"id": "p39-Q67989912-L1", "model": "opus", "t0": "2026-11-27T09:16:47.602Z", "transcript": "agent-aa4d935d87888435f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1981", "rep": 1}
+{"id": "p39-Q67989912-L4", "model": "opus", "t0": "2026-11-27T09:22:55.598Z", "transcript": "agent-a0788a980e17b5325.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q68317581-L1", "model": "opus", "t0": "2026-11-27T09:16:00.575Z", "transcript": "agent-a6a1a0469e0d652e0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1944", "rep": 1}
+{"id": "p39-Q68317581-L4", "model": "opus", "t0": "2026-11-27T12:52:41.201Z", "transcript": "agent-aa03b78d9147cd9c4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q69381285-L1", "model": "opus", "t0": "2026-11-27T09:36:30.949Z", "transcript": "agent-ac585df1d52b06d27.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1883", "rep": 1}
+{"id": "p39-Q69381285-L4", "model": "opus", "t0": "2026-11-27T09:31:00.089Z", "transcript": "agent-a4544b7bd54b3ba2f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q6944341-L1", "model": "opus", "t0": "2026-11-27T09:33:02.499Z", "transcript": "agent-a0ec8b75c7be50620.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q6944341-L4", "model": "opus", "t0": "2026-11-27T09:30:24.781Z", "transcript": "agent-a4c52d39bce8bbee2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q71738387-L1", "model": "opus", "t0": "2026-11-27T09:30:00.124Z", "transcript": "agent-a206b4c92e05d4b27.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q71738387-L4", "model": "opus", "t0": "2026-11-27T09:16:35.962Z", "transcript": "agent-ab002993c6f702e59.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q7324959-L1", "model": "opus", "t0": "2026-11-27T09:22:31.333Z", "transcript": "agent-a76b2980af54c381d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1917", "rep": 1}
+{"id": "p39-Q7324959-L4", "model": "opus", "t0": "2026-11-27T09:23:20.918Z", "transcript": "agent-addb40f02ec8e284c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1917", "rep": 1}
+{"id": "p39-Q7328425-L1", "model": "opus", "t0": "2026-11-27T09:16:26.032Z", "transcript": "agent-adcd5feaa681648cf.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q7328425-L4", "model": "opus", "t0": "2026-11-27T09:16:47.620Z", "transcript": "agent-ac12089092cbf2d56.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q73485802-L1", "model": "opus", "t0": "2026-11-27T09:25:47.692Z", "transcript": "agent-a81702e27f39011f1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1954", "rep": 1}
+{"id": "p39-Q73485802-L4", "model": "opus", "t0": "2026-11-27T09:15:11.556Z", "transcript": "agent-ae27ddcb9936774cf.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1954", "rep": 1}
+{"id": "p39-Q7349311-L1", "model": "opus", "t0": "2026-11-27T12:55:34.968Z", "transcript": "agent-a5575436dc61f3f54.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q7349311-L4", "model": "opus", "t0": "2026-11-27T09:32:02.668Z", "transcript": "agent-a22fbe43d2655f467.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q7364971-L1", "model": "opus", "t0": "2026-11-27T09:16:52.775Z", "transcript": "agent-ae85fd9801b083cbe.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1939", "rep": 1}
+{"id": "p39-Q7364971-L4", "model": "opus", "t0": "2026-11-27T09:16:22.345Z", "transcript": "agent-a2cdba67dca0edbf6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q75278824-L1", "model": "opus", "t0": "2026-11-27T09:18:23.586Z", "transcript": "agent-ac485488841cbea4b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q75278824-L4", "model": "opus", "t0": "2026-11-27T12:54:46.723Z", "transcript": "agent-aad219a67951c29a5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q75337822-L1", "model": "opus", "t0": "2026-11-27T09:16:47.583Z", "transcript": "agent-ae76dab92e116eda4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q75337822-L4", "model": "opus", "t0": "2026-11-27T09:36:48.040Z", "transcript": "agent-ab4d46b8c2bbf2ce0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q75351755-L1", "model": "opus", "t0": "2026-11-27T09:29:28.382Z", "transcript": "agent-a39bff99599e1c1f6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q75351755-L4", "model": "opus", "t0": "2026-11-27T09:29:28.365Z", "transcript": "agent-a2ec0ac088c8bc32b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s", "rep": 1}
+{"id": "p39-Q75586144-L1", "model": "opus", "t0": "2026-11-27T09:24:09.123Z", "transcript": "agent-ad4eb7ea1824eded1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1790s", "rep": 1}
+{"id": "p39-Q75586144-L4", "model": "opus", "t0": "2026-11-27T09:17:56.176Z", "transcript": "agent-acc96b415a1d37123.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1790s", "rep": 1}
+{"id": "p39-Q75637969-L1", "model": "opus", "t0": "2026-11-27T09:16:03.022Z", "transcript": "agent-ae8643e5bde364152.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q75637969-L4", "model": "opus", "t0": "2026-11-27T12:53:32.753Z", "transcript": "agent-a8afaa15492c516f6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q75883376-L1", "model": "opus", "t0": "2026-11-27T12:52:16.596Z", "transcript": "agent-a89895cde4e0b23a9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1876", "rep": 1}
+{"id": "p39-Q75883376-L4", "model": "opus", "t0": "2026-11-27T12:55:13.803Z", "transcript": "agent-a3df3f9ac688770e2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q76106151-L1", "model": "opus", "t0": "2026-11-27T09:36:26.215Z", "transcript": "agent-a0fd625ff27fea6cf.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q76106151-L4", "model": "opus", "t0": "2026-11-27T09:21:37.729Z", "transcript": "agent-a10ae8ee0dfa92942.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q76111560-L1", "model": "opus", "t0": "2026-11-27T09:21:37.713Z", "transcript": "agent-a723d5d52d179d4f3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q76111560-L4", "model": "opus", "t0": "2026-11-27T09:33:04.645Z", "transcript": "agent-ad3c667bac1311cfc.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q76113363-L1", "model": "opus", "t0": "2026-11-27T09:25:48.466Z", "transcript": "agent-a14afa3ca818b2ead.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1778", "rep": 1}
+{"id": "p39-Q76113363-L4", "model": "opus", "t0": "2026-11-27T09:33:52.218Z", "transcript": "agent-a0fae840ddc980222.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1778", "rep": 1}
+{"id": "p39-Q7611963-L1", "model": "opus", "t0": "2026-11-27T09:17:56.154Z", "transcript": "agent-af8da2df040f7dc9c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1922", "rep": 1}
+{"id": "p39-Q7611963-L4", "model": "opus", "t0": "2026-11-27T12:53:30.419Z", "transcript": "agent-a1fe0f495d3e54f4c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q76182185-L1", "model": "opus", "t0": "2026-11-27T09:25:31.712Z", "transcript": "agent-a785f12661d34d229.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q76182185-L4", "model": "opus", "t0": "2026-11-27T09:29:00.859Z", "transcript": "agent-a195e51cb7752a747.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q76252516-L1", "model": "opus", "t0": "2026-11-27T12:52:40.489Z", "transcript": "agent-a95825e61c8e16f0f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800", "rep": 1}
+{"id": "p39-Q76252516-L4", "model": "opus", "t0": "2026-11-27T09:24:58.446Z", "transcript": "agent-adb3509491bea38d2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q76283310-L1", "model": "opus", "t0": "2026-11-27T09:22:04.653Z", "transcript": "agent-a92b5022084b6f25b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q76283310-L4", "model": "opus", "t0": "2026-11-27T09:32:49.514Z", "transcript": "agent-a7fc1736399c568f6.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q76332193-L1", "model": "opus", "t0": "2026-11-27T09:30:07.243Z", "transcript": "agent-aaf9e04b4687d4b50.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1963", "rep": 1}
+{"id": "p39-Q76332193-L4", "model": "opus", "t0": "2026-11-27T09:29:25.034Z", "transcript": "agent-ac3a9bcd1f5aa7bcd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1963", "rep": 1}
+{"id": "p39-Q7636622-L1", "model": "opus", "t0": "2026-11-27T09:29:05.873Z", "transcript": "agent-aeefcfa930cf71c97.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1977", "rep": 1}
+{"id": "p39-Q7636622-L4", "model": "opus", "t0": "2026-11-27T12:53:55.874Z", "transcript": "agent-a3988a37fbfe8ec7e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1977", "rep": 1}
+{"id": "p39-Q76510388-L1", "model": "opus", "t0": "2026-11-27T09:31:17.713Z", "transcript": "agent-a9833278c0af51b88.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q76510388-L4", "model": "opus", "t0": "2026-11-27T12:55:38.993Z", "transcript": "agent-aa6baec080fc66183.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q79468847-L1", "model": "opus", "t0": "2026-11-27T09:32:36.992Z", "transcript": "agent-aa0324f35a6e2bdf7.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1867", "rep": 1}
+{"id": "p39-Q79468847-L4", "model": "opus", "t0": "2026-11-27T09:17:35.322Z", "transcript": "agent-a805fa3007d24c817.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q8011062-L1", "model": "opus", "t0": "2026-11-27T09:15:59.531Z", "transcript": "agent-ab5546913148a4240.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1913", "rep": 1}
+{"id": "p39-Q8011062-L4", "model": "opus", "t0": "2026-11-27T09:36:26.247Z", "transcript": "agent-aae10c3128344654d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1913", "rep": 1}
+{"id": "p39-Q8062434-L1", "model": "opus", "t0": "2026-11-27T09:32:10.335Z", "transcript": "agent-a4d029c0d6abe323e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1893", "rep": 1}
+{"id": "p39-Q8062434-L4", "model": "opus", "t0": "2026-11-27T09:33:52.193Z", "transcript": "agent-a7e87fe19de4b9b52.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1893", "rep": 1}
+{"id": "p39-Q81301035-L1", "model": "opus", "t0": "2026-11-27T09:25:24.004Z", "transcript": "agent-a4b8590a162774237.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1867", "rep": 1}
+{"id": "p39-Q81301035-L4", "model": "opus", "t0": "2026-11-27T09:24:39.240Z", "transcript": "agent-ac2acf80244930108.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1867", "rep": 1}
+{"id": "p39-Q85220239-L1", "model": "opus", "t0": "2026-11-27T09:33:52.176Z", "transcript": "agent-a74244c0c2bb62400.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1942", "rep": 1}
+{"id": "p39-Q85220239-L4", "model": "opus", "t0": "2026-11-27T09:31:00.107Z", "transcript": "agent-a4b6eb9582892b0cd.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q85808013-L1", "model": "opus", "t0": "2026-11-27T12:52:16.618Z", "transcript": "agent-a493d60f03a60909a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q85808013-L4", "model": "opus", "t0": "2026-11-27T09:23:20.857Z", "transcript": "agent-a628dbb3f7ba7913e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1830s", "rep": 1}
+{"id": "p39-Q86083479-L1", "model": "opus", "t0": "2026-11-27T09:29:47.918Z", "transcript": "agent-a442c66172188431c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1959", "rep": 1}
+{"id": "p39-Q86083479-L4", "model": "opus", "t0": "2026-11-27T12:53:56.118Z", "transcript": "agent-a12ec4c5a1b0de027.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1959", "rep": 1}
+{"id": "p39-Q88583574-L1", "model": "opus", "t0": "2026-11-27T09:15:59.498Z", "transcript": "agent-a3261363f1f0dc60d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1953", "rep": 1}
+{"id": "p39-Q88583574-L4", "model": "opus", "t0": "2026-11-27T09:33:04.608Z", "transcript": "agent-a531ddf9098fe5826.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1953", "rep": 1}
+{"id": "p39-Q90257415-L1", "model": "opus", "t0": "2026-11-27T09:33:04.677Z", "transcript": "agent-a993d0c91417d877f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1874", "rep": 1}
+{"id": "p39-Q90257415-L4", "model": "opus", "t0": "2026-11-27T09:24:08.812Z", "transcript": "agent-ac359701f742d83d9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q92146912-L1", "model": "opus", "t0": "2026-11-27T09:30:56.069Z", "transcript": "agent-a49f14f8c01861695.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1960", "rep": 1}
+{"id": "p39-Q92146912-L4", "model": "opus", "t0": "2026-11-27T09:32:49.544Z", "transcript": "agent-a8be82ec3dee7880f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1960", "rep": 1}
+{"id": "p39-Q93523102-L1", "model": "opus", "t0": "2026-11-27T09:32:25.951Z", "transcript": "agent-a03a8873411dc852a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q93523102-L4", "model": "opus", "t0": "2026-11-27T09:32:10.371Z", "transcript": "agent-a4b4e2c66c68ab425.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1810s", "rep": 1}
+{"id": "p39-Q94520707-L1", "model": "opus", "t0": "2026-11-27T09:21:41.731Z", "transcript": "agent-a019c0317596de61a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q94520707-L4", "model": "opus", "t0": "2026-11-27T09:24:35.122Z", "transcript": "agent-a29bd9bdc155e4f95.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1890s", "rep": 1}
+{"id": "p39-Q94834124-L1", "model": "opus", "t0": "2026-11-27T09:31:43.555Z", "transcript": "agent-a77080167858629df.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1848", "rep": 1}
+{"id": "p39-Q94834124-L4", "model": "opus", "t0": "2026-11-27T09:18:50.887Z", "transcript": "agent-ad1d9ee888d905b7f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q94879432-L1", "model": "opus", "t0": "2026-11-27T09:17:39.798Z", "transcript": "agent-aab77e447b8cc01f1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q94879432-L4", "model": "opus", "t0": "2026-11-27T09:25:48.365Z", "transcript": "agent-aa98caf9c4b5d164e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q94893297-L1", "model": "opus", "t0": "2026-11-27T09:22:28.933Z", "transcript": "agent-a8f36a06d95bd6952.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q94893297-L4", "model": "opus", "t0": "2026-11-27T09:32:25.933Z", "transcript": "agent-ad8796653f9a9ac5b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820s", "rep": 1}
+{"id": "p39-Q94992245-L1", "model": "opus", "t0": "2026-11-27T09:30:24.833Z", "transcript": "agent-a97eb6a58565d7bca.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q94992245-L4", "model": "opus", "t0": "2026-11-27T09:33:55.259Z", "transcript": "agent-ace751fc80f58bf25.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1700s century", "rep": 1}
+{"id": "p39-Q95099014-L1", "model": "opus", "t0": "2026-11-27T09:33:29.299Z", "transcript": "agent-a1cb912cbeacbe31c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q95099014-L4", "model": "opus", "t0": "2026-11-27T09:30:00.133Z", "transcript": "agent-a75338f2863d31635.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q95102543-L1", "model": "opus", "t0": "2026-11-27T09:22:04.609Z", "transcript": "agent-a656abbfbeba944a1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1863", "rep": 1}
+{"id": "p39-Q95102543-L4", "model": "opus", "t0": "2026-11-27T12:55:38.961Z", "transcript": "agent-af5d74e6f4d3bc170.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q95141295-L1", "model": "opus", "t0": "2026-11-27T09:17:16.687Z", "transcript": "agent-a7de23c368bbf2028.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q95141295-L4", "model": "opus", "t0": "2026-11-27T09:32:25.988Z", "transcript": "agent-a4ec79abd48059777.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1840s", "rep": 1}
+{"id": "p39-Q95145480-L1", "model": "opus", "t0": "2026-11-27T09:33:38.603Z", "transcript": "agent-aabcef131677fef07.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1929", "rep": 1}
+{"id": "p39-Q95145480-L4", "model": "opus", "t0": "2026-11-27T09:21:41.077Z", "transcript": "agent-aec4eeee7864c0813.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q95149599-L1", "model": "opus", "t0": "2026-11-27T09:22:28.893Z", "transcript": "agent-ab9a8bada9f4d9fad.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q95149599-L4", "model": "opus", "t0": "2026-11-27T09:19:10.684Z", "transcript": "agent-a648775ec9af65685.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q95153043-L1", "model": "opus", "t0": "2026-11-27T09:25:48.444Z", "transcript": "agent-a62a8a2f2a8d5a6a5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q95153043-L4", "model": "opus", "t0": "2026-11-27T09:30:07.231Z", "transcript": "agent-a225edc08a6d90546.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q95156344-L1", "model": "opus", "t0": "2026-11-27T09:23:21.784Z", "transcript": "agent-a1c760c013bf3c34a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1901", "rep": 1}
+{"id": "p39-Q95156344-L4", "model": "opus", "t0": "2026-11-27T09:33:04.664Z", "transcript": "agent-ab1b5d209fac24adf.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q95157383-L1", "model": "opus", "t0": "2026-11-27T09:26:28.897Z", "transcript": "agent-a1fe3bb193761e13c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q95157383-L4", "model": "opus", "t0": "2026-11-27T09:22:31.540Z", "transcript": "agent-a90b03e3399ce37b1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q95165450-L1", "model": "opus", "t0": "2026-11-27T09:25:47.673Z", "transcript": "agent-ab4fb764aead55b8e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1862", "rep": 1}
+{"id": "p39-Q95165450-L4", "model": "opus", "t0": "2026-11-27T12:55:34.955Z", "transcript": "agent-a598410e94a901704.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q95169094-L1", "model": "opus", "t0": "2026-11-27T09:25:00.527Z", "transcript": "agent-a4064a307ab0c54f3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1906", "rep": 1}
+{"id": "p39-Q95169094-L4", "model": "opus", "t0": "2026-11-27T09:15:36.075Z", "transcript": "agent-adab5431fe2817257.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q95171400-L1", "model": "opus", "t0": "2026-11-27T09:33:12.618Z", "transcript": "agent-aaa0ac7cfe51d7094.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q95171400-L4", "model": "opus", "t0": "2026-11-27T09:15:35.111Z", "transcript": "agent-acfdf997592f44777.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q95174496-L1", "model": "opus", "t0": "2026-11-27T09:33:38.619Z", "transcript": "agent-a7b35dfd2de0c77d3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1921", "rep": 1}
+{"id": "p39-Q95174496-L4", "model": "opus", "t0": "2026-11-27T09:17:09.994Z", "transcript": "agent-a5d114192008ef64a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q95174663-L1", "model": "opus", "t0": "2026-11-27T09:31:40.806Z", "transcript": "agent-aecec2527b607a453.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820", "rep": 1}
+{"id": "p39-Q95174663-L4", "model": "opus", "t0": "2026-11-27T09:31:15.248Z", "transcript": "agent-a625c232a1f77a594.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q95175554-L1", "model": "opus", "t0": "2026-11-27T09:32:10.304Z", "transcript": "agent-abc3f8ece6599f36b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q95175554-L4", "model": "opus", "t0": "2026-11-27T09:18:00.409Z", "transcript": "agent-ad61b46efe3ec8b38.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q95175756-L1", "model": "opus", "t0": "2026-11-27T09:18:30.501Z", "transcript": "agent-a994343859e32b32d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1914", "rep": 1}
+{"id": "p39-Q95175756-L4", "model": "opus", "t0": "2026-11-27T09:32:10.355Z", "transcript": "agent-a2f100c4304cc41a9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1914", "rep": 1}
+{"id": "p39-Q95182905-L1", "model": "opus", "t0": "2026-11-27T09:26:20.322Z", "transcript": "agent-adfd61cf0b4d6161d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q95182905-L4", "model": "opus", "t0": "2026-11-27T09:18:30.514Z", "transcript": "agent-a4d2e81d0061a5848.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850s", "rep": 1}
+{"id": "p39-Q95187421-L1", "model": "opus", "t0": "2026-11-27T09:17:39.843Z", "transcript": "agent-a9edfaaab5a3f42b1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1940", "rep": 1}
+{"id": "p39-Q95187421-L4", "model": "opus", "t0": "2026-11-27T09:24:35.144Z", "transcript": "agent-aaa42bf30d10e0c2a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q95214587-L1", "model": "opus", "t0": "2026-11-27T09:24:09.569Z", "transcript": "agent-aab752da24647cbb1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1864", "rep": 1}
+{"id": "p39-Q95214587-L4", "model": "opus", "t0": "2026-11-27T09:22:03.252Z", "transcript": "agent-a1f86e1afdf8b5cd8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1864", "rep": 1}
+{"id": "p39-Q95233901-L1", "model": "opus", "t0": "2026-11-27T09:19:17.070Z", "transcript": "agent-a1747a3297158a2a9.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1931", "rep": 1}
+{"id": "p39-Q95233901-L4", "model": "opus", "t0": "2026-11-27T12:51:53.745Z", "transcript": "agent-a9a09cc9ecf7c7bf2.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q95246896-L1", "model": "opus", "t0": "2026-11-27T09:18:50.946Z", "transcript": "agent-a08afd411c23bbb3e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1940", "rep": 1}
+{"id": "p39-Q95246896-L4", "model": "opus", "t0": "2026-11-27T12:51:53.694Z", "transcript": "agent-ab2e9997c7ee1d6dc.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}
+{"id": "p39-Q95331454-L1", "model": "opus", "t0": "2026-11-27T09:15:09.739Z", "transcript": "agent-a80302a8e9a5f14c3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1946", "rep": 1}
+{"id": "p39-Q95331454-L4", "model": "opus", "t0": "2026-11-27T09:19:17.082Z", "transcript": "agent-ac9d4225d6c61dfb5.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1946", "rep": 1}
+{"id": "p39-Q95374957-L1", "model": "opus", "t0": "2026-11-27T09:33:38.641Z", "transcript": "agent-a0b52b9a787459e77.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q95374957-L4", "model": "opus", "t0": "2026-11-27T09:24:34.809Z", "transcript": "agent-a750703707c16260f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1870s", "rep": 1}
+{"id": "p39-Q95389794-L1", "model": "opus", "t0": "2026-11-27T09:33:52.245Z", "transcript": "agent-ade7630b6ebe99918.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q95389794-L4", "model": "opus", "t0": "2026-11-27T09:16:35.893Z", "transcript": "agent-a3d5ce6d7b8eb85ed.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q95391383-L1", "model": "opus", "t0": "2026-11-27T09:15:10.517Z", "transcript": "agent-addd3066da0331a77.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q95391383-L4", "model": "opus", "t0": "2026-11-27T12:54:20.601Z", "transcript": "agent-a91f5daf8e5426aa8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1860s", "rep": 1}
+{"id": "p39-Q95435662-L1", "model": "opus", "t0": "2026-11-27T09:23:18.326Z", "transcript": "agent-abdb8b40a668e558a.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q95435662-L4", "model": "opus", "t0": "2026-11-27T09:24:58.468Z", "transcript": "agent-a79f60b2eb7eddac1.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q95445304-L1", "model": "opus", "t0": "2026-11-27T12:52:41.089Z", "transcript": "agent-a31bfaca29ffab176.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1947", "rep": 1}
+{"id": "p39-Q95445304-L4", "model": "opus", "t0": "2026-11-27T09:15:11.467Z", "transcript": "agent-a7abd34f709217ddb.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q95470156-L1", "model": "opus", "t0": "2026-11-27T09:33:50.311Z", "transcript": "agent-a03556ede9c2cc166.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1948", "rep": 1}
+{"id": "p39-Q95470156-L4", "model": "opus", "t0": "2026-11-27T09:31:17.758Z", "transcript": "agent-abe6964906e08b1b8.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q95470532-L1", "model": "opus", "t0": "2026-11-27T09:17:02.806Z", "transcript": "agent-ac04a979bb05e77ef.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q95470532-L4", "model": "opus", "t0": "2026-11-27T09:32:02.628Z", "transcript": "agent-a2b1d033d7b7cd0f4.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1880s", "rep": 1}
+{"id": "p39-Q95473286-L1", "model": "opus", "t0": "2026-11-27T09:24:09.543Z", "transcript": "agent-a83b5c1b68d699e23.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1888", "rep": 1}
+{"id": "p39-Q95473286-L4", "model": "opus", "t0": "2026-11-27T12:53:30.445Z", "transcript": "agent-a3ae21e73de989182.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1888", "rep": 1}
+{"id": "p39-Q95894360-L1", "model": "opus", "t0": "2026-11-27T09:31:43.515Z", "transcript": "agent-a4e07aa50eaa9309b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1924", "rep": 1}
+{"id": "p39-Q95894360-L4", "model": "opus", "t0": "2026-11-27T09:14:45.933Z", "transcript": "agent-ad5a904abe59fc805.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q96999035-L1", "model": "opus", "t0": "2026-11-27T09:22:31.502Z", "transcript": "agent-a6536f48eb9169749.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1948", "rep": 1}
+{"id": "p39-Q96999035-L4", "model": "opus", "t0": "2026-11-27T09:36:48.087Z", "transcript": "agent-aa7982f801d77ce14.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q97065207-L1", "model": "opus", "t0": "2026-11-27T09:18:00.347Z", "transcript": "agent-aa63d59e97132033e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q97065207-L4", "model": "opus", "t0": "2026-11-27T09:18:23.618Z", "transcript": "agent-a798fe81aee20740c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1900s century", "rep": 1}
+{"id": "p39-Q97930223-L1", "model": "opus", "t0": "2026-11-27T09:21:41.578Z", "transcript": "agent-a6d7de991770efcb0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1971", "rep": 1}
+{"id": "p39-Q97930223-L4", "model": "opus", "t0": "2026-11-27T09:32:11.690Z", "transcript": "agent-a15fe49a58d29c737.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1971", "rep": 1}
+{"id": "p39-Q98824029-L1", "model": "opus", "t0": "2026-11-27T09:33:30.678Z", "transcript": "agent-afe5eaf603d46923e.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1859", "rep": 1}
+{"id": "p39-Q98824029-L4", "model": "opus", "t0": "2026-11-27T12:52:40.554Z", "transcript": "agent-ae936ff821c462602.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1859", "rep": 1}
+{"id": "p39-Q98907767-L1", "model": "opus", "t0": "2026-11-27T09:18:50.849Z", "transcript": "agent-a8e80b1aed33cd9f3.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1820", "rep": 1}
+{"id": "p39-Q98907767-L4", "model": "opus", "t0": "2026-11-27T09:30:31.417Z", "transcript": "agent-a0cac2eb4a08a3ab0.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s", "rep": 1}
+{"id": "p39-Q98961723-L1", "model": "opus", "t0": "2026-11-27T09:26:12.512Z", "transcript": "agent-a0f392458fcfd8c4f.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q98961723-L4", "model": "opus", "t0": "2026-11-27T12:53:09.350Z", "transcript": "agent-a0c8cf6419872d78b.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1800s century", "rep": 1}
+{"id": "p39-Q99229996-L1", "model": "opus", "t0": "2026-11-27T09:36:55.997Z", "transcript": "agent-a2bbd503a5061337d.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "1850", "rep": 1}
+{"id": "p39-Q99229996-L4", "model": "opus", "t0": "2026-11-27T09:16:35.930Z", "transcript": "agent-ac08bce87c9310e7c.jsonl", "tools": [], "audit_ok": true, "prob": null, "node": "ABSTAIN", "rep": 1}

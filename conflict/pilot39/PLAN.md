@@ -35,3 +35,23 @@ Written 2026-11-27 09:13 UTC, before any Pilot 39 response.
 - The 5-hour usage limit stopped the last two relay batches (g_09, g_10) at about 04:37 ET on 2026-11-27. The limit reset at 07:50 ET.
 - The remaining prompts were re-queued from `todo_resume_opus.json`, in the same clean channel.
 - No Pilot 39 response has been examined.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 682/682 clean transcripts. 0 unclean, 0 audit failures. Unparsed: 1 (excluded, as fixed above). Pairs analysed: 681 on 341 persons.
+
+| | λ = 1 | λ = 4 |
+|---|---|---|
+| A: Opus's actual answers (mean realised score) | 0.595 | 0.369 |
+| B: recalibrated stated beliefs (cross-fitted) | 0.689 | 0.553 |
+| C: stated beliefs, not recalibrated | 0.676 | 0.478 |
+| Hedge rate (decade / century / abstain): A vs B | 45.7% vs 19.1% | 70.9% vs 52.9% |
+| B − A [95% CI] | +0.095 [+0.033, +0.151] | +0.184 [+0.088, +0.289] |
+
+- **T1:** B − A = **+0.139 [+0.076, +0.206]** per question, one-sided p < .00025 (0 of 4,000 draws). **Supported.**
+- Descriptive: C − A = +0.095 [+0.043, +0.150] (p = .0005). Even Opus's *uncorrected* stated probabilities imply better answers than it gives.
+
+**Interpretation, using the rule fixed in advance.**
+- T1 supported: Opus's own granular answers leave score that a reader of its recalibrated beliefs would collect. The underconfidence has a downstream cost in the paper's task.
+- The cost comes from hedging: Opus answers a decade, a century or ABSTAIN far more often than its beliefs warrant.
+- Its decisions are also more cautious than its own words (C > A), matching the cautious decisions-vs-words offset seen elsewhere.
+- Truth here is the editors' accepted year: a proxy for the true year, and exact for what editors kept.

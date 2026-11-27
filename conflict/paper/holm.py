@@ -110,6 +110,7 @@ T = [  # (experiment, test, p, source)
  ("Pilot 37", "clean: Opus ideal > best heuristic, tool-free answers (P22 items)", 1.49e-08, "pilot37/analysis.json"),
  ("Pilot 38", "clean: Opus editor slope > 1, non-typo conflicts (171)", 0.00025, "pilot38/analysis.json"),
  ("Pilot 38", "clean: Opus editor slope > 1, non-typo, not known closed-book (139)", 0.00025, "pilot38/analysis.json"),
+ ("Pilot 39", "clean: recalibrated-belief answers beat Opus's own granular answers", 0.00025, "pilot39/analysis.json"),
  ("Pilot 20", "anonymized: Opus slope > 1", 0.00025, "pilot20/PLAN.md"),
  ("Pilot 20", "Opus hit rate: original vs anonymized", 0.8238, "pilot20/PLAN.md"),
  ("Pilot 20", "year swap memory index (Opus)", 0.04035, "pilot20/PLAN.md"),
