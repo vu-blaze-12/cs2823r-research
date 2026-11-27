@@ -22,3 +22,24 @@ Written 2026-11-27 08:07 UTC, before any Pilot 37 response.
 - **T1:** reported as is. If it is not supported (as in Pilot 22), the abstract keeps saying that Opus's primary test failed.
 
 `analyze.py` was dry-run only on simulated data.
+
+**Deviations (recorded before any analysis).**
+- After the 3 relay batches finished, 179/180 transcripts were kept. The missing prompt is p22-nam35-L1-think: its relay reported copying it with an extra blank line, so the byte-identity audit excludes that transcript.
+- It was re-queued once (`todo_q_00.json`) in the same clean channel. If it fails again, it is scored as missing (non-ideal in T1, absent from T2), as fixed above.
+- No Pilot 37 response has been examined.
+- Final relay: the re-queued prompt was kept. Collection closed at 180/180.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 180/180 clean transcripts. 0 unclean, 0 unparsed. Audit failures: 8, all Bash (Pilot 22, exposed: 30).
+
+| Test | Clean (this pilot) | Exposed (Pilot 22) | p (one-sided) | Holm (2) |
+|---|---|---|---|---|
+| **T1:** all 180, tool use = failure | **171/180** vs heuristic 146; 30 vs 5 | 149/180; 25 vs 22, p = .39 | 1.1e-5 | **supported** |
+| **T2:** tool-free only | **171/172** vs 142; 30 vs 1 | 149/150; 25 vs 1 | 1.5e-8 | **supported** |
+
+- By stratum (T1): corrections 53/60 (all 7 misses are tool-use transcripts), namesakes 59/60, reliability 59/60.
+
+**Interpretation, using the rule fixed in advance.**
+- T2 supported: "tool-free Opus is ideal" is clean-replicated.
+- T1 is also supported. In the clean channel Opus wrote code in only 8/180 transcripts, so it beats the best heuristic even when tool use counts as failure. Pilot 22's failed primary test does not recur.
+- The paper reports the clean result and keeps Pilot 22's failure on record.
