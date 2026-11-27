@@ -1,0 +1,1028 @@
+[
+ {
+  "qid": "Q102240773",
+  "accepted": 1925,
+  "deprecated": 1950,
+  "gap": 25
+ },
+ {
+  "qid": "Q104518933",
+  "accepted": 1903,
+  "deprecated": 1930,
+  "gap": 27
+ },
+ {
+  "qid": "Q106578066",
+  "accepted": 1904,
+  "deprecated": 1872,
+  "gap": 32
+ },
+ {
+  "qid": "Q107156712",
+  "accepted": 1927,
+  "deprecated": 1933,
+  "gap": 6
+ },
+ {
+  "qid": "Q107609286",
+  "accepted": 1935,
+  "deprecated": 1964,
+  "gap": 29
+ },
+ {
+  "qid": "Q108069888",
+  "accepted": 1922,
+  "deprecated": 1893,
+  "gap": 29
+ },
+ {
+  "qid": "Q108366811",
+  "accepted": 1956,
+  "deprecated": 1964,
+  "gap": 8
+ },
+ {
+  "qid": "Q108827715",
+  "accepted": 1927,
+  "deprecated": 1912,
+  "gap": 15
+ },
+ {
+  "qid": "Q109647080",
+  "accepted": 1963,
+  "deprecated": 1936,
+  "gap": 27
+ },
+ {
+  "qid": "Q109833214",
+  "accepted": 1938,
+  "deprecated": 1900,
+  "gap": 38
+ },
+ {
+  "qid": "Q110176360",
+  "accepted": 1912,
+  "deprecated": 1927,
+  "gap": 15
+ },
+ {
+  "qid": "Q110419802",
+  "accepted": 1908,
+  "deprecated": 1962,
+  "gap": 54
+ },
+ {
+  "qid": "Q110459",
+  "accepted": 1912,
+  "deprecated": 1938,
+  "gap": 26
+ },
+ {
+  "qid": "Q111131053",
+  "accepted": 1992,
+  "deprecated": 1970,
+  "gap": 22
+ },
+ {
+  "qid": "Q111473322",
+  "accepted": 1919,
+  "deprecated": 1950,
+  "gap": 31
+ },
+ {
+  "qid": "Q112343661",
+  "accepted": 1967,
+  "deprecated": 1970,
+  "gap": 3
+ },
+ {
+  "qid": "Q112375508",
+  "accepted": 1923,
+  "deprecated": 1935,
+  "gap": 12
+ },
+ {
+  "qid": "Q112388721",
+  "accepted": 1982,
+  "deprecated": 1974,
+  "gap": 8
+ },
+ {
+  "qid": "Q112397443",
+  "accepted": 1946,
+  "deprecated": 1959,
+  "gap": 13
+ },
+ {
+  "qid": "Q112446521",
+  "accepted": 1949,
+  "deprecated": 1951,
+  "gap": 2
+ },
+ {
+  "qid": "Q112523662",
+  "accepted": 1936,
+  "deprecated": 1940,
+  "gap": 4
+ },
+ {
+  "qid": "Q112553696",
+  "accepted": 1931,
+  "deprecated": 1955,
+  "gap": 24
+ },
+ {
+  "qid": "Q112558580",
+  "accepted": 1953,
+  "deprecated": 1984,
+  "gap": 31
+ },
+ {
+  "qid": "Q112970484",
+  "accepted": 1900,
+  "deprecated": 1871,
+  "gap": 29
+ },
+ {
+  "qid": "Q113812265",
+  "accepted": 1931,
+  "deprecated": 1947,
+  "gap": 16
+ },
+ {
+  "qid": "Q114593847",
+  "accepted": 1926,
+  "deprecated": 1904,
+  "gap": 22
+ },
+ {
+  "qid": "Q115492427",
+  "accepted": 1974,
+  "deprecated": 1995,
+  "gap": 21
+ },
+ {
+  "qid": "Q116450714",
+  "accepted": 1936,
+  "deprecated": 1942,
+  "gap": 6
+ },
+ {
+  "qid": "Q11725854",
+  "accepted": 1987,
+  "deprecated": 1990,
+  "gap": 3
+ },
+ {
+  "qid": "Q117477255",
+  "accepted": 1920,
+  "deprecated": 1941,
+  "gap": 21
+ },
+ {
+  "qid": "Q11770623",
+  "accepted": 1949,
+  "deprecated": 1958,
+  "gap": 9
+ },
+ {
+  "qid": "Q11961396",
+  "accepted": 1957,
+  "deprecated": 1991,
+  "gap": 34
+ },
+ {
+  "qid": "Q12025512",
+  "accepted": 1929,
+  "deprecated": 1932,
+  "gap": 3
+ },
+ {
+  "qid": "Q12035876",
+  "accepted": 1954,
+  "deprecated": 1945,
+  "gap": 9
+ },
+ {
+  "qid": "Q12043946",
+  "accepted": 1970,
+  "deprecated": 1969,
+  "gap": 1
+ },
+ {
+  "qid": "Q12403618",
+  "accepted": 1911,
+  "deprecated": 1909,
+  "gap": 2
+ },
+ {
+  "qid": "Q124412635",
+  "accepted": 1934,
+  "deprecated": 1947,
+  "gap": 13
+ },
+ {
+  "qid": "Q124683694",
+  "accepted": 1967,
+  "deprecated": 1976,
+  "gap": 9
+ },
+ {
+  "qid": "Q1253972",
+  "accepted": 1934,
+  "deprecated": 1969,
+  "gap": 35
+ },
+ {
+  "qid": "Q125870025",
+  "accepted": 1985,
+  "deprecated": 1966,
+  "gap": 19
+ },
+ {
+  "qid": "Q130271932",
+  "accepted": 1966,
+  "deprecated": 1985,
+  "gap": 19
+ },
+ {
+  "qid": "Q130813091",
+  "accepted": 1956,
+  "deprecated": 1970,
+  "gap": 14
+ },
+ {
+  "qid": "Q131928006",
+  "accepted": 1946,
+  "deprecated": 1972,
+  "gap": 26
+ },
+ {
+  "qid": "Q132188722",
+  "accepted": 1928,
+  "deprecated": 1930,
+  "gap": 2
+ },
+ {
+  "qid": "Q132948265",
+  "accepted": 1965,
+  "deprecated": 1932,
+  "gap": 33
+ },
+ {
+  "qid": "Q133371428",
+  "accepted": 1944,
+  "deprecated": 1952,
+  "gap": 8
+ },
+ {
+  "qid": "Q133574280",
+  "accepted": 1919,
+  "deprecated": 1901,
+  "gap": 18
+ },
+ {
+  "qid": "Q133703971",
+  "accepted": 1944,
+  "deprecated": 1931,
+  "gap": 13
+ },
+ {
+  "qid": "Q134693179",
+  "accepted": 1917,
+  "deprecated": 1969,
+  "gap": 52
+ },
+ {
+  "qid": "Q1351812",
+  "accepted": 1919,
+  "deprecated": 1923,
+  "gap": 4
+ },
+ {
+  "qid": "Q137383923",
+  "accepted": 1918,
+  "deprecated": 1922,
+  "gap": 4
+ },
+ {
+  "qid": "Q138787757",
+  "accepted": 1918,
+  "deprecated": 1926,
+  "gap": 8
+ },
+ {
+  "qid": "Q139780221",
+  "accepted": 1978,
+  "deprecated": 1966,
+  "gap": 12
+ },
+ {
+  "qid": "Q140274759",
+  "accepted": 1922,
+  "deprecated": 1915,
+  "gap": 7
+ },
+ {
+  "qid": "Q141210570",
+  "accepted": 1979,
+  "deprecated": 1980,
+  "gap": 1
+ },
+ {
+  "qid": "Q141667099",
+  "accepted": 1975,
+  "deprecated": 1984,
+  "gap": 9
+ },
+ {
+  "qid": "Q15477158",
+  "accepted": 1945,
+  "deprecated": 1954,
+  "gap": 9
+ },
+ {
+  "qid": "Q15875983",
+  "accepted": 1959,
+  "deprecated": 1960,
+  "gap": 1
+ },
+ {
+  "qid": "Q15994538",
+  "accepted": 1903,
+  "deprecated": 1920,
+  "gap": 17
+ },
+ {
+  "qid": "Q16012745",
+  "accepted": 1910,
+  "deprecated": 1933,
+  "gap": 23
+ },
+ {
+  "qid": "Q16145700",
+  "accepted": 1947,
+  "deprecated": 1950,
+  "gap": 3
+ },
+ {
+  "qid": "Q16730265",
+  "accepted": 1940,
+  "deprecated": 1952,
+  "gap": 12
+ },
+ {
+  "qid": "Q18222042",
+  "accepted": 1932,
+  "deprecated": 1959,
+  "gap": 27
+ },
+ {
+  "qid": "Q18249442",
+  "accepted": 1904,
+  "deprecated": 1862,
+  "gap": 42
+ },
+ {
+  "qid": "Q18413612",
+  "accepted": 1982,
+  "deprecated": 1973,
+  "gap": 9
+ },
+ {
+  "qid": "Q18810994",
+  "accepted": 1913,
+  "deprecated": 1902,
+  "gap": 11
+ },
+ {
+  "qid": "Q1896530",
+  "accepted": 1901,
+  "deprecated": 1923,
+  "gap": 22
+ },
+ {
+  "qid": "Q20436130",
+  "accepted": 1941,
+  "deprecated": 1928,
+  "gap": 13
+ },
+ {
+  "qid": "Q21063215",
+  "accepted": 1967,
+  "deprecated": 1908,
+  "gap": 59
+ },
+ {
+  "qid": "Q21198388",
+  "accepted": 1990,
+  "deprecated": 1989,
+  "gap": 1
+ },
+ {
+  "qid": "Q21289459",
+  "accepted": 1947,
+  "deprecated": 1935,
+  "gap": 12
+ },
+ {
+  "qid": "Q21293102",
+  "accepted": 1929,
+  "deprecated": 1930,
+  "gap": 1
+ },
+ {
+  "qid": "Q21518081",
+  "accepted": 1965,
+  "deprecated": 1949,
+  "gap": 16
+ },
+ {
+  "qid": "Q21717741",
+  "accepted": 1902,
+  "deprecated": 1920,
+  "gap": 18
+ },
+ {
+  "qid": "Q22003266",
+  "accepted": 1906,
+  "deprecated": 1914,
+  "gap": 8
+ },
+ {
+  "qid": "Q22005680",
+  "accepted": 1967,
+  "deprecated": 1900,
+  "gap": 67
+ },
+ {
+  "qid": "Q25484273",
+  "accepted": 1923,
+  "deprecated": 1932,
+  "gap": 9
+ },
+ {
+  "qid": "Q27580062",
+  "accepted": 1971,
+  "deprecated": 1968,
+  "gap": 3
+ },
+ {
+  "qid": "Q28033742",
+  "accepted": 1926,
+  "deprecated": 1930,
+  "gap": 4
+ },
+ {
+  "qid": "Q2853748",
+  "accepted": 1978,
+  "deprecated": 1982,
+  "gap": 4
+ },
+ {
+  "qid": "Q2884027",
+  "accepted": 1938,
+  "deprecated": 1942,
+  "gap": 4
+ },
+ {
+  "qid": "Q29349685",
+  "accepted": 1951,
+  "deprecated": 1945,
+  "gap": 6
+ },
+ {
+  "qid": "Q29877271",
+  "accepted": 1907,
+  "deprecated": 1889,
+  "gap": 18
+ },
+ {
+  "qid": "Q30077568",
+  "accepted": 1949,
+  "deprecated": 1962,
+  "gap": 13
+ },
+ {
+  "qid": "Q30114602",
+  "accepted": 1952,
+  "deprecated": 1973,
+  "gap": 21
+ },
+ {
+  "qid": "Q30321622",
+  "accepted": 1939,
+  "deprecated": 1948,
+  "gap": 9
+ },
+ {
+  "qid": "Q3063626",
+  "accepted": 1958,
+  "deprecated": 1961,
+  "gap": 3
+ },
+ {
+  "qid": "Q30727873",
+  "accepted": 1948,
+  "deprecated": 1930,
+  "gap": 18
+ },
+ {
+  "qid": "Q3156513",
+  "accepted": 1906,
+  "deprecated": 1892,
+  "gap": 14
+ },
+ {
+  "qid": "Q3288067",
+  "accepted": 1955,
+  "deprecated": 1936,
+  "gap": 19
+ },
+ {
+  "qid": "Q3318971",
+  "accepted": 1979,
+  "deprecated": 1980,
+  "gap": 1
+ },
+ {
+  "qid": "Q3586234",
+  "accepted": 1985,
+  "deprecated": 1978,
+  "gap": 7
+ },
+ {
+  "qid": "Q36578883",
+  "accepted": 1928,
+  "deprecated": 1930,
+  "gap": 2
+ },
+ {
+  "qid": "Q3701325",
+  "accepted": 1949,
+  "deprecated": 1960,
+  "gap": 11
+ },
+ {
+  "qid": "Q39378109",
+  "accepted": 1901,
+  "deprecated": 1830,
+  "gap": 71
+ },
+ {
+  "qid": "Q4020216",
+  "accepted": 1956,
+  "deprecated": 1991,
+  "gap": 35
+ },
+ {
+  "qid": "Q4253720",
+  "accepted": 1947,
+  "deprecated": 1955,
+  "gap": 8
+ },
+ {
+  "qid": "Q44531939",
+  "accepted": 1944,
+  "deprecated": 1935,
+  "gap": 9
+ },
+ {
+  "qid": "Q47007978",
+  "accepted": 1955,
+  "deprecated": 1946,
+  "gap": 9
+ },
+ {
+  "qid": "Q47068260",
+  "accepted": 1981,
+  "deprecated": 1979,
+  "gap": 2
+ },
+ {
+  "qid": "Q47156098",
+  "accepted": 1957,
+  "deprecated": 1960,
+  "gap": 3
+ },
+ {
+  "qid": "Q4964012",
+  "accepted": 1957,
+  "deprecated": 1972,
+  "gap": 15
+ },
+ {
+  "qid": "Q50398726",
+  "accepted": 1929,
+  "deprecated": 1998,
+  "gap": 69
+ },
+ {
+  "qid": "Q50772465",
+  "accepted": 1920,
+  "deprecated": 1931,
+  "gap": 11
+ },
+ {
+  "qid": "Q5085959",
+  "accepted": 1962,
+  "deprecated": 1900,
+  "gap": 62
+ },
+ {
+  "qid": "Q5132867",
+  "accepted": 1908,
+  "deprecated": 1896,
+  "gap": 12
+ },
+ {
+  "qid": "Q51548467",
+  "accepted": 1900,
+  "deprecated": 1899,
+  "gap": 1
+ },
+ {
+  "qid": "Q51563445",
+  "accepted": 1902,
+  "deprecated": 1920,
+  "gap": 18
+ },
+ {
+  "qid": "Q5248303",
+  "accepted": 1973,
+  "deprecated": 1900,
+  "gap": 73
+ },
+ {
+  "qid": "Q5441680",
+  "accepted": 1945,
+  "deprecated": 1900,
+  "gap": 45
+ },
+ {
+  "qid": "Q5461049",
+  "accepted": 1918,
+  "deprecated": 1931,
+  "gap": 13
+ },
+ {
+  "qid": "Q55286370",
+  "accepted": 1918,
+  "deprecated": 1921,
+  "gap": 3
+ },
+ {
+  "qid": "Q55401475",
+  "accepted": 1933,
+  "deprecated": 1928,
+  "gap": 5
+ },
+ {
+  "qid": "Q5541144",
+  "accepted": 1986,
+  "deprecated": 1993,
+  "gap": 7
+ },
+ {
+  "qid": "Q5544380",
+  "accepted": 1952,
+  "deprecated": 1900,
+  "gap": 52
+ },
+ {
+  "qid": "Q55998366",
+  "accepted": 1950,
+  "deprecated": 1948,
+  "gap": 2
+ },
+ {
+  "qid": "Q56000249",
+  "accepted": 1933,
+  "deprecated": 1921,
+  "gap": 12
+ },
+ {
+  "qid": "Q5622219",
+  "accepted": 1914,
+  "deprecated": 1937,
+  "gap": 23
+ },
+ {
+  "qid": "Q56755369",
+  "accepted": 1964,
+  "deprecated": 1987,
+  "gap": 23
+ },
+ {
+  "qid": "Q58154031",
+  "accepted": 1968,
+  "deprecated": 1950,
+  "gap": 18
+ },
+ {
+  "qid": "Q58779481",
+  "accepted": 1962,
+  "deprecated": 1950,
+  "gap": 12
+ },
+ {
+  "qid": "Q59628318",
+  "accepted": 1911,
+  "deprecated": 1861,
+  "gap": 50
+ },
+ {
+  "qid": "Q6009719",
+  "accepted": 1904,
+  "deprecated": 1911,
+  "gap": 7
+ },
+ {
+  "qid": "Q6067235",
+  "accepted": 1945,
+  "deprecated": 1960,
+  "gap": 15
+ },
+ {
+  "qid": "Q6127496",
+  "accepted": 1931,
+  "deprecated": 1942,
+  "gap": 11
+ },
+ {
+  "qid": "Q61823412",
+  "accepted": 1953,
+  "deprecated": 1968,
+  "gap": 15
+ },
+ {
+  "qid": "Q6182708",
+  "accepted": 1952,
+  "deprecated": 1900,
+  "gap": 52
+ },
+ {
+  "qid": "Q6321085",
+  "accepted": 1917,
+  "deprecated": 1926,
+  "gap": 9
+ },
+ {
+  "qid": "Q63220534",
+  "accepted": 1959,
+  "deprecated": 1936,
+  "gap": 23
+ },
+ {
+  "qid": "Q6466727",
+  "accepted": 1969,
+  "deprecated": 1977,
+  "gap": 8
+ },
+ {
+  "qid": "Q6469226",
+  "accepted": 1974,
+  "deprecated": 1947,
+  "gap": 27
+ },
+ {
+  "qid": "Q65571452",
+  "accepted": 1978,
+  "deprecated": 1944,
+  "gap": 34
+ },
+ {
+  "qid": "Q65595763",
+  "accepted": 1947,
+  "deprecated": 1974,
+  "gap": 27
+ },
+ {
+  "qid": "Q65597938",
+  "accepted": 1946,
+  "deprecated": 1974,
+  "gap": 28
+ },
+ {
+  "qid": "Q66133236",
+  "accepted": 1921,
+  "deprecated": 1913,
+  "gap": 8
+ },
+ {
+  "qid": "Q671591",
+  "accepted": 1934,
+  "deprecated": 1943,
+  "gap": 9
+ },
+ {
+  "qid": "Q67390363",
+  "accepted": 1953,
+  "deprecated": 1932,
+  "gap": 21
+ },
+ {
+  "qid": "Q67989912",
+  "accepted": 1981,
+  "deprecated": 1978,
+  "gap": 3
+ },
+ {
+  "qid": "Q68317581",
+  "accepted": 1944,
+  "deprecated": 1931,
+  "gap": 13
+ },
+ {
+  "qid": "Q6944341",
+  "accepted": 1936,
+  "deprecated": 1922,
+  "gap": 14
+ },
+ {
+  "qid": "Q7324959",
+  "accepted": 1917,
+  "deprecated": 1933,
+  "gap": 16
+ },
+ {
+  "qid": "Q73485802",
+  "accepted": 1954,
+  "deprecated": 1945,
+  "gap": 9
+ },
+ {
+  "qid": "Q7364971",
+  "accepted": 1939,
+  "deprecated": 1900,
+  "gap": 39
+ },
+ {
+  "qid": "Q75278824",
+  "accepted": 1944,
+  "deprecated": 1938,
+  "gap": 6
+ },
+ {
+  "qid": "Q75351755",
+  "accepted": 1944,
+  "deprecated": 1955,
+  "gap": 11
+ },
+ {
+  "qid": "Q76111560",
+  "accepted": 1909,
+  "deprecated": 1910,
+  "gap": 1
+ },
+ {
+  "qid": "Q7611963",
+  "accepted": 1917,
+  "deprecated": 1922,
+  "gap": 5
+ },
+ {
+  "qid": "Q76332193",
+  "accepted": 1963,
+  "deprecated": 1958,
+  "gap": 5
+ },
+ {
+  "qid": "Q7636622",
+  "accepted": 1985,
+  "deprecated": 1977,
+  "gap": 8
+ },
+ {
+  "qid": "Q76510388",
+  "accepted": 1930,
+  "deprecated": 1928,
+  "gap": 2
+ },
+ {
+  "qid": "Q8011062",
+  "accepted": 1913,
+  "deprecated": 1930,
+  "gap": 17
+ },
+ {
+  "qid": "Q85220239",
+  "accepted": 1942,
+  "deprecated": 1966,
+  "gap": 24
+ },
+ {
+  "qid": "Q86083479",
+  "accepted": 1959,
+  "deprecated": 1971,
+  "gap": 12
+ },
+ {
+  "qid": "Q88583574",
+  "accepted": 1953,
+  "deprecated": 1935,
+  "gap": 18
+ },
+ {
+  "qid": "Q92146912",
+  "accepted": 1960,
+  "deprecated": 1948,
+  "gap": 12
+ },
+ {
+  "qid": "Q95145480",
+  "accepted": 1929,
+  "deprecated": 1961,
+  "gap": 32
+ },
+ {
+  "qid": "Q95156344",
+  "accepted": 1901,
+  "deprecated": 1877,
+  "gap": 24
+ },
+ {
+  "qid": "Q95157383",
+  "accepted": 1975,
+  "deprecated": 1918,
+  "gap": 57
+ },
+ {
+  "qid": "Q95169094",
+  "accepted": 1906,
+  "deprecated": 1935,
+  "gap": 29
+ },
+ {
+  "qid": "Q95174496",
+  "accepted": 1921,
+  "deprecated": 1980,
+  "gap": 59
+ },
+ {
+  "qid": "Q95175756",
+  "accepted": 1914,
+  "deprecated": 1947,
+  "gap": 33
+ },
+ {
+  "qid": "Q95187421",
+  "accepted": 1940,
+  "deprecated": 1964,
+  "gap": 24
+ },
+ {
+  "qid": "Q95233901",
+  "accepted": 1931,
+  "deprecated": 1913,
+  "gap": 18
+ },
+ {
+  "qid": "Q95246896",
+  "accepted": 1940,
+  "deprecated": 1971,
+  "gap": 31
+ },
+ {
+  "qid": "Q95331454",
+  "accepted": 1946,
+  "deprecated": 1953,
+  "gap": 7
+ },
+ {
+  "qid": "Q95445304",
+  "accepted": 1947,
+  "deprecated": 1974,
+  "gap": 27
+ },
+ {
+  "qid": "Q95470156",
+  "accepted": 1948,
+  "deprecated": 1959,
+  "gap": 11
+ },
+ {
+  "qid": "Q95894360",
+  "accepted": 1924,
+  "deprecated": 1935,
+  "gap": 11
+ },
+ {
+  "qid": "Q96999035",
+  "accepted": 1948,
+  "deprecated": 1950,
+  "gap": 2
+ },
+ {
+  "qid": "Q97065207",
+  "accepted": 1909,
+  "deprecated": 1926,
+  "gap": 17
+ },
+ {
+  "qid": "Q97930223",
+  "accepted": 1971,
+  "deprecated": 1982,
+  "gap": 11
+ }
+]

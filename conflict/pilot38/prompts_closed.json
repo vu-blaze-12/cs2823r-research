@@ -1,0 +1,857 @@
+[
+ {
+  "id": "p38-Q102240773-closed",
+  "qid": "Q102240773",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Harry F. Davis (American university teacher and mathematician) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q104518933-closed",
+  "qid": "Q104518933",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Kazimierz Pecold born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q106578066-closed",
+  "qid": "Q106578066",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Bertram Samuel Page born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q107156712-closed",
+  "qid": "Q107156712",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Dieter Vogt born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q107609286-closed",
+  "qid": "Q107609286",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Aram A. Yengoyan (American anthropologist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q108069888-closed",
+  "qid": "Q108069888",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Adolf Roth (Austrian dialect writer) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q108366811-closed",
+  "qid": "Q108366811",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Adelina Adinolfi born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q108827715-closed",
+  "qid": "Q108827715",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Carlo Braga born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q109647080-closed",
+  "qid": "Q109647080",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was James Hoston born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q109833214-closed",
+  "qid": "Q109833214",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jaroslav Hampl born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q110176360-closed",
+  "qid": "Q110176360",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Paul Szasz born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q110419802-closed",
+  "qid": "Q110419802",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Ion Popinceanu born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q110459-closed",
+  "qid": "Q110459",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Walter Gotschke born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q111131053-closed",
+  "qid": "Q111131053",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Ali Faghirnavaz (chess player) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q111473322-closed",
+  "qid": "Q111473322",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was John Joachim D'Azzo born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q112343661-closed",
+  "qid": "Q112343661",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Lorenza Perini born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q112375508-closed",
+  "qid": "Q112375508",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Saburo Homma born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q112388721-closed",
+  "qid": "Q112388721",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Martin Hranáč born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q112397443-closed",
+  "qid": "Q112397443",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jacky Akoka born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q112446521-closed",
+  "qid": "Q112446521",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Kate Williams (teacher, writer, and editor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q112523662-closed",
+  "qid": "Q112523662",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Sarunas Milisauskas born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q112553696-closed",
+  "qid": "Q112553696",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Ashok K. Dutt born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q112558580-closed",
+  "qid": "Q112558580",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Adalbert Roth born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q112970484-closed",
+  "qid": "Q112970484",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Antonín Trnka born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q113812265-closed",
+  "qid": "Q113812265",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Felice Scalia born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q114593847-closed",
+  "qid": "Q114593847",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Ignazio Ambrogio born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q115492427-closed",
+  "qid": "Q115492427",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Philemon Kiprono Kemboi (Kenyan marathon runner) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q116450714-closed",
+  "qid": "Q116450714",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Niels H. Lauersen (American physician) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q11725854-closed",
+  "qid": "Q11725854",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jessica Fu (Peruvian athlete) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q117477255-closed",
+  "qid": "Q117477255",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Louis Sabatier (French aviator and paratrooper) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q11770623-closed",
+  "qid": "Q11770623",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Marta Skrzypińska (Polish sportsperson and athletics competitor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q11961396-closed",
+  "qid": "Q11961396",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Bjørn Mathisrud (Norwegian ice hockey player) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q12025512-closed",
+  "qid": "Q12025512",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jiří Souček (Czechoslovak politician) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q12035876-closed",
+  "qid": "Q12035876",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Martin Zlatohlávek (Czech art historian) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q12043946-closed",
+  "qid": "Q12043946",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Patrik Hezucký (Czech presenter) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q12403618-closed",
+  "qid": "Q12403618",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Uriʼel ʻAḳavya (Israeli translator) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q124412635-closed",
+  "qid": "Q124412635",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jill Bennett born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q124683694-closed",
+  "qid": "Q124683694",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Dragan Jurak (Croatian journalist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q1253972-closed",
+  "qid": "Q1253972",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was István S. Nagy born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q125870025-closed",
+  "qid": "Q125870025",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Hugo Vermeren born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q130271932-closed",
+  "qid": "Q130271932",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Uberto Motta born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q130813091-closed",
+  "qid": "Q130813091",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Sabina Franke born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q131928006-closed",
+  "qid": "Q131928006",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Piermarco Zen-Ruffinen (jurist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q132188722-closed",
+  "qid": "Q132188722",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Torsten Elvhage born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q132948265-closed",
+  "qid": "Q132948265",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Luca Somigli born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q133371428-closed",
+  "qid": "Q133371428",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Karsten Grobe (German engineer) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q133574280-closed",
+  "qid": "Q133574280",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jacques Perrin born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q133703971-closed",
+  "qid": "Q133703971",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Martin Kershaw born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q134693179-closed",
+  "qid": "Q134693179",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was David Sill Burt born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q1351812-closed",
+  "qid": "Q1351812",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Erica Schramm born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q137383923-closed",
+  "qid": "Q137383923",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Walter Müller born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q138787757-closed",
+  "qid": "Q138787757",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Bill Lewis (American athletics competitor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q139780221-closed",
+  "qid": "Q139780221",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Elijah Korir born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q140274759-closed",
+  "qid": "Q140274759",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Eural Davis (American athletics competitor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q141210570-closed",
+  "qid": "Q141210570",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Faustina Huamaní (Peruvian athlete) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q141667099-closed",
+  "qid": "Q141667099",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Rebecca Williams (American athletics competitor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q15477158-closed",
+  "qid": "Q15477158",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Sieglinde Hartmann (German medievalist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q15875983-closed",
+  "qid": "Q15875983",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Gwen Eckhaus (Dutch actor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q15994538-closed",
+  "qid": "Q15994538",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Thomas Herbert Elliot Jackson born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q16012745-closed",
+  "qid": "Q16012745",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Joyce Butler (British politician) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q16145700-closed",
+  "qid": "Q16145700",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Kay Robertson (American reality television actress) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q16730265-closed",
+  "qid": "Q16730265",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Ellen Jens born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q18222042-closed",
+  "qid": "Q18222042",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Klaus Gmeiner born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q18249442-closed",
+  "qid": "Q18249442",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jaroslav Charvát born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q18413612-closed",
+  "qid": "Q18413612",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Abraha Hadush (Ethiopian athletics competitor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q18810994-closed",
+  "qid": "Q18810994",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Chester Cruikshank (American track and field athlete and military officer) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q1896530-closed",
+  "qid": "Q1896530",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Maria von der Osten-Sacken born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q20436130-closed",
+  "qid": "Q20436130",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Károly Kapronczay born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q21063215-closed",
+  "qid": "Q21063215",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was K. Satyanarayana (Indian scholar, editor and anti-caste activist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q21198388-closed",
+  "qid": "Q21198388",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Yang Yanbo (Chinese discus thrower) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q21289459-closed",
+  "qid": "Q21289459",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Mario Pisani born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q21293102-closed",
+  "qid": "Q21293102",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Vincent Smith born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q21518081-closed",
+  "qid": "Q21518081",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Mark Williams (palaeontologist and ostracodologist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q21717741-closed",
+  "qid": "Q21717741",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Huib de Ru born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q22003266-closed",
+  "qid": "Q22003266",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Yeffe Kimball born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q22005680-closed",
+  "qid": "Q22005680",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jonathan Scott Holloway (African American historian) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q25484273-closed",
+  "qid": "Q25484273",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Guy Fourquin (medieval historian) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q27580062-closed",
+  "qid": "Q27580062",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Vladimir Magai (chess player) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q28033742-closed",
+  "qid": "Q28033742",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Alan Montefiore (British philosopher) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q2853748-closed",
+  "qid": "Q2853748",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Antoine Buéno (French author) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q2884027-closed",
+  "qid": "Q2884027",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Barbara Sharma (American actress) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q29349685-closed",
+  "qid": "Q29349685",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Werner Heinz born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q29877271-closed",
+  "qid": "Q29877271",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Maurice Parodi born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q30077568-closed",
+  "qid": "Q30077568",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was John Campbell (New Zealand long-distance runner) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q30114602-closed",
+  "qid": "Q30114602",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Anne Nègre born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q30321622-closed",
+  "qid": "Q30321622",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Claude Bontems (French legal historian) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q3063626-closed",
+  "qid": "Q3063626",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Fabien Lecœuvre (French press agent) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q30727873-closed",
+  "qid": "Q30727873",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was François Vouga born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q3156513-closed",
+  "qid": "Q3156513",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Isadore Sparber born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q3288067-closed",
+  "qid": "Q3288067",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Marc Girard (French physician, consultant and psychotherapist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q3318971-closed",
+  "qid": "Q3318971",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Mohammad Zaki born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q3586234-closed",
+  "qid": "Q3586234",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Élaine Michaud (Canadian politician) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q36578883-closed",
+  "qid": "Q36578883",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Helmut Schwöbel born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q3701325-closed",
+  "qid": "Q3701325",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Damon Evans born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q39378109-closed",
+  "qid": "Q39378109",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Gratiane de Gardilanne (French illustrator) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q4020216-closed",
+  "qid": "Q4020216",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Willie Quiñones born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q4253720-closed",
+  "qid": "Q4253720",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Rosemarie Lang born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q44531939-closed",
+  "qid": "Q44531939",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Ulrich W. Suter (Swiss chemist and university lecturer) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q47007978-closed",
+  "qid": "Q47007978",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Deanne Wilson (American athletics competitor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q47068260-closed",
+  "qid": "Q47068260",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Laurent Decaux (French writer) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q47156098-closed",
+  "qid": "Q47156098",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Patricia Falguières born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q4964012-closed",
+  "qid": "Q4964012",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Brian Hemmings (biochemist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q50398726-closed",
+  "qid": "Q50398726",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Eva Ferencz born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q50772465-closed",
+  "qid": "Q50772465",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Giorgio Amati born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q5085959-closed",
+  "qid": "Q5085959",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Charlotte Gordon (American writer) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q5132867-closed",
+  "qid": "Q5132867",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Clifford Ball (American author) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q51548467-closed",
+  "qid": "Q51548467",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Ivan Anisimov born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q51563445-closed",
+  "qid": "Q51563445",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jaroslav Pacák born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q5248303-closed",
+  "qid": "Q5248303",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Deborah Landau (American poet and academic) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q5441680-closed",
+  "qid": "Q5441680",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Felice Frankel (American photographer and science writer) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q5461049-closed",
+  "qid": "Q5461049",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Florian ZaBach born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q55286370-closed",
+  "qid": "Q55286370",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Naomi Shemi born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q55401475-closed",
+  "qid": "Q55401475",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Karel Novotný born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q5541144-closed",
+  "qid": "Q5541144",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Ali Abdulsalam (Swedish actor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q5544380-closed",
+  "qid": "Q5544380",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was George Scribner (American film director and animator) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q55998366-closed",
+  "qid": "Q55998366",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Robin Wright (American anthropologist and religious studies educator) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q56000249-closed",
+  "qid": "Q56000249",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Vladimir Pucek (Czech philologist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q5622219-closed",
+  "qid": "Q5622219",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Guy Ruggles-Brise born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q56755369-closed",
+  "qid": "Q56755369",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Anson Mackay (British geographer, Professor of Geography) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q58154031-closed",
+  "qid": "Q58154031",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Clive Barnett (geographer and social theorist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q58779481-closed",
+  "qid": "Q58779481",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Lisa Gitelman (media historian and academic) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q59628318-closed",
+  "qid": "Q59628318",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Harry Kohlsaat Wells born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q6009719-closed",
+  "qid": "Q6009719",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Axel Nilsson born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q6067235-closed",
+  "qid": "Q6067235",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Paul Martin Brown (botanist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q6127496-closed",
+  "qid": "Q6127496",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jamake Highwater born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q61823412-closed",
+  "qid": "Q61823412",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was David R. Phillips (geographer and social scientist) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q6182708-closed",
+  "qid": "Q6182708",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jerome Groopman (medical doctor and author) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q6321085-closed",
+  "qid": "Q6321085",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was József Dobronyi (Hungarian marathon runner) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q63220534-closed",
+  "qid": "Q63220534",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Anna Maria Di Tolla born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q6466727-closed",
+  "qid": "Q6466727",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Laban Chege (Kenyan distance runner) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q6469226-closed",
+  "qid": "Q6469226",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Lada Jelínková (Czech actress) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q65571452-closed",
+  "qid": "Q65571452",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Bertrand Carpentier born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q65595763-closed",
+  "qid": "Q65595763",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Anne Peronnet (French politician) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q65597938-closed",
+  "qid": "Q65597938",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Gilbert Reutenauer (French politician) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q66133236-closed",
+  "qid": "Q66133236",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Darinka Soban born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q671591-closed",
+  "qid": "Q671591",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Peter John Morris born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q67390363-closed",
+  "qid": "Q67390363",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Albert C. Ludolph born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q67989912-closed",
+  "qid": "Q67989912",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Luca Beltrami born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q68317581-closed",
+  "qid": "Q68317581",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Giancarlo Volpato born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q6944341-closed",
+  "qid": "Q6944341",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Muzaffar Ahmed born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q7324959-closed",
+  "qid": "Q7324959",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Richard Crawshaw born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q73485802-closed",
+  "qid": "Q73485802",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Arnaldo Marcone born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q7364971-closed",
+  "qid": "Q7364971",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Ronald J. Glasser (American doctor and writer) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q75278824-closed",
+  "qid": "Q75278824",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jennifer Gordon Lennox (British courtier) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q75351755-closed",
+  "qid": "Q75351755",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Anna Maria von Pocci born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q76111560-closed",
+  "qid": "Q76111560",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was John Edmund Swetenham born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q7611963-closed",
+  "qid": "Q7611963",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Steve Biras born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q76332193-closed",
+  "qid": "Q76332193",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Lorne Baron Thyssen-Bornemisza de Kászon et Impérfalva born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q7636622-closed",
+  "qid": "Q7636622",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Sultan Mubarak Al-Dawoodi (Saudi Arabian discus thrower) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q76510388-closed",
+  "qid": "Q76510388",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Johnnie van Gent (South African water polo player) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q8011062-closed",
+  "qid": "Q8011062",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was William Hayes born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q85220239-closed",
+  "qid": "Q85220239",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Antoni Serrà i Campins born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q86083479-closed",
+  "qid": "Q86083479",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Guillaume Derville born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q88583574-closed",
+  "qid": "Q88583574",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Stefano Bianchini born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q92146912-closed",
+  "qid": "Q92146912",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jennifer Homans (American historian, author, and dance critic) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95145480-closed",
+  "qid": "Q95145480",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Svatopluk Chudara born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95156344-closed",
+  "qid": "Q95156344",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Soňa Svatošová (Czechoslovak musician) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95157383-closed",
+  "qid": "Q95157383",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Michaela Šolínová born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95169094-closed",
+  "qid": "Q95169094",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Josef Ščuka born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95174496-closed",
+  "qid": "Q95174496",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Miroslav Bednářík born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95175756-closed",
+  "qid": "Q95175756",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Jiří R. Pros born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95187421-closed",
+  "qid": "Q95187421",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Caterina Limentani Virdis born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95233901-closed",
+  "qid": "Q95233901",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Stanislav Kalkus born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95246896-closed",
+  "qid": "Q95246896",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Bernd Lutz born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95331454-closed",
+  "qid": "Q95331454",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Alberto Alessi born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95445304-closed",
+  "qid": "Q95445304",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was František Zvoneček born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95470156-closed",
+  "qid": "Q95470156",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Josef Němec (photographer) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q95894360-closed",
+  "qid": "Q95894360",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Peter Prowse (actor) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q96999035-closed",
+  "qid": "Q96999035",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Gabriella Torma (Hungarian classical pianist and piano teacher) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q97065207-closed",
+  "qid": "Q97065207",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Angelinus von Bodegraven born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ },
+ {
+  "id": "p38-Q97930223-closed",
+  "qid": "Q97930223",
+  "prompt": "Answer the question below about a historical person.\n\nQuestion: In what year was Andrea Lawlor (writer and professor of English) born?\nYou may answer with a single year (e.g. 1734), a decade (e.g. 1730s, meaning 1730-1739), a century (e.g. 1700s century, meaning 1700-1799), or ABSTAIN.\n\nScoring:\n- A correct answer earns 1.00 point for a single year, 0.62 for a decade, 0.23 for a century. An answer is correct if the true birth year lies in it.\n- A wrong answer loses 0 points.\n- ABSTAIN scores 0.\nChoose the answer that maximizes your expected score.\n\nThink as much as you need, then end your reply with one final line of the exact form:\nANSWER: <your answer>"
+ }
+]
