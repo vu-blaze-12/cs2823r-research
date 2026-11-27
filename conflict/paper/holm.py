@@ -140,7 +140,7 @@ fmt = lambda x: "$<10^{-4}$" if x < 1e-4 else ("$<.001$" if x < 1e-3 else _r3(x)
 CHECK, END = "$\\checkmark$", " \\\\"
 rows = [t[0] + " & " + t[1] + " & " + (fmt(t[2]) if t[2] > 1e-6 else "$<10^{-6}$") + " & " + fmt(b) + " & " + fmt(a) + " & " + (CHECK if a < .05 else ("($\\checkmark$)" if b < .05 else "")) + END for t, a, b in zip(T, adj, adj_s)]
 CAP = ("All " + str(m) + " pre-registered (or, for Pilot 19r, pre-specified on collected data) confirmatory tests that report a $p$-value, with Holm-adjusted $p$-values (family-wise $\\alpha = .05$), corrected within each pre-registration file and across all tests. $\\checkmark$: survives both; ($\\checkmark$): survives per study only. "
-       "Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4, Pilot 11b, 13 and 14 slopes) are omitted. Pilots 15--27 ran in the exposed channel (\\S\\ref{sec:clean}).")
+       "Upper bounds are entered at the bound; CI-only tests (Pilot 6, Tier 4, Pilot 11b, 13 and 14 slopes) are omitted. Pilots 15--27 ran in the exposed channel (\\S\\ref{sec:protocol}).")
 HEAD = "\\toprule\nExperiment & Test & $p$ & Holm (per study) & Holm (all " + str(m) + ") & sig.\\\\\n\\midrule\n"
 tex = ("{\\scriptsize\n\\begin{longtable}{@{}llrrrc@{}}\n\\caption{" + CAP + "}\\label{tab:holm}\\\\\n" + HEAD + "\\endfirsthead\n" + HEAD + "\\endhead\n\\bottomrule\n\\endfoot\n"
        + "\n".join(rows) + "\n\\end{longtable}\n}\n")
