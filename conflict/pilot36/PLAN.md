@@ -52,3 +52,8 @@ The explanation we want to test: a real name that the model recognises carries e
   - **Fresh:** Opus 60, Sonnet 28; either model 60 of 230. **Kept: 170 persons (680 stage-2 prompts).**
   - **Pilot 16 set:** Opus 13, Sonnet 2; either model 13 of 135. **Unknown: 122** (the T2 subset).
 - The T2 subset is now fixed by `screen.json`. No Pilot 35 response has been re-examined by subset.
+
+**Interruption (recorded before any stage-2 analysis).**
+- The 5-hour usage limit stopped the last two relay batches (e_09, e_10) at about 23:05 ET on 2026-11-26 (reset at 02:50 ET).
+- The remaining prompts were re-queued from `todo_resume_editor_opus.json`, in the same clean channel.
+- No stage-2 response has been examined.
