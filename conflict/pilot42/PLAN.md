@@ -19,3 +19,21 @@ Written 2026-11-27 14:05 UTC, before any Pilot 42 response.
 - **T1 supported:** Sonnet's decisions hedge beyond its beliefs even with a matched target (a genuine words–decisions offset), consistent with its menu offset in Pilots 21 and 33.
 
 `analyze.py` was dry-run on simulated Pilot 42 answers. Its T2 code read Pilot 40's already-analysed data.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 262/262 clean transcripts. 0 unclean, 0 audit failures. Pairs analysed: 258 on 131 persons (4 unparsed). Matched to Pilot 40: 251.
+
+| | λ = 1 | λ = 4 |
+|---|---|---|
+| A: actual answers, editor target (this pilot) | 0.538 | 0.196 |
+| A, true-year target (Pilot 40, Sonnet) | 0.532 | 0.294 |
+| C: λ-optimal from stated editor beliefs | 0.577 | 0.464 |
+| Hedge rate of A | 25.2% | 74.0% |
+
+- **T1:** C − A = **+0.155 [+0.038, +0.285]**, p = .0022, Holm .0044. **Supported.**
+- **T2:** A(Pilot 42) − A(Pilot 40) = −0.039 [−0.147, +0.052], p = .78. **Not supported.**
+- Descriptive: B − A = +0.156 [+0.066, +0.254].
+
+**Interpretation, using the rule fixed in advance.**
+- Unlike Opus (Pilot 41), Sonnet's granular decisions fall short of its stated beliefs even with the target matched: a genuine words–decisions offset, consistent with its cautious menu offset (Pilots 21 and 33).
+- The change of target explains none of Sonnet's Pilot 40 gap.
