@@ -1,0 +1,71 @@
+{
+ "simulated": false,
+ "persons": 341,
+ "pairs": 682,
+ "excluded_pairs": 0,
+ "T1_stated_minus_actual": {
+  "n_pairs": 682,
+  "diff": 0.0109,
+  "ci95": [
+   -0.0368,
+   0.0624
+  ],
+  "p_one_sided": 0.3443
+ },
+ "T2_editor_target_minus_truth_target": {
+  "n_pairs": 681,
+  "diff": 0.0839,
+  "ci95": [
+   0.017,
+   0.1501
+  ],
+  "p_one_sided": 0.007
+ },
+ "holm": {
+  "T1": 0.3443,
+  "T2": 0.014
+ },
+ "desc": {
+  "1": {
+   "actual": 0.6502,
+   "stated": 0.6757,
+   "recalibrated": 0.6891,
+   "actual_p39": 0.5945,
+   "hedge_actual": 0.323,
+   "C_minus_A": {
+    "n_pairs": 341,
+    "diff": 0.0255,
+    "ci95": [
+     -0.021,
+     0.0737
+    ],
+    "p_one_sided": 0.1415
+   }
+  },
+  "4": {
+   "actual": 0.4819,
+   "stated": 0.4782,
+   "recalibrated": 0.5535,
+   "actual_p39": 0.3693,
+   "hedge_actual": 0.572,
+   "C_minus_A": {
+    "n_pairs": 341,
+    "diff": -0.0038,
+    "ci95": [
+     -0.0807,
+     0.0831
+    ],
+    "p_one_sided": 0.556
+   }
+  }
+ },
+ "recalibrated_minus_actual": {
+  "n_pairs": 682,
+  "diff": 0.0552,
+  "ci95": [
+   0.0109,
+   0.1015
+  ],
+  "p_one_sided": 0.007
+ }
+}

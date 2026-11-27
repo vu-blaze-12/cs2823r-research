@@ -114,6 +114,8 @@ T = [  # (experiment, test, p, source)
  ("Pilot 17c", "decision cost of compression in bets (pre-specified on collected data)", 0.43, "pilot17/COST_PLAN.md"),
  ("Pilot 40", "clean: stated-belief answers beat own granular answers (Opus, P19 persons)", 0.0003, "pilot40/analysis_opus.json"),
  ("Pilot 40", "clean: stated-belief answers beat own granular answers (Sonnet, P19 persons)", 0.0035, "pilot40/analysis_sonnet.json"),
+ ("Pilot 41", "clean: stated-belief answers beat own answers, matched (editor) target (Opus)", 0.3443, "pilot41/analysis.json"),
+ ("Pilot 41", "clean: editor-targeted answers beat true-year-targeted answers (Opus)", 0.007, "pilot41/analysis.json"),
  ("Pilot 20", "anonymized: Opus slope > 1", 0.00025, "pilot20/PLAN.md"),
  ("Pilot 20", "Opus hit rate: original vs anonymized", 0.8238, "pilot20/PLAN.md"),
  ("Pilot 20", "year swap memory index (Opus)", 0.04035, "pilot20/PLAN.md"),
