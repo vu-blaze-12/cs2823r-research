@@ -55,3 +55,8 @@ Written 2026-11-27 09:13 UTC, before any Pilot 39 response.
 - The cost comes from hedging: Opus answers a decade, a century or ABSTAIN far more often than its beliefs warrant.
 - Its decisions are also more cautious than its own words (C > A), matching the cautious decisions-vs-words offset seen elsewhere.
 - Truth here is the editors' accepted year: a proxy for the true year, and exact for what editors kept.
+
+**Exploratory decomposition** (`decompose.py`, run after the confirmatory analysis; asked by review round 4). B − A = (C − A) + (B − C):
+- **C − A (decisions vs Opus's own stated beliefs):** +0.095 [+0.043, +0.152]. By λ: +0.081 (λ = 1), +0.109 (λ = 4).
+- **B − C (recalibrating the beliefs):** +0.044 [+0.005, +0.079]. By λ: +0.013 [−0.022, +0.047] (λ = 1), +0.076 [+0.016, +0.131] (λ = 4).
+- So about two thirds of the cost of Opus's own answers comes from decisions that hedge beyond its stated beliefs. The rest, mainly at λ = 4, comes from the beliefs' underconfidence.
