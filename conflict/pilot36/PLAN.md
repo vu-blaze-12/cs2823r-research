@@ -44,3 +44,11 @@ The explanation we want to test: a real name that the model recognises carries e
 - If T1 and T2 disagree, both are reported, and the paper relies on T1 (fresh data).
 
 `analyze.py` was dry-run only on simulated data (`analyze.py simulate`).
+
+## Stage 1 (screen) results, recorded before any stage-2 response
+- Coverage: 365/365 clean closed-book transcripts per model. 0 unclean.
+- Audit failures: Opus 17 (tool use: web search, web fetch, Bash, Agent); Sonnet 0. Parse failures: Opus 2, Sonnet 7. All of these count as not known, as fixed above.
+- Known closed-book:
+  - **Fresh:** Opus 60, Sonnet 28; either model 60 of 230. **Kept: 170 persons (680 stage-2 prompts).**
+  - **Pilot 16 set:** Opus 13, Sonnet 2; either model 13 of 135. **Unknown: 122** (the T2 subset).
+- The T2 subset is now fixed by `screen.json`. No Pilot 35 response has been re-examined by subset.
