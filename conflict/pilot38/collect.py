@@ -15,7 +15,10 @@ if stage == "closed":
 else:
     P = {p["prompt"]: p["id"] for p in json.load(open(os.path.join(HERE, "prompts_editor.json")))}; MODELS = ("opus",)
 rows, unclean = [], collections.Counter()
+import datetime
+T0_EPOCH = datetime.datetime.strptime(T0, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc).timestamp()
 for f in glob.glob(os.path.join(sys.argv[1], "**", "agent-*.jsonl"), recursive=True):
+    if os.path.getmtime(f) < T0_EPOCH: continue   # speed: a transcript started after T0 was written after T0
     users, models, tools, handback, last, t0, commits, status_clean = [], set(), [], None, "", None, None, False
     for line in open(f):
         try: r = json.loads(line)

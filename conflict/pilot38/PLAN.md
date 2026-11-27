@@ -39,3 +39,22 @@ Written 2026-11-27 08:30 UTC, before any Pilot 38 response.
 - **T2:** reported as a robustness check against recall.
 
 `analyze.py` was dry-run only on simulated data.
+
+## Results (analysis run once, after collection was complete)
+- Coverage: 171/171 closed-book and 342/342 editor transcripts, all clean.
+- Audit failures: closed-book 8 (tool use; counted not known, as fixed above); editor 0. Parse failures: 0.
+- Known closed-book: 32 of 171 (19%). Persons complete in the editor arm: 171.
+- Collector change (no effect on which transcripts count): `collect.py` skips files last modified before T0, for speed.
+
+| | Slope [95% CI] | p (one-sided) | Hit (ties excluded) | Confidence | Log loss | Brier |
+|---|---|---|---|---|---|---|
+| **T1:** all 171 | **2.58 [2.05, 3.49]** | < .00025 (0 of 4,000 null draws) | 86.5% | 0.751 | 0.352 | 0.105 |
+| **T2:** 139 not known closed-book | **2.46 [1.92, 3.40]** | < .00025 | 83.2% | 0.724 | 0.400 | 0.123 |
+
+- Holm (2): both supported.
+- Descriptive, by gap: ≤ 10 years 2.31 (n = 65); > 10 years 2.89 (n = 106).
+
+**Interpretation, using the rule fixed in advance.**
+- T1 supported: Opus's underconfidence about editors' decisions extends to conflicts that are not one-digit typos, here on 20th-century persons.
+- The paper removes "not significant outside one-digit-typo conflicts" and adds the century caveat.
+- T2 shows the result is not driven by persons Opus can recall.
