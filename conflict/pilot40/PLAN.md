@@ -25,3 +25,23 @@ Written 2026-11-27 13:06 UTC, before any Pilot 40 response.
 - **T2:** whether the gap extends to Sonnet.
 
 `analyze.py` (run with `P40_MODEL=opus` and `P40_MODEL=sonnet`) was dry-run only on simulated data.
+
+## Results (analysis run once per model, after collection was complete)
+- Coverage: 262/262 clean transcripts per model. 0 unclean, 0 audit failures.
+- Unparsed or excluded pairs: Opus 0; Sonnet 7 (6 on persons with stated beliefs, and 1 Sonnet person lacks complete stated beliefs from Pilot 28).
+- Pairs analysed: Opus 262 (131 persons), Sonnet 255 (130).
+
+| | Opus λ = 1 | Opus λ = 4 | Sonnet λ = 1 | Sonnet λ = 4 |
+|---|---|---|---|---|
+| A: actual answers | 0.520 | 0.204 | 0.540 | 0.294 |
+| C: λ-optimal from stated beliefs | 0.596 | 0.477 | 0.584 | 0.463 |
+| B: recalibrated (cross-fitted) | 0.626 | 0.487 | 0.586 | 0.462 |
+| Hedge rate of A | 58.8% | 83.2% | 59.1% | 86.7% |
+
+- **T1 (Opus):** C − A = **+0.175 [+0.075, +0.291]**, p = .0003, Holm .0006. **Supported.**
+- **T2 (Sonnet):** C − A = **+0.107 [+0.023, +0.208]**, p = .0035, Holm .0035. **Supported.**
+- Descriptive: B − C is about 0 here (Opus +0.020 [−0.045, +0.075]; Sonnet +0.000). On this set the cost is almost entirely decisions vs stated beliefs.
+
+**Interpretation, using the rule fixed in advance.**
+- The decisions-vs-words gap replicates on a second person set for Opus, and extends to Sonnet: both models' granular answers hedge far more than their own stated probabilities warrant.
+- **Caveat noted at analysis (applies to Pilot 39 too).** The stated probabilities answer "which year did the *editors* keep?", while the granular question asks for the *true* year. A model may coherently be less sure of the truth than of the editors' verdict. So the gap mixes caution with a difference in target. Pilot 41 is planned to separate them by asking for granular answers about the editors' kept year.
