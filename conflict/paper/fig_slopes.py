@@ -32,12 +32,17 @@ if os.path.exists(os.path.join(ROOT, "pilot28", "analysis.json")):
             v = A[f"desc_{m}"][arm]; sl = v["slope"]
             if arm == "invented": sl = A["T2_opus_invented_minus_named" if m == "opus" else "T3_sonnet_invented_minus_named"]["a"]  # 4-decimal value
             rows.append((g, m, sl, *v["ci95"]))
+# second fresh screened set (Pilot 36, named arm) and non-typo conflicts (Pilot 38), clean channel
+if os.path.exists(os.path.join(ROOT, "pilot36", "analysis.json")):
+    v = J("pilot36", "analysis.json")["desc_fresh"]["named"]; rows.append(("Did editors keep X? 170 fresh,\nunmemorized, clean*", "opus", v["slope"], *v["ci95"]))
+if os.path.exists(os.path.join(ROOT, "pilot38", "analysis.json")):
+    v = J("pilot38", "analysis.json")["T1_all_slope_gt_1"]; rows.append(("Did editors keep X? 171 non-typo\n(20th c.), clean*", "opus", v["slope"], *v["ci95"]))
 v = J("pilot17", "analysis_opus.json")["test1_revealed_slope"]; rows.append(("Did editors keep X? (bets)\nexact gold, 60 persons*", "opus", v["slope"], *v["ci95"]))
 for m in ("sonnet", "opus"):
     v = J("pilot15", f"analysis_{m}.json"); rows.append(("Mechanical reader of the\nstated counts (no model)", "reader", v["qstar_slope_vs_editors"], *v["qstar_slope_ci95"]))
 rows = rows[:-1]  # the reader is identical across the two models' item sets up to missing items; show one
 groups = list(dict.fromkeys(r[0] for r in rows))
-fig, ax = plt.subplots(figsize=(6.2, 4.4), dpi=200)
+fig, ax = plt.subplots(figsize=(6.2, 4.9), dpi=200)
 y, yt, yl = 0, [], []
 for g in groups:
     rs = [r for r in rows if r[0] == g]; ys = []
