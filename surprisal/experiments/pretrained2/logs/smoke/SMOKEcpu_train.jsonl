@@ -1,0 +1,4 @@
+{"step": 0, "heldout_ce": 1.9634395986795425, "args": {"name": "SMOKEcpu", "steps": 3, "stop_after": null, "bs": 8, "micro": 8, "lr": 0.0001, "wd": 0.1, "warm": 20, "seed": 0, "save_at": "3", "eval_every": 1, "resume_every": 0, "train_embed": false}, "n_trainable": 357898112}
+{"step": 1, "loss": 2.0953781604766846, "heldout_ce": 1.5758115500211716, "time": 138.5921437740326, "s_per_step": 41.11903095245361, "peak_mps_driver_gb": 0.0, "peak_mps_alloc_gb": 0.0, "maxrss_gb": 2.8187103271484375}
+{"step": 2, "loss": 2.0726149201393125, "heldout_ce": 1.1458005085587502, "time": 350.6081449985504, "s_per_step": 68.93122911453247, "peak_mps_driver_gb": 0.0, "peak_mps_alloc_gb": 0.0, "maxrss_gb": 2.8187103271484375}
+{"step": 3, "loss": 2.023490994572639, "heldout_ce": 0.7850742265582085, "time": 603.1296498775482, "s_per_step": 87.21227788925171, "peak_mps_driver_gb": 0.0, "peak_mps_alloc_gb": 0.0, "maxrss_gb": 2.8187103271484375}

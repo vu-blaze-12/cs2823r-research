@@ -97,9 +97,12 @@ def forced(model, w, s, t, defs, n):
     groups = defaultdict(list)
     for i, dt in enumerate(defs):
         groups[len(dt)].append(i)
-    for L, idx in groups.items():
-        pre = torch.tensor([q + defs[i] for i in idx]).repeat_interleave(n, 0)
-        G = generate(model, pre, max_new(w) - L)
-        ok, _, _, st = w.verify(s, t, np.concatenate([pre[:, len(q):].numpy(), G], 1))
-        succ[idx] = ok.reshape(len(idx), n); stat[idx] = st.reshape(len(idx), n)
+    chunk = max(1, int(os.environ.get("FORCED_ROWS", "4096")) // n)  # bound MPS memory; results unchanged
+    for L, idx_all in groups.items():
+        for c0 in range(0, len(idx_all), chunk):
+            idx = idx_all[c0:c0 + chunk]
+            pre = torch.tensor([q + defs[i] for i in idx]).repeat_interleave(n, 0)
+            G = generate(model, pre, max_new(w) - L)
+            ok, _, _, st = w.verify(s, t, np.concatenate([pre[:, len(q):].numpy(), G], 1))
+            succ[idx] = ok.reshape(len(idx), n); stat[idx] = st.reshape(len(idx), n)
     return succ, stat

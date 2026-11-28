@@ -23,7 +23,7 @@ R = os.path.join(H, "results")
 STEPS = [500, 1000, 2000, 4000, 8000, 12000]
 B = 4000
 NI = 40
-STREAM = {"RW2": "w0m0", "RW2r1": "w1m1", "RW2s2": "w0m2", "RW2r2": "w2m2", "RW2L": "w0m0", "RW2t": "w0m0_triad",
+STREAM = {"RW2": "w0m0", "RW2r1": "w1m1", "RW2s2": "w0m2", "RW2r2": "w2m2", "RW2L": "w0m0", "RW2Lr1": "w1m1", "RW2S": "w0m0", "RW2Sr1": "w1m1", "RW2t": "w0m0_triad", "RW2tr1": "w1m1_triad",
           "RW2ls": "w0m0"}
 SEEDS = ["RW2", "RW2r1", "RW2s2", "RW2r2"]          # 3.47M, pair class: the four seeds
 BASEL = ["WB2", "WB3", "WB4", "WB5", "WB6", "WBinf", "PPMC"]
@@ -77,7 +77,7 @@ def rate(D, a, b, key="inv"):
 
 
 summary = {}
-runs = [t for t in ["RW2", "RW2r1", "RW2s2", "RW2r2", "RW2L", "RW2t", "RW2ls"] if have(t)]
+runs = [t for t in ["RW2", "RW2r1", "RW2s2", "RW2r2", "RW2L", "RW2Lr1", "RW2t", "RW2tr1", "RW2S", "RW2Sr1", "RW2ls"] if have(t)]
 print("runs with all checkpoints:", runs)
 TF = {t: tf_items(t) for t in runs}
 NG = {s: ng_items(s) for s in sorted(set(STREAM[t] for t in runs)) if ng_items(s) is not None}
@@ -171,7 +171,7 @@ if len(sd) >= 2:
 
 # ---------------------------------------------------------------- figure: invention vs step, baselines + transformers
 if NG:
-    fig, ax = plt.subplots(1, 2, figsize=(13, 4.6))
+    fig, ax = plt.subplots(1, 3, figsize=(19, 4.8))
     st = "w0m0"
     cmap = plt.get_cmap("Greys")
     for i, m in enumerate(["WB2", "WB3", "WB4", "WB5", "WB6"]):
@@ -180,11 +180,12 @@ if NG:
     for m, c, mk in [("WBinf", "#8e44ad", "v"), ("PPMC", "#16a085", "^")]:
         y = [NG[st][m][s].inv.mean() for s in STEPS]
         ax[0].plot(STEPS, y, mk + "--", c=c, label={"WBinf": "Witten-Bell, unbounded order", "PPMC": "PPM-C, unbounded order"}[m])
-    pal = {"RW2": "#c0392b", "RW2s2": "#e74c3c", "RW2L": "#d35400", "RW2ls": "#2980b9"}
+    pal = {"RW2": "#c0392b", "RW2r1": "#a93226", "RW2s2": "#e74c3c", "RW2r2": "#f1948a", "RW2L": "#d35400", "RW2t": "#7d3c98", "RW2S": "#f39c12", "RW2Sr1": "#f8c471", "RW2tr1": "#a569bd", "RW2Lr1": "#e59866", "RW2ls": "#2980b9"}
     for t in [x for x in runs if STREAM[x] == st]:
         y = [TF[t][s].inv.mean() for s in STEPS]
         ax[0].plot(STEPS, y, "o-", c=pal.get(t, "k"), lw=2, label=f"transformer {t}")
-    ax[0].set_xscale("log", base=2); ax[0].set_xlabel("training step (= sequences / 256)")
+    ax[0].set_xscale("log"); ax[0].set_xticks(STEPS); ax[0].set_xticklabels([f"{s // 1000}k" if s >= 1000 else str(s) for s in STEPS])
+    ax[0].set_xlabel("training step (256 sequences each)")
     ax[0].set_ylabel("invention bits (40 gap items, mean)"); ax[0].legend(fontsize=7, ncol=2)
     ax[0].set_title("World 2, stream w0: rational counters vs transformers")
     # rate vs order
@@ -201,10 +202,24 @@ if NG:
         ax[1].axhline(rr.rate_1000_12000, color=pal.get(t, "#c0392b"), lw=1.2)
         ax[1].text(6.05, rr.rate_1000_12000, t, fontsize=7, va="center")
     ax[1].text(2.0, bl[bl.model == "PPMC"].rate_1k_12k.mean() + 0.1, "PPM-C", color="#16a085", fontsize=8)
-    ax[1].text(2.0, bl[bl.model == "WBinf"].rate_1k_12k.mean() - 0.4, "WB unbounded", color="#8e44ad", fontsize=8)
+    ax[1].text(4.6, bl[bl.model == "WBinf"].rate_1k_12k.mean() - 0.35, "WB unbounded", color="#8e44ad", fontsize=8)
     ax[1].set_xlabel("Witten-Bell order n"); ax[1].set_ylabel("invention bits per doubling, 1k -> 12k")
     ax[1].set_title("Recession rate: transformers (bands) on the counting scale"); ax[1].set_xlim(1.8, 6.8)
-    ax[1].legend(fontsize=7, loc="upper left")
+    ax[1].legend(fontsize=7, loc="upper left", bbox_to_anchor=(0.0, 0.93))
+    # per-interval rates: does the rate accelerate?
+    mids = [np.sqrt(a * b) for a, b in zip(STEPS[:-1], STEPS[1:])]
+    ivs = [f"{a}_{b}" for a, b in zip(STEPS[:-1], STEPS[1:])]
+    for m, c, mk in [("WB3", "#999999", "-"), ("WB4", "#555555", "-"), ("PPMC", "#16a085", "^--"), ("WBinf", "#8e44ad", "v--")]:
+        b = bl[(bl.stream == "w0m0") & (bl.model == m)]
+        ax[2].plot(mids, [b[f"rate_{i}"].iloc[0] for i in ivs], mk, c=c, label=f"{m} (stream w0)")
+    for t in runs:
+        rr = tf.set_index("run").loc[t]
+        ax[2].errorbar(np.array(mids) * (1 + 0.04 * runs.index(t)), [rr[f"rate_{i}"] for i in ivs],
+                       yerr=[[rr[f"rate_{i}"] - rr[f"rate_{i}_lo"] for i in ivs], [rr[f"rate_{i}_hi"] - rr[f"rate_{i}"] for i in ivs]],
+                       fmt="o-", c=pal.get(t, None), capsize=2, lw=1, alpha=.8, label=t)
+    ax[2].set_xscale("log"); ax[2].axhline(0, c="k", lw=.5)
+    ax[2].set_xlabel("training step (interval midpoint)"); ax[2].set_ylabel("invention bits per doubling, per interval")
+    ax[2].set_title("Per-interval rate: PPM-C accelerates; transformers are noisy"); ax[2].legend(fontsize=6, ncol=2)
     plt.tight_layout(); plt.savefig(os.path.join(H, "figures", "fig_v3_baselines.png"), dpi=150)
 
 # ---------------------------------------------------------------- 3/4. horizon protocol for the new runs

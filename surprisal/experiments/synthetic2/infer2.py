@@ -215,3 +215,40 @@ if __name__ == "__main__":
     tags = sys.argv[1:] or [t for t in ["RW2", "RW2r1", "RW2s2", "RW2r2"] if os.path.exists(ipath(t, 12000))
                             and all(os.path.exists(ipath(t, s)) for s in STEPS)]
     main(tags)
+
+
+# ================================================================== follow-up (exploratory, added after seeing the
+# pre-registered result): is the inferability effect a PRIOR over concept kinds (the model writes triads more often
+# whatever the item) or item-specific?  Split selection bits for single-solving-concept items into
+#   kind bits   = -log2 P_M(kind of the solving concept | new DEF)          chance -log2(n_kind / n_new)
+#   within bits = -log2 P_M(solving concept | new DEF of that kind)        chance -log2(1 / n_kind)
+def kind_split(tags, steps=(500, 1000, 12000)):
+    rows = []
+    for tag in tags:
+        ws = RUN_WORLD[tag]
+        w = World2b(World2bConfig(seed=ws))
+        cs = concept_scores(w)
+        new = np.array(w.new)
+        kinds = np.array([cs[c]["kind"] for c in new])
+        for s in steps:
+            d = pd.read_csv(ipath(tag, s)); g = d[d.type == "gap"].reset_index(drop=True).iloc[:40]
+            for i, (ss, tt) in enumerate(w.test["gap"][:40]):
+                sol = w.solving_set(ss, tt)
+                if len(sol) != 1:
+                    continue
+                c = sol[0]; k = cs[c]["kind"]
+                pc = np.array([g.loc[i, f"pc_{x}"] for x in new])
+                pk = pc[kinds == k].sum()
+                rows.append(dict(run=tag, step=s, item=i, kind=k, hi=k == "triad",
+                                 kind_sig=-np.log2((kinds == k).mean()) + np.log2(pk / pc.sum()),
+                                 within_sig=-np.log2(1 / (kinds == k).sum()) + np.log2(g.loc[i, f"pc_{c}"] / pk)))
+    df = pd.DataFrame(rows)
+    print("\nKind / within-kind selection signal (bits above chance; single-solving items), mean by run x step x kind:")
+    print(df.groupby(["step", "kind"])[["kind_sig", "within_sig"]].mean().round(2).to_string())
+    print(df.groupby(["run", "step", "kind"])[["kind_sig", "within_sig"]].mean().round(2).unstack("kind").to_string())
+    df.to_csv(os.path.join(H, "results", "v3_inferability_kindsplit.csv"), index=False)
+    return df
+
+
+if __name__ == "__main__":
+    kind_split(tags)

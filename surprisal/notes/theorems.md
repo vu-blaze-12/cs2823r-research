@@ -424,8 +424,67 @@ Means over 60 held-out queries per k, in bits:
 **Reading.**
 - Evidence of absence is not a pathology. Every consistent imitator that converges to `P_*` must eventually assign vanishing mass to moves `P_*` never takes (this is the gap lemma's TV statement). A Bayesian does so at a fixed, data-determined rate.
 - In the concept world, a new composition `(r_x, r_y)` is unseen at the trigram level `(m, r_x)` and at the bigram level `r_x → r_y`: explicit macro steps interpose a node between relations. So `j = 2`, which predicts the measured **2.0 bits per doubling** exactly.
-- Interpolating learners (Thm 8) also recede logarithmically, at `−log p ≥ γ‖θ_t‖ = Θ(γ log t)`. Their coefficient is set by the margin, not by the data's backoff structure, so it can exceed the rational rate.
-- The transformer's 3–6 bits per doubling late (vs 2.0), and the label-smoothing control that removes the excess, are consistent with a rational component plus an interpolation component. This is consistent, not proved.
+- Interpolating learners (Thm 8) also recede logarithmically, at `−log p ≥ γ‖θ_t‖ = Θ(γ log t)`. Their coefficient is set by the margin, not by the data's backoff structure.
+- The transformers' 3–6 bits per doubling lie inside the range of rational counters: an order-n Witten–Bell counter recedes at exactly n−1 bits per doubling (verified numerically for n = 2–6 in `experiments/synthetic/ngram_order.py`). The reaction-world transformers match an effective order of about 2.9. The earlier reading "rational component plus an interpolation excess" is **withdrawn** (2026-11-24): the excess over the order-3 counter disappears once order is swept.
+
+**Corollary 13.1 (decoding cannot remove the horizon) [elementary].** Let a model put `p = P_N(·|h)` on a vocabulary of size `V` at a decision, with `p(a) → 0`. Tempered decoding samples `p_T(b) = p(b)^{1/T}/Z_T`, where `Z_T = Σ_b p(b)^{1/T}`.
+
+- **(a) Temperature rescales the rate.** For any `p` and `T ≥ 1`, `V^{−1/T} ≤ Z_T ≤ V^{1−1/T}`. (Lower: `Z_T ≥ max_b p(b)^{1/T} ≥ V^{−1/T}`. Upper: by Hölder, `Σ p_b^{1/T} ≤ V^{1−1/T}(Σ p_b)^{1/T}`.) Hence
+  `−log2 p_T(a) = (1/T)(−log2 p(a)) + log2 Z_T`, with `|log2 Z_T| ≤ log2 V`.
+  Exactly, `log2 Z_T = (1 − 1/T) H_{1/T}(p)`, where `H_α(p) = (1/(1−α)) log2 Σ_b p(b)^α` is the Rényi entropy of order `α = 1/T`. So `−log2 p_T(a) = (1/T)(−log2 p(a)) + (1 − 1/T) H_{1/T}(p)`.
+  This holds for any model, not only Bayesian ones. As training sharpens `p`, `H_{1/T}` falls, so for `T > 1` the change in tempered distance is **below** `1/T` times the untempered change. This predicts the measured ratios below 1/T. Under Prop 13(b), tempered decoding recedes at **j/T bits per doubling**. For a discovery with `m` required unseen decisions, `S_{M,T}(D) = (Σ_k j_k / T) log2 N + O(m log V)`. Downstream conditionals on seen moves converge, so they contribute `O(1)`.
+- **(b) Temperature has a constant imitation cost.** If `P_*(·|h)` is not uniform, `KL(P_*(·|h) ‖ P_{N,T}(·|h))` converges to a positive constant for every fixed `T ≠ 1`. A fixed temperature therefore buys a constant-factor slower recession at a constant imitation cost. Keeping `S` bounded as `N → ∞` needs `T = Θ(log N)`, which drives `P_{N,T}` to uniform.
+- **(c) Truncation makes the horizon a wall.**
+  - Top-p with `p < 1` assigns `a` exactly zero once the more likely tokens hold mass ≥ p. Top-k does so once `a` drops out of the top k. Min-p with ratio ρ does so once `p(a)/max_b p(b) < ρ`, i.e. at `N = Θ(ρ^{−1/j})` under Prop 13(b).
+  - Since `p(a) → 0`, each of these happens at a **finite** N, after which `S = ∞` and no amount of best-of-N search recovers D.
+
+*Prediction for the transformers, tested in `experiments/synthetic2/DECODING.md` §2.* The rescaling is exact only for the unseen decision's own logit. The normaliser and downstream terms carry up to log2 V per token, which is loose at this scale. Measured on RW2 (1k → 12k), the proposal-term ratio ΔT/Δ1 is 0.59 at T = 1.5 and 0.32 at T = 2 (1/T: 0.67 and 0.5). Ratios below 1/T are exactly what the Rényi term predicts, since training sharpens the next-token distributions. For whole discoveries at T ≥ 2, execution collapse dominates.
+
+**Proposition 14 (suppression without forgetting) [elementary].**
+
+*Setup.* At the definition decision for a query `q`, a log-linear policy scores each composition `c` as
+`s_θ(q,c) = w·ψ(q,c) + b_{k(c)}`,
+and scores the non-definition options with parameters `u`. Here:
+- `ψ(q,c)` is a query–composition match feature, a function of `q` and of `c`'s effect vector only, so it is shared across classes;
+- `k(c)` is `c`'s structural class (the known classes, or `new`).
+
+The policy is trained by gradient descent (GD) on the expected log-loss under `P_*`, which never selects a `new` composition.
+
+- **(a) Exact factorisation.** Write `π(new|q)` for the total mass on new-class compositions. Then
+  `π(c | q, k(c) = new) = exp(w·ψ(q,c)) / Σ_{c' ∈ new} exp(w·ψ(q,c'))`
+  for every value of `b_new`. **Recognition**, `R(q) = π(solving | q, new)`, depends on `w` alone. **Proposal**, `π(new|q)`, carries all of `b_new`.
+- **(b) Proposal is suppressed (unregularised GD).**
+  - `∂L/∂b_new = E_q[π(new|q)] > 0` at every θ, so gradient flow lowers `b_new` at every instant.
+  - Assume the other scores converge (true under (c)'s assumption).
+  - Then `ḃ = −η E_q π(new|q) = −η κ_t e^{b}` with `κ_t → κ > 0`. This gives `b_t = −log(η κ t) + o(log t)`, so `−log2 π(new|q) = log2 t + o(log t)`: about **1 bit per doubling of steps per unseen decision**, at a constant learning rate.
+- **(c) Recognition is not forgotten.**
+  - *Assume* the known-class log-loss `L_K(w, u, b_K)` (the loss with the new class removed from the option set) is coercive, i.e. the known data are non-separable and the features have full rank, and is μ-strongly convex on its sublevel set `{L_K ≤ L(θ_0)}`.
+  - *Staying in the region.* Adding options to the normaliser can only raise the log-loss, so `L ≥ L_K`. Gradient flow does not increase `L`, so `L_K(θ_t) ≤ L(θ_t) ≤ L(θ_0)`. The known-class parameters therefore stay in a compact set on which `L_K` is strongly convex.
+  - This also makes the other scores bounded, which is (b)'s hypothesis (`κ_t ∈ [κ_-, κ_+]`), so (b) holds without assuming (c), and there is no circularity.
+  - *Stability.* The full gradient on the known-class parameters is `∇L_K + e_t` with `‖e_t‖ ≤ 2‖ψ‖_∞ E_q π(new|q) = O(1/t)` by (b). Then `d/dt ‖θ−θ_K*‖² ≤ −2μ‖θ−θ_K*‖² + 2‖e_t‖‖θ−θ_K*‖`, so `‖θ_t−θ_K*‖ ≤ e^{−μt}‖θ_0−θ_K*‖ + ∫_0^t e^{−μ(t−s)}‖e_s‖ ds → 0` (split the integral at `t/2`). A vanishing perturbation of a strongly convex flow cannot accumulate, even though `∫‖e_t‖dt` diverges like log t.
+  - Hence `R(q) → R_K(q)`, the recognition of the known-data minimiser. It is above chance if `ψ` generalises across classes.
+  - *What sharing buys.* If some feature direction is active **only** on new concepts (not shared), its weight receives only the push-down gradient and drifts like `log t`. Selection then tilts at `O(log t)` toward whichever new concepts load least on that direction. That is a candidate mechanism for the direction-filter leakage seen in RW2 and RW2t. Everything here rests on the match features being shared.
+- **(d) Decomposition.** `S(D|q) = −log2 π(new|q) − log2 R(q) + (exploitation)`. Under (b) and (c), the whole growth of the distance comes from the proposal term.
+- **(e) The optimiser sets the horizon's shape.** This is for an isolated offset `b = b_new` with `E π(new) = κ e^{b}`; the proposal term is `−log2 π(new) = −b/ln2 − log2 κ`. The other parameters are held at their limits.
+  - (i) Unregularised GD: `b_t ≈ −log t`, so the proposal term grows without bound at 1 bit per doubling.
+  - (ii) GD with an L2 penalty λ on `b`: the stationary point solves `κ e^{b} = λ|b|`, so `π(new) = λ W(κ/λ)` and the proposal term **saturates** at `log2(1/λ) − log2 W(κ/λ)` bits.
+  - (iii) Adam (normalised steps, ε → 0): a consistently signed gradient gives `m/√v → 1`, so `b_t ≈ −η t`. The proposal term recedes **linearly in steps** until the gradient reaches Adam's ε, after which it behaves like GD.
+  - (iv) AdamW with decoupled weight decay λ on `b`: the update is `−η(1 + λb)`, so `b → −1/λ` and the proposal term **saturates** at `1/(λ ln2) − log2 κ` bits. Note `1/(λ ln2)` (14.4 for λ = 0.1) is the size of the parameter, not the predicted any-new level.
+  - *Caveat for the networks here.* `train2.py` exempts every parameter with dim < 2 from weight decay: biases and LayerNorm gains and biases. An undecayed direction (e.g. the final LayerNorm bias acting through the unembedding) can carry an unbounded offset, so (iv) need not apply to the trained transformers. (e) is a statement about an isolated decayed offset. For the networks the test is a pre-registered **slope** criterion (`experiments/synthetic2/WD_PREREG.md`), not a level.
+  - Under a cosine schedule, η_t → 0 and the trajectory freezes before reaching these limits.
+
+*Proof.* (a) Divide numerator and denominator by `exp(b_new)`. (b) The log-loss gradient with respect to a logit offset is (model mass − data mass), and the data mass on `new` is 0; integrate the scalar ODE. (c) Standard perturbed strongly convex gradient-flow bound (Grönwall), with `e_t → 0` by (b). (e) Solve the scalar ODEs or stationary conditions. (iii) uses `m_t/√v_t → sign(g)` for a gradient of constant sign whose magnitude varies slowly relative to the averaging windows. ∎
+
+**Reading.**
+- *Recognition has two stages* (`experiments/synthetic2/recog_chance.py`):
+  - a **direction filter**: the share of new-class DEF mass on concepts that move species in the needed direction, 0.89–0.96 at 0.5k against 0.16 chance;
+  - **within-filter selection**: the solving share among direction-consistent concepts, 0.55–0.73 at 0.5k against 0.24 chance.
+- Within-filter selection holds or rises from 0.5k to 12k in every run (RW2 0.73 → 0.75; r1 0.58 → 0.64; s2 0.63 → 0.70; r2 0.55 → 0.60). This is (c).
+- The direction filter erodes strongly only in RW2 (0.96 → 0.40) and weakly elsewhere (r2 0.96 → 0.88). That erosion is mass leaking to wrong-direction new concepts, which a non-factorised transformer allows. It is not proved.
+- The proposal term carries the growth: across 4 seeds, any-new rises +6.4 bits [+3.8, +9.0] while selection rises +0.75 [+0.03, +1.48].
+- **Prediction tested** (`novelty_tilt.py`, `tilt_sample.py`). If recognition survives, re-weighting new-class proposals by one scalar `2^β` should recover discovery from the final model. β is chosen on ordinary queries only.
+- **Prediction to test** ((e)(iv)). With constant LR and AdamW, the any-new bits should saturate, and the level should scale like 1/λ across weight decays. With λ = 0 they should keep rising (linearly in steps under Adam, until the ε floor).
+
 
 ## Summary of status
 
@@ -444,4 +503,6 @@ Means over 60 held-out queries per k, in bits:
 | Prop 12 (homogeneous) | (a)–(c) proved under directional convergence + Lipschitz normalised logits; (d) not claimed |
 | Closure test, minimal model | out-of-window: precision 0.88/0.95, recall 0.94/0.77 (k = 5/6) |
 | `Θ(log t)` rate | relies on the known rate for one-hot labels; numerically consistent |
+| Cor 13.1 (temperature rescales rate by 1/T; truncation gives a finite-N wall) | proved (elementary); transformer prediction ΔS_T ≈ ΔS_1/T under test |
+| Prop 14 (suppression without forgetting; (e) optimiser-dependent horizon shape) | (a) exact; (b),(c) proved for factorised log-linear policies under unregularised gradient flow with strongly convex known-class loss; (e) scalar-offset ODEs; transformer coupling not proved; (e) shape CONFIRMED in the networks, pre-registered (`WD_PREREG.md`): wd 0 slope +2.29 [+1.30, +3.41] bits/doubling vs wd 0.1 +0.04 [−0.40, +0.52]; the level formula is not tested |
 | Transformers, weight decay, saturation level | **conjecture**; saturation not observed by 12k; norm growth absent (norm plateaus) |

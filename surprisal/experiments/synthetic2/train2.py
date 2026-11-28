@@ -59,6 +59,7 @@ def main():
     ap.add_argument("--version", default="v1", choices=["v1", "v2"], help="v2 = world2b (large pool, structural held-out class)")
     ap.add_argument("--normal_form", action="store_true", help="world-2 v2: compound steps first")
     ap.add_argument("--save_at", type=str, default="500,1000,2000,4000,8000")
+    ap.add_argument("--schedule", default="cosine", choices=["cosine", "constant"], help="constant: warmup then flat lr")
     args = ap.parse_args()
 
     torch.manual_seed(args.seed)
@@ -82,6 +83,8 @@ def main():
     def lr_at(s):
         if s < warm:
             return args.lr * s / warm
+        if args.schedule == "constant":
+            return args.lr
         return args.lr * (0.05 + 0.95 * 0.5 * (1 + math.cos(math.pi * (s - warm) / (args.steps - warm))))
 
     save_at = {int(s) for s in args.save_at.split(",") if s}
