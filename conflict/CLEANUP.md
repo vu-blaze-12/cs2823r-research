@@ -34,3 +34,9 @@ Exposed-channel pilots (15–27) and failed or superseded analyses stay in the r
 - README: the channel-disclosure paragraph had grown into a running log (767 words). It is condensed into a short disclosure plus one line per clean-channel pilot (28–43).
 - Kept, but marked superseded: `paper/decision_cost.py` (an exploratory cost estimate replaced by pre-registered Pilots 39–41; Pilot 39's plan cites it as motivation).
 - Pilot 43 was stopped at 150/680 and not analysed; its plan, collector, analysis code and partial raw file are kept so it can be completed.
+
+## Condensed repository (2026-11-28)
+- `audit/pack_data.py` moved all bulk data into `data/conflict_data.tar.xz`: 841 files, 47 MB → 3.4 MB. A round trip was verified byte for byte. `data/MANIFEST.txt` lists the files and `data/unpack.sh` restores them.
+- The packed files were removed from version control (`git rm --cached`) but kept in the local working copy. They are excluded locally via `.git/info/exclude`.
+- The tree now holds code, pre-registrations, results (`analysis*.json`), notes, the paper and the summary. The pre-condense tree is tagged `conflict-full-2026-11-27`.
+- Checklist corrected: 113 → 128 tests, channel reference → §protocol, scope line updated for Pilot 38.

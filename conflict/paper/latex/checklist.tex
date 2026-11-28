@@ -6,13 +6,13 @@
 \textbf{Answer:} [Yes]. \textbf{Justification:} The abstract scopes every empirical claim. Aggregation is ``not the bottleneck'' for Sonnet and for Opus's tool-free answers only, and Opus's primary test is reported as unsupported. Opus's underconfidence is stated for an exact-gold target (editors' decisions) and is reported as not significant outside one-digit-typo conflicts. The name cue is stated per model with its test status. Failed and unconfirmed replications are listed in \S\ref{sec:failed} and Appendix~\ref{app:failed}.
 
 \item \textbf{Limitations.} Does the paper discuss the limitations of the work?\\
-\textbf{Answer:} [Yes]. \textbf{Justification:} The Limitations paragraph (\S\ref{sec:discussion}) and \S\ref{sec:clean} cover:
+\textbf{Answer:} [Yes]. \textbf{Justification:} The Limitations paragraph (\S\ref{sec:discussion}) and \S\ref{sec:protocol} cover:
 \begin{itemize}
 \item one model family, run as agents rather than through an API;
 \item mostly one sample per prompt;
 \item proxy gold for the truth question;
 \item the subject-channel flaw for Pilots 15--27, and which results were re-run clean;
-\item scope: birth years, typo-type conflicts, no human anchor;
+\item scope: birth years only; underconfidence beyond typo conflicts is confirmed on 20th-century persons; no human anchor;
 \item self-attested pre-registration;
 \item an unverified manipulation (the pseudonym note).
 \end{itemize}
@@ -21,7 +21,7 @@
 \textbf{Answer:} [Yes]. \textbf{Justification:} Assumptions are stated with each proposition, and proofs are in Appendix~\ref{app:proofs}. Most results follow from linearity of the expected score in the belief, and the text says so. That the fitted logistic slope inherits Proposition~\ref{prop:proxy}'s pointwise bound (used in part (a) and the parametric test) is checked numerically and labelled as such.
 
 \item \textbf{Experimental result reproducibility.} Does the paper fully disclose all the information needed to reproduce the main experimental results?\\
-\textbf{Answer:} [Yes]. \textbf{Justification:} Every experiment has a pre-registration file with its design, item generator (seeded), prompts (released verbatim), estimators, tests and interpretation rules. It also has a collector that implements the audit and an analysis script that was dry-run on simulated data before collection. The subject protocol, including the clean-channel procedure, is described in \S\ref{sec:benchmark} and \S\ref{sec:clean}.
+\textbf{Answer:} [Yes]. \textbf{Justification:} Every experiment has a pre-registration file with its design, item generator (seeded), prompts (released verbatim in the data archive), estimators, tests and interpretation rules. It also has a collector that implements the audit and an analysis script that was dry-run on simulated data before collection. The subject protocol, including the clean-channel procedure, is described in \S\ref{sec:protocol}.
 
 \item \textbf{Open access to data and code.} Does the paper provide open access to the data and code?\\
 \textbf{Answer:} [Yes]. \textbf{Justification:} Generators, exact oracles, prompts, raw responses with transcript identifiers, analysis scripts and the channel-audit script will be released. The real-conflict data are public Wikidata statements; the query scripts and timestamps are included.
@@ -30,13 +30,13 @@
 \textbf{Answer:} [Yes]. \textbf{Justification:} No training is involved. Item families, scoring rules, $\lambda$ grids, sample sizes, estimators (symmetric no-intercept slope on renormalised, clipped pairs) and person sets are given in \S\ref{sec:benchmark}, \S\ref{sec:experiments} and the appendices.
 
 \item \textbf{Experiment statistical significance.} Does the paper report error bars suitably and correctly defined?\\
-\textbf{Answer:} [Yes]. \textbf{Justification:} Slopes carry person-bootstrap 95\% CIs and exact parametric-null $p$-values. Contrasts use paired person bootstraps; counts use exact binomial or McNemar tests. All 113 confirmatory tests are Holm-corrected within study and globally (Table~\ref{tab:holm}).
+\textbf{Answer:} [Yes]. \textbf{Justification:} Slopes carry person-bootstrap 95\% CIs and exact parametric-null $p$-values. Contrasts use paired person bootstraps; counts use exact binomial or McNemar tests. All 128 confirmatory tests are Holm-corrected within study and globally (Table~\ref{tab:holm}).
 
 \item \textbf{Experiments compute resources.} Does the paper provide sufficient information on the computer resources needed to reproduce the experiments?\\
 \textbf{Answer:} [Yes]. \textbf{Justification:} Subjects are Claude 5.5 model instances queried through Claude Code subagents. Each pilot reports its number of prompts (60--1,572), and analysis runs on a laptop CPU.
 
 \item \textbf{Code of ethics.} Does the research conform with the NeurIPS Code of Ethics?\\
-\textbf{Answer:} [Yes]. \textbf{Justification:} No human subjects are involved. Real persons appear only through public Wikidata birth-date records of historical, obscure individuals. Invented names are used for synthetic persons.
+\textbf{Answer:} [Yes]. \textbf{Justification:} No human subjects are involved. Real persons appear only through public Wikidata birth-date records of obscure individuals born 1600--1999 (low sitelink counts), used only as documents to reconcile. Invented names are used for synthetic persons.
 
 \item \textbf{Broader impacts.} Does the paper discuss both potential positive and negative societal impacts?\\
 \textbf{Answer:} [Yes]. \textbf{Justification:} \S\ref{sec:discussion} discusses better calibrated answering under conflicting evidence. It also flags a measurement risk: anonymised or invented-person benchmarks shift model confidence, so they can misstate deployed behaviour. We see no direct negative application.

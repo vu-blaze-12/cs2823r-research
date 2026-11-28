@@ -2,7 +2,8 @@
 
 When documents disagree, the best answer is usually neither "the" answer nor a refusal. It is the most specific claim the evidence supports: "1957", "the 1950s" or "the 20th century". This project makes that target exact and measures how Claude Haiku, Sonnet and Opus 5.5 fall short of it.
 
-- **Paper draft:** [paper/latex/main.pdf](paper/latex/main.pdf) (9-page main text plus appendices).
+- **Full write-up:** [paper/latex/main.pdf](paper/latex/main.pdf) (9-page main text plus appendices).
+- **Executive summary (3 pages):** [paper/latex/summary.pdf](paper/latex/summary.pdf).
 - **Every experiment:** [EXPERIMENTS.md](EXPERIMENTS.md).
 - **Theory and proofs:** [theory/NOTES.md](theory/NOTES.md).
 - **The original proposal:** [2823r-conflicts.pdf](2823r-conflicts.pdf).
@@ -86,14 +87,17 @@ Every confirmatory test was pre-registered (128 tests; Holm-corrected table in t
 ## Repository
 | Path | Contents |
 |---|---|
-| `paper/` | LaTeX draft, section drafts, figures and their scripts |
+| `paper/latex/` | `main.tex`/`main.pdf` (full write-up, NeurIPS 2025 style, 9-page main text plus appendices and checklist); `summary.tex`/`summary.pdf` (3-page executive summary) |
+| `paper/` | Figure scripts and figures, the Holm table (`holm.py`), exploratory analyses (`discrimination.py`, `nontypo_pre1900.py`, `decision_cost.py`) |
 | `theory/` | Propositions, proofs, numerical checks, independent audit |
-| `sim/`, `revealed/` | Exact posteriors and baselines (tests pass); revealed-belief LP and Θ-regret power study |
-| `pilot*/`, `longctx/`, `scale/` | Experiments. Each has a `PLAN.md` (pre-registration and results), a prompt generator, raw parsed responses and an analysis script |
-| `natural/` | Wikidata census of real birth-year conflicts, and editor adjudication records |
-| `lit/` | Literature and novelty check |
+| `sim/`, `revealed/` | Exact posteriors and baselines (with tests); revealed-belief LP and Θ-regret power study |
+| `pilot1`–`pilot43/`, `longctx/`, `scale/` | One folder per experiment: `PLAN.md` (pre-registration, deviations, results), prompt generator, collector, analysis script, `analysis*.json` results |
+| `natural/` | Wikidata census of real birth-year conflicts, authority-file check and their scripts |
+| `audit/` | Channel-leak scan, worktree cleanup, data packer |
+| `data/` | `conflict_data.tar.xz`: all bulk data (model responses, prompts, gold, Wikidata pulls; 841 files listed in `MANIFEST.txt`) |
 
 **Reproducing.**
+- Run `sh data/unpack.sh` first. It restores every data file to its original path (3.4 MB archive, 47 MB unpacked), after which every `analyze.py`, `holm.py` and figure script runs unchanged.
 - Long-context archives are not committed; `longctx/make_prompts*.py` regenerates them deterministically from seeds.
-- Subjects ran as audited Claude Code subagents: first turn byte-identical to the prompt, tool audit, strict answer parse.
-- Analyses run from the committed `raw*.jsonl` files.
+- Subjects ran as audited Claude Code subagents: first turn byte-identical to the prompt, tool audit, strict answer parse. Pilots 28–43 used the clean channel (see above).
+- The full working tree before condensing (data as individual files) is tagged `conflict-full-2026-11-27`.
