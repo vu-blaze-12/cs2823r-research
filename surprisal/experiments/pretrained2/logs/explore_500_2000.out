@@ -1,0 +1,9 @@
+gap distance S_strat (censored -> LB): 500 -> 2000 change +5.201 [+3.833, +6.790]
+any-new bits: 500 -> 2000 change +4.068 [+2.868, +5.375]
+exploitation bits -log2 P(D|solving DEF): 500 -> 2000 change +0.531 [+0.029, +1.033]
+gap reachability top-p 0.95: 500 -> 2000 change -0.417 [-0.550, -0.283]
+within-filter recognition: 500 -> 2000 change -0.080 [-0.174, -0.000]
+gate QRW0 step 500: 0.96
+gate QRW0 step 2000: 0.69
+gate QRW1 step 500: 0.88
+gate QRW1 step 2000: 0.59

@@ -1,0 +1,10 @@
+[gpulock] slot2 acquired after 13825s: ../../.venv/bin/python evaluate.py --name QRW --step 0
+W1125 10:50:50.651000 39470 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:01<08:13,  1.71s/it]Loading weights:  80%|███████▉  | 231/290 [00:01<00:00, 177.16it/s]Loading weights: 100%|██████████| 290/290 [00:02<00:00, 135.21it/s]
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 6873.85it/s]
+loaded QRW_s0_fs on mps in 14s {'mps_alloc_gb': 2.814842939376831, 'mps_driver_gb': 3.86785888671875}
+/Users/aaron/Desktop/CS 2823r/surprisal/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+gap (7, 3, 4, 5)->(3, 0, 1, 5) succ=0/256 pdef any/new/sol=0.275/5.88e-03/1.57e-05 p_strat=0.00e+00 reach95=True t_item=466s (sampling 86s) mps=6.85GB
+/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

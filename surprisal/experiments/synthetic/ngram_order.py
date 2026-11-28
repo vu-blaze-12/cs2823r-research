@@ -22,6 +22,7 @@ for k in range(1,NMAX+1):
     for (c,t),v in cnt[k].items(): ctxC[k][c]+=v; ctxT[k][c]+=1
 V=w.vocab_size; N1=sum(cnt[1].values())
 items=pd.read_csv(os.path.join(H,"results","XM3_macro_items.csv")); gap=items[items.type=="gap"][["A","B"]].values
+OUT=[]
 for n in range(2,NMAX+1):
     res=[]
     for s in STEPS:
@@ -44,3 +45,5 @@ for n in range(2,NMAX+1):
         res.append(np.mean(inv))
     rates=np.diff(res)/np.diff(np.log2(STEPS))
     print(f"order {n}: inv {np.round(res,2)} rate/doubling {np.round(rates,2)}",flush=True)
+    OUT += [dict(order=n, step=st, inv_bits=r) for st, r in zip(STEPS, res)]
+pd.DataFrame(OUT).to_csv(os.path.join(H,"results","ngram_order_sweep.csv"), index=False)
