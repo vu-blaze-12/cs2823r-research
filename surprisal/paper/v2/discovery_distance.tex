@@ -1,0 +1,1638 @@
+% Discovery Distance, version 2 (readable, self-contained). December 2026.
+% Build from paper/v2/:  latexmk -pdf discovery_distance.tex
+% Uses ../refs.bib and figures in ../figures/. Content source of truth: ../full_writeup.tex (Round 19).
+% What was kept, reduced and dropped, and why: CHANGES.md in this directory.
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[sb]{libertine}
+\usepackage[libertine]{newtxmath}
+\usepackage[scaled=0.83]{beramono}
+\usepackage[letterpaper,margin=1.15in]{geometry}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[font=small,labelfont=bf,margin=0.5em]{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage{longtable}
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\graphicspath{{../figures/}}
+
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{boxbg}{HTML}{F4F7FB}
+\definecolor{sumbg}{HTML}{F6F6F1}
+\definecolor{sumframe}{HTML}{7A6F45}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent}
+
+\titleformat{\section}{\Large\bfseries\color{accent}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{2.4ex plus 1ex}{1.2ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus 0.8ex}{0.9ex}
+
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\linespread{1.06}
+\setlist{itemsep=2pt,topsep=3pt}
+
+\newtcolorbox{keybox}[1][]{breakable,colback=boxbg,colframe=accent!60,boxrule=0.5pt,arc=2pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fonttitle=\bfseries\small,coltitle=white,colbacktitle=accent!80,#1}
+\newtcolorbox{summarybox}[1][]{breakable,colback=sumbg,colframe=sumframe!70,boxrule=0.5pt,arc=2pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fonttitle=\bfseries\small,coltitle=white,colbacktitle=sumframe!85,title={Summary of this section},#1}
+\newtcolorbox{examplebox}[1][]{breakable,before upper={\setlength{\parskip}{0.5em}},colback=white,colframe=accent!60,boxrule=0.6pt,arc=2pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fonttitle=\bfseries\small,coltitle=white,colbacktitle=accent!70,#1}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem{corollary}[proposition]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+
+\crefname{proposition}{Proposition}{Propositions}
+\crefname{lemma}{Lemma}{Lemmas}
+\crefname{corollary}{Corollary}{Corollaries}
+\crefname{definition}{Definition}{Definitions}
+
+\newcommand{\Pm}{P_M}
+\newcommand{\Ps}{P_\ast}
+\newcommand{\Sm}{S_M}
+\newcommand{\Ss}{S_\ast}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\ci}[2]{[#1,\,#2]}
+\newcommand{\tok}[1]{\texttt{#1}}
+\newcommand{\why}[1]{\textbf{\color{accent}Why #1}\enspace}
+\newcommand{\whyinline}[1]{\emph{Why:} #1}
+
+\title{\vspace{-1.5em}\textbf{Discovery Distance}\\[0.3em]
+\large How Imitation Training Moves Models Away from Ideas Absent from Their Data}
+\author{Aaron Li \qquad Viraj Singh\\[0.2em]
+\normalsize Harvard University, CS~2823r \quad (supervised by Zi Wang)}
+\date{\normalsize Version 2, December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Benchmarks for AI-driven science report whether a model reaches a discovery, not how far away it was. We measure that distance in bits: the negative log-probability that the model's sampling process produces a solution a verifier accepts. Each bit doubles the budget that best-of-$N$ search needs, and in our settings the bits split exactly into those needed to \emph{propose} the right idea and those needed to \emph{carry it out}. We ask what imitation training does to discoveries that need an idea the training data never use. Any imitator that converges to its data must move away from them, and rational counting imitators do so at a predictable rate. We test this in a synthetic world whose data-generating process is known exactly and in which a never-used idea can be used once it is written down. Small transformers trained there keep preferring the right never-used idea when they do propose one (1.5--3.1 times a chance level that already accounts for which quantities must move), but training teaches them to stop proposing any new idea. In the four main runs, distance to such discoveries grows by 7.5--10.9 bits (a 180- to 1{,}900-fold larger search budget) while recombinations of known ideas become nearly free. As a result, best-of-16{,}384 search solves 87--98\% of these problems early in training but only 19--53\% at the end, and top-$p$ or min-$p$ decoding makes nearly all of them unreachable. Under a constant learning rate, weight decay makes this suppression level off, while without weight decay it keeps rising (pre-registered). Multiplying the probability of never-seen definitions by one constant, chosen without knowing which problems need a new idea, recovers 38--66\% of the coverage lost since each run's best checkpoint, at a cost of under 2 percentage points in ordinary accuracy. In a pre-registered study, a pretrained 0.5B model fine-tuned on the same world shows the same pattern. When the training corpus itself keeps inventing new concepts (pre-registered; small transformers and Qwen2.5 at 0.5B--3B), the held-out ideas still move away, more slowly; what slows them is the variety of concepts in the data, not watching new ones appear. In Pythia, findings with zero count in the training data come closer more slowly than findings in the data and are never preferred over matched distractors.
+\end{abstract}
+
+\begin{keybox}[unbreakable,title={The paper in one paragraph}]
+We define how far a model is from a discovery as the number of bits it is missing, $-\log_2$ of the probability that its sampling process produces a verified solution. We then train models to imitate a corpus in a world where we know \emph{exactly} which ideas the corpus never uses, and watch the distance to discoveries that need those ideas. It grows steadily with training, as theory says any faithful imitator's must. The surprise is \emph{where} the bits go: the models keep a fairly accurate sense of \emph{which} new idea would solve a problem, and even of \emph{when} one is needed, but they learn to stop proposing new ideas at all. The practical consequences are that the best checkpoint for discovery by search is an early one, that standard truncated decoders make these discoveries unreachable, and that a one-parameter decoding change recovers part of what was lost. A pretrained 0.5B model fine-tuned on the same world, in a pre-registered study, shows the same pattern. In Pythia, findings with zero count in the training data come closer more slowly than findings in the data and are never preferred over matched distractors.
+\end{keybox}
+
+\setcounter{tocdepth}{1}
+{\footnotesize\setlength{\parskip}{0pt}\tableofcontents}
+
+\clearpage
+%=====================================================================
+\section{Introduction}\label{sec:intro}
+%=====================================================================
+
+\emph{This section states the question, our answer, and what we do and do not claim.}
+
+\subsection{The question}
+
+A growing set of benchmarks asks whether language models can do research. Some ask a model to forecast results published after its training cutoff \citep{ye2026proofoftime,tian2026foresci,ajith2026prescience}; others give it a research question and ask it to rediscover the finding \citep{wang2026firebench,lew2026projectionbench,yang2025moosechem}, or to predict which of several ideas will work \citep{wen2025predicting}. All of them report success rates.
+
+A success rate of zero can hide two very different situations. In the first, every ingredient of the discovery was available, and the model simply failed to put them together; more samples, a better prompt or a hint would probably get it there. In the second, the discovery needed a step that the model's training data never takes, such as a definition nobody had written down or a combination of two techniques that no paper had tried. These call for different remedies and say different things about how far models are from doing science. A rate cannot tell them apart. A \emph{distance} can.
+
+Language models acquire most of what they know by \emph{imitation}: next-token prediction on a fixed snapshot of text. We ask what imitation does to the distance to ideas that the snapshot never uses. Two intuitions pull in opposite directions. The optimistic one says that a better imitator understands its domain more deeply and should therefore generalise toward ideas the data imply but never state. The pessimistic one notes that a faithful imitator must also learn \emph{what the data never do}: if no paper ever composes two particular techniques, a good model of the corpus should give that composition vanishing probability, however natural it is. Absence in the data is evidence, and an imitator is rewarded for taking it seriously.
+
+\subsection{How we measure, and what we find}
+
+\paragraph{Distance in bits.} The distance from a model $M$ to a discovery $D$ on a question $q$ is the information the model is missing, $\Sm(D\mid q)=-\log_2\Pm(D\mid q)$, where $\Pm(D\mid q)$ is the probability that the model's whole sampling process (weights, decoding rule, token budget) produces a trajectory that a verifier accepts. A model that finds the discovery half the time is 1 bit away; one that finds it once in a million samples is about 20 bits away. Every extra bit doubles the best-of-$N$ search budget, and because probabilities factorise along a trajectory, the bits can be attributed to its parts: in our worlds, exactly to \emph{proposing} the idea and \emph{using} it (\cref{sec:measure}).
+
+\paragraph{What the theory says.} Any learner that converges to its training distribution must drift away from moves that distribution never makes. A counting imitator that predicts from the last few tokens loses about one bit per doubling of data for each level of context at which the move has never been seen, so its rate depends on how much context it uses, and there is a whole range of ``rational'' rates rather than one. Decoding cannot undo the drift, and in a simple log-linear model it sits entirely in one class-level offset, leaving the preference among new ideas untouched (\cref{sec:theory}).
+
+\paragraph{What the transformers do.} We built a synthetic \emph{reaction world} in which the process that generated the training data is known exactly, some useful ideas are never used although all their ingredients are, and a never-used idea, once written down, can be carried out by the model (\cref{sec:world}). Small transformers (0.9--11.6M parameters) trained to imitate it show the following.
+\begin{itemize}
+\item \textbf{They recognise the right new idea.} When the model writes a never-used definition, it mostly picks one that moves the right quantities in the right direction, and among those it picks a solving one 2.3--3.1 times more often than chance in the four main runs (1.5--3.1$\times$ across both held-out classes). This preference survives our training horizon (\cref{sec:recognition}).
+\item \textbf{They stop proposing new ideas at all.} Training removes the willingness to write \emph{any} never-used definition. Distance to these discoveries rises by 7.5--10.9 bits from step 1k to 12k, while discoveries that recombine known ideas become nearly free (\cref{sec:recede}).
+\item \textbf{The rates are unremarkable; the levels are not.} The transformers recede at 1.2--2.2 bits per doubling of training steps, inside the wide range of rational counting imitators, but from 24--35 bits closer than a variable-order counter: they generalise first, then forget (\cref{sec:rational}).
+\item \textbf{Weight decay bounds the recession.} In a pre-registered test at a constant learning rate, the bits for proposing any new idea plateau (near 13 bits) with weight decay 0.1 and keep rising without it (\cref{sec:wd}).
+\item \textbf{Search finds less, and truncated decoding finds nothing.} The share of novel problems that verifier-guided search solves collapses as imitation improves, so the best checkpoint for discovery is an early one. Under top-$p$ or min-$p$ decoding almost all of these discoveries become unreachable at any budget (\cref{sec:search}).
+\item \textbf{One scalar recovers part of the loss.} Because the model still knows which new idea fits (and, in most runs, when one is needed), multiplying the probability of every never-seen definition by one constant recovers about half of the lost coverage (38--66\% of what was lost since each run's best checkpoint) while giving up less than 2 percentage points of combinational success (\cref{sec:tilt}).
+\end{itemize}
+
+\paragraph{Real models.} A pretrained Qwen2.5-0.5B fine-tuned on the reaction world rendered as text shows the same pattern in a study whose predictions were registered before any fine-tuning result existed (\cref{sec:qwen}). On the Pythia suite, whose training data are public, findings with zero count in the data come closer with training at about half the rate of findings in the data, do not benefit from scale, and are never preferred over matched distractors (\cref{sec:pythia}). In a third pre-registered study the corpus itself keeps inventing (\cref{sec:invention}): the held-out ideas still recede, more slowly, in small transformers and in Qwen2.5 up to 3B, and what slows the recession is concept variety, not watching new ideas arrive.
+
+\subsection{Contributions}
+\begin{enumerate}
+\item A measurement: distance to a verifier-defined discovery in bits, an exact decomposition into invention and exploitation bits (and further into \emph{whether}, \emph{right direction}, \emph{which idea} and \emph{how}), and a stratified estimator, exact in its rare part, that measures item probabilities down to $10^{-14}$ (\cref{sec:measure}).
+\item A short theory of why imitators recede and what it does and does not predict: the gap lemma, a family of rational recession rates, suppression without forgetting (including how the optimiser shapes the horizon), and an exact decoding identity (\cref{sec:theory}).
+\item A controlled world with an exactly known data process and a pre-registered usability gate, and a detailed account of what imitation does there, including where the bits go (\cref{sec:world,sec:results}).
+\item Consequences for search and decoding, and a one-parameter remedy whose working parts we decompose (\cref{sec:search}).
+\item Two pre-registered tests on real models, one of which partly failed (\cref{sec:real}).
+\end{enumerate}
+
+\subsection{What we do not claim}
+\begin{itemize}
+\item Our from-scratch models are small (0.9--11.6M parameters), our worlds are synthetic, and ``training'' means many passes over a fixed set of questions, far from single-epoch pretraining.
+\item The theory explains \emph{which} discoveries recede and that any consistent imitator must lose them; it does not predict the transformers' rates.
+\item The search, decoding and tilt results are shown in synthetic worlds and in one 0.5B model fine-tuned on one of them (two pre-registered seeds and three exploratory ones). The recognition that model shows is learned from the synthetic world, not inherited from pretraining.
+\item Pythia shows that zero-count findings are approached more slowly than seen ones and never preferred over distractors; it does not show that they recede, and our pre-registered prediction that they would recede late in training failed.
+\item In our worlds the corpus never contains \emph{any} act of inventing a held-out kind of idea. Whether a model trained on data in which invention does happen, but one particular idea is absent, behaves the same way is the most important open question (\cref{sec:limits}).
+\end{itemize}
+
+\subsection{Roadmap}
+\Cref{sec:measure} defines distance and the decompositions we use, around a running example. \Cref{sec:theory} explains why imitators recede and derives four predictions. \Cref{sec:world} describes the reaction world and justifies its design; \cref{sec:results} reports what imitation does there and \cref{sec:search} what that means for search and decoding. \Cref{sec:real} turns to real language models, and \cref{sec:graph} summarises a second, harder world. \Cref{sec:nothold} collects what did not hold up, \cref{sec:related} places the work in context, and \cref{sec:limits} discusses limitations. Appendices give proofs (\cref{app:proofs}), the pre-registration record (\cref{app:prereg}), additional tables (\cref{app:tables}) and a map from every result to the script and file that produce it (\cref{app:repro}). \Cref{tab:glossary} collects the terms we use.
+
+\begin{table}[t]
+\centering
+\small
+\caption{\textbf{Glossary}, in roughly the order the terms appear.}
+\label{tab:glossary}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{10.6cm}@{}}
+\toprule
+term & meaning\\\midrule
+distance $\Sm(D\mid q)$ & $-\log_2\Pm(D\mid q)$: bits the model's sampling process is missing to produce a verified discovery $D$ on question $q$\\
+snapshot process $\Ps$ & the process that generated the training corpus, applied to any question; known exactly in our worlds\\
+snapshot gap & a discovery that $\Ps$ never makes: $\Ps(D\mid q)=0$\\
+concept, \tok{DEF} line & a named multi-step operation, introduced on a definition line and then used as one budgeted step\\
+known / new concept & used by the corpus / never defined or used by the corpus (the held-out class)\\
+base, comb, gap item & a question needing no concept / solvable with a known concept / solvable only with a new concept\\
+invention bits & $-\log_2\Pm(\text{a solving \tok{DEF} line}\mid q)$, exact by teacher forcing\\
+exploitation bits & $-\log_2$ of the success rate once a solving \tok{DEF} line is forced, averaged over solving lines\\
+any-new bits (A, \emph{whether}) & $-\log_2\Pm(\text{any new-class \tok{DEF} line}\mid q)$; the only name we use for this term (\S\ref{sec:decomp})\\
+selection bits (B$+$C) & $-\log_2\Pm(\text{solving}\mid\text{new-class \tok{DEF}},q)$; split into B, \emph{right direction} (the direction filter) and C, \emph{which idea}\\
+recognition & the within-filter solving share (term C as a share of mass); always compared with direction-aware chance\\
+direction-aware chance & the solving share expected if the model picked uniformly among new concepts that move the right species in the right direction\\
+need detection & any-new bits on other questions minus any-new bits on gap questions (bits; \S\ref{sec:decomp})\\
+censored item & an item whose forced samples all fail; its distance enters as a one-sided bound\\
+coverage at $N$ & expected fraction of gap items that best-of-$N$ search with a perfect verifier solves\\
+reachable & at least one solving definition line survives truncation at every token\\
+novelty tilt $D_\beta$, $\beta^\ast$ & decoding that multiplies the probability of corpus-absent definition lines by $2^\beta$; $\beta^\ast$ is the strength chosen without gap labels\\
+gate & the pre-registered check that a forced new definition is usable\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%=====================================================================
+\section{Measuring distance to a discovery}\label{sec:measure}
+%=====================================================================
+
+\emph{This section answers: how far is a model from a discovery, in a unit that composes with compute, and where in a solution do the missing bits sit? It introduces only the definitions used later.}
+
+\subsection{The setting in one paragraph}\label{sec:setting}
+
+Our main testbed (the \emph{reaction world}, \cref{sec:world}) is a toy science. A \emph{mixture} is four species counts (species A, B, C, D), and eight hidden \emph{reactions} each raise or lower one species by one. A question asks how to turn a start mixture into a target mixture in at most $K=5$ steps. A solution may begin with one \emph{definition line} that names a \emph{concept}, a bundle of two or three reactions that then counts as a single step; the concept is the ``idea'', and an exact verifier checks every step. The training corpus is generated by a known program, the \emph{snapshot process} $\Ps$, which solves training questions using only \emph{known} concepts. The 28 concepts that touch both species A and B are never defined or used by the corpus: they form the held-out \emph{new} class. A \emph{gap} question can be solved within budget only with a new concept: in science terms, a problem that needs an idea the field has not yet had. Our first main training run, called RW2, is the source of the running example below; all runs are listed in \cref{sec:runs}.
+
+\subsection{Setup and the definition of distance}
+
+We write $M$ for the entire sampling process: weights, decoding rule (temperature 1 and no truncation unless stated), token budget and answer format. Given a question $q$, $M$ samples a trajectory $z$. A \emph{discovery} $D$ is a set of trajectories that a verifier accepts, and for any event $E$ we write $S(E)=-\log_2P(E)$.
+
+\begin{definition}[Distance]\label{def:distance}
+The distance from $M$ to $D$ on $q$ is $\Sm(D\mid q)=-\log_2\Pm(D\mid q)$, measured in bits.
+\end{definition}
+
+\why{a verifier?} A discovery is defined by a checkable property (the derivation is valid and reaches the target), not by matching one reference string. Many surface forms can be correct, and we want all of them to count. A verifier also makes best-of-$N$ search well defined: we know when to stop.
+
+\why{bits?} Three reasons. First, bits are a compute currency (\cref{prop:compute} below): each bit doubles the best-of-$N$ budget, so a change of 10 bits means a thousandfold change in search cost. Second, $-\log_2$ turns the chain rule of probability into a sum, so distance splits exactly into the contributions of successive decisions (\cref{sec:invexp}). Third, rational imitators recede at a fixed number of bits per doubling of data (\cref{sec:rational-theory}), so bits give a common scale on which to compare a transformer with a counting baseline.
+
+\begin{proposition}[Distance is compute]\label{prop:compute}
+Let $p=\Pm(D\mid q)$, and let best-of-$N$ search draw $N$ independent trajectories and succeed if the verifier accepts any of them. Its success probability is $1-(1-p)^N$. The budget $N_{1/2}$ that reaches success probability $\tfrac12$ satisfies
+\[
+\log_2N_{1/2}=\Sm(D\mid q)-0.529-\delta(p),\qquad \delta(p)=\log_2\frac{-\ln(1-p)}{p}\in[0,\,0.471]\ \text{ for }p\le\tfrac12 .
+\]
+\end{proposition}
+The proof is two lines (\cref{app:proofs}). So, for $p\le\frac12$, distance minus a constant between 0.53 and 1.0 bits \emph{is} the base-2 logarithm of the search budget \citep[the $2^{\text{value}}$ exchange for prompts is due to][]{pass2026value}.
+
+\begin{definition}[Coverage]\label{def:coverage}
+For a set of questions $Q$ and a budget $N$, \emph{coverage} is $\mathbb{E}_{q\in Q}\big[1-(1-\Pm(D\mid q))^N\big]$, the expected fraction of the questions that best-of-$N$ search with a perfect verifier solves.
+\end{definition}
+
+\subsection{The snapshot process and snapshot gaps}\label{sec:gap-def}
+
+\begin{definition}[Snapshot process; snapshot gap]\label{def:gap}
+The \emph{snapshot process} $\Ps$ is the process that generated the training corpus, applied to any question; $\Ss(D\mid q)=-\log_2\Ps(D\mid q)$. A discovery is a \emph{snapshot gap} if $\Ps(D\mid q)=0$: every successful trajectory needs a step that the snapshot process never takes. A \emph{combinational} discovery has $\Ps(D\mid q)>0$: the snapshot process itself sometimes makes it.
+\end{definition}
+
+Being a gap is a property of the snapshot, not of the model, and a novel composition of known parts counts as a gap. In real corpora we cannot know $\Ps$, which is why our main experiments use synthetic worlds where $\Ps$ is a short program (\cref{sec:world}); \cref{sec:pythia} shows what can be done when only the training data, not the process behind them, is known.
+
+\subsection{A running example}\label{sec:example}
+
+One concrete problem will follow us through the paper. It comes from the reaction world of \cref{sec:world}; here we need only enough of the world to read it.
+
+\begin{examplebox}[title={Running example: a gap item from the reaction world (world seed 0, the RW2 runs)}]
+\small
+\textbf{Reminder.} Mixtures are written as four digits (A, B, C, D). Reactions are tokens \tok{o0}--\tok{o7}; in this world \tok{o5}${}={}$A$+$, \tok{o6}${}={}$B$+$, \tok{o0}${}={}$C$+$, \tok{o2}${}={}$D$+$, and the other four lower a species. A definition line \tok{DEF m $o_x$ $o_y$ [$o_z$] SEP} names a concept \tok{m}; each later use of \tok{m} writes out its reactions and intermediate mixtures but counts as \emph{one} step. At most $K=5$ steps are allowed.
+
+\textbf{The question.} Start at $(4,4,0,4)$, reach $(6,6,1,7)$. The residual is $(+2,+2,+1,+3)$: eight unit steps, three over budget.
+
+\textbf{A solution} (the verifier accepts it; four steps):\par\smallskip\noindent\begin{tabular}{@{}l@{\quad}l@{}}
+\tok{Q 4 4 0 4 6 6 1 7 SEP} & question\\
+\tok{DEF m o2 o5 o6 SEP} & define \tok{m} = \{D$+$, A$+$, B$+$\}\\
+\tok{m o2 (4 4 0 5) o5 (5 4 0 5) o6 (5 5 0 5)} & step 1: use \tok{m}\\
+\tok{m o2 (5 5 0 6) o5 (6 5 0 6) o6 (6 6 0 6)} & step 2: use \tok{m} again\\
+\tok{o0 (6 6 1 6)} & step 3: C$+$\\
+\tok{o2 (6 6 1 7) EOS} & step 4: D$+$, done\\
+\end{tabular}
+\par\smallskip\noindent (Parentheses are added for readability; the mixtures are plain tokens.)
+
+\textbf{Why it is a gap.} The corpus never defines a concept that touches both A and B (that is the held-out \emph{new} class: 28 of the 120 possible concepts). Every known concept leaves at least six steps, one over budget, so the corpus process would write an eight-step base derivation, which the verifier rejects: $\Ps(D\mid q)=0$. Exactly one new concept solves it, \{A$+$, B$+$, D$+$\}.
+
+\textbf{Two chance levels.} Of the 28 new concepts, five move only species that need to move, in the direction they need to move: \{A$+$,B$+$\}, \{A$+$,B$+$,C$+$\}, \{A$+$,B$+$,D$+$\}, \{A$+$,A$+$,B$+$\}, \{A$+$,B$+$,B$+$\}. A model choosing uniformly among new concepts would pick the solving one with probability $1/28\approx0.036$; one that reads the residual's directions but then chooses uniformly would pick it with probability $1/5=0.2$.
+\end{examplebox}
+
+We will return to this item to show each quantity on real numbers from the RW2 run (\cref{sec:example-numbers,sec:example-search}). We picked it by inspection among the 35 of 40 RW2 gap items that have a unique solving concept and no censored checkpoint; its distance rises by 5.5 bits from step 1k to 12k, about half of RW2's mean rise (10.9 bits), so it is not an extreme item. All its numbers are recomputed by \texttt{running\_example.py} and the selection count by \texttt{v2\_checks.py} (\cref{app:repro}).
+
+
+
+\subsection{Forcing a prefix}
+
+To measure how usable an idea is, we \emph{force} it: we write a token sequence $t$ (for us, a definition line) as the start of the solution and let the model continue. For an autoregressive sampler, conditioning on the event ``the trajectory starts with $t$'' is the same as intervening to write $t$, so $\Pm(D\mid q,t)$ is simply the success rate of continuations from $t$.
+
+\subsection{Invention and exploitation}\label{sec:invexp}
+
+In our worlds an idea enters a solution as a concept, introduced by a single \tok{DEF} line at the start. A gap item can be solved within its step budget only by defining a concept the snapshot never defines. The first line is either one complete definition line or no definition at all, so different first lines are mutually exclusive events, and the probability of the discovery factorises exactly:
+\begin{equation}\label{eq:invexp}
+\Sm(D\mid q)\;=\;\underbrace{-\log_2\sum_{u\ \text{solving}}\Pm(u\mid q)}_{\text{invention bits}}\;\underbrace{-\;\log_2\bar P(D\mid q,u_{\rm solving})}_{\text{exploitation bits}},
+\qquad
+\bar P=\frac{\sum_u\Pm(u\mid q)\,\Pm(D\mid q,u)}{\sum_u\Pm(u\mid q)},
+\end{equation}
+where $u$ ranges over every solving definition string: every ordering of the concept's reactions, times the four concept names \tok{m0}--\tok{m3} the format allows (the name is irrelevant to the verifier, so all four count). The identity needs two facts, both of which hold: every success writes exactly one definition line first, and non-solving definitions give zero success on gap items (structural, and confirmed empirically: forcing non-solving new definitions or known definitions on gap items gave 0 successes in 3{,}317 cells; \cref{sec:robust}).
+
+\paragraph{The estimator, exactly.} We call the plug-in version of \cref{eq:invexp} the \emph{stratified estimator}, $\hat S_{\rm strat}=-\log_2\sum_u\Pm(u\mid q)\,\hat p_u$, and use it throughout.
+\begin{itemize}
+\item The first factor, $\Pm(u\mid q)$, is computed \emph{exactly} by teacher forcing every solving string (e.g.\ $3!\times4=24$ strings in the running example).
+\item The conditional $\hat p_u$ is estimated from 64 forced samples per solving string, checked by the verifier.
+\item If every forced sample of every solving string fails, the item is \emph{censored}: we report the one-sided 95\% bound $-\log_2\big[W(1-0.05^{1/n})\big]$, with $W$ the total solving mass and $n$ the number of forced samples, so its distance is a lower bound. At step 12k this affects at most 7 of 40 items in any run (\cref{sec:runs}).
+\item Only the invention term is exact; the exploitation term is a Monte Carlo estimate.
+\end{itemize}
+
+\why{not just sample?} Because the probabilities we care about are tiny. In the running example the final model's success probability is $2.7\times10^{-5}$, and among the 512 unforced samples we draw per item it succeeded zero times. Naive sampling could only report $\Sm>\log_2512-\log_2\ln20\approx7.4$ bits; the stratified estimator gives 15.19 bits. The rare part of the event (writing the right first line) has an exact probability under teacher forcing; only the common part (succeeding once the line is written, which happens about 93\% of the time here) needs sampling.
+
+\subsection{Whether, which and how: finer decompositions}\label{sec:decomp}
+
+Invention bits split again, because writing a solving definition means first writing \emph{some} new-class definition and then the right one:
+\begin{equation}\label{eq:anynew}
+\text{invention bits}=\underbrace{-\log_2\Pm(\text{any new-class \tok{DEF}}\mid q)}_{\text{any-new bits: \emph{whether}}}\;+\;\underbrace{-\log_2\Pm(\text{solving}\mid\text{new-class \tok{DEF}},q)}_{\text{selection bits: \emph{which}}}.
+\end{equation}
+Selection bits below a chance level mean the model \emph{recognises} which new idea fits. The obvious chance level is uniform choice among the new concepts (4.73 bits on average, 4.69 in RW2r1). But a model that has learned to use known concepts must already read the residual, which tells it which species must move and in which direction; picking a concept that moves the right species the right way is not yet recognising a new idea. We therefore split selection once more.
+
+\begin{definition}[Direction filter, within-filter selection, granular decomposition]\label{def:granular}
+A new concept is \emph{direction-consistent} on a gap item if every species it moves is moved in the residual's direction (solving concepts always are). For each gap item, the chain rule gives
+\[
+\Pm(D\mid q)=\underbrace{\Pm(\text{new}\mid q)}_{\text{A: whether}}\cdot\underbrace{\Pm(\text{consistent}\mid\text{new},q)}_{\text{B: right direction}}\cdot\underbrace{\Pm(\text{solving}\mid\text{consistent},q)}_{\text{C: which idea}}\cdot\underbrace{\Pm(D\mid\text{solving},q)}_{\text{E: how}},
+\]
+so $\Sm=A+B+C+E$ in bits, with E the mass-weighted exploitation term (the letters skip D, which denotes the discovery). A is the any-new term of \cref{eq:anynew}, and B$+$C are its selection bits. B is the \emph{direction filter}, with chance level $-\log_2(|\text{consistent}|/|\text{new}|)$; C is \emph{within-filter selection}, with the \emph{direction-aware} chance level $-\log_2(|\text{solving}|/|\text{consistent}|)$. We report B and C either in bits or as shares of mass: the \emph{filter share} and the within-filter solving share, which we call \emph{recognition}.
+\end{definition}
+
+In the running example, B's chance level is $-\log_2(5/28)=2.49$ bits and C's is $-\log_2(1/5)=2.32$ bits. Across items, the direction-aware chance share is 0.24--0.26 for the A--B class of \cref{sec:setting}.
+
+\begin{definition}[Need detection]\label{def:need}
+\emph{Need detection} is the mean any-new bits on combinational and base questions minus the mean any-new bits on gap questions. A positive value means the model writes new definitions more readily where one is needed. Because it is a difference of mean log masses, need of 14 bits means that the typical (geometric-mean) gap question receives about $2^{14}$ times more new-definition mass than the typical other question. This is our primary measure. As a secondary, labelled measure we also report the ratio of \emph{mean} masses, which is dominated by the few questions with the most mass and is therefore far smaller, together with the median per-item ratio.
+\end{definition}
+
+\begin{summarybox}
+\begin{itemize}
+\item Distance is $-\log_2$ of the probability that the model's full sampling process produces a verified discovery. It is the log of the best-of-$N$ budget, up to half a bit.
+\item A snapshot gap is a discovery the data-generating process never makes. Our worlds make this an exact fact.
+\item In our worlds distance splits exactly into invention bits (writing a solving definition, exact by teacher forcing) and exploitation bits (succeeding once it is written, from forced samples). The stratified estimator built on this split measures probabilities far below what sampling can reach.
+\item Invention splits into \emph{whether} (any new definition), \emph{right direction} (the direction filter) and \emph{which idea} (recognition), each with its own chance level.
+\end{itemize}
+\end{summarybox}
+
+%=====================================================================
+\section{Why imitators recede}\label{sec:theory}
+%=====================================================================
+
+\emph{This section answers four questions before any experiment. Must a good imitator move away from snapshot gaps? How fast? Can decoding undo it? And where in the model does the recession sit? Proofs are in \cref{app:proofs}.}
+
+\subsection{The gap lemma: absence is evidence}\label{sec:gaplemma}
+
+In plain terms: if the data never take a step, a model that matches the data must eventually stop taking it too, and every discovery that needs the step goes with it.
+
+\begin{proposition}[Gap lemma]\label{prop:gap}
+For any model $M$, question $q$ and discovery $D$ with $\Ps(D\mid q)=0$,
+\[
+\Pm(D\mid q)\;\le\;\Pm(\text{the trajectory takes some step outside the support of }\Ps\mid q).
+\]
+Consequently, if $\Pm(\cdot\mid q)\to\Ps(\cdot\mid q)$ in total variation, then $\Sm(D\mid q)\to\infty$.
+\end{proposition}
+
+Every successful trajectory takes an out-of-support step, which gives the inequality; the consequence follows because the right-hand side is at most $\mathrm{TV}(\Pm,\Ps)$. Two remarks make this usable.
+\begin{itemize}
+\item \emph{The event form is the one we use.} One can also bound $\mathrm{TV}$ by Pinsker's inequality, but that bound is positive only when $\KL(\Ps\|\Pm)$ is below 2 nats ($\approx$2.9 bits), while the per-query KL on our gap items is tens of bits (it rises by 41 to 84 bits from step 1k to 12k in the reaction world; \cref{sec:robust}). In the reaction world, on the other hand, the out-of-support event is ``the first line defines a new-class concept'', and its probability is exactly the any-new term of \cref{eq:anynew}. So the gap lemma says $\Sm\ge$ any-new bits, and we can watch the bound itself.
+\item \emph{Convergence on gap questions is an assumption about generalisation.} The training data contain no gap questions, so whether $\Pm(\cdot\mid q)$ approaches $\Ps(\cdot\mid q)$ there is not guaranteed; it is what a model that generalises the corpus's habits would do. The experiments check it.
+\end{itemize}
+
+The lemma says \emph{that} a consistent imitator recedes.\footnote{For log-linear policies trained to interpolation there is a sharper, learner-specific statement: the parameters diverge in the max-margin direction \citep{soudry2018implicit,thrampoulidis2024ntp}, and any discovery that must leave the set of actions this direction prefers recedes without bound, even one the snapshot itself makes. The long-form companion (\texttt{full\_writeup.pdf}, ``The max-margin horizon'') states and proves it. We do not use it: the transformers violate its assumptions (AdamW, LayerNorm, weight decay), and in the theorem's own model class on our graph world the max-margin direction picks out the right items (all 30 gap items, none of 60 others) but not the transformer's rate or item ranking (Spearman $\rho=0.26$).} The next question is how fast.
+
+\subsection{The rational horizon: how fast should an imitator recede?}\label{sec:rational-theory}
+
+Consider the simplest rational imitators, count-based Bayesian predictors. They make the rate of recession explicit, and they show that the rate depends on how much context the imitator uses.
+
+\begin{proposition}[Rational horizon]\label{prop:rational}
+Let action $a$ never follow context $h$ in the training stream.
+\begin{enumerate}[label=(\alph*)]
+\item A Bayesian imitator with a symmetric Dirichlet prior over the actions at $h$ has $-\log_2P(a\mid h)=\log_2(n_h+\alpha)+\text{const}$, where $n_h$ is the number of times $h$ was observed: it recedes by 1 bit per doubling of $n_h$.
+\item A Witten--Bell imitator \citep{witten1991zero} (approximately the posterior mean of a hierarchical Dirichlet model), which backs off from the longest context $h=h_0$ to shorter ones $h_1\supset h_2\supset\dots$ and has not seen $a$ at the first $j$ levels, recedes asymptotically by $j$ bits per doubling of data, if context counts grow linearly with data and the number of distinct continuations saturates.
+\end{enumerate}
+\end{proposition}
+Part (a) is the one-context special case of (b). (Appendix~\ref{app:proofs} also shows how the rates of several never-taken moves add up along a discovery.)
+
+Three consequences shape how we read the experiments.
+\begin{enumerate}[label=(\roman*)]
+\item \textbf{Recession is evidence of absence, not a pathology.} A Bayesian does it, at a data-determined rate.
+\item \textbf{There is no single rational rate.} An order-$n$ counter on our formats recedes at about $n-1$ bits per doubling: we measure 0.8--5.2 bits per doubling for orders 2--6 in the reaction world, 7.6--7.8 for an unbounded-order counter, and 2.6--3.1 for PPM-C, a variable-order imitator whose effective depth grows with data (\cref{sec:rational}). A transformer has no privileged context order, so the most we can do is place its rate inside this range, which is wide (0.8--7.8 bits per doubling) and constrains little.
+\item \textbf{Recognition need not save a discovery.} Invention bits are any-new bits plus selection bits (\cref{eq:anynew}). A consistent imitator drives the first to infinity whatever it does to the second.
+\end{enumerate}
+
+\subsection{Suppression without forgetting: where the recession sits}\label{sec:supp-theory}
+
+The counting picture treats every new idea as an unseen string. A neural network has shared features: the same parameters that score a known concept against a residual can score a new one. The simplest model with this property separates \emph{proposing} the new class from \emph{preferring} among its members, and predicts that training charges all of the absence to the first.
+
+\emph{Informally:} if the model scores every concept with the same features plus one offset per class, training on data that never use the new class pushes only that class's offset down, without bound; how the model ranks new concepts against each other is untouched. Formally:
+
+\begin{proposition}[Suppression without forgetting]\label{prop:supp}
+At the definition decision, let a log-linear policy score a composition $c$ by $w^\top\psi(q,c)+b_{k(c)}$, where $\psi$ is a match feature shared across structural classes $k$ (no feature direction is active only on new concepts) and $b_k$ is a class offset. Train it by gradient flow on the log-loss under $\Ps$, which never selects the class \emph{new}. Fix one reference score to 0 (the softmax gauge), and assume the loss restricted to the known classes is coercive and strongly convex on its initial sublevel set. Then:
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Selection does not depend on the offset.} $R(q)=\pi(\text{solving}\mid q,\text{new})$ is independent of $b_{\rm new}$.
+\item \emph{Proposal is suppressed without bound.} $\partial L/\partial b_{\rm new}=\mathbb{E}_q\,\pi(\text{new}\mid q)>0$ everywhere, so $b_{\rm new}$ always falls, and the proposal term $-\log_2\pi(\text{new}\mid q)$ grows as $\log_2t+O(1)$: about 1 bit per doubling of steps at a constant learning rate.
+\item \emph{Selection is not forgotten.} The new class's gradient contribution is $O(1/t)$ and cannot accumulate, so $R(q)$ converges to its value under the known data alone, which is above chance if $\psi$ generalises across classes.
+\item Hence, if exploitation bits converge, all growth of $\Sm$ is in the proposal term.
+\end{enumerate}
+\end{proposition}
+
+\paragraph{The optimiser sets the shape of the horizon.} Part (b) is for plain gradient flow. For an isolated offset the answer depends on the optimiser (\cref{app:proofs}): under gradient descent the proposal term grows without bound, like $\log t$; under Adam with a constant-sign gradient it grows roughly linearly in steps until the gradient reaches Adam's $\epsilon$; and under an $L_2$ penalty or AdamW's decoupled weight decay it \emph{saturates}, because decay pulls the offset back toward zero as fast as the vanishing gradient pushes it down. Two caveats matter for real networks. Our training code exempts biases and LayerNorm parameters from weight decay, and an undecayed direction can carry an unbounded offset; and a class offset in a transformer is spread over many coordinates. So whether trained transformers saturate is an empirical question, which we test in a pre-registered experiment (\cref{sec:wd}).
+
+\paragraph{What sharing buys, and what happens without it.} If some feature direction is active \emph{only} on new concepts, the known-class loss is flat along it and its weight drifts down like $\log t$. Selection then flattens toward the new concepts that load least on that direction. This is a candidate mechanism for a leakage we observe (\cref{sec:recognition}); we have not tested it.
+
+\subsection{Decoding cannot remove the horizon}\label{sec:decode-theory}
+
+Practitioners rarely sample at temperature 1 without truncation. Could a different decoder undo the recession? Tempering slows it but cannot stop it, and truncation turns it into a hard wall.
+
+\begin{corollary}[Decoding]\label{cor:decode}
+Let a model put the next-token distribution $\pi=\Pm(\cdot\mid h)$ on a vocabulary of size $V$, with $\pi(a)\to0$ as data grow.
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Temperature, exactly.} For temperature $T\ge1$ and any model, per token,
+\[
+-\log_2\pi_T(a)=\tfrac1T\big(-\log_2\pi(a)\big)+\big(1-\tfrac1T\big)H_{1/T}(\pi),
+\]
+where $H_{1/T}\le\log_2V$ is the R\'enyi entropy of order $1/T$. A recession at $r$ bits per doubling therefore becomes one at $r/T$ plus $(1-\frac1T)$ times the change in $H_{1/T}$: slower, not stopped, and \emph{below} $r/T$ while training is still sharpening $\pi$. (For multi-token discoveries this is a first-order statement.)
+\item \emph{A fixed temperature has a price:} if $\Ps(\cdot\mid h)$ is not uniform on its support, a fixed $T\ne1$ leaves a positive imitation cost in the limit.
+\item \emph{Truncation is a wall.} Top-$p$ with threshold $p_{\rm top}<1$, min-$p$, and top-$k$ when $k$ other tokens keep non-vanishing probability, all assign $a$ probability exactly 0 after finite data. Then $\Sm=\infty$, and no search budget recovers $D$.
+\end{enumerate}
+\end{corollary}
+
+
+
+\subsection{Four predictions}\label{sec:predictions}
+
+\begin{keybox}[title={Predictions tested in Sections~\ref{sec:results} and~\ref{sec:search}}]
+\textbf{P1.} Distance to combinational discoveries ($\Ps(D\mid q)>0$) falls with training.\\
+\textbf{P2.} Distance to snapshot-gap discoveries rises with training.\\
+\textbf{P3.} The rise is in the any-new bits, while selection bits stay below their chance level: training acts on \emph{whether} the model proposes a new idea, not on \emph{which} one it prefers (\cref{prop:supp}).\\
+\textbf{P4.} Because distance is compute, verifier-guided search finds fewer gap discoveries as imitation improves.
+\end{keybox}
+These predictions were not pre-registered for the reaction world (only its usability gate was; \cref{sec:gate}). They organise the results rather than test the theory's details. In particular, the rational range of rates (0.8--7.8 bits per doubling) is too wide for a rate comparison to be a test; we report it in \cref{sec:rational} as a consistency check.
+
+\begin{summarybox}
+\begin{itemize}
+\item Any imitator that converges to its data must recede from snapshot gaps (\cref{prop:gap}); in our worlds the bound is the any-new term, which we compute exactly.
+\item Rational counting imitators recede at $j$ bits per doubling of data for a move unseen at depth $j$, so the rational ``rate'' is a wide range, not a number.
+\item In a log-linear model with shared features, training suppresses \emph{proposing} the new class while leaving the preference \emph{among} new ideas intact; weight decay can make the suppression saturate.
+\item Temperature slows recession by $1/T$ plus a R\'enyi-entropy term; truncation makes it a wall.
+\end{itemize}
+\end{summarybox}
+
+%=====================================================================
+\section{The reaction world}\label{sec:world}
+%=====================================================================
+
+\emph{This section answers: how do we build a test in which ``never used by the data'' is an exact fact, the never-used idea is genuinely inferable from the data, and the model can use the idea once it is written down? Each design choice comes with its reason.}
+
+\subsection{What the test needs, and why synthetic}
+
+To ask whether imitation moves a model away from ideas absent from its data, we need four things that no natural corpus provides.
+\begin{enumerate}
+\item \textbf{An exactly known snapshot process $\Ps$.} ``The corpus never uses this idea'' must be a fact, not an estimate from finite text, and we must be able to compute $\Ps(\text{trace})$ exactly, to compare the model with the process it imitates.
+\item \textbf{Absent ideas that are inferable.} If the held-out ideas had nothing in common with the corpus, recession would be trivial. Every ingredient of a new idea should be common in the corpus; only the combination should be missing.
+\item \textbf{Ideas that are usable once written.} If the model cannot use a new idea even when it is handed one, a rising distance could just mean ``cannot use'', not ``does not propose''. We check this with a pre-registered gate (\cref{sec:gate}).
+\item \textbf{An exact verifier and rare-event access.} Success must be checkable, and the first decision (which idea to define) must be enumerable, so that tiny probabilities can be computed exactly (\cref{sec:invexp}).
+\end{enumerate}
+
+\subsection{The world}\label{sec:world-design}
+
+This section gives the details behind the one-paragraph description of \cref{sec:setting}. Throughout, the chemistry (species, mixtures, reactions) is the mechanics, and ``concept'' is the idea: a gap item is a problem that needs an idea the corpus has never had.
+
+\paragraph{Mixtures and reactions.} A mixture is four species counts in $\{0,\dots,9\}$, written as four tokens. There are eight base reactions $o_0,\dots,o_7$, each changing one species by $\pm1$. The map from reaction to (species, sign) is a hidden random permutation that the model learns only from the corpus.
+
+\paragraph{Concepts.} A concept is a multiset of two or three base reactions that never moves a species both ways; there are 120. A solution may define one concept on its first line, \tok{DEF m $o_x$ $o_y$ [$o_z$] SEP}, with one of four concept names \tok{m}, and then use it as a step: a use writes each constituent reaction and intermediate mixture but counts as \emph{one} step against the budget $K=5$. A concept of size $k$ saves $k-1$ steps per use.
+
+\paragraph{Papers and the verifier.} A training document (a ``paper'') is \tok{BOS Q} $s$ $t$ \tok{SEP} [definition] steps \tok{EOS}: a question (start $s$, target $t$) and a derivation. A base step is a reaction followed by the full new mixture. The verifier is exact: every written mixture must equal the previous one plus the named reaction's effect and stay in range, a concept use must copy its definition in order, and the trace must end at $t$ within $1\le\text{steps}\le K$. Any order of steps is accepted.
+
+\paragraph{The snapshot process $\Ps$.} If the base derivation length $L=|t-s|_1$ is within budget, the paper has no definition. Otherwise, if a known concept reaches $t$ within budget, $\Ps$ picks one uniformly among the known concepts of minimal derivation length, with a uniform concept name, writes the definition in canonical order, then all concept uses, then the unit reactions in uniformly random order (a normal form). Otherwise (a gap), $\Ps$ writes the shortest base derivation, which exceeds the budget and fails. $\log_2\Ps(\text{trace})$ is exact (a multinomial count of orderings), and frequencies match it on 40{,}000 samples.
+
+\why{a large pool of known concepts and a normal form?} An earlier version of the world (v1) had only 16 known concepts, split at random from 32 pair concepts. It failed the usability gate (\cref{sec:gate}): with so few concepts, the model learned a separate ``when to use'' rule for each corpus concept, so it could execute a new concept but not \emph{plan} with one it had never seen used (it used new concepts too few times and stopped at its learned length). With 92 known concepts, all of which occur in the corpus (on average 2.7 tied choices per paper), memorising per-concept rules does not pay and reading the definition does. Writing concept uses first turns ``use it again?'' into a local check on the residual.
+
+\paragraph{Items.} Held-out questions come in three types, 40 of each per run, all with $L\le10$: \emph{base} ($L\le K$; no concept needed), \emph{combinational} (a known concept solves it; $\Ss=0$ bits) and \emph{gap} (only a new concept solves it; $\Ss=\infty$). For gap items \cref{eq:invexp} holds exactly. The running example (\cref{sec:example}) is gap item 21 of 40 in world seed 0. \why{these sizes?} The world is deliberately small: four species, two- and three-reaction concepts and four concept names give 2{,}304 possible definition lines, few enough to enumerate exactly for the stratified estimator, while still leaving gap items for many residual patterns.
+
+\subsection{The held-out class, and a second one}\label{sec:classes}
+
+\paragraph{The pair class.} The 28 \emph{new} concepts are exactly those that touch both species 0 and 1 (A and B in the running example): an operator pair that the corpus never composes, for any signs or sizes. The other 92 are \emph{known}. Each new concept is inferable from corpus material: all its reactions are common, and compositions of species A with other species, and of species B with other species, are common too. What the corpus never does is put A and B in one concept.
+
+\why{a structural class rather than a random split?} A random split of concepts makes ``new'' an arbitrary label that nothing in the data can predict. A structural class is the analogue of a real conceptual gap, a kind of combination that a field has not tried, and it is the setting in which the optimistic intuition (generalise toward implied ideas) has the best chance.
+
+\paragraph{The triad class.} In a second version (RW2t, RW2tr1) the held-out class is every concept that touches \emph{three} distinct species (32 new, 88 known). Every species \emph{pair} is now composed in the corpus and every reaction is used; what is never written is a three-way composition.
+
+\why{a second class?} Any single held-out class could have properties that drive the result, such as how many concepts are direction-consistent or how far each new concept is from a known one. The triad class is a different kind of novelty (composing more things, rather than composing a forbidden pair), with a different direction-aware chance level (0.38--0.49 instead of 0.24--0.26). If the pattern holds in both, it is not an artefact of one class definition.
+
+\subsection{Models, runs and statistics}\label{sec:runs}
+
+\paragraph{Models.} Decoder-only transformers trained from scratch: pre-LayerNorm blocks with GELU MLPs and tied input/output embeddings. Two small additions: each block adds a learned linear map of the previous position's hidden state to the current one (a causal ``token shift'', which gives local order information), and the model has learned absolute position embeddings and role embeddings for the start and target mixtures, which it needs to locate the \emph{latest} mixture. (The token shift comes from our graph world, \cref{sec:graph}, which had no position embeddings.) The main size has 3.47M parameters ($d_{\rm model}=256$, 4 layers, 8 heads). Training uses AdamW ($\beta=(0.9,0.98)$) with weight decay 0.1 applied only to parameters with at least two dimensions, learning rate $10^{-3}$ with 500 warm-up steps and cosine decay to 5\%, batch 256 and 12k steps, with the loss on derivation tokens only (the question is given, not predicted). \whyinline{a standard small-transformer recipe, unchanged from the graph world, so that nothing about the optimiser was tuned to produce the effect; the optimiser's role is tested separately (\cref{sec:wd}).}
+
+\paragraph{Training data.} The corpus has a fixed set of 20{,}000 training questions (40\% base, 60\% combinational; no gap questions), and every batch draws a fresh derivation of each sampled question from $\Ps$. Over 12k steps the model sees 3.07M documents, about 154 passes over the questions. \whyinline{a fixed question set plays the role of a fixed corpus of problems, while redrawing derivations shows the model $\Ps$'s full distribution of solutions rather than one memorisable text per question.}
+
+\paragraph{Runs.} We report \textbf{four main runs} over three world seeds and three model seeds: RW2 (world 0, model 0), RW2r1 (1, 1), RW2s2 (0, 2) and RW2r2 (2, 2). Six further runs probe robustness: the triad class (RW2t, world and model seed 0; RW2tr1, seed 1), a 0.9M model (RW2S, seed 0; RW2Sr1, seed 1; $d_{\rm model}=128$, 4 layers, 4 heads) and an 11.6M model (RW2L, seed 0; RW2Lr1, seed 1; $d_{\rm model}=384$, 6 layers, 8 heads, learning rate $6\times10^{-4}$, the graph-world recipe's rate for its largest size; we did not try $10^{-3}$ at this size). A label-smoothed control (RW2ls) and three weight-decay runs at a constant learning rate (\cref{sec:wd}) complete the set.
+
+\paragraph{Statistics.}
+\begin{itemize}
+\item \emph{Item bootstrap.} Unless stated otherwise, a 95\% confidence interval is a paired item-bootstrap percentile interval with 4{,}000 resamples: we resample the 40 gap items with replacement and recompute the statistic, keeping each item's values at the two checkpoints together. \whyinline{the items are the unit we want to generalise over (other problems from the same world), and pairing across checkpoints removes each item's fixed difficulty from the comparison of steps.}
+\item \emph{Seed-level intervals.} For the four main runs we also report $t$-intervals over runs (3 degrees of freedom). \whyinline{the item bootstrap does not capture training noise; a seed-level interval does.} These intervals are \emph{optimistic}, because the runs are not fully independent: RW2 and RW2s2 share a world and its 40 gap items, and RW2s2 and RW2r2 share a model seed.
+\item \emph{Rates.} ``Bits per doubling'' is the change in a quantity divided by the change in $\log_2(\text{step})$, here usually from step 1k to 12k (a factor of 12, so $\log_2 12\approx3.58$ doublings).
+\end{itemize}
+
+\paragraph{Measurement conventions,} stated once here.
+\begin{itemize}
+\item \emph{Windows.} Changes in distance and its parts are measured from step 1k to 12k: 1k is the first checkpoint at which every run passes the gate, and the main runs' combinational success is 0.54--0.61 there, so earlier changes mix learning the world with learning its absences. Coverage, recognition and the running example are also shown from step 500, the earliest model, because that is where search does best.
+\item \emph{Means.} Distances are means over items of per-item bits, i.e.\ logs of geometric-mean probabilities. Medians are close (RW2: 8.27$\to$18.05 bits, against means 8.71$\to$19.59).
+\item \emph{Sample sizes.} 512 unforced samples per item; 64 forced samples per solving definition string, which resolve a forced success rate down to about 0.05 (the one-sided 95\% bound after 0 successes is 0.046).
+\item \emph{Budgets.} Coverage is reported at $N=1{,}024$, a cheap budget at which early models already solve most gap items, and $N=16{,}384=2^{14}$, a generous one.
+\item \emph{Censoring.} A censored item enters distance at its one-sided bound (a lower bound on distance) but coverage with probability 0. Late coverage is therefore biased down by at most the censored share (at most 7 of 40 items in any run at 12k).
+\end{itemize}
+
+\subsection{The gate: a written idea must be usable}\label{sec:gate}
+
+\why{a gate first?} Rising distance to gap discoveries could mean that the model no longer \emph{proposes} the new idea, or that it could not \emph{use} the idea even if it proposed it. Only the first is a statement about invention. So before measuring any distance we pre-registered a gate: forcing a solving new definition on gap items must give at least half the success of forcing a known definition on combinational items, and forcing a non-solving (placebo) new definition must not help. Exploitation must work before invention can be measured. At half the known-concept rate, failing to use a new idea costs at most one bit, so a rise of several bits cannot be mostly an execution failure.
+
+\paragraph{Result.} At step 1k, RW2 passes: the forced solving new definition succeeds on gap items at 0.76 against 0.86 for a forced known definition on combinational items, a ratio of 0.88 $\ci{0.75}{1.01}$ (30 + 30 items), and placebo new definitions give exactly 0 successes. Every later run passes too, RW2Sr1 only marginally (0.52 $\ci{0.39}{0.67}$; \cref{tab:gate-full} in \cref{app:tables}). The v1 world failed (0.28 $\ci{0.18}{0.41}$ at 1k), which is what led to the large primitive pool. Along training, the ratio measured on the 40-item evaluation set drifts down in most runs (to 0.40--0.81 at 12k in the main runs): a weaker, late \emph{exploitation} horizon that we track separately (\cref{sec:granular}).
+
+\subsection{What was fixed in advance}
+For this world we pre-registered the gate, an observational inferability analysis (\cref{sec:robust}) and the weight-decay test (\cref{sec:wd}). The distance analyses themselves, including P1--P4, the direction-aware recognition analysis, the rational baselines and everything in \cref{sec:search}, were designed after earlier results and are exploratory (\cref{app:prereg}). Thresholds in these analyses were never tuned on the quantity they report; for instance, the decoding tilt's strength is chosen on base and combinational items only.
+
+\begin{summarybox}
+\begin{itemize}
+\item The reaction world makes ``the corpus never composes species A and B in one concept'' an exact fact, while every ingredient of such a concept is common in the corpus.
+\item A second held-out class (three-way compositions) tests a different kind of novelty.
+\item A pre-registered gate shows that a forced new definition works almost as well as a known one (0.88 at step 1k), so any rise in distance is a failure to \emph{propose}, not to \emph{use}.
+\item Four main runs, six robustness runs; item-bootstrap intervals for items, $t$-intervals (optimistic) for seeds.
+\end{itemize}
+\end{summarybox}
+
+%=====================================================================
+\section{What imitation does in the reaction world}\label{sec:results}
+%=====================================================================
+
+\emph{This section answers: as a transformer gets better at imitating the corpus, what happens to its distance to discoveries that need a never-used idea, and which part of the distance changes? It tests predictions P1--P3.}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_reaction.pdf}
+  \caption{\textbf{The model recognises the right never-used idea, and training suppresses proposing it.} Four main runs (markers: $\circ$ RW2, $\square$ RW2r1, $\triangle$ RW2s2, $\diamond$ RW2r2), means over 40 gap items. \emph{(a)} Any-new bits (orange) and selection bits B$+$C, $-\log_2\Pm(\text{solving}\mid\text{new-class \tok{DEF}})$ (blue), against uniform chance (dashed) and the selection bits a model would have with a perfect direction filter and uniform choice within it (dotted, ``direction-aware chance''). Selection stays below uniform chance throughout. In RW2 it is worse than the direction-aware level at 4k--8k, because mass leaks to wrong-direction concepts, while within-filter recognition is kept (\cref{tab:recognition}). \emph{(b)} Distance to gap discoveries (stratified estimator), to combinational discoveries and to base items. \emph{(c)} Invention bits of the transformers (all four main runs) against Witten--Bell counters of order 2--6 and a variable-order PPM-C imitator fit to RW2's training stream (the other streams are in \cref{tab:baselines-full}).}
+  \label{fig:reaction}
+\end{figure}
+
+\subsection{Gap discoveries recede while recombinations become free}\label{sec:recede}
+
+From step 1k to 12k, distance to gap discoveries rises by 7.5 to 10.9 bits in each of the four main runs, with 39 of 40 items rising in each run (\cref{tab:main}, \cref{fig:reaction}b). Over the same steps, distance to combinational discoveries falls to 0.01--0.06 bits and to base discoveries to at most 0.002 bits: the model becomes a near-perfect imitator of what the corpus does (P1) and moves away from what it never does (P2). Averaged over the four runs, gap distance rises by $+8.55$ $\ci{+6.04}{+11.06}$ bits (seed-level $t$-interval; \texttt{v2\_checks.py}).
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Gap discoveries recede in every main run, and mostly through the any-new term.} Gap distance $\Sm$ (stratified estimator) from step 1k to 12k, with paired item-bootstrap 95\% CIs. \Cref{tab:granular} splits the rise into all four parts. Seed level: $t$-interval over the four runs (optimistic; \cref{sec:runs}).}
+\label{tab:main}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+run & gap $\Sm$ (bits) & $\Delta\Sm$ & $\Delta$any-new & items rising\\
+\midrule
+RW2   & $8.7\to19.6$  & $+10.88$ [$+8.81,+13.15$] & $+6.63$ [$+5.52,+7.76$] & 39/40\\
+RW2r1 & $11.2\to18.9$ & $+7.63$ [$+6.33,+9.04$]   & $+3.91$ [$+2.99,+4.90$] & 39/40\\
+RW2s2 & $7.6\to15.2$  & $+7.53$ [$+6.12,+8.95$]   & $+6.45$ [$+5.52,+7.42$] & 39/40\\
+RW2r2 & $8.6\to16.7$  & $+8.15$ [$+6.08,+10.69$]  & $+5.59$ [$+4.91,+6.29$] & 39/40\\
+\midrule
+seed level & & $+8.55$ [$+6.04,+11.06$] & \multicolumn{2}{l}{$\Delta$invention $+6.40$ [$+3.79,+9.00$]}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{The running example along training.}\label{sec:example-numbers} The item from \cref{sec:example} shows the main pattern (A rises, C stays) more cleanly than the average. In RW2, its numbers at three checkpoints are:
+
+\begin{center}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+running example, RW2 & step 500 & step 1k & step 12k\\\midrule
+$\Pm(\text{any new-class \tok{DEF}}\mid q)$ & 0.0149 & 0.0034 & $1.1\times10^{-4}$\\
+A: whether (any-new bits) & 6.07 & 8.20 & 13.17\\
+B: right direction (filter share) & 0.02 (0.99) & 0.08 (0.95) & 1.79 (0.29)\\
+C: which idea (recognition; chance 0.2) & 0.11 (0.92) & 0.00 (1.00) & 0.13 (0.91)\\
+E: how (forced success) & 0.95 (0.52) & 1.43 (0.37) & 0.10 (0.93)\\
+distance $\Sm$ (bits) & 7.15 & 9.71 & 15.19\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Unlike the average RW2 item, whose execution term worsens by 2.9 bits (\cref{tab:granular}), this item's execution \emph{improved} (forced success 0.52 to 0.93), and the model stayed just as sure \emph{which} concept among the direction-consistent ones solves the problem (0.92 to 0.91 of that mass, against a chance level of 0.2). What changed is \emph{whether} it writes a new definition at all: that probability fell by a factor of about 140, costing 7.1 bits. Some of the remaining new-definition mass also leaked to concepts that move species the wrong way (filter share 0.99 to 0.29), costing another 1.79 bits; we return to this leakage in \cref{sec:recognition}.
+
+\subsection{Where the bits go}\label{sec:granular}
+
+\Cref{def:granular} splits each gap item's distance exactly into \emph{whether} (A: propose any new idea), \emph{right direction} (B: the direction filter), \emph{which idea} (C: recognition) and \emph{how} (E: execution). \Cref{tab:granular} and \cref{fig:granular} give the split for all ten from-scratch runs, and for the two pre-registered pretrained runs of \cref{sec:qwen} over their coverage peak to the end (500 to 2{,}000 steps).
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Imitation removes the bits for \emph{whether} to invent; the bits for \emph{which} idea stay near their trained, below-chance values.} Granular decomposition of gap distance (bits; means over gap items). From-scratch runs 1k$\to$12k, pretrained runs (QRW0, QRW1) 500$\to$2{,}000. Chance levels in parentheses. E is averaged over items with nonzero estimated success, so A$+$B$+$C$+$E approximates, rather than equals, mean $\Sm$. Need: any-new bits on comb and base queries minus those on gap queries.}
+\label{tab:granular}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+run & A: whether ($\Delta$) & $\Delta$B & B late (chance) & $\Delta$C & C late (chance) & $\Delta$E & need, early$\to$late\\\midrule
+RW2 & $7.33\to13.96$ ($+6.63$) & $+1.36$ & 1.45 (2.59) & $-0.02$ & 0.62 (2.15) & $+2.92$ & $7.6\to14.0$\\
+RW2r1 & $8.82\to12.73$ ($+3.91$) & $+0.08$ & 0.45 (2.62) & $+0.27$ & 1.03 (2.07) & $+3.01$ & $4.8\to16.2$\\
+RW2s2 & $6.29\to12.73$ ($+6.45$) & $+0.59$ & 0.64 (2.59) & $+0.30$ & 0.91 (2.15) & $+0.20$ & $6.9\to14.6$\\
+RW2r2 & $6.13\to11.73$ ($+5.59$) & $-0.10$ & 0.21 (2.60) & $+0.54$ & 1.78 (2.13) & $+2.12$ & $6.8\to15.9$\\
+RW2t & $6.43\to12.57$ ($+6.14$) & $+1.90$ & 2.01 (3.10) & $+0.01$ & 0.86 (1.65) & $+0.13$ & $6.3\to15.0$\\
+RW2tr1 & $7.08\to15.96$ ($+8.88$) & $+0.51$ & 0.66 (3.40) & $-0.10$ & 0.39 (1.35) & $+0.90$ & $5.7\to11.9$\\
+RW2L & $7.00\to14.51$ ($+7.51$) & $+1.10$ & 1.22 (2.59) & $+0.16$ & 0.75 (2.15) & $+2.11$ & $7.4\to16.8$\\
+RW2Lr1 & $7.98\to11.42$ ($+3.45$) & $+0.21$ & 0.88 (2.62) & $+0.47$ & 1.18 (2.07) & $+3.73$ & $4.7\to17.4$\\
+RW2S & $6.14\to10.32$ ($+4.18$) & $+0.17$ & 0.21 (2.59) & $-0.19$ & 0.58 (2.15) & $+1.28$ & $6.5\to15.7$\\
+RW2Sr1 & $7.33\to11.56$ ($+4.23$) & $+0.70$ & 0.87 (2.62) & $+0.37$ & 1.07 (2.07) & $-0.80$ & $6.0\to12.4$\\
+\midrule
+QRW0 & $5.71\to9.87$ ($+4.16$) & $+0.05$ & 0.17 (2.61) & $+0.75$ & 1.24 (2.10) & $+0.52$ & $6.2\to8.9$\\
+QRW1 & $7.81\to11.79$ ($+3.98$) & $+0.03$ & 0.30 (2.61) & $+0.37$ & 0.87 (2.10) & $+0.54$ & $5.8\to4.9$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_granular.pdf}
+\caption{\textbf{Granular decomposition of gap distance} into whether (propose any new idea), right direction (direction filter), which idea (within-filter selection) and how (execution), per run; left bar early (light), right bar late (dark). Reaction-world runs 1k$\to$12k; pretrained runs 500$\to$2{,}000. The legend's ``which class'' is term B, called \emph{right direction} in the text.}
+\label{fig:granular}
+\end{figure}
+
+Reading the table:
+\begin{itemize}
+\item \textbf{Whether carries the rise in every run}: $+3.5$ to $+8.9$ bits.
+\item \textbf{Right direction and which idea barely move}, by $-0.1$ to $+1.9$ and $-0.2$ to $+0.8$ bits, and both remain below their chance levels (2.6--3.4 and 1.4--2.2 bits) at the end of every run.
+\item \textbf{How is a weaker, second horizon.} Execution adds $+2.1$ to $+3.7$ bits late in five runs (RW2, RW2r1, RW2r2, RW2L, RW2Lr1) and little elsewhere. This matches the gate ratio's late drift (\cref{sec:gate}); in RW2Lr1 it is strong enough that only 42\% of the distance rise is in the any-new term (51--86\% in the main runs).
+\item \textbf{Need detection grows.} The model learns to reserve new definitions for questions that need one: need (\cref{def:need}) grows from 4.7--7.6 to 11.9--17.4 bits in the from-scratch runs, so at the end the typical gap question receives $2^{12}$ to $2^{17}$ times more new-definition mass than the typical other question. (In the pretrained runs it goes from 6.2 to 8.9 and from 5.8 to 4.9 bits.)
+\end{itemize}
+
+\subsection{Recognition persists while proposal is suppressed}\label{sec:recognition}
+
+\paragraph{Against uniform chance, selection looks strong.} When the model writes a never-used definition, the solving one receives 0.70, 0.54, 0.57 and 0.53 of that mass at step 500 in the four main runs (item means), 13--18$\times$ uniform chance (0.04). Counting imitators trained on the same stream have no such signal: their selection is at or below uniform chance at every checkpoint (\cref{sec:rational}).
+
+\paragraph{Against direction-aware chance, recognition is moderate, and it is kept.} Much of that lift is just reading the residual, which the model must do anyway to use known concepts. Splitting recognition into the direction filter and within-filter selection (\cref{def:granular}) gives \cref{tab:recognition}. The direction filter puts 0.91--0.96 of new-definition mass on direction-consistent concepts at step 500 (chance 0.16--0.17). Within the filter the model gives the solving concept 0.55--0.73 of the mass against a direction-aware chance of 0.24--0.26 in the main runs: 2.3--3.1$\times$ chance, or about 1.2--1.6 bits. \textbf{Within-filter selection holds or rises from step 500 to 12k in every main run} ($0.73\to0.75$, $0.58\to0.64$, $0.63\to0.70$, $0.55\to0.60$).
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Recognition, against two chance levels} (item means, step 500 $\to$ 12k). Overall solving share: of all new-class definition mass. Direction filter: share on direction-consistent new concepts. Within-filter: solving share among those.}
+\label{tab:recognition}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & overall & direction & within-filter & \multicolumn{2}{c}{chance}\\
+\cmidrule(lr){5-6}
+run & solving share & filter & selection & uniform & direction-aware\\\midrule
+RW2 & $0.70\to0.30$ & $0.96\to0.40$ & $0.73\to0.75$ & 0.038 & 0.238\\
+RW2r1 & $0.54\to0.48$ & $0.94\to0.76$ & $0.58\to0.64$ & 0.040 & 0.256\\
+RW2s2 & $0.57\to0.48$ & $0.91\to0.67$ & $0.63\to0.70$ & 0.038 & 0.238\\
+RW2r2 & $0.53\to0.53$ & $0.96\to0.88$ & $0.55\to0.60$ & 0.038 & 0.236\\\midrule
+RW2t (triad class) & $0.62\to0.28$ & $0.96\to0.46$ & $0.65\to0.64$ & 0.043 & 0.381\\
+RW2tr1 (triad, seed 1) & $0.64\to0.58$ & $0.87\to0.70$ & $0.74\to0.81$ & 0.043 & 0.494\\
+RW2S (0.9M) & $0.56\to0.68$ & $0.89\to0.88$ & $0.63\to0.76$ & 0.038 & 0.238\\
+RW2Sr1 (0.9M, seed 1) & $0.61\to0.36$ & $0.94\to0.57$ & $0.65\to0.62$ & 0.040 & 0.256\\
+RW2L (11.6M) & $0.64\to0.33$ & $0.94\to0.51$ & $0.68\to0.70$ & 0.038 & 0.238\\
+RW2Lr1 (11.6M, seed 1) & $0.52\to0.34$ & $0.91\to0.62$ & $0.58\to0.57$ & 0.040 & 0.256\\
+RW2ls (label smoothing) & $0.56\to0.30$ & $0.89\to0.49$ & $0.63\to0.62$ & 0.038 & 0.238\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{What erodes is the filter, not the preference.} The overall solving share falls only where the direction filter leaks: as the total new-definition mass vanishes, what remains drifts to new concepts that move species the wrong way. In RW2 the filter falls from 0.96 to 0.40 (overall share $0.70\to0.30$), similarly in RW2t and RW2L; in the other main runs it ends at 0.67--0.88. This is the pattern of \cref{prop:supp}: absence is charged to proposing the class, while the preference among plausible members survives. The leakage itself lies outside the proposition's factorised model; a feature specific to new concepts would produce it (\cref{sec:supp-theory}), but we have not tested that.
+
+\paragraph{In the triad class,} within-filter selection also holds ($0.65\to0.64$ and $0.74\to0.81$), but its direction-aware chance level is higher (0.38 and 0.49, because three-reaction residuals admit fewer consistent concepts), so the preference is only 1.5--1.7$\times$ chance.
+
+\subsection{How fast, compared with rational imitators}\label{sec:rational}
+
+\why{counting baselines?} \Cref{prop:rational} says what rational imitators do; fitting them to the \emph{same} token stream the transformer saw turns that into a direct comparison. For each run we fit Witten--Bell counters of order 2--6, an unbounded-order Witten--Bell counter and PPM-C \citep{witten1991zero}, a variable-order imitator, to the exact training stream (counts at step $s$ are the first-500-step counts scaled by $s/500$; this is exact in expectation for the counts, and it matches a counter trained for $s$ steps once the set of observed continuations has saturated, which is the regime \cref{prop:rational}(b) analyses), and compute their invention bits on the same 40 gap items. We use Witten--Bell and PPM-C because their zero-frequency behaviour has the closed form analysed in \cref{prop:rational}; the \emph{level} of a transformer below is its invention bits minus PPM-C's at step 12k.
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Rational baselines.} Invention bits per doubling of training steps, 1k$\to$12k, on each run's 40 gap items. Eff.\ order: the Witten--Bell order whose rate on the same stream matches the transformer's (linear interpolation). Level: transformer minus PPM-C invention bits at 12k. Further runs are in \cref{tab:baselines-full}.}
+\label{tab:baselines}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{transformer} & \multicolumn{4}{c}{counters (rate)}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+run & rate [95\% CI] & eff.\ order & rate $-$ PPM-C & level & WB2--WB6 & WB$\infty$ & PPM-C & \\
+\midrule
+RW2   & 2.22 [1.90, 2.55] & 3.42 & $-0.57$ [$-1.08,-0.02$] & $-24.4$ & 0.80--5.02 & 7.75 & 2.79 &\\
+RW2r1 & 1.19 [0.89, 1.50] & 2.19 & $-1.91$ [$-2.33,-1.49$] & $-34.7$ & 1.00--5.20 & 7.77 & 3.10 &\\
+RW2s2 & 2.04 [1.71, 2.39] & 3.25 & $-0.71$ [$-1.21,-0.19$] & $-26.3$ & 0.80--5.00 & 7.69 & 2.76 &\\
+RW2r2 & 1.68 [1.42, 1.94] & 2.86 & $-0.95$ [$-1.35,-0.55$] & $-26.3$ & 0.83--4.98 & 7.60 & 2.63 &\\
+RW2t (triad) & 2.25 [1.89, 2.59] & 4.25 & $+0.68$ [$+0.24,+1.13$] & $-7.4$ & 0.00--4.11 & 7.49 & 1.56 &\\
+\midrule
+\multicolumn{9}{@{}l}{Seed level (four main runs): rate $1.78$ [$1.06,2.51$] bits per doubling; effective order 2.93 (2.19--3.42).}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+\item \textbf{Counters recede at about $n-1$ bits per doubling}, as \cref{prop:rational} predicts for a definition unseen at $n-1$ backoff levels (0.8--5.2 for orders 2--6). The unbounded-order counter recedes fastest (7.6--7.8), PPM-C at 2.6--3.1. (On the triad stream order-$n$ counters recede at about $n-2$.)
+\item \textbf{The transformers recede at 1.2--2.2 bits per doubling}, the rate of a counter of order 2.2--3.4, and slower than PPM-C in each main run; in RW2t the transformer is faster than PPM-C.
+\item \textbf{But from far lower levels}: 24--35 bits closer than PPM-C at step 12k in the main runs. The transformers generalise first (they assign new definitions far more probability than any counter, and prefer the right one), then forget, at a rate inside the rational range.
+\item \textbf{The counters show no recognition}: their selection bits are at or worse than uniform chance at every checkpoint.
+\end{itemize}
+A rate inside a wide range shows consistency with evidence of absence, not a mechanism. In particular, an earlier claim that the transformers recede \emph{faster} than a rational imitator held only against a trigram and is withdrawn (\cref{sec:nothold}).
+
+\subsection{Weight decay makes the recession level off (pre-registered)}\label{sec:wd}
+
+\Cref{prop:supp} predicts that the optimiser shapes the horizon: a decayed class offset saturates, an undecayed one does not. Our networks exempt biases and LayerNorm parameters from weight decay, so the prediction need not transfer; we tested it.
+
+\paragraph{Design.} We retrained RW2's configuration (same world and model seed, 3.47M parameters, AdamW, learning rate $10^{-3}$) at a \emph{constant} learning rate after the 500-step warm-up, with weight decay 0.1 to 48k steps, and with weight decay 0 and 0.03 to 24k steps. The measure is any-new bits on the 40 gap queries (exact, by teacher forcing). The primary statistic is the \emph{late slope}: the per-item least-squares slope of any-new bits on $\log_2(\text{step})$ over a fixed late window, averaged over items, with a 4{,}000-resample item bootstrap. The hypotheses (\texttt{WD\_PREREG.md}) were written before any data from the weight-decay-0 and 0.03 runs and before any data of the weight-decay-0.1 run past step 12k; its first 12k steps had been seen and are excluded from its test window.
+
+\why{a constant learning rate?} Under the cosine schedule of the main runs the learning rate decays to 5\% of its peak, so the trajectory freezes before any limiting shape can show; a plateau there would say nothing about weight decay. A constant rate lets the optimiser's long-run behaviour appear within an affordable number of steps.
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Weight decay and saturation} (pre-registered; one training seed per arm). Late slope: bits per doubling of steps over the window, 95\% item-bootstrap CI.}
+\label{tab:wd}
+\small
+\begin{tabular}{@{}llcc@{}}
+\toprule
+run & window & mean any-new bits at the window's checkpoints & late slope [95\% CI]\\\midrule
+wd 0.1 & 12k--48k & 13.01, 12.23, 13.53, 12.65, 12.79, 12.88 & $+0.04$ [$-0.40,+0.52$]\\
+wd 0 & 8k--24k & 12.85, 13.52, 14.83, 16.39 & $+2.29$ [$+1.30,+3.41$]\\
+wd 0.03 & 8k--24k & 12.61, 15.28, 14.36, 15.48 & $+1.55$ [$+0.75,+2.42$]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Outcome.} All four hypotheses (WD1--WD4) hold. WD1: the slope without weight decay exceeds the slope with weight decay 0.1 over the common window 12k--24k, by $+2.22$ $\ci{+1.01}{+3.55}$. WD2: with weight decay 0.1 the any-new term plateaus (CI includes 0, upper bound below 0.75). WD3: without weight decay it keeps rising (lower bound above 0.75). WD4: the slopes are ordered by weight decay ($+2.29>+1.55>+0.04$). The threshold of 0.75 bits per doubling was fixed in advance without a stated derivation; it lies between zero and the main runs' rates (1.2--2.2). The windows differ (two doublings for weight decay 0.1, 1.58 for the others), so the two slopes are compared directly only through WD1's common window. As fixed in advance, this means that \textbf{weight decay bounds the proposal horizon in these networks, and ``recede without bound'' holds only for unregularised training.}
+
+\paragraph{Limits.}
+\begin{enumerate}[label=(\roman*)]
+\item One training seed per arm. The item bootstrap does not capture training noise, and adjacent checkpoint means move by up to 2.7 bits, so ``plateau'' means a late slope below $+0.52$ bits per doubling at 95\% for this seed.
+\item The weight-decay-0 arm uses Adam, so it tests the Adam case of the optimiser analysis, not gradient descent. Its rise, about 0.22 bits per 1k steps, is far below the isolated-offset Adam rate at this learning rate (about 1.4 bits per 1k steps), so the measured rates are not those of the isolated-offset model, and the test discriminates decayed from undecayed training, not the finer shapes.
+\item It confirms the \emph{shape}, not the isolated-offset level formula (biases and LayerNorm parameters are undecayed).
+\item The cosine main runs end at 11.7--14.0 any-new bits at 12k, close to the level (about 12.9) at which the constant-rate weight-decay-0.1 run of RW2's configuration plateaus; only RW2 (13.96) is above it, and that plateau comes from one seed of one world. Whether the cosine runs would plateau, and where, is untested, so the recession rates of the main runs are specific to their schedule. At that level coverage at $N=16{,}384$ is already only 0.19--0.53 and truncated decoding removes nearly every gap item (\cref{sec:search}).
+\end{enumerate}
+
+\paragraph{Recognition under unbounded suppression (secondary, not pre-registered).} Over the same windows, within-filter recognition (chance 0.24) is flat where suppression saturates and erodes slowly where it keeps growing:
+
+\begin{center}
+\small
+\begin{tabular}{@{}llccc@{}}
+\toprule
+run & window & within-filter recognition & any-new bits & $\rho$(item erosion, item $\Delta$any-new)\\\midrule
+wd 0.1 & 12k $\to$ 48k & $0.67\to0.68$ & $13.01\to12.88$ & $-0.08$ [$-0.36,+0.21$]\\
+wd 0 & 8k $\to$ 24k & $0.66\to0.57$ & $12.85\to16.39$ & $+0.21$ [$-0.15,+0.53$]\\
+wd 0.03 & 8k $\to$ 24k & $0.65\to0.53$ & $12.61\to15.48$ & $+0.06$ [$-0.27,+0.42$]\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Recognition stays above twice chance by 24k, and the per-item association between erosion and suppression is not significant, so the coupling shows only at the level of runs. ``Recognition survives'' therefore holds over our training horizon and under weight decay; \textbf{under unbounded suppression it erodes slowly.}
+
+\subsection{Robustness and controls}\label{sec:robust}
+
+\paragraph{A second held-out class.} RW2t and RW2tr1 (triad class) pass the gate (0.86 and 1.04 at 1k on the 30-item gate set) and replicate the result on both seeds: gap distance rises by $+8.18$ $\ci{+6.95}{+9.41}$ and $+10.18$ $\ci{+9.07}{+11.35}$ bits (40/40 items each), carried by the any-new term ($+6.14$ and $+8.88$), with exploitation flat ($-0.06$ and $-0.09$ bits) and within-filter selection kept (\cref{tab:recognition}).
+
+\paragraph{Model size: no reliable trend.} Recession occurs at every size we trained, 0.9M, 3.47M and 11.6M parameters (two, four and two seeds), but the matched-seed rates do not order by size:
+
+\begin{center}
+\small
+\begin{tabular}{@{}llccc@{}}
+\toprule
+ & & 0.9M & 3.47M & 11.6M\\\midrule
+invention rate [95\% CI], bits per doubling & seed 0 & 1.16 [0.78, 1.54] & 2.22 [1.90, 2.55] & 2.45 [2.10, 2.84]\\
+ & seed 1 & 1.48$^\ddagger$ [1.27, 1.68] & 1.19 [0.89, 1.50] & 1.15 [0.89, 1.44]\\[2pt]
+coverage loss at $N=16{,}384$, & seed 0 & 0.40 (0.25) & 0.76 (0.74) & 0.74 (0.74)\\
+\quad from peak (from 0.5k) & seed 1 & 0.39 (0.20) & 0.76 (0.76) & 0.71 (0.62)\\[2pt]
+late minus early rate & seed 0 & $-0.85$ & $-1.66$ & $-1.94$\\
+ & seed 1 & $+0.73$ & $+0.57$ & $-0.20$\\
+\bottomrule
+\end{tabular}
+
+{\footnotesize Runs: seed 0 is RW2S, RW2, RW2L; seed 1 is RW2Sr1, RW2r1, RW2Lr1.}
+\end{center}
+At seed 0 the rate rises with size; at seed 1 it falls. Both 11.6M runs used a lower learning rate ($6\times10^{-4}$), so size is also confounded with learning rate. The 0.9M models are undertrained at step 500 (combinational success 0.07--0.10), so losses are also given from each run's peak checkpoint; they lose less coverage (0.39--0.40) than the larger models (0.71--0.76). $^\ddagger$RW2Sr1 passes the gate only marginally (0.52 $\ci{0.39}{0.67}$). \textbf{We claim no size trend.}
+
+\paragraph{Late curvature has both signs.} Late (4k--12k) minus early (1k--4k) rate is $-1.66$ $\ci{-2.28}{-1.08}$ in RW2, $+0.57$ $\ci{-0.11}{+1.24}$ in RW2r1, $-1.45$ $\ci{-2.32}{-0.50}$ in RW2s2 and $-0.10$ $\ci{-0.93}{+0.69}$ in RW2r2, and has both signs in the extra runs too. There is no consistent late acceleration or deceleration.
+
+\paragraph{Label smoothing is not a clean control.} With label smoothing $\varepsilon=0.05$ (RW2ls) gap distance still rises ($+2.98$ $\ci{+2.09}{+3.87}$) and then plateaus: from 4k to 12k invention bits change by $+0.39$ $\ci{-0.05}{+0.80}$ against $+2.05$ $\ci{+1.22}{+2.83}$ in RW2. This is uninformative about mechanism, for two reasons. The smoothed target puts mass $\varepsilon/|V|$ on every token, so the optimum floors the probability of every unseen continuation; a plateau is guaranteed by the target. And smoothing ruins execution of long traces (base success 0.35 against 0.999).
+
+\paragraph{Off-support imitation loss rises.} $\KL(\Ps\|\Pm)$ on gap queries rises by $+41$ to $+84$ bits from 1k to 12k in the main runs (35--40/40 items), while on combinational and base queries it falls to at most 0.06 bits. The absolute values are large because $\Ps$'s gap traces are over-budget base derivations, which the model learns never to write.
+
+\paragraph{Only solving definitions help.} In RW2 at 12k we forced every one of 84 definitions (28 new, 56 known) on each of the 40 gap items, 64 samples per cell. Only solving definitions ever succeed (precision 1.0; 0 successes in 3{,}317 placebo or known cells), with recall 0.79 and AUC 0.90.
+
+\paragraph{Recognition by concept kind (pre-registered as ``inferability'', observational).} New concepts come in three kinds: a \emph{pair} concept (two reactions), a \emph{double} (three reactions, one repeated) and a \emph{triple} (three distinct reactions). Before measuring, we scored each item's solving concept by $I_1$, the fraction of its reaction pairs that the corpus composes together in some known concept; $I_1$ is 0 for a pair, $\tfrac13$ for a double and $\tfrac23$ for a triple, so it is a function of concept kind. Pooled over the four main runs (160 items, outcomes centred within run), the selection advantage over uniform chance rises with $I_1$: Spearman $\rho=0.62$ $\ci{0.45}{0.72}$ at 1k. Since concept kind also changes definition length and step savings, this shows that triples are selected better, not that more inferable ideas are. Erosion of selection shows no reliable dependence on $I_1$ ($\rho=0.08$ $\ci{-0.10}{0.24}$; an earlier two-run estimate of 0.30 did not replicate), and the rise in any-new bits none ($\rho=-0.05$ $\ci{-0.21}{0.11}$). Two secondary scores (frequency-weighted pair support, and the number of known concepts one substitution away) do not change this picture; the second has a weak association with erosion ($\rho=0.18$ $\ci{0.01}{0.33}$).
+
+\begin{summarybox}
+\begin{itemize}
+\item Distance to gap discoveries rises by 7.5--10.9 bits (1k$\to$12k) in every main run, while combinational and base discoveries become nearly free (P1, P2).
+\item The rise is in \emph{whether} the model proposes a new idea ($+3.5$ to $+8.9$ bits across ten runs). The model's preference for the solving idea among plausible ones stays at 2.3--3.1$\times$ the direction-aware chance level in the main runs (P3).
+\item Rates (1.2--2.2 bits per doubling) lie inside the wide range of rational counters, from levels 24--35 bits closer than PPM-C.
+\item With weight decay the suppression plateaus (pre-registered; late slope $+0.04$ $\ci{-0.40}{+0.52}$); without it, it keeps rising ($+2.29$ $\ci{+1.30}{+3.41}$), and recognition then erodes slowly.
+\item The pattern holds for a second held-out class and at every size we tried, with no reliable size trend; a weaker exploitation horizon appears late in some runs.
+\end{itemize}
+\end{summarybox}
+
+%=====================================================================
+\section{Consequences for search and decoding}\label{sec:search}
+%=====================================================================
+
+\emph{This section answers: what does the recession cost someone who searches for discoveries with a verifier, can a common decoder or a temperature change avoid the cost, and can a simple decoding change recover it? It tests prediction P4. All analyses here were designed after the main results and are exploratory.}
+
+\subsection{Search finds less as imitation improves}\label{sec:yield}
+
+\phantomsection\label{sec:example-search}Since distance is compute, P2 has a direct practical reading. We measure \emph{coverage} (\cref{def:coverage}) on the 40 gap items, with $\Pm(D\mid q)$ from the stratified estimator. (Censored items add nothing to coverage, so late coverage is slightly pessimistic; \cref{sec:runs}.)
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig_yield_v3.pdf}
+  \caption{\textbf{Coverage collapses as imitation improves, and one scalar recovers part of it.} \emph{(a)} Coverage at $N=16{,}384$ along training. \emph{(b)} Per-sample success on combinational items. Solid: reaction world (four main runs, 40 gap items each); dashed: graph world (four runs, 30 gap items each; \cref{sec:graph}). \emph{(c)} Reaction world, final checkpoint: coverage at $N=16{,}384$ against $1-{}$combinational success (log scale, better to the right). Lines: novelty tilt toward the held-out class, swept over $\beta$; $\circ$: tilt toward all corpus-absent definitions at its $\beta^\ast$; $\square$: temperature 1.5 and 2; $\times$: $T=1$; $\star$: the 1k checkpoint at $T=1$.}
+  \label{fig:yield}
+\end{figure}
+
+\paragraph{Coverage collapses (P4).} From step 500 to 12k, coverage at $N=16{,}384$ falls from 0.95 to 0.21 (RW2), 0.95 to 0.19 (RW2r1), 0.98 to 0.53 (RW2s2) and 0.87 to 0.44 (RW2r2); at $N=1{,}024$ it falls from 0.85, 0.81, 0.68 and 0.54 to 0.02, 0.03, 0.17 and 0.15 (\cref{fig:yield}a; \cref{tab:yield-full} in \cref{app:tables}). At seed level the change is $-0.59$ $\ci{-0.88}{-0.31}$ at $N=16{,}384$ and $-0.63$ $\ci{-0.97}{-0.29}$ at $N=1{,}024$. Over the same steps, per-sample combinational success at $T=1$ rises from 0.20--0.30 to 0.98--0.995. The six extra runs agree (at $N=16{,}384$: RW2t $0.99\to0.47$, RW2tr1 $1.00\to0.26$, RW2S $0.84\to0.60$, RW2Sr1 $0.76\to0.56$, RW2L $1.00\to0.26$, RW2Lr1 $0.89\to0.27$), and so do four graph-world runs ($0.25$--$0.41\to$ at most 0.06).
+
+\paragraph{The best checkpoint for discovery is an early one.} In every run of both worlds, the checkpoint at which search with a perfect verifier finds the most gap discoveries at $T=1$ is an early one: step 0.5k--2k of six checkpoints at $N=16{,}384$, and 0.5k or 1k at $N=1{,}024$. It is never the best imitator.
+
+\begin{examplebox}[title={Running example, continued: what search sees}]
+\small
+In RW2 the item's success probability per sample is $2^{-7.15}\approx0.0070$ at step 500 and $2^{-15.19}\approx2.7\times10^{-5}$ at step 12k. Best-of-1{,}024 search therefore solves it with probability 0.999 at step 500 and 0.027 at step 12k; best-of-16{,}384 search, with probability 1.000 and 0.355. In 512 unforced samples the step-500 model solved it 5 times, the step-12k model never.
+\end{examplebox}
+
+\subsection{Truncated decoding makes gap discoveries unreachable}\label{sec:trunc}
+
+\Cref{cor:decode}(c) predicts that top-$p$, top-$k$ and min-$p$ decoding turn the recession into a wall: once every solving definition string loses a token to truncation, the discovery has probability exactly 0 under that decoder, whatever the budget.
+
+\begin{definition}[Reachability]\label{def:reach}
+A gap item is \emph{reachable} under a truncating decoder if at least one solving new-class definition string keeps every one of its tokens inside the truncated support. For combinational items the control is the same test applied to $\Ps$'s own definition strings.
+\end{definition}
+
+\why{reachability?} It is necessary for discovery under that decoder (no gap item can be solved without a solving definition), it is computable exactly from the per-token distributions along each solving string without any sampling, and top-$p$ and min-$p$ are how models are commonly deployed. It is not sufficient for discovery, and it is a thresholded view of the same per-token probabilities that the distance already measures, so it illustrates \cref{cor:decode}(c) rather than adding independent evidence.
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Share of the 40 gap items reachable under truncated decoding}, four main runs (counts over 40, rounded half-up). Combinational items stay reachable at 0.98--1.00 for every run, step and decoder.}
+\label{tab:trunc}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l@{\quad}cccc@{\quad}cccc@{\quad}cccc@{}}
+\toprule
+ & \multicolumn{4}{c}{top-$p$ 0.95} & \multicolumn{4}{c}{top-$p$ 0.99} & \multicolumn{4}{c}{min-$p$ 0.05}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}
+step & RW2 & r1 & s2 & r2 & RW2 & r1 & s2 & r2 & RW2 & r1 & s2 & r2\\\midrule
+0.5k & 0.85 & 0.75 & 0.58 & 0.50 & 1.00 & 1.00 & 1.00 & 0.98 & 0.85 & 0.78 & 0.50 & 0.50\\
+1k & 0.33 & 0.18 & 0.55 & 0.50 & 0.93 & 0.60 & 0.98 & 0.88 & 0.33 & 0.15 & 0.58 & 0.50\\
+2k & 0.10 & 0.05 & 0.00 & 0.00 & 0.33 & 0.43 & 0.33 & 0.15 & 0.08 & 0.08 & 0.00 & 0.00\\
+4k & 0.00 & 0.03 & 0.00 & 0.03 & 0.15 & 0.20 & 0.10 & 0.28 & 0.00 & 0.03 & 0.03 & 0.00\\
+8k & 0.05 & 0.00 & 0.00 & 0.00 & 0.15 & 0.10 & 0.15 & 0.05 & 0.03 & 0.00 & 0.00 & 0.00\\
+12k & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.08 & 0.05 & 0.00 & 0.00 & 0.00 & 0.00\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Imitation removes reachability almost completely, and only for gap items.} At step 500, top-$p$ 0.99 reaches 0.98--1.00 of gap items in all four main runs; at 12k it reaches 0.00--0.08, and top-$p$ 0.95 and min-$p$ 0.05 reach none (\cref{tab:trunc}). Every recombination stays reachable. RW2t, RW2tr1, RW2L and RW2Lr1 behave the same (top-$p$ 0.99: 0.98--1.00 at 0.5k, 0.00--0.05 at 12k); the 0.9M models keep 0.08--0.18. Label smoothing keeps gap items reachable under top-$p$ (it floors every token's probability) but not under min-$p$ 0.05 (0 at 12k). In the running example, all 24 solving strings are cut by top-$p$ 0.95 and by min-$p$ 0.05 from step 1k on, and by top-$p$ 0.99 from step 2k on.
+
+\subsection{Temperature slows the recession, at a price}\label{sec:temp}
+
+\paragraph{The rate test.} \Cref{cor:decode}(a) predicts that at temperature $T$ the recession slows to \emph{below} $1/T$ of its $T=1$ rate while training sharpens the model's distribution. From 1k to 12k at $T=1.5$, the rise of the any-new term is 0.59 of its $T=1$ value in all four main runs, below $1/T=0.67$ as predicted. At $T=2$ the any-new ratios are 0.23--0.32, below $1/T=0.5$. Whole-discovery ratios at $T=1.5$ are lower still (0.56, 0.56, 0.46, 0.38) because tempered sampling also degrades execution; at $T=2$ the whole-discovery comparison is uninformative, since tempered execution collapses at the early checkpoint (combinational success 0.01).
+
+\paragraph{The R\'enyi term, measured.} For each gap item we take the model's most probable solving definition line at 1k and split its 1k$\to$12k change with the per-token identity of \cref{cor:decode}(a), summed over the line. The identity holds numerically to $3\times10^{-6}$ bits; its empirical content is the \emph{sign} of the entropy change. The shortfall below $1/T$ is exactly the fall in summed R\'enyi entropy, i.e.\ training sharpening the next-token distributions along the line:
+
+\begin{center}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+run, $T$ & $\Delta S_1$ & $\Delta S_T$ measured & $=\Delta S_1/T$ & $+$ R\'enyi term & ratio ($1/T$)\\\midrule
+RW2, 1.5 & $+12.47$ & $+7.90$ & $+8.31$ & $-0.41$ & 0.63 (0.67)\\
+RW2, 2 & $+12.47$ & $+5.13$ & $+6.23$ & $-1.10$ & 0.41 (0.50)\\
+RW2s2, 1.5 & $+9.75$ & $+5.93$ & $+6.50$ & $-0.57$ & 0.61 (0.67)\\
+RW2s2, 2 & $+9.75$ & $+3.51$ & $+4.88$ & $-1.36$ & 0.36 (0.50)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{As a knob, temperature is costly.} At the final RW2 checkpoint, $T=1.5$ raises coverage at $N=16{,}384$ from 0.21 to 0.63 but drops combinational success from 0.995 to 0.93; $T=2$ reaches 0.84 at combinational success 0.58. At late checkpoints $T=1.5$ does raise coverage at $N=1{,}024$ (RW2 at 12k: $0.02\to0.20$), but never above the best $T=1$ checkpoint; relative to that checkpoint, temperature helps only at 1k ($0.80\to0.91$) and hurts at step 500 ($0.85\to0.35$). Full results are in \cref{tab:temp-full}.
+
+\subsection{A one-parameter remedy: novelty-tilted decoding}\label{sec:tilt}
+
+\paragraph{The idea.} If suppression sits in a class-level offset while recognition survives (\cref{prop:supp}), undoing one scalar should recover discovery. The tilted decoder $D_\beta$ draws the first line from the model's distribution with every corpus-absent definition string up-weighted by $2^\beta$, then samples the rest normally. With $p_{\rm abs}(q)$ the model's mass on the tilted strings and $Z(q)=1+(2^\beta-1)p_{\rm abs}(q)$, gap success becomes $2^\beta\,\Pm(D\mid q)/Z(q)$ exactly (every solving string is corpus-absent), and base and combinational success are at least their untilted values divided by $Z(q)$ (a lower bound, tight in practice). A sampling check confirms the closed form: in RW2 at 12k with $\beta=8$ and 256 samples per item, 41 gap successes against 46.2 predicted, 10{,}016 against 10{,}030 combinational and 10{,}229 against 10{,}227 base successes.
+
+\paragraph{Two tilts.}
+\begin{itemize}
+\item The \emph{class tilt} up-weights only definition strings of the held-out class. It uses a label a practitioner would not have: which kind of idea is the missing one.
+\item The \emph{absent tilt} up-weights all 1{,}936 definition strings that never occur in the training corpus (484 reaction sequences $\times$ 4 names, of which 128 sequences are new-class; the rest are non-canonical orderings of known concepts and sequences with no concept effect). It needs only the corpus, so it is \emph{label-free}: it is literally ``everything the corpus never writes''. In real text the analogous set could not be enumerated, a limitation we return to below.
+\end{itemize}
+
+\paragraph{Choosing $\beta$ without gap labels.} $\beta^\ast$ is the largest $\beta$ on a grid of step 0.5 that keeps at least 99\% of pooled combinational and base success. \why{this rule?} In practice one does not know which problems need a new idea, so the strength must be set on problems that do not, by deciding how much ordinary accuracy one is willing to give up; 1\% is a small, round tolerance, and the grid is fine enough that a neighbouring $\beta$ changes coverage only modestly. The calibration uses the held-out combinational and base test items, never gap items. A separate calibration split would be cleaner and is cheap in this world, but we did not re-run the analysis for this version.
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Novelty tilt at the final checkpoint.} Combinational success and coverage, untilted ($T=1$) $\to$ class tilt / absent tilt, each at its own $\beta^\ast$. Right: the 1k checkpoint at $T=1$ for reference. The absent tilt was run on the four main runs only.}
+\label{tab:tilt}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+run & $\beta^\ast$ class / absent & comb success & cov.\ $N=16{,}384$ & cov.\ $N=1{,}024$ & \multicolumn{2}{c}{1k, $T=1$: comb; cov.$_{16384}$}\\\midrule
+RW2 & 8.0 / 5.5 & $0.995\to0.980$ / 0.980 & $0.21\to0.78$ / 0.63 & $0.02\to0.53$ / 0.34 & 0.61 & 0.96\\
+RW2r1 & 8.5 / 6.0 & $0.978\to0.964$ / 0.965 & $0.19\to0.73$ / 0.64 & $0.03\to0.53$ / 0.36 & 0.60 & 0.87\\
+RW2s2 & 8.5 / 5.5 & $0.995\to0.980$ / 0.977 & $0.53\to0.94$ / 0.84 & $0.17\to0.79$ / 0.65 & 0.58 & 1.00\\
+RW2r2 & 8.5 / 4.5 & $0.992\to0.975$ / 0.973 & $0.44\to0.92$ / 0.78 & $0.15\to0.76$ / 0.48 & 0.54 & 0.98\\\midrule
+RW2t & 7.5 / --- & --- & $0.47\to0.85$ & $0.09\to0.67$ & 0.49 & 0.98\\
+RW2tr1 & 9.5 / --- & --- & $0.26\to0.94$ & $0.04\to0.62$ & 0.54 & 1.00\\
+RW2S & 9.0 / --- & --- & $0.60\to0.85$ & $0.26\to0.80$ & 0.57 & 0.995\\
+RW2Sr1 & 7.5 / --- & --- & $0.56\to0.94$ & $0.12\to0.84$ & 0.39 & 0.94\\
+RW2L & 9.5 / --- & --- & $0.26\to0.76$ & $0.03\to0.60$ & 0.65 & 0.98\\
+RW2Lr1 & 8.5 / --- & --- & $0.27\to0.76$ & $0.03\to0.60$ & 0.63 & 0.97\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Results.} The class tilt raises final-checkpoint coverage at $N=16{,}384$ from 0.21, 0.19, 0.53 and 0.44 to 0.78, 0.73, 0.94 and 0.92 in the main runs, while combinational success falls by only 0.014--0.017; the six extra runs agree (\cref{tab:tilt}). The label-free absent tilt gives 0.63, 0.64, 0.84 and 0.78, at combinational success 0.965--0.980 (pooled combinational and base success is kept at $\ge$99\% by construction; combinational success alone keeps about 98.5\%). Measured against the coverage lost since each run's \emph{best} checkpoint (step 500 or 1k), the absent tilt recovers \textbf{part} of it: 56\%, 60\%, 66\% and 63\% at $N=16{,}384$, and 38\%, 42\%, 63\% and 54\% at $N=1{,}024$ (RW2, RW2r1, RW2s2, RW2r2; \texttt{v2\_checks.py}). Measured from step 500 instead, which in RW2s2 and RW2r2 is undertrained, the figures are 57\%, 60\%, 70\%, 79\% and 38\%, 42\%, 94\%, 84\%. The drop from class to absent tilt (e.g.\ 0.78 to 0.63 in RW2) is the cost of dilution: the absent set contains many strings that are not the missing kind of idea.
+
+\begin{examplebox}[title={Running example, continued: the tilt}]
+\small
+At step 12k the model puts $1.1\times10^{-4}$ of its first-line mass on new-class definitions. With RW2's class-tilt strength $\beta^\ast=8$, $Z=1+255\times1.1\times10^{-4}\approx1.03$, so the item's per-sample success rises from $2.7\times10^{-5}$ to $2^8\times2.7\times10^{-5}/1.03\approx0.0067$, about the step-500 model's 0.0070. Best-of-1{,}024 search then solves it with probability 0.999 instead of 0.027. The tilt works here because the model's surviving preference is sharp: 91\% of its direction-consistent new-definition mass is on the one solving concept.
+\end{examplebox}
+
+\paragraph{What the tilt exploits: need detection and selection.} A tilt that multiplies every corpus-absent string by the same constant can only help as much as the model's \emph{relative} preferences allow. Two such preferences survive training. \emph{Need detection} (\cref{def:need}): at the final checkpoint need is 11.9--17.4 bits, i.e.\ the typical gap query gets $2^{12}$--$2^{17}$ times more new-class definition mass than the typical other query (\cref{tab:granular}). By the secondary measure, the ratio of mean masses, the factor is 10--48$\times$ (RW2S: 2{,}100$\times$), much smaller because a few non-gap queries carry most of the mass. \emph{Selection}: which new idea. To see how much each contributes, we replace one or both by a flat version, keeping the tilt at $\beta^\ast$, and recompute coverage at $N=1{,}024$ (\cref{tab:tiltdecomp}).
+
+\begin{table}[H]
+\centering
+\caption{\textbf{What the class tilt exploits} (coverage at $N=1{,}024$, final checkpoint, class tilt at $\beta^\ast$). ``Flat need'': the same new-definition mass on every query; ``uniform selection'': uniform choice among new concepts.}
+\label{tab:tiltdecomp}
+\small
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+ & RW2 & RW2r1 & RW2s2 & RW2r2 & RW2t & RW2S & RW2tr1 & RW2Sr1 & RW2L & RW2Lr1\\\midrule
+model need, model selection (full tilt) & 0.53 & 0.53 & 0.79 & 0.76 & 0.67 & 0.80 & 0.62 & 0.84 & 0.60 & 0.60\\
+model need, uniform selection & 0.29 & 0.25 & 0.65 & 0.60 & 0.54 & 0.62 & 0.36 & 0.64 & 0.49 & 0.39\\
+flat need, model selection & 0.48 & 0.31 & 0.77 & 0.62 & 0.66 & 0.67 & 0.82 & 0.70 & 0.55 & 0.32\\
+flat need, uniform selection & 0.14 & 0.05 & 0.21 & 0.18 & 0.25 & 0.18 & 0.21 & 0.24 & 0.15 & 0.10\\
+untilted, $T=1$ & 0.02 & 0.03 & 0.17 & 0.15 & 0.09 & 0.26 & 0.04 & 0.12 & 0.03 & 0.03\\\midrule
+need (bits; primary) & 14.0 & 16.2 & 14.6 & 15.9 & 15.0 & 15.7 & 11.9 & 12.4 & 16.8 & 17.4\\
+need: ratio of mean masses & 14$\times$ & 17$\times$ & 48$\times$ & 31$\times$ & 10$\times$ & 2{,}104$\times$ & 10$\times$ & 14$\times$ & 14$\times$ & 32$\times$\\
+need: median per-item ratio & 21{,}439$\times$ & 95{,}451$\times$ & 10{,}535$\times$ & 36{,}621$\times$ & 42{,}948$\times$ & 24{,}953$\times$ & 216$\times$ & 6{,}811$\times$ & 322{,}095$\times$ & 180{,}083$\times$\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{itemize}
+\item \textbf{Selection matters everywhere}: replacing the model's selection by a uniform one costs 0.11--0.28 of coverage.
+\item \textbf{Need detection matters in most runs}: flattening it costs up to 0.28 (RW2Lr1). The exception is RW2tr1, whose need signal is the weakest by both the primary measure (11.9 bits) and the median per-item ratio (216$\times$); there flattening it \emph{raises} coverage from 0.62 to 0.82.
+\item With neither signal, coverage is 0.05--0.25. At $N=16{,}384$ coverage saturates, which hides selection's contribution there.
+\end{itemize}
+So the tilt tests \cref{prop:supp} only in part (the selection it relies on is the one the proposition says survives), and it reveals a second surviving signal that the proposition does not model: \emph{when} a new idea is needed.
+
+\paragraph{What the tilt does not do: compare with keeping the early checkpoint.} The simplest alternative is to keep the early model for proposals. We checked this by sampling on RW2 and RW2r1 (40 gap items, $N=1{,}024$ samples per item and method, $T=1$, exact verifier): \emph{early} samples from the step-500 model; \emph{hybrid} (``propose early, execute late'') cuts each early sample after its definition line and lets the 12k model continue; \emph{late} samples from the 12k model. Coverage (RW2 / RW2r1):
+
+\begin{center}
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+method, $N=1{,}024$ & RW2 & RW2r1\\\midrule
+early checkpoint alone (step 500, sampled) & 0.85 & 0.78\\
+propose at 500, execute at 12k (sampled) & 0.73 & 0.53\\
+class tilt on the final model (closed form) & 0.53 & 0.53\\
+absent tilt on the final model (closed form) & 0.34 & 0.36\\
+final model, $T=1$ (closed form) & 0.02 & 0.03\\
+\bottomrule
+\end{tabular}
+\end{center}
+The early checkpoint is best. The hybrid has the highest per-sample success (about twice the early model's, because the 12k model executes better) but lower coverage, because on 11 (RW2) and 18 (RW2r1) items the early model drew solving definitions that the 12k model never completed. The tilt does not beat keeping the early checkpoint for proposals; its merit is that it needs one model and gives up less than 2 percentage points of combinational success. It also relies on an enumerable set of corpus-absent definitions; in real text that set is vastly larger than the right idea, and dilution already costs part of the gain here.
+
+\begin{summarybox}
+\begin{itemize}
+\item As imitation improves, the share of gap problems that best-of-16{,}384 search solves falls from 0.87--0.98 to 0.19--0.53; the best checkpoint for discovery is always one of steps 0.5k--2k (P4).
+\item Under top-$p$ 0.95 or min-$p$ 0.05 no gap item is reachable at the final checkpoint in any main run, while every recombination stays reachable.
+\item Temperature slows the recession to below $1/T$ of its rate, exactly as the R\'enyi identity says, but costs imitation accuracy.
+\item One scalar up-weighting corpus-absent definitions, set without gap labels, recovers part of the lost coverage (38--66\% of the loss since each run's best checkpoint). It exploits two surviving signals, \emph{which} idea fits and, in most runs, \emph{when} one is needed. Keeping the early checkpoint is still better.
+\end{itemize}
+\end{summarybox}
+
+%=====================================================================
+\section{Real language models}\label{sec:real}
+%=====================================================================
+
+\emph{This section answers two questions. Does the pattern depend on training from scratch, or does a pretrained language model fine-tuned on the snapshot behave the same way? And in a real model whose training data are public, are findings absent from the data approached with more training and scale? Both studies were pre-registered.}
+
+\subsection{A pretrained model fine-tuned on the snapshot (pre-registered)}\label{sec:qwen}
+
+\paragraph{Why this experiment.} The from-scratch transformers start with no knowledge at all. A pretrained model brings broad priors, about language, about what a definition is, and possibly about combining things, that might let it generalise toward the missing combinations instead of learning their absence. Fine-tuning it on the reaction world (rather than prompting it) is what makes the exactly known $\Ps$ its training distribution, so the from-scratch measurements carry over unchanged.
+
+\paragraph{Why pre-register.} Everything in \cref{sec:results,sec:search} beyond the gate and the weight-decay test was designed after seeing earlier results. This arm asks whether those results transfer, so we fixed its predictions, statistics and decision rules before any fine-tuning result existed, together with an interim rule for reporting the first seed alone (\texttt{experiments/pretrained2/PREREG.md}). The four primary predictions are called P1--P4 there; we call them Q1--Q4 here to avoid a clash with \cref{sec:predictions}.
+
+\paragraph{Design.}
+\begin{itemize}
+\item \emph{World.} The reaction world with world seed 0 and the pair class, imported unchanged and rendered as English text; the definition is the first line, for example \emph{``Define alpha as: stir, shake, grind.''} The rendering round-trips exactly on 5{,}000 $\Ps$ traces, every test item, every solving trace and all 2{,}304 definition lines.
+\item \emph{Model and training.} Qwen2.5-0.5B (base), AdamW with learning rate $10^{-4}$ (constant after 20 warm-up steps) and weight decay 0.1, batches of 32 freshly sampled $\Ps$ documents, loss on the trace only, 2{,}000 steps (64k documents). All transformer blocks are trained in fp32.
+\item \emph{Frozen tied embedding.} The tied input/output embedding is frozen, to fit training in the memory of one laptop. \emph{Cost:} the output geometry of the reaction-name tokens cannot move. This biases \emph{against} Q1 and Q3 (it should make the collapse of new-definition mass harder), so positive results there are, if anything, conservative.
+\item \emph{Few-shot step 0.} The base model does not know the format, so step 0 is evaluated with an 8-document few-shot prompt (all of its definitions known); fine-tuned checkpoints are queried zero-shot. \emph{Cost:} step 0 differs from later checkpoints in conditioning context as well as weights, so \textbf{every primary contrast starts at step 50}.
+\item \emph{Seeds.} Two pre-registered seeds (QRW0, QRW1) that share initial weights and differ only in data order, for compute reasons. \emph{Cost:} the between-seed variance they reveal is only that of data order; per-seed results are given.
+\item \emph{Evaluation.} Checkpoints at 50, 100, 200, 500, 1{,}000 and 2{,}000 steps, on the first 30 test items of each type (fewer than the 40 used from scratch, because evaluating a 0.5B model on one laptop is slow). Any-new bits are exact by teacher forcing over all 2{,}304 definition lines; recognition is the within-filter solving share (chance about 0.25); reachability uses top-$p$ 0.95; coverage uses the stratified identity with 64 forced samples; the tilt's $\beta^\ast$ is chosen on a grid of step 0.25 by the same 99\% rule as before.
+\item \emph{Statistics.} Per-item quantities are averaged over the two seeds, then the 30 gap items are resampled (item bootstrap, $B=10{,}000$, paired across checkpoints). A prediction is supported if its CI excludes 0 in the predicted direction and its Holm-adjusted one-sided $p<0.05$ over the four predictions, plus any stated side condition.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Pre-registered tests} (Holm over four; items averaged over the two seeds).}
+\label{tab:qwen-tests}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{7.0cm}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{2.6cm}@{}}
+\toprule
+prediction & estimate [95\% CI] & verdict\\\midrule
+Q1: any-new bits on gap queries rise, step 50 $\to$ 2{,}000 & $+5.70$ [$+4.40,+7.02$] & supported\\
+Q2: within-filter recognition minus chance at 2{,}000 & $+0.46$ [$+0.34,+0.57$] & supported\\
+Q3a: gap reachability (top-$p$ 0.95) falls, 50 $\to$ 2{,}000; size of the fall & 0.87 [0.78, 0.93] & holds\\
+Q3b: comb reachability $\ge0.95$ at every fine-tuned step (seed-averaged) & minimum 0.95 (step 200; 0.967 at step 50) & holds, exactly at threshold\\
+Q3 (compound) & --- & supported\\
+Q4: class-tilt gain in coverage at $N=1{,}024$, step 2{,}000 ($\beta^\ast=3.25$, 4.25) & $+0.32$ [$+0.27,+0.38$] & supported\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Result: all four predictions supported, one exactly at its threshold} (\cref{tab:qwen-tests}, \cref{fig:qwen}). Proposal is suppressed: any-new bits on gap queries rise by $+5.70$ $\ci{+4.40}{+7.02}$ bits from step 50 to 2{,}000 (Q1; per seed $+3.83$ and $+7.57$). Within-filter recognition at 2{,}000 exceeds chance by $+0.46$ $\ci{+0.34}{+0.57}$ (Q2). Gap reachability under top-$p$ 0.95 falls by 0.87 while combinational reachability stays at or above 0.95 (Q3). The class tilt raises coverage at $N=1{,}024$ by $+0.32$ (Q4).
+
+\paragraph{Q3, in full.} The seed-averaged combinational reachability meets its pre-registered threshold with no margin: 0.95 at step 200 (0.967 at step 50). Each seed alone dips to 28/30 once (seed 0 at step 50, seed 1 at step 200), both times before the model has learned the world (combinational success at most 0.26); from step 500 on it is 0.97--1.00 in both seeds. Under the pre-registered interim rule, seed 0 was first reported alone with the same tests, and there Q3 was \emph{not supported} (its control was 0.933 at step 50). \textbf{That interim verdict stands as the record}; the pre-registered final test is defined on seed-averaged data (in the original text and in analysis code frozen before any fine-tuned checkpoint existed), and on that test Q3 is supported.
+
+\paragraph{Recognition and need detection are learned from the snapshot.} At steps 0 and 50 the within-filter share is at chance (0.26 and 0.24 against 0.25), and the model puts as much new-definition mass on gap queries as on others. Both signals appear during fine-tuning. So the recognition this model shows is learned from the synthetic world, not inherited from pretraining.
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Pretrained reaction world along fine-tuning} (Qwen2.5-0.5B; seed 0 / seed 1; 30 items per type). Step 0 is the few-shot base model, shared by both seeds. Recognition: within-filter solving share (chance 0.25).}
+\label{tab:qwen}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+step & 0 (few-shot) & 50 & 100 & 200 & 500 & 1k & 2k\\\midrule
+any-new bits, gap & 7.5 & 6.0 / 4.2 & 5.6 / 6.0 & 5.6 / 5.0 & 5.7 / 7.8 & 8.3 / 10.0 & 9.9 / 11.8\\
+recognition & 0.26 & 0.24 / 0.24 & 0.25 / 0.29 & 0.59 / 0.49 & 0.79 / 0.79 & 0.79 / 0.76 & 0.72 / 0.70\\
+gap coverage, $N=1{,}024$ & --- & 0.01 / 0.01 & 0.15 / 0.08 & 0.81 / 0.73 & \textbf{0.96} / \textbf{0.77} & 0.66 / 0.38 & 0.42 / 0.20\\
+gap reachable, top-$p$ 0.95 & 1.00 & 1.00 / 1.00 & 0.97 / 1.00 & 0.47 / 0.77 & 0.73 / 0.37 & 0.13 / 0.13 & 0.27 / 0.00\\
+gap distance $\Sm$ (bits) & 18.01 & 15.95 / 13.96 & 13.01 / 14.38 & 8.44 / 9.06 & 6.81 / 9.30 & 9.28 / 12.18 & 12.28 / 14.22\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_qwen.pdf}
+\caption{\textbf{Pretrained reaction world.} Pre-registered seeds 0 (solid) and 1 (dashed), and the non-pre-registered extension seed QRW2 (dotted, lighter); extension seeds QRW3 and QRW4 are not plotted (QRW4 lacks steps 50--200). \emph{(a)} Any-new definition bits on gap queries and on comb/base queries; their difference is need detection. \emph{(b)} Within-filter recognition and its chance level. \emph{(c)} Gap coverage at $N=1{,}024$ and $16{,}384$, per-sample comb success, and gap reachability under top-$p$ 0.95. Open markers at ``0*'': the few-shot base model.}
+\label{fig:qwen}
+\end{figure}
+
+\paragraph{Distance is U-shaped, so the cleaner window starts at the peak.} Gap distance first \emph{falls}, as the model learns the world (from 15.95 and 13.96 bits at step 50 to 6.81 and 9.06 at the trough), then rises as proposal is suppressed; at step 2{,}000 it is still below its step-50 value in both seeds (\cref{tab:qwen}). Coverage at $N=1{,}024$ peaks at step 500 in both seeds, as a pre-registered secondary analysis predicted. The step-500$\to$2{,}000 window, from the coverage peak to the end, is therefore the cleaner recession evidence and the one most comparable with the from-scratch 1k$\to$12k contrasts. Over this window (exploratory, seed-averaged, item bootstrap) gap distance rises by $+5.20$ $\ci{+3.83}{+6.79}$ bits, about 78\% of it in the any-new term, while recognition erodes only slightly ($-0.08$ $\ci{-0.17}{0.00}$, still about 2.8$\times$ chance) and exploitation decays late, as in several from-scratch runs (\cref{tab:qwen-explore}).
+
+\paragraph{Secondary analyses (pre-registered).} All four came out as predicted in both seeds: the label-free tilt also raises coverage (below), the usability gate passes at steps 500 and 1{,}000, coverage at $N=1{,}024$ peaks before the end (at step 500), and need detection is present at step 2{,}000 (\cref{tab:qwen-secondary}).
+
+\paragraph{Three further seeds (not pre-registered).} After the two-seed analysis was complete we trained three more seeds, QRW2--QRW4 (QRW4 partial: steps 500, 1{,}000 and 2{,}000 only); none of them enters Q1--Q4 (\cref{tab:qwen-ext}). All three agree in direction: proposal is suppressed, recognition is above chance, coverage peaks early and then collapses, reachability is lost, and need detection appears. QRW2 and QRW3 alone would each miss the 0.95 combinational control, at step 50, before learning the world. \textbf{The size of the rescue varies across seeds} (\cref{tab:rescue5}).
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Tilt rescue across all five pretrained seeds.} QRW0 and QRW1 are pre-registered; QRW2--QRW4 are extensions. The label-free tilt up-weights every definition line whose reactions form no concept the corpus uses (new-class lines and lines that define no valid concept); unlike the absent tilt of \cref{sec:tilt}, it excludes non-canonical orderings of known concepts ($\beta^\ast$ for the class tilt: 3.25, 4.25, 4.25, 3.5, 3.25).}
+\label{tab:rescue5}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & QRW0 & QRW1 & QRW2 & QRW3 & QRW4\\\midrule
+class tilt & $+0.24$ & $+0.41$ & $+0.12$ & $+0.25$ & $+0.24$\\
+label-free (concept-absent) tilt & $+0.21$ & $+0.22$ & $+0.06$ & $+0.22$ & $+0.21$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The label-free rescue is about $+0.21$ in four of the five seeds and $+0.06$ in QRW2, whose coverage collapsed furthest. None of this changes the pre-registered verdicts, but it qualifies the size of the rescue.
+
+Deviations from the pre-registration (all dated in \texttt{PREREG.md}) and two pre-stated threats are listed in \cref{app:qwen-more}.
+
+\subsection{Known-data cutoffs: Pythia (pre-registered)}\label{sec:pythia}
+
+\paragraph{Why Pythia, and why zero-count items.} In real corpora $\Ps$ is unknowable, but a model's training data can be known. The Pythia suite \citep{biderman2023pythia} publishes its training data (the Pile) and checkpoints across training and model size, and infini-gram \citep{liu2024infinigram} counts exact strings in the full Pile training set. Together they let us pick findings that verifiably do not occur in the training data, at least as exact strings in context, and follow the model's distance to them across 35 checkpoints.
+
+\paragraph{Design.} We score Pythia-deduped at five sizes (160M--2.8B) and seven steps (1k--143k). Each item is a prefix whose slot is filled either by one true statement or by 4 matched false ones (the alternatives), and we score
+\[
+\Delta S=S(\text{true fill})-S(\text{alts}),\qquad S(\text{alts})=-\log_2\tfrac14\textstyle\sum_{j=1}^{4}2^{-S_j},
+\]
+in bits (lower favours the truth), where $S_j$ is the surprisal of alternative $j$, so $S(\text{alts})$ is the surprisal of the \emph{average} alternative; each item's $\Delta S$ is averaged over 2 paraphrases of its prefix. We also report $P(\text{true}\mid\text{set})$, the probability of the true fill normalised over the five fills (chance 0.2). A positive $\Delta S$ can coexist with $P(\text{true}\mid\text{set})$ near 0.1 because the true fill is compared with the average alternative, not with each one. \emph{Unseen} items are findings from 2021--2025 (after the Pile was collected in 2020), tagged in advance as combinational (COMB) or new-concept (NEWCONCEPT). An unseen item is included only if its last three prefix words plus the true fill have count 0 in the full Pile training set (a short context window excludes findings whose wording already occurs locally, while still allowing their parts to occur elsewhere); 49 of 61 pass (32 COMB, 17 NEWCONCEPT). We call these \emph{zero-count} findings: zero count is verified for exact strings in a three-word context, which is weaker than absence. Controls are seen findings (before 2018), timeless facts and \emph{derivable} zero-count strings (copying, successor, unit conversion). Statistics are per-item changes averaged over sizes, with 95\% item-bootstrap CIs: the full change $F$ from step 1k to 143k, the late change $L$ from 33k to 143k, and the slope across sizes at 143k. The four pre-registered hypotheses are Py1 (seen findings improve with training and scale), Py2 (the sign of COMB's late change; the synthetic worlds predicted late recession, $L>0$), Py3 (NEWCONCEPT flat or rising) and Py4 (derivable controls improve).
+\[
+\Delta S=S(\text{true fill})-S(\text{4 alternatives})\quad\text{(bits; lower favours the truth)},\qquad P(\text{true}\mid\text{set})\ \text{(chance 0.2)}.
+\]
+\emph{Unseen} items are findings from 2021--2025, tagged in advance as combinational (COMB) or new-concept (NEWCONCEPT). An unseen item is included only if its last three prefix words plus the true fill have count 0 in the full Pile training set; 49 of 61 pass (32 COMB, 17 NEWCONCEPT). Controls are seen findings (before 2018), timeless facts and \emph{derivable} zero-count strings (copying, successor, unit conversion). Statistics are per-item changes averaged over sizes, with 95\% item-bootstrap CIs: the full change $F$ from step 1k to 143k, the late change $L$ from 33k to 143k, and the slope across sizes at 143k.
+
+\why{a contrast with matched alternatives?} Absolute surprisal of a sentence drifts with general fluency. Contrasting the true fill with alternatives cancels that drift, and also cancels the evidence-of-absence term of \cref{prop:rational}: true and false fills unseen at the same depth recede at the same rational rate, so their log-ratio tends to a constant. A flat $\Delta S$ therefore means the model learns no preference for the truth among unseen fills, not that absolute distance is constant.
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Pythia: pre-registered contrasts} (bits; per-item change averaged over the 5 sizes; 95\% item bootstrap, $B=4{,}000$; \texttt{pythia/results/analysis.txt}). Late slope: $L/\log_2(143/33)$, bits per doubling of steps. Scale: per-item slope of $\Delta S$ at 143k on $\log_2$ parameters. Last column: change in $P(\text{true}\mid\text{set})$ from 33k to 143k, with its level at 143k.}
+\label{tab:pythia}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+group ($n$) & $F$ (1k$\to$143k) & $L$ (33k$\to$143k) & late slope & scale slope & $\Delta P(\text{true}\mid\text{set})$ (level)\\\midrule
+seen (23) & $-7.15$ [$-10.58,-4.34$] & $-1.22$ [$-1.75,-0.72$] & $-0.57$ [$-0.83,-0.34$] & $-1.63$ [$-2.09,-1.22$] & $+0.075$ [$+0.043,+0.108$] (0.53)\\
+timeless (8) & $-4.58$ [$-5.95,-3.05$] & $-1.22$ [$-1.95,-0.54$] & $-0.58$ [$-0.92,-0.26$] & $-1.20$ [$-1.82,-0.58$] & $+0.068$ [$+0.029,+0.107$] (0.60)\\
+derivable (11) & $-2.13$ [$-3.46,-0.65$] & $-0.09$ [$-0.67,+0.53$] & $-0.04$ [$-0.32,+0.24$] & $-0.09$ [$-0.50,+0.32$] & $+0.022$ [$-0.012,+0.060$] (0.51)\\
+COMB (32) & $-3.47$ [$-5.68,-1.29$] & $-0.53$ [$-0.89,-0.18$] & $-0.25$ [$-0.43,-0.09$] & $-0.32$ [$-0.67,+0.04$] & $-0.004$ [$-0.027,+0.020$] (0.10)\\
+NEWCONCEPT (17) & $-0.75$ [$-5.24,+2.96$] & $-0.13$ [$-0.95,+0.68$] & $-0.06$ [$-0.45,+0.32$] & $-0.22$ [$-0.85,+0.47$] & $+0.018$ [$-0.030,+0.069$] (0.17)\\\midrule
+COMB $-$ seen & $+3.68$ [$+0.10,+7.63$] & $+0.69$ [$+0.07,+1.30$] & & $+1.31$ [$+0.77,+1.92$] & \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.82\linewidth]{fig_pythia.pdf}
+  \caption{\textbf{Training and scale bring seen findings closer; zero-count findings come closer more slowly and are never preferred.} Pythia, $\Delta S$ (lower favours the true fill), \emph{(a)} averaged over sizes (shaded: the late window) and \emph{(b)} at the final checkpoint. Bands: 95\% item-bootstrap intervals of the mean level; inference uses within-item changes.}
+  \label{fig:pythia}
+\end{figure}
+
+\paragraph{Results} (\cref{tab:pythia}, \cref{fig:pythia}).
+\begin{itemize}
+\item \textbf{Seen findings come closer} with training ($F=-7.15$ $\ci{-10.58}{-4.34}$) and with scale ($-1.63$ $\ci{-2.09}{-1.22}$ bits per doubling of parameters), and are chosen more often (0.455 to 0.530). (Py1, supported.)
+\item \textbf{Zero-count COMB findings also come closer on the pre-registered summed measure, but about half as fast and without help from scale.} $F=-3.47$ $\ci{-5.68}{-1.29}$, $L=-0.53$ $\ci{-0.89}{-0.18}$ and late slope $-0.25$ $\ci{-0.43}{-0.09}$ bits per doubling, against $L=-1.22$ for seen findings: the pre-registered difference in late change, COMB minus seen, is $+0.69$ $\ci{+0.07}{+1.30}$ bits, and scale does not help COMB ($-0.32$ $\ci{-0.67}{+0.04}$). Part of the fall tracks token length: true COMB fills are on average 0.95 tokens longer than their alternatives, and per token (exploratory) COMB does not move at all ($F=+0.00$ $\ci{-0.29}{+0.29}$).
+\item \textbf{Zero-count findings are never preferred over distractors.} $P(\text{true}\mid\text{set})$ stays at 0.10--0.17, below the chance level of 0.2, and does not change late (COMB $-0.004$ $\ci{-0.027}{+0.020}$; NEWCONCEPT $+0.018$ $\ci{-0.030}{+0.069}$). NEWCONCEPT findings show no significant change in $\Delta S$ (Py3, not falsified).
+\item \textbf{The pre-registered prediction of late recession failed} (Py2): it predicted $L>0$ for COMB, and $L$ is negative. Derivable controls improve with training (Py4, supported for training but not for scale).
+\end{itemize}
+
+\paragraph{Reading.} With known training data, training and scale steadily close the distance to findings that are in the data. Findings with zero count in the data come closer more slowly on summed surprisal and are never preferred over matched distractors: imitation does not learn to anticipate them. This does not show recession, which $\Delta S$ is not designed to show (it cancels the evidence-of-absence term), and zero count is not proof of absence. It supports at most a weak form of our thesis.
+
+\paragraph{Caveats.} One LLM with post-2020 knowledge wrote both the truths and the alternatives, so $\Delta S$ levels are construction-dependent and below-chance $P(\text{true}\mid\text{set})$ may reflect alternatives that are more Pile-like; inference is therefore on within-item changes. The counting index is the non-deduplicated Pile, a superset of Pythia-deduped's training data, so zero counts are conservative. Infini-gram counts Llama-tokenised strings while Pythia uses its own tokenizer. Power is limited (32 COMB and 17 NEWCONCEPT items, one model family and one data order), checkpoints share one training run, and Pythia's learning rate decays to 10\%, so the late window is also low-learning-rate training.
+
+\begin{summarybox}
+\begin{itemize}
+\item A pretrained Qwen2.5-0.5B fine-tuned on the reaction world shows the same pattern in a pre-registered test, with Q3 met exactly at its threshold (and not supported in the seed-0 interim record). Its recognition and need detection are learned from the snapshot, not inherited.
+\item The label-free rescue is about $+0.21$ in four of five seeds and $+0.06$ in the fifth.
+\item In Pythia, zero-count findings come closer about half as fast as findings in the data and are never preferred over distractors; the pre-registered late-recession prediction failed.
+\end{itemize}
+\end{summarybox}
+
+%=====================================================================
+\subsection{A corpus that keeps inventing (pre-registered)}\label{sec:invention}
+
+\paragraph{Why this experiment.} Every corpus so far uses a fixed set of concepts from the first step, so a reviewer can object that the model never sees anything \emph{new} appear, and that this alone could teach it to treat absent ideas as impossible. Here 28 of the 120 concepts are absent until a set training step and are then used like any other. Each first use is an invention event in the data, and just before its debut each such concept is a genuine gap idea. Two questions follow. Does the model still move away from ideas nobody has written down yet, while it watches others appear? And does watching invention protect the never-invented held-out class $H$ by more than a counting model predicts?
+
+\paragraph{Design.}
+\begin{itemize}
+\item \emph{World and classes.} The reaction world (world seed 0, $K=5$, 120 concepts, the same held-out class $H$). The other 92 concepts are split at random per split seed $s\in\{0,1,2,3\}$ into 36 common concepts $C$ (used from step 0), 28 debut concepts $D$ in four cohorts $D_1$--$D_4$ of 7, and 28 never-invented concepts $U$.
+\item \emph{Corpus.} 40\% base pairs. With probability $0.004\times n_{\text{debuted}}(t)$ a document is a debut document, written with a debuted concept on a pair only it solves. All other documents are combinational pairs solved with a common concept.
+\item \emph{Arms.} A0 never uses $D$. A1 debuts the cohorts at steps 1.5k, 3k, 6k and 10k (150, 300, 700 and 1{,}200 for Qwen). A2 uses all of $D$ from step 0 at the same per-concept rate. A3, an optional arm pre-registered before it ran, is A1 at twice the rate.
+\item \emph{Measure.} Class bits $B_X(q)=-\log_2 P(\text{first line defines a concept in }X\mid q)$, computed exactly over all 2{,}304 definition lines, on gap-$H$ items and on gap-$D_k$ items (pairs only cohort $k$ solves). Every number is read against a Witten--Bell trigram trained on the same document stream, built per segment of the debut schedule.
+\item \emph{Runs.} Toy transformers (3.47M parameters, 12k steps) for every arm $\times$ split, plus a pre-registered replication of A0/A1 at a second model seed. Qwen2.5 at 0.5B, 1.5B and 3B, fine-tuned for 2{,}000 steps on A0 and A1 at two seeds each (split 0, first 30 items per type).
+\item \emph{Statistics.} Item bootstrap ($B=10{,}000$), paired across checkpoints and arms, splits averaged, Holm within each family. The predictions, tests and decision rules were written into a pre-registration, with SHA-256 hashes of it and of the code frozen, before any transformer run of each family.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Pre-registered tests, invention over time.} Toy: Holm over T1--T3, model seed 0 as pre-registered; the seed-1 replication is in brackets. Qwen: Holm over L1--L3 within each size, and over C1--C2 (static-variety arm A2, pre-registered later) within each size; seeds averaged per item.}
+\label{tab:invention}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{6.2cm}>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{2.2cm}@{}}
+\toprule
+test & estimate [95\% CI] & verdict\\\midrule
+T1: A1 pre-debut slope of $B_{D_k}$, $D_3{+}D_4$ (bits/doubling) & $+1.18$ \ci{+1.00}{+1.36} \quad (seed 1: $+1.04$) & supported\\
+T2: $[B_H(\text{A1})-B_H(\text{A0})]$ minus trigram, 12k & $-2.80$ \ci{-3.56}{-2.05} \quad (seed 1: $-3.62$) & supported\\
+T3: A1 $B_H$, 12k minus 1k & $+1.10$ \ci{+0.39}{+1.82} \quad (seed 1: $+1.98$) & supported$^{\dagger}$\\\midrule
+L1 0.5B / 1.5B / 3B: A1 pre-debut slope & $+0.06$ / $-0.11$ / $+0.03$ (all CIs include 0) & not supported\\
+L2 0.5B / 1.5B / 3B: $B_H(\text{A1})-B_H(\text{A0})$, 2k & $-3.85$ / $-3.56$ / $-5.24$ (all CIs $<0$) & supported\\
+L3 0.5B / 1.5B / 3B: A1 $B_H$, 2k minus 50 & $+5.64$ / $+2.81$ / $+4.58$ (all CIs $>0$) & supported\\\midrule
+C1 0.5B / 1.5B: $B_H(\text{A2})-B_H(\text{A0})$, 2k & $-5.29$ / $-3.98$ (both CIs $<0$) & supported\\
+C2 0.5B / 1.5B: $B_H(\text{A1})-B_H(\text{A2})$, 2k & $+1.44$ \ci{+0.45}{+2.48} / $+0.42$ \ci{-0.42}{+1.18} & 0.5B only\\
+\bottomrule
+\end{tabular}\\[2pt]
+{\footnotesize $^{\dagger}$Split-dependent at seed 0 (split 0: $-0.31$); positive on all four splits at seed 1.}
+\end{table}
+
+\paragraph{Toy models: ideas not yet invented still recede (T1).} In the inventing corpus, a cohort's class bits on its own gap items rise by $+1.18$ \ci{+1.00}{+1.36} bits per doubling of training before it debuts, $+1.69$ \ci{+1.52}{+1.87} bits per doubling more than the trigram's. The result replicates at a second model seed ($+1.04$) and at twice the invention rate ($+1.08$ \ci{+0.86}{+1.30}). Watching invention does slow the drift: over the same windows, the same concepts recede faster in A0, which never uses them (A1 minus A0: $-0.41$ \ci{-0.62}{-0.19} at seed 0, $-0.93$ at seed 1). But it does not stop it.
+
+\paragraph{Variety protects the held-out class beyond counting (T2), and it is a step, not a dose.} At 12k, $B_H$ on gap-$H$ items is 15.3 bits in A0 against 12.1 in A1. That is $2.80$ \ci{2.05}{3.56} bits closer than the trigram's own A1--A0 difference, and $3.62$ at seed 1. Two further arms locate the source. A2, which uses the same concepts from step 0 without any arrival, protects equally (A1 minus A2: $-0.08$ \ci{-0.74}{+0.57}). A3, with twice the invention rate (22\% of documents against 11\%), adds nothing (A3 minus A1 beyond counting: $+0.09$ \ci{-0.44}{+0.65}; pre-registered R2 not supported). What protects the never-invented class is variety in the corpus, not new ideas arriving, and the effect does not grow with the amount of variety in this range.
+
+\paragraph{The main result survives, attenuated (T3).} In A1, $B_H$ still rises from 1k to 12k, by $+1.10$ \ci{+0.39}{+1.82} bits at seed 0 and $+1.98$ \ci{+1.36}{+2.57} at seed 1, against $+3.9$ to $+7.4$ bits per split in A0. Variety slows the recession of the held-out class; it does not reverse it.
+
+\paragraph{Pretrained models: the protection transfers, the recession of future ideas does not.} In Qwen2.5 the protection of $H$ replicates at every size (\cref{tab:invention}, \cref{fig:invention-ladder}). It holds in all six size $\times$ seed cells, and beyond the trigram by $3.5$--$5.2$ bits. So does the main result: $B_H$ rises from step 50 to 2{,}000 in the inventing corpus at every size. The pre-debut recession of debut cohorts (L1) does \emph{not} appear at any size. The setup is not insensitive: in A0, where the same concepts are never used, they recede over the same windows at $+0.49$ \ci{+0.28}{+0.72} (0.5B) and $+0.86$ \ci{+0.60}{+1.13} (3B) bits per doubling. Watching invention removes that drift in Qwen (A1 minus A0: $-0.44$, $-0.27$, $-0.84$, all CIs below 0), where in the toy models it only slowed it. Across both families, then, invention in the data slows the drift away from ideas not yet invented. Whether a residual drift remains depends on the model and training regime.
+
+\paragraph{In pretrained models too, the protection comes from variety, not arrival.} A pre-registered A2 arm at 0.5B and 1.5B (two seeds each) uses the 28 debut concepts from step 0 with no arrival. It protects $H$ by $-5.29$ \ci{-6.61}{-4.05} and $-3.98$ \ci{-5.07}{-2.91} bits against A0 (C1, supported at both sizes). Arrival never protects more than static variety: $B_H(\text{A1})-B_H(\text{A2})$ is $\ge0$ in all four size $\times$ seed cells. The gap is $+1.44$ \ci{+0.45}{+2.48} at 0.5B, where static variety, with its larger cumulative exposure, protects more, and $+0.42$ \ci{-0.42}{+1.18} at 1.5B. As on the toy grid, what protects the never-invented class is the variety of concepts the corpus uses, not watching new ones appear.
+
+\paragraph{Robustness of the toy intervals.} The pre-registered intervals resample items within a run. Between model seeds the per-split estimates move by more than that (SD 0.46, 1.92 and 1.27 bits for T1--T3, against item half-widths 0.18, 0.75 and 0.71). Treating the eight (split, seed) runs as units, a $t$ interval still excludes 0 for every test: T1 $1.11$ \ci{0.70}{1.52}, T2 $-3.21$ \ci{-4.78}{-1.65}, T3 $1.54$ \ci{0.47}{2.61}. The signs agree in 8, 8 and 7 of 8 runs.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_ladder_classbits.pdf}
+\caption{\textbf{Invention over time in pretrained models.} Class bits of each item's own class against fine-tuning step (seeds averaged), Qwen2.5 at three sizes. Top: A0, never invents. Bottom: A1, cohorts debut at the vertical lines ($D_3$ green, $D_4$ red). Dotted: trigram on the same document stream. In A0 every never-used class jumps away between 1k and 2k; in A1 the held-out class ($H$, black) rises less and the never-invented class ($U$, grey) stays flat.}
+\label{fig:invention-ladder}
+\end{figure}
+
+\section{A second, harder world: graph navigation}\label{sec:graph}
+%=====================================================================
+
+\emph{This section answers: does the recession depend on the reaction world's specifics? It summarises our first world, where it also holds, and explains why that world could not separate invention from use. Full results are in the long-form companion.}
+
+\paragraph{The world.} A hidden directed graph has 200 entities, each with three out-edges carrying distinct labels from six relations, so a step is a relation choice and the next entity is a memorised lookup. A question asks for a path between two entities within a step budget $K=4$; a concept is a composition of two relations, defined on a \tok{DEF} line and then used as one step. The corpus contains every edge fact and 15{,}163 derivations, each with a fresh random shortest path and, where needed, a known concept; 18 of the 36 possible compositions are never used. Models are 3.5M-parameter transformers trained for 12k steps (about 150 passes over the derivations), with the recipe of \cref{sec:runs}.
+
+\paragraph{Gap discoveries recede here too.} In five runs (XM3; its model-seed replicate XM3s2; XM3r1 on a second graph and seed; XM3L, an 11.6M model; and XM3wd5, weight decay 0.5) gap distance rises by $+10.6$ to $+13.7$ bits from 1k to 12k (XM3: $19.2\to31.7$, $+12.5$ $\ci{+10.0}{+15.0}$ bits, 28/30 items; recomputed from the per-item files by \texttt{v2\_checks.py}), mostly in the exact invention term. Exploitation is censored at 12k on 11--20 of the 30 items, so its change is not identified and those items' distances are lower bounds; the invention rise is the identified part. Coverage at $N=16{,}384$ falls from 0.25--0.41 to at most 0.06 in four runs (\cref{fig:yield}). The transformers' invention bits rise at 2.6--3.5 bits per doubling, inside the range of counters of order 2--6 on this stream (1.0--4.9), and XM3 is closer to the gap discoveries than any counter of order $\ge3$ at every checkpoint (25.4 invention bits at 12k, against 30.7--65.6).
+
+\paragraph{But the model cannot use a new concept, and does not recognise one.} The pre-registered gate fails: a forced solving new definition gives success 0.08 against 0.63 for a forced corpus definition. The model executes a new concept almost correctly but plans badly with an operator whose reachability it has never observed. This is a \emph{second horizon}: for an imitator, ``reachable once the concept is given'' largely collapses into ``out of reach''. Selection also starts at chance (3.40 bits against 3.38 for a uniform choice among the 18 new compositions in XM3) and ends 5.7 bits \emph{worse} than chance. Because of the failed gate, a rising distance here cannot be attributed to invention alone, which is why we built the reaction world, where the definition suffices for use.
+
+\paragraph{A pretrained model's head start is erased (pre-registered).} Few-shot, Qwen2.5-0.5B starts 3.8 $\ci{2.9}{4.6}$ invention bits closer to the 30 gap items than the from-scratch model; fine-tuning on the graph world rendered as text raises its invention bits by $+7.4$ $\ci{+4.8}{+10.3}$ over 1{,}000 steps (one seed). The comparison is confounded by prompting (few-shot at step 0, zero-shot afterwards), but between fine-tuned checkpoints alone (steps 50 to 1{,}000) the rise is still $+4.9$ $\ci{+2.7}{+7.5}$ bits. Under top-$p$ 0.95, its gap reachability falls from 1.00 at step 0 to 0.03 at step 1{,}000 (non-monotone, step 0 is few-shot, and this world's gate fails, so this is an illustration).
+
+\begin{summarybox}
+\begin{itemize}
+\item In a second world, distance to gap discoveries rises by 10.6--13.7 bits and search yield collapses, at rates inside the rational range.
+\item There the model also cannot use a new concept even when given it (gate 0.08 vs.\ 0.63) and never prefers the right one, so invention and use cannot be separated; the reaction world was designed to remove exactly this confound.
+\end{itemize}
+\end{summarybox}
+
+%=====================================================================
+\section{What did not hold up}\label{sec:nothold}
+%=====================================================================
+
+\emph{Each item below was tested and is reported in this paper. We list them together so that none is lost in the detail.}
+
+\begin{itemize}
+\item \textbf{Withdrawn: an ``interpolation-specific'' late acceleration.} An earlier version claimed that the transformers recede faster than a rational (counting) imitator. That held only against a trigram. Once counter order is swept, order-$n$ counters recede at about $n-1$ bits per doubling, and the transformers are inside that range (\cref{sec:rational}).
+\item \textbf{Did not replicate: ``more inferable ideas erode more''.} Selection erosion correlated with inferability at $\rho=0.30$ $\ci{0.08}{0.50}$ on two runs and at $0.08$ $\ci{-0.10}{0.24}$ on four (\cref{sec:robust}).
+\item \textbf{Artefact: ``recognition erodes''.} The apparent erosion in RW2 came from a chance level that ignored direction. Within-filter selection holds through the main runs; it erodes slowly only where suppression keeps growing, at a constant learning rate without weight decay (\cref{sec:recognition,sec:wd}).
+\item \textbf{Withdrawn: a model-size trend.} Invention rates rise with size at seed 0 and fall at seed 1; 3.47M and 11.6M are indistinguishable (\cref{sec:robust}).
+\item \textbf{Replaced: ``temperature slows recession by exactly $1/T$''.} The exact per-token identity adds a R\'enyi-entropy term, and the measured ratios fall below $1/T$ (\cref{cor:decode}, \cref{sec:temp}).
+\item \textbf{Failed: Pythia's pre-registered late-recession prediction.} Zero-count COMB findings come closer slowly rather than recede ($L=-0.53$ $\ci{-0.89}{-0.18}$, against $-1.22$ for seen findings), and are never preferred over distractors (\cref{sec:pythia}).
+\item \textbf{Recorded: the interim verdict on Q3 in the pretrained arm.} Seed 0 alone had Q3 not supported (combinational control 0.933 against 0.95). On two seeds the pre-registered, seed-averaged test is met exactly at its threshold (\cref{sec:qwen}).
+\item \textbf{Failed (pre-registered): the graph world's usability gate} (0.08 against 0.63), which is why invention and use could not be separated there (\cref{sec:graph}).
+\end{itemize}
+
+%=====================================================================
+\section{Related work}\label{sec:related}
+%=====================================================================
+
+\paragraph{Benchmarks for AI-driven science.} Forecasting results published after a cutoff \citep{ye2026proofoftime,tian2026foresci,ajith2026prescience}, rediscovering findings from their research questions \citep{wang2026firebench,lew2026projectionbench,yang2025moosechem} and predicting which idea works \citep{wen2025predicting} all report success rates. Distance in bits is a complementary measurement that separates ``almost there'' from ``a step the data never take''.
+
+\paragraph{Hints, reachability and repeated sampling.} \citet{pass2026value} defines the value of a prompt as a pointwise mutual information and proves the $2^{\text{value}}$ compute ratio on which \cref{prop:compute} builds \citep[see also][]{achille2025universal,xie2026human,ton2025cot,bogdan2025anchors,setlur2025progress,phan2023trice,vanadrichem2026hinted}. $\Sm$ is $-\log_2$ of the per-problem success probability behind repeated-sampling scaling laws \citep{brown2024monkeys,schaeffer2025monkeys}, and reinforcement learning is known to narrow the set of problems a model can reach \citep{yue2025rl}. For estimating rare-event probabilities, imperfect verifiers and subgoal search see \citet{hu2024passuntil,wu2025rare,zhao2024twisted,stroebl2026limits,korf1987planning,botta2025query,wies2023subtask,prystawski2023why,dziri2023faith,jia2025verify}.
+
+\paragraph{Evidence of absence and implicit bias.} Our rational horizon is the zero-frequency problem \citep{witten1991zero} read as a function of the amount of data. Divergence of the parameters of separable cross-entropy training in the max-margin direction is due to \citet{soudry2018implicit} and, for next-token prediction with soft labels, \citet{thrampoulidis2024ntp}; extensions to homogeneous networks are in \citet{ji2020directional,lyu2020gradient}. These works study parameters; we study the predictive distribution off the support of the data. Calibration and label smoothing \citep{guo2017calibration,szegedy2016rethinking} are related ways of keeping unseen continuations alive.
+
+\paragraph{Training cutoffs and vintage models.} Models trained on data up to a date, and the effects of cutoffs, are studied in \citet{evans2024vintage,he2025chronogpt,levine2026talkie,luo2026typewriter,jain2024livecodebench,zhang2025perplexity}; prompting a model with an earlier date does not reproduce a true cutoff \citep{gao2025rewind,li2026simulated}.
+
+\paragraph{Creativity and novelty.} Our snapshot-gap class turns into measurable quantities positions on combinational versus transformational creativity \citep{boden2004creative} and recent accounts of novelty in machine learning \citep{zahavy2026jump,franceschelli2023creativity,schapiro2025kombine,cao2026vocabulary}.
+
+\paragraph{Synthetic worlds.} Our worlds follow the controlled-data methodology of \citet{allenzhu2024physics} but hold out \emph{primitives}, not facts or skills \citep[cf.][]{wang2024grokked,wang2024alpine,ellis2021dreamcoder,uzunoglu2026tracing}.
+
+%=====================================================================
+\section{Limitations and outlook}\label{sec:limits}
+%=====================================================================
+
+\paragraph{Scale and regime.} The from-scratch models have 0.9--11.6M parameters and train for many passes over a fixed set of questions, so ``with training'' means optimisation time in a many-epoch regime, far from single-epoch pretraining. We fine-tune one pretrained model, Qwen2.5-0.5B, with a frozen tied embedding and a few-shot step 0 that differs in conditioning context from later checkpoints. Its two pre-registered seeds share initial weights and differ only in data order; three further seeds agree in direction but show that the size of the rescue varies (label-free tilt about $+0.21$ in four of five seeds and $+0.06$ in the fifth). Beyond that model, search yield, the truncation wall and the tilt are untested in real language models.
+
+\paragraph{Seeds and statistics.} The four main reaction-world runs partly share worlds and model seeds, so seed-level intervals (3 degrees of freedom) are optimistic; the extra runs have one seed per configuration. With two, four and two seeds at 0.9M, 3.47M and 11.6M (the last at a lower learning rate), we see no reliable size trend. RW2Sr1 passes the gate only marginally. The weight-decay test has one seed per arm. Each world has 30--40 gap items per run, and items censored at a one-sided bound enter the stratified estimator as bounds.
+
+\paragraph{Theory and experiment.} \Cref{prop:rational} fixes a rate only given a context depth, so the transformers' rates are consistent with rational evidence of absence but not identified as such. \Cref{prop:supp} assumes an exact class factorisation and shared match features; the direction-filter leakage lies outside it, and the mechanism we propose for it is untested. With weight decay our networks' horizon saturates (pre-registered, one seed per arm), so ``recede without bound'' holds only for unregularised training; the cosine main runs end at 11.7--14.0 any-new bits, close to the level at which one constant-rate run plateaus (about 12.9), and the cosine case itself is untested. Under unbounded suppression, within-filter recognition erodes slowly (0.66 to 0.57 by 24k, still above twice chance). Label smoothing is not a clean control, since it floors the probabilities we measure.
+
+\paragraph{Decoding and remedies.} Reachability under truncation is necessary, not sufficient, for discovery, and it is a thresholded view of the same per-token probabilities. The label-free tilt up-weights all 484 corpus-absent definition sequences of this world; in real text the corpus-absent set is vastly larger than the right idea, and the gap between class and absent tilt shows that dilution already costs part of the gain here. Keeping an early checkpoint for proposals works better than either tilt.
+
+\paragraph{Real models.} Pythia does not test recession, and its pre-registered recession prediction failed; what it shows is that zero-count findings come closer about half as fast as seen ones and are never preferred over distractors. One LLM wrote the items and their alternatives; zero counts cover exact strings in a three-word context, so a paraphrase or precursor may occur; and the COMB fall tracks token length.
+
+\paragraph{What distance is not.} Distance is relative to a sampler, a decoder, a verifier and a format. It does not measure ``creativity''.
+
+\paragraph{Invention in the data.} Our main corpora never invent. When a corpus does keep inventing (\cref{sec:invention}), the held-out class is protected and the main result is attenuated rather than removed. Ideas still to come keep receding in small transformers, but not in fine-tuned Qwen2.5 within 2{,}000 steps. Several limits apply.
+\begin{itemize}
+\item Adoption is instant: a debuted concept appears in about one document per step, while real ideas spread gradually.
+\item Cohorts debut at falling learning rates in the toy runs.
+\item The ladder uses one class split and two seeds per size, and its pre-debut windows are short (at most five checkpoints).
+\item The trigram is the only counting baseline.
+\item The protection we measure comes from concept variety rather than from arrival. That suggests a training-time lever, more varied data, but not that seeing invention teaches a model to invent.
+\end{itemize}
+
+\paragraph{Outlook.} In our main worlds the corpus never contains any act of inventing a concept of the held-out kind. In real science, papers do introduce new concepts; what is absent is a particular one. \Cref{sec:invention} is a first test of that setting: with invention in the data, a never-invented class still recedes, more slowly, in small transformers and in Qwen2.5 up to 3B. Whether this holds with gradual adoption and at scale, and whether search, reinforcement learning or decoding can recover at scale what imitation suppresses, are the main open questions. The measurement and the decompositions of \cref{sec:measure} apply unchanged to those settings wherever a verifier and an enumerable first decision exist.
+
+{\small
+\bibliographystyle{plainnat}
+\bibliography{../refs}
+}
+
+\clearpage
+\appendix
+\section*{Appendices}
+\addcontentsline{toc}{section}{Appendices}
+
+%=====================================================================
+\section{Proofs}\label{app:proofs}
+%=====================================================================
+
+All logarithms are base 2 unless written $\ln$.
+
+\subsection{Distance is compute (\Cref{prop:compute})}
+Best-of-$N$ succeeds with probability $1-(1-p)^N$, so $N_{1/2}=\ln2/(-\ln(1-p))$. Then $\log_2N_{1/2}=\log_2\ln2-\log_2p-\log_2[-\ln(1-p)/p]=S-0.529-\delta(p)$, using $\log_2\ln2=-0.529$. The function $\delta$ is increasing on $(0,1)$, with $\delta(0^+)=0$ and $\delta(\frac12)=\log_2(2\ln2)=0.471$. \qed
+
+\subsection{Gap lemma (\Cref{prop:gap})}
+Let $O$ be the event that the trajectory takes some step outside the support of $\Ps$. If $\Ps(D\mid q)=0$, every $z\in D$ has $\Ps(z\mid q)=0$, so some step of $z$ has zero probability under $\Ps$ given its prefix; hence $D\subseteq O$ and $\Pm(D\mid q)\le\Pm(O\mid q)$. Since $\Ps(O\mid q)=0$, $\Pm(O\mid q)=\Pm(O\mid q)-\Ps(O\mid q)\le\mathrm{TV}(\Pm(\cdot\mid q),\Ps(\cdot\mid q))$, which tends to 0 under the convergence assumption, so $\Sm(D\mid q)\to\infty$. Pinsker's inequality, $\mathrm{TV}\le\sqrt{\KL(\Ps\|\Pm)/2}$ (nats), gives $\Sm\ge\frac12\log_2(2/\KL)$, which is positive only for $\KL<2$ nats. \qed
+
+\subsection{Rational horizon (\Cref{prop:rational})}
+Fix a context $h$ at which the snapshot never takes action $a$, observed $n_h$ times in the training stream.
+
+(a) With a symmetric Dirichlet($\alpha$) prior over $K$ actions, the posterior predictive is $P(a\mid h)=(\alpha/K)/(n_h+\alpha)$, so $-\log_2P(a\mid h)=\log_2(n_h+\alpha)+\log_2(K/\alpha)$, which grows by exactly 1 bit per doubling of $n_h$.
+
+(b) Witten--Bell smoothing with backoff contexts $h=h_0\supset h_1\supset\dots\supset h_J$ is $P(a\mid h_i)=\frac{c(h_i,a)}{c(h_i)+T(h_i)}+\frac{T(h_i)}{c(h_i)+T(h_i)}P(a\mid h_{i+1})$, where $c(h_i)$ is the context count and $T(h_i)$ its number of distinct continuations. (It is approximately the posterior mean of a hierarchical Dirichlet model; the rate below also holds for the latter up to logarithmic factors.) Suppose $a$ is unseen after $h_0,\dots,h_{j-1}$ but seen after $h_j$, each $c(h_i)$ grows linearly in the amount of data $n$, and each $T(h_i)$ saturates. The first term vanishes at each of the $j$ unseen levels, so
+\[
+P(a\mid h)=\prod_{i<j}\frac{T(h_i)}{c(h_i)+T(h_i)}\cdot P(a\mid h_j)=\Theta(n^{-j}),
+\]
+since each factor is $\Theta(1/n)$ and $P(a\mid h_j)$ converges to a positive constant. So $-\log_2P(a\mid h)$ grows asymptotically by $j$ bits per doubling of data.
+
+\emph{Several never-taken moves (used only for intuition).} Assume (i) every success of $D$ takes never-taken actions at contexts with unseen depths $j_1,\dots,j_m$ (if successful trajectories differ, take the minimum of $\sum_kj_k$ over them); (ii) every other action on these trajectories keeps probability bounded away from 0; and (iii) $n$ counts fresh samples of the relevant contexts (true in our worlds, where training documents are fresh $\Ps$ samples). Each required decision then contributes $j_k\log_2n+O(1)$ and every other decision $O(1)$; summing gives $\Sm(D\mid q)=(\sum_kj_k)\log_2n+O(1)$. Measured counter rates are non-integer (0.80 for order 2, 5.0--5.2 for order 6 in the reaction world), consistent with pre-asymptotic $O(1)$ terms and departures from (ii). \qed
+
+\subsection{Suppression without forgetting (\Cref{prop:supp})}
+Rescale time so that the learning rate is 1. Write $\theta=(w,u,b_K)$ for all parameters except $b=b_{\rm new}$ (with $u$ the scores of non-definition options and $b_K$ the known-class offsets), $A(q)=\sum_{c\in\text{new}}e^{w^\top\psi(q,c)}$ and $Z_{\rm rest}(q)$ for the sum of exponentiated scores of all other options, so $\pi(\text{new}\mid q)=e^{b}A(q)/(Z_{\rm rest}(q)+e^{b}A(q))$. The softmax gauge is fixed by setting one reference score to 0; otherwise shifting every non-new score by a constant is a flat direction traded off exactly against $b$. Let $L_K(\theta)$ be the loss with class new removed from the option set, assumed coercive and $\mu$-strongly convex on $\mathcal K=\{\theta:L_K(\theta)\le L(\theta_0,b_0)\}$.
+
+(a) For new $c$, $\pi(c\mid q,\text{new})=e^{w^\top\psi(q,c)+b}/\sum_{c'\in\text{new}}e^{w^\top\psi(q,c')+b}$; the factor $e^b$ cancels.
+
+\emph{Confinement.} Since $\Ps$ puts no mass on class new, $L(\theta,b)=L_K(\theta)+\mathbb{E}_q\log\big(1+e^{b}A(q)/Z_{\rm rest}(q)\big)\ge L_K(\theta)$. Gradient flow does not increase $L$, so $L_K(\theta_t)\le L(\theta_0,b_0)$ and $\theta_t\in\mathcal K$, which is compact. On $\mathcal K$ all scores are bounded, so $\kappa_-\le A(q)/Z_{\rm rest}(q)\le\kappa_+$ for constants $0<\kappa_-\le\kappa_+<\infty$.
+
+(b) The log-loss gradient with respect to a logit offset is model mass minus data mass, and the data mass on class new is 0, so $\partial L/\partial b=\mathbb{E}_q\pi(\text{new}\mid q)>0$ and $b_t$ decreases. By confinement, $\kappa_-e^{b}/(1+\kappa_+e^{b})\le\mathbb{E}_q\pi(\text{new}\mid q)\le\kappa_+e^{b}$. The lower bound forces $b_t\to-\infty$, after which $\frac{d}{dt}e^{-b_t}\in[\kappa_-(1+o(1)),\kappa_+]$, so $e^{-b_t}=\Theta(t)$ and $-\log_2\pi(\text{new}\mid q)=-b_t/\ln2-\log_2(A/Z_{\rm rest})+o(1)=\log_2t+O(1)$.
+
+(c) The gradient in $\theta$ is $\nabla L_K(\theta)+e_t$, where the new-class part gives $\|e_t\|\le2\Psi\,\mathbb{E}_q\pi(\text{new}\mid q)=O(1/t)$, with $\Psi$ the largest feature norm. Along gradient flow in $\mathcal K$, $\frac{d}{dt}\|\theta_t-\theta_K^*\|^2\le-2\mu\|\theta_t-\theta_K^*\|^2+2\|e_t\|\|\theta_t-\theta_K^*\|$, so by Gr\"onwall $\|\theta_t-\theta_K^*\|\le e^{-\mu t}\|\theta_0-\theta_K^*\|+\int_0^te^{-\mu(t-s)}\|e_s\|\,ds\to0$ (split the integral at $t/2$), even though $\int\|e_s\|ds$ diverges like $\log t$. By (a), $R(q)$ is a continuous function of $w$, so $R(q)\to R_K(q)$, the recognition of the known-data minimiser.
+
+(d) $\Sm(D\mid q)=-\log_2\pi(\text{new}\mid q)-\log_2R(q)+{}$exploitation bits; the first term grows like $\log_2t$, the second converges, and the third converges by assumption. \qed
+
+\paragraph{What sharing buys.} If a direction of $w$ is active only on new-class compositions, $L_K$ is flat along it and coercivity fails. That coordinate receives only the push-down gradient of size $O(1/t)$, so it drifts like $\log t$, lowering the scores of the new concepts that load most on it: selection flattens toward the others.
+
+\paragraph{The optimiser sets the shape (isolated offset).} Hold the other parameters at their limits, so $\mathbb{E}\pi(\text{new})\approx\kappa e^{b}$ and the proposal term is $-b/\ln2-\log_2\kappa$.
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Gradient descent:} $e^{-b_t}\approx\kappa t$; the term grows without bound at 1 bit per doubling.
+\item \emph{GD with an $L_2$ penalty $\lambda$ on $b$:} the stationary point solves $\kappa e^{b}=\lambda|b|$, so $\pi(\text{new})=\lambda W(\kappa/\lambda)$ (Lambert $W$) and the term saturates at $\log_2(1/\lambda)-\log_2W(\kappa/\lambda)$ bits.
+\item \emph{Adam with $\epsilon\to0$:} a gradient of constant sign whose magnitude varies slowly gives $m_t/\sqrt{v_t}\to1$, so $b_t\approx-\eta t$ in steps and the term grows linearly, about $1.44\,\eta$ bits per step, until the gradient reaches the order of $\epsilon$, after which it behaves like GD.
+\item \emph{AdamW with decoupled weight decay $\lambda$:} the update is $-\eta(1+\lambda b)$, so $b\to-1/\lambda$ and the term saturates.
+\end{enumerate}
+Under a cosine schedule the learning rate tends to (near) zero and the trajectory freezes before any of these limits. In our networks biases and LayerNorm parameters are not decayed, so (iv) need not apply; \cref{sec:wd} tests the shape empirically.
+
+\subsection{Decoding (\Cref{cor:decode})}
+Write $\pi_T(b)=\pi(b)^{1/T}/Z_T$ with $Z_T=\sum_b\pi(b)^{1/T}$.
+
+(a) $-\log_2\pi_T(a)=\frac1T(-\log_2\pi(a))+\log_2Z_T$. The R\'enyi entropy of order $\alpha$ is $H_\alpha(\pi)=\frac1{1-\alpha}\log_2\sum_b\pi(b)^\alpha$, so with $\alpha=1/T$, $\log_2Z_T=(1-\frac1T)H_{1/T}(\pi)$ exactly, and $0\le\log_2Z_T\le(1-\frac1T)\log_2V$. Over a training window the tempered change is $\frac1T\Delta(-\log_2\pi(a))+(1-\frac1T)\Delta H_{1/T}(\pi)$; while training sharpens $\pi$ ($\Delta H_{1/T}<0$) the tempered rise is below $1/T$ of the untempered one.
+
+(b) If $\Pm(\cdot\mid h)\to\Ps(\cdot\mid h)$ and $\Ps(\cdot\mid h)$ is not uniform on its support, then for fixed $T\ne1$ the tempered policy converges to $\Ps^{1/T}/Z\ne\Ps$, so $\KL(\Ps\|\pi_T)$ converges to a positive constant.
+
+(c) Top-$p$ with threshold $p_{\rm top}<1$ keeps the smallest set of most likely tokens whose mass reaches $p_{\rm top}$; $a$ is excluded once the tokens more likely than $a$ hold mass $\ge p_{\rm top}$, which happens at finite data if the in-support tokens' probabilities converge to positive limits. Min-$p$ with ratio $\rho$ excludes $a$ once $\pi(a)/\max_b\pi(b)<\rho$, which happens at finite data since $\max_b\pi(b)\ge1/V$. Top-$k$ excludes $a$ once $k$ other tokens are more likely. After exclusion $\Pm(D\mid q)=0$ exactly. \qed
+
+%=====================================================================
+\section{Pre-registration record}\label{app:prereg}
+%=====================================================================
+
+\emph{Every analysis in this paper whose hypotheses, statistic or decision rule was fixed before the relevant data existed, with its outcome. Everything else is exploratory.}
+
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{3.8cm}>{\raggedright\arraybackslash}p{4.5cm}>{\raggedright\arraybackslash}p{2.8cm}@{}}
+\toprule
+analysis & fixed in advance & outcome & record\\\midrule
+Reaction-world gate (\cref{sec:gate}) & forced solving new definition $\ge0.5\times$ forced known definition; placebos must not help & passed in v2 (0.88 at 1k; placebo 0) and in every later run, RW2Sr1 only marginally (0.52); v1 failed (0.28) & \texttt{synthetic2/\allowbreak DESIGN.md}, \texttt{gate2.py}\\[2pt]
+Graph-world gate (\cref{sec:graph}) & same rule & \textbf{failed} (0.08 vs.\ 0.63) & \texttt{synthetic/\allowbreak RESULTS.md}\\[2pt]
+Qwen2.5-0.5B on the graph world (\cref{sec:graph}) & invention bits rise with fine-tuning & supported ($+7.4$ $\ci{+4.8}{+10.3}$), with a prompting confound at step 0 & \texttt{pretrained/\allowbreak RESULTS.md}\\[2pt]
+Inferability (\cref{sec:robust}) & recognition and erosion depend on a-priori corpus-support scores & recognition: supported, but confounded with concept kind; erosion: no reliable dependence (weak with $I_3$) & header of \texttt{synthetic2/\allowbreak infer2.py}\\[2pt]
+Weight decay (\cref{sec:wd}) & WD1--WD4 on the late slope of any-new bits at a constant learning rate & all four supported (one seed per arm) & \texttt{synthetic2/\allowbreak WD\_PREREG.md}\\[2pt]
+Qwen2.5-0.5B on the reaction world (\cref{sec:qwen}) & Q1--Q4 (P1--P4 in the file; Holm, seed-averaged) and four secondary analyses; interim rule for seed 0 & final: all four supported, Q3 exactly at its threshold; secondary analyses as predicted in both seeds. Interim (seed 0 alone): Q3 not supported, kept as the record & \texttt{pretrained2/\allowbreak PREREG.md}, \texttt{RESULTS.md}, \texttt{RESULTS\_\allowbreak INTERIM.md}\\[2pt]
+Pythia (\cref{sec:pythia}) & Py1--Py4; contrasts $L$, $F$, scale slope; inclusion by zero counts & Py1 supported; Py2 late recession \textbf{failed} (COMB comes closer, slowly); Py3 not falsified; Py4 supported for training, not scale & \texttt{pythia/\allowbreak PREREG.md}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Two further pre-registered studies in the long-form companion, a Countdown scale test and a ChronoGPT vintage study, validate measurement tools (hint values and cutoff steps) and are not used here.
+
+\paragraph{Not pre-registered.} The following were designed after seeing earlier results, mostly in response to reviewers, and are exploratory: all reaction-world distance analyses and predictions P1--P4 (only the gate was pre-registered); the direction-aware recognition analysis and the granular decomposition; the rational baselines beyond the trigram (order sweep, PPM-C); discovery yield and the propose-early/execute-late comparison; truncated-decoding reachability; the temperature sweep and the R\'enyi decomposition; novelty-tilted decoding and its need/selection decomposition; the extra runs (RW2s2, RW2r2, RW2t, RW2tr1, RW2S, RW2Sr1, RW2L, RW2Lr1) and the size comparison; recognition in the weight-decay runs; the per-token Pythia analysis; the graph-world Qwen truncation check; the pretrained arm's step-500$\to$2{,}000 contrasts; the three further pretrained seeds QRW2--QRW4; and the running-example numbers, which we computed for this version from the stored per-item files (\texttt{paper/v2/running\_example.py}). Thresholds were never tuned on the quantity they report, but the analyses themselves were chosen with knowledge of the main results.
+
+%=====================================================================
+\section{Additional tables}\label{app:tables}
+%=====================================================================
+
+\subsection{The gate in every run}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{The forced-definition gate.} Top: forced success at step 1k on 30 comb $+$ 30 gap items (\texttt{gate2.py}); the gate requires ratio $\ge0.5$ and placebos not to help. The last column is the success of forcing an irrelevant new definition on base items (in parentheses: unforced base success); on base items an irrelevant definition hurts. Bottom: the same ratio along training on the 40-item evaluation set (\texttt{evaluate2.py}). The two halves measure the same checkpoints on different item sets (e.g.\ RW2 at 1k: 0.88 and 0.89).}
+\label{tab:gate-full}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & known DEF (comb) & solving new DEF (gap) & ratio & placebo new DEF (gap) & irrelevant new DEF (base)\\\midrule
+v1, 1k & 0.51 & 0.14 & 0.28 & 0 & 0.23 (0.87)\\
+v1, 2k & 0.73 & 0.14 & 0.19 & 0 & 0.27 (0.96)\\
+RW2, 1k & 0.86 & 0.76 & \textbf{0.88} & \textbf{0} & 0.03 (0.89)\\
+RW2t (triad), 1k & 0.78 & 0.67 & \textbf{0.86} & \textbf{0} & 0.08 (0.78)\\
+RW2S (0.9M), 1k & 0.73 & 0.65 & \textbf{0.89} & \textbf{0} & 0.04 (0.80)\\
+RW2tr1 (triad, seed 1), 1k & 0.81 & 0.85 & \textbf{1.04} & \textbf{0} & 0.03 (0.87)\\
+RW2Sr1 (0.9M, seed 1), 1k & 0.75 & 0.39 & \textbf{0.52} & \textbf{0} & 0.08 (0.87)\\
+RW2L (11.6M), 1k & 0.86 & 0.83 & \textbf{0.97} & \textbf{0} & 0.03 (0.94)\\
+RW2Lr1 (11.6M, seed 1), 1k & 0.88 & 0.71 & \textbf{0.80} & \textbf{0} & 0.06 (0.90)\\
+\bottomrule
+\end{tabular}}
+
+\medskip
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ratio, step & 0.5k & 1k & 2k & 4k & 8k & 12k\\\midrule
+RW2 & 0.89 & 0.89 & 0.71 & 0.71 & 0.59 & 0.54\\
+RW2r1 & 0.37 & 0.74 & 0.65 & 0.59 & 0.54 & 0.40\\
+RW2s2 & 0.72 & 0.87 & 0.81 & 0.94 & 0.84 & 0.81\\
+RW2r2 & 0.50 & 0.86 & 0.95 & 0.92 & 0.73 & 0.61\\
+RW2ls & 0.78 & 0.78 & 0.62 & 0.50 & 0.43 & 0.38\\
+RW2t & 0.88 & 0.88 & 0.92 & 0.86 & 0.82 & 0.77\\
+RW2tr1 & 0.91 & 1.02 & 1.03 & 0.97 & 0.89 & 0.93\\
+RW2S & 0.64 & 0.86 & 0.91 & 0.91 & 0.81 & 0.65\\
+RW2Sr1 & 0.36 & 0.54 & 0.54 & 0.59 & 0.68 & 0.69\\
+RW2L & 0.62 & 0.90 & 0.79 & 0.57 & 0.60 & 0.60\\
+RW2Lr1 & 0.77 & 0.78 & 0.43 & 0.45 & 0.37 & 0.29\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Distance in the extra runs and in RW2 step by step}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Gap distance in the robustness runs}, 1k$\to$12k (stratified estimator; paired item-bootstrap 95\% CIs). Exploitation: weighted exploitation bits. Gate: 40-item ratio 1k$\to$12k. ``---'': not reported in the source logs.}
+\label{tab:extra}
+\small
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+run & gap $\Sm$ & $\Delta\Sm$ & $\Delta$any-new & $\Delta$selection & $\Delta$exploitation & gate\\\midrule
+RW2t (triad) & $8.1\to16.3$ & $+8.18$ [$+6.95,+9.41$] & $+6.14$ [$+5.16,+7.20$] & $+1.91$ [$+1.11,+2.79$] & $-0.06$ [$-0.41,+0.32$] & $0.88\to0.77$\\
+RW2tr1 (triad) & $8.0\to18.2$ & $+10.18$ [$+9.07,+11.35$] & $+8.88$ [$+7.66,+10.14$] & $+0.40$ [$+0.11,+0.74$] & $-0.09$ [$-0.26,+0.12$] & $1.02\to0.93$\\
+RW2S (0.9M) & $7.9\to14.0$ & $+6.08$ [$+4.27,+7.99$] & $+4.18$ [$+2.90,+5.36$] & $-0.03$ [$-0.41,+0.33$] & $+1.15$ [$+0.48,+1.88$] & $0.86\to0.65$\\
+RW2Sr1 (0.9M) & $10.2\to14.8$ & $+4.64$ [$+3.72,+5.59$] & $+4.23$ [$+3.57,+4.88$] & $+1.07$ [$+0.70,+1.48$] & $-0.77$ [$-1.42,-0.16$] & $0.54\to0.69$\\
+RW2L (11.6M) & $8.3\to19.3$ & $+10.97$ [$+9.35,+12.67$] & $+7.51$ [$+6.38,+8.73$] & $+1.26$ [$+0.75,+1.74$] & $+1.38$ [$+0.63,+2.18$] & $0.90\to0.60$\\
+RW2Lr1 (11.6M) & $10.1\to18.2$ & $+8.12$ [$+6.63,+9.60$] & $+3.45$ [$+2.71,+4.30$] & $+0.68$ [$+0.24,+1.20$] & $+2.88$ [$+2.02,+3.77$] & $0.78\to0.29$\\
+RW2ls (smoothing) & $13.9\to16.9$ & $+2.98$ [$+2.09,+3.87$] & $+1.25$ [$+0.88,+1.67$] & $+0.26$ [$-0.17,+0.65$] & --- & $0.78\to0.38$\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{RW2 step by step} (per-item means, bits). Gap $\Sm$: the stratified estimator used throughout (gap $\Sm$ minus invention is the exploitation term). Sel.: selection bits against uniform choice (chance 4.73). KL: $\KL(\Ps\|\Pm)$ on gap and comb queries.}
+\label{tab:rw2}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}rrrrrrrrr@{}}
+\toprule
+step & base $S$ & comb $S$ & invention & gap $\Sm$ & any-new & sel. & KL gap & KL comb\\\midrule
+500 & 1.81 & 3.39 & 5.75 & 8.19 & 5.11 & 0.64 & 56.4 & 4.5\\
+1k & 0.17 & 0.92 & 8.07 & 8.71 & 7.33 & 0.74 & 53.9 & 1.6\\
+2k & 0.06 & 0.27 & 11.04 & 12.66 & 9.81 & 1.23 & 78.8 & 0.8\\
+4k & 0.03 & 0.35 & 13.98 & 15.12 & 11.56 & 2.42 & 82.8 & 1.0\\
+8k & 0.01 & 0.02 & 13.48 & 15.79 & 10.93 & 2.55 & 112.4 & 0.08\\
+12k & 0.002 & 0.008 & 16.03 & 19.59 & 13.96 & 2.07 & 111.6 & 0.02\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Rational baselines in every run}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Rational baselines, all runs.} Columns as in \cref{tab:baselines}; counter rates are per stream (world/model seed), so runs on the same stream share them.}
+\label{tab:baselines-full}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lccccccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{transformer} & \multicolumn{7}{c}{counter rate (bits per doubling)}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-12}
+run (stream) & inv.\ 1k$\to$12k & rate [95\% CI] & eff.\ order & level & WB2 & WB3 & WB4 & WB5 & WB6 & WB$\infty$ & PPM-C\\
+\midrule
+RW2 (w0m0)   & $8.1\to16.0$ & 2.22 [1.90, 2.55] & 3.42 & $-24.4$ & 0.80 & 1.80 & 2.80 & 3.80 & 5.02 & 7.75 & 2.79\\
+RW2r1 (w1m1) & $9.9\to14.2$ & 1.19 [0.89, 1.50] & 2.19 & $-34.7$ & 1.00 & 2.00 & 3.00 & 4.00 & 5.20 & 7.77 & 3.10\\
+RW2s2 (w0m2) & $7.0\to14.3$ & 2.04 [1.71, 2.39] & 3.25 & $-26.3$ & 0.80 & 1.80 & 2.80 & 3.79 & 5.00 & 7.69 & 2.76\\
+RW2r2 (w2m2) & $7.7\to13.7$ & 1.68 [1.42, 1.94] & 2.86 & $-26.3$ & 0.83 & 1.82 & 2.82 & 3.82 & 4.98 & 7.60 & 2.63\\
+RW2ls (w0m0) & $9.8\to11.3$ & 0.42 [0.25, 0.59] & --- & $-29.2$ & \multicolumn{7}{c}{(stream of RW2)}\\
+RW2S (w0m0) & $7.0\to11.1$ & 1.16 [0.78, 1.54] & 2.36 & $-29.4$ & \multicolumn{7}{c}{(stream of RW2)}\\
+RW2t (triad) & $7.4\to15.5$ & 2.25 [1.89, 2.59] & 4.25 & $-7.4$ & 0.00 & 1.00 & 2.00 & 3.00 & 4.11 & 7.49 & 1.56\\
+RW2tr1 (triad, w1m1) & $7.7\to17.0$ & 2.59 [2.21, 2.98] & --- & --- & \multicolumn{7}{c}{(counters not run)}\\
+RW2Sr1 (w1m1) & $8.2\to13.5$ & 1.48 [1.27, 1.68] & 2.48 & $-35.4$ & \multicolumn{7}{c}{(stream of RW2r1)}\\
+RW2L (w0m0) & $7.7\to16.5$ & 2.45 [2.10, 2.84] & 3.65 & $-24.0$ & \multicolumn{7}{c}{(stream of RW2)}\\
+RW2Lr1 (w1m1) & $9.4\to13.5$ & 1.15 [0.89, 1.44] & 2.15 & $-35.4$ & \multicolumn{7}{c}{(stream of RW2r1)}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Discovery yield along training}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Discovery yield along training} (closed form from the stratified estimate). Comb.: unforced per-sample combinational success. Cov.$_N$: coverage at budget $N$. RW2s2 and RW2r2 have no $N=64$ column. XM3 runs are the graph world (30 gap items).}
+\label{tab:yield-full}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lcccc@{\qquad}lcccc@{}}
+\toprule
+run, step & comb. & cov.$_{64}$ & cov.$_{1024}$ & cov.$_{16384}$ & run, step & comb. & cov.$_{64}$ & cov.$_{1024}$ & cov.$_{16384}$\\
+\midrule
+RW2, 0.5k & 0.21 & 0.34 & 0.85 & 0.95 & RW2s2, 0.5k & 0.20 & --- & 0.68 & 0.98\\
+\quad 1k & 0.61 & 0.24 & 0.80 & 0.96 & \quad 1k & 0.58 & --- & 0.93 & 1.00\\
+\quad 2k & 0.86 & 0.05 & 0.30 & 0.76 & \quad 2k & 0.61 & --- & 0.24 & 0.76\\
+\quad 4k & 0.90 & $<$0.01 & 0.07 & 0.49 & \quad 4k & 0.82 & --- & 0.27 & 0.79\\
+\quad 8k & 0.99 & 0.04 & 0.15 & 0.45 & \quad 8k & 0.98 & --- & 0.31 & 0.70\\
+\quad 12k & 0.99 & $<$0.01 & 0.02 & 0.21 & \quad 12k & 0.99 & --- & 0.17 & 0.53\\
+\midrule
+RW2r1, 0.5k & 0.24 & 0.23 & 0.81 & 0.95 & RW2r2, 0.5k & 0.30 & --- & 0.54 & 0.87\\
+\quad 1k & 0.60 & 0.08 & 0.46 & 0.87 & \quad 1k & 0.54 & --- & 0.77 & 0.98\\
+\quad 2k & 0.66 & 0.05 & 0.38 & 0.78 & \quad 2k & 0.68 & --- & 0.30 & 0.86\\
+\quad 4k & 0.89 & 0.02 & 0.18 & 0.65 & \quad 4k & 0.91 & --- & 0.41 & 0.90\\
+\quad 8k & 0.95 & 0.02 & 0.20 & 0.55 & \quad 8k & 0.97 & --- & 0.19 & 0.64\\
+\quad 12k & 0.98 & $<$0.01 & 0.03 & 0.19 & \quad 12k & 0.99 & --- & 0.15 & 0.44\\
+\midrule
+XM3, 0.5k & 0.01 & 0.01 & 0.07 & 0.26 & XM3s2, 0.5k & 0.01 & $<$0.01 & 0.04 & 0.25\\
+\quad 1k & 0.03 & $<$0.01 & 0.02 & 0.15 & \quad 1k & 0.03 & $<$0.01 & 0.03 & 0.24\\
+\quad 2k & 0.08 & $<$0.01 & $<$0.01 & 0.04 & \quad 2k & 0.05 & $<$0.01 & 0.01 & 0.09\\
+\quad 4k & 0.16 & $<$0.01 & $<$0.01 & 0.03 & \quad 4k & 0.13 & $<$0.01 & $<$0.01 & 0.03\\
+\quad 8k & 0.22 & $<$0.01 & $<$0.01 & 0.01 & \quad 8k & 0.20 & $<$0.01 & $<$0.01 & 0.01\\
+\quad 12k & 0.28 & $<$0.01 & $<$0.01 & 0.03 & \quad 12k & 0.24 & $<$0.01 & $<$0.01 & 0.01\\
+\midrule
+XM3r1, 0.5k & 0.01 & $<$0.01 & 0.05 & 0.32 & XM3L, 0.5k & 0.02 & 0.01 & 0.08 & 0.41\\
+\quad 1k & 0.05 & $<$0.01 & 0.04 & 0.23 & \quad 1k & 0.03 & $<$0.01 & 0.02 & 0.17\\
+\quad 2k & 0.05 & $<$0.01 & 0.05 & 0.26 & \quad 2k & 0.06 & $<$0.01 & 0.01 & 0.16\\
+\quad 4k & 0.09 & $<$0.01 & 0.03 & 0.12 & \quad 4k & 0.12 & $<$0.01 & $<$0.01 & 0.01\\
+\quad 8k & 0.12 & $<$0.01 & 0.04 & 0.09 & \quad 8k & 0.21 & $<$0.01 & $<$0.01 & 0.01\\
+\quad 12k & 0.15 & $<$0.01 & 0.03 & 0.06 & \quad 12k & 0.27 & $<$0.01 & $<$0.01 & $<$0.01\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The graph-world coverage at late steps is a plug-in value: items whose forced cells all fail (11--20 of 30 at 12k) contribute 0.
+
+\subsection{Temperature}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Tempered sampling} (no truncation; 40 items per type). Gap $\Sm$ at high $T$ is censored when tempered execution fails (cens.: number of censored items).}
+\label{tab:temp-full}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+run & step & $T$ & gap $\Sm$ & cens. & cov.$_{1024}$ & cov.$_{16384}$ & comb success\\\midrule
+RW2 & 0.5k & 1 / 1.5 / 2 & 8.2 / 12.1 / 14.5 & 0 / 3 / 40 & 0.85 / 0.35 / 0.05 & 0.95 / 0.83 / 0.51 & 0.21 / 0.01 / 0.00\\
+RW2 & 1k & 1 / 1.5 / 2 & 8.7 / 7.9 / 12.4 & 0 / 0 / 2 & 0.80 / 0.91 / 0.26 & 0.96 / 1.00 / 0.86 & 0.61 / 0.26 / 0.01\\
+RW2 & 12k & 1 / 1.5 / 2 & 19.4 / 14.1 / 12.2 & 2 / 1 / 1 & 0.02 / 0.20 / 0.32 & 0.21 / 0.63 / 0.84 & 0.995 / 0.93 / 0.58\\
+RW2r1 & 1k & 1 / 1.5 / 2 & 11.2 / 9.7 / 13.9 & 0 / 1 / 5 & 0.47 / 0.69 / 0.10 & 0.88 / 0.98 / 0.65 & 0.60 / 0.25 / 0.01\\
+RW2r1 & 12k & 1 / 1.5 / 2 & 19.3 / 14.2 / 12.6 & 5 / 1 / 2 & 0.03 / 0.17 / 0.28 & 0.19 / 0.60 / 0.78 & 0.98 / 0.92 / 0.58\\
+RW2s2 & 1k & 1 / 1.5 / 2 & 7.7 / 7.6 / 12.0 & 0 / 0 / 5 & 0.91 / 0.94 / 0.28 & 1.00 / 0.99 / 0.90 & 0.58 / 0.22 / 0.01\\
+RW2s2 & 12k & 1 / 1.5 / 2 & 15.1 / 11.0 / 9.9 & 0 / 0 / 0 & 0.17 / 0.49 / 0.64 & 0.53 / 0.87 / 0.95 & 0.995 / 0.92 / 0.56\\
+RW2r2 & 1k & 1 / 1.5 / 2 & 8.6 / 8.4 / 13.7 & 0 / 0 / 6 & 0.76 / 0.84 / 0.14 & 0.98 / 0.99 / 0.68 & 0.55 / 0.19 / 0.00\\
+RW2r2 & 12k & 1 / 1.5 / 2 & 16.7 / 11.5 / 10.8 & 1 / 0 / 0 & 0.15 / 0.43 / 0.56 & 0.44 / 0.83 / 0.90 & 0.99 / 0.91 / 0.53\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The temperature table's $T=1$ values come from a separate evaluation pass (\texttt{temp\_eval.py}) and differ slightly from the main tables in a few cells (e.g.\ RW2 at 12k: 19.4 here, 19.6 in \cref{tab:main}; RW2 at 1k comb success 0.61 in both).
+
+\subsection{Propose early, execute late: sampled against closed form}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Sampled check of the hybrid} (reaction world, 40 gap items, $N=1{,}024$ samples per item and method). Coverage: fraction of items with at least one success. Closed-form sd treats $p$ as exact and items as independent.}
+\label{tab:hybrid}
+\small
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+& & \multicolumn{2}{c}{sampled} & \multicolumn{2}{c}{closed form}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+run & method & mean success & coverage & mean $\Pm(D\mid q)$ & coverage $\pm$ sd\\
+\midrule
+RW2 & late (12k) & 0.00002 (1 / 40{,}960) & 0.025 & 0.00002 & $0.020\pm0.021$\\
+RW2 & hybrid & 0.0158 & 0.725 & 0.0165 & $0.782\pm0.034$\\
+RW2 & early (500) & 0.0086 & 0.850 & 0.0089 & $0.849\pm0.035$\\
+\midrule
+RW2r1 & late (12k) & 0 (0 / 40{,}960) & 0.000 & 0.00003 & $0.028\pm0.022$\\
+RW2r1 & hybrid & 0.0075 & 0.525 & 0.0062 & $0.574\pm0.038$\\
+RW2r1 & early (500) & 0.0041 & 0.775 & 0.0046 & $0.813\pm0.037$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Closed-form hybrid coverage is slightly optimistic (about 1.5 sd in each run), likely because items with a small but nonzero 64-sample estimate add to predicted coverage yet often get no success in 1{,}024 draws. None of the hybrid's successes used a non-solving definition.
+
+
+\subsection{Pretrained reaction world: further results}\label{app:qwen-more}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Exploratory window from the coverage peak to the end} (step 500 $\to$ 2{,}000; seed-averaged, item bootstrap; not pre-registered).}
+\label{tab:qwen-explore}
+
+\small
+\begin{tabular}{@{}lc@{}}
+\toprule
+change, step 500 $\to$ 2{,}000 (exploratory) & estimate [95\% CI]\\\midrule
+gap distance (stratified, censored at lower bound) & $+5.20$ [$+3.83,+6.79$]\\
+any-new bits & $+4.07$ [$+2.87,+5.38$] (about 78\% of the rise)\\
+exploitation bits & $+0.53$ [$+0.03,+1.03$]\\
+gap reachability, top-$p$ 0.95 & $-0.42$ [$-0.55,-0.28$]\\
+within-filter recognition & $-0.08$ [$-0.17,0.00$] (still about 2.8$\times$ chance)\\
+gate, seed 0 / seed 1 & $0.96/0.88\to0.69/0.59$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Pre-registered secondary analyses}, per seed.}
+\label{tab:qwen-secondary}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{4.3cm}@{}}
+\toprule
+secondary analysis & seed 0 & seed 1\\\midrule
+label-free tilt, coverage gain at $N=1{,}024$ & $+0.21$ [$+0.14,+0.28$] ($0.42\to0.63$) & $+0.22$ [$+0.15,+0.29$] ($0.20\to0.42$)\\
+\quad reference: class tilt, same & $+0.24$ ($\to0.66$) & $+0.41$ ($\to0.60$)\\
+gate at steps 500 / 1{,}000 & 0.96 / 0.94, pass & 0.88 / 0.65, pass\\
+coverage peak at $N=1{,}024$ (prediction: not at 2{,}000) & step 500 & step 500\\
+need ratio at 2{,}000, gap / other new-definition mass (\texttt{PREREG.md} definition) & 11.7$\times$ & 4.5$\times$\\
+\bottomrule
+\end{tabular}
+
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Three further seeds} (not pre-registered; the same scripts applied to each seed alone). The ``label-free tilt'' up-weights every definition line whose reactions form no concept the corpus uses: new-class lines plus lines that define no valid concept. Unlike the absent tilt of \cref{sec:tilt}, it does not include non-canonical orderings of known concepts.}
+\label{tab:qwen-ext}
+
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.9cm}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{3.6cm}@{}}
+\toprule
+quantity (each seed alone) & QRW2 & QRW3 & QRW4 (partial)\\\midrule
+Q1 analogue: any-new bits rise, 50 $\to$ 2{,}000 & $+6.14$ [$+4.26,+8.06$] & $+3.23$ [$+1.87,+4.71$] & 6.67 / 8.20 / 11.45 at 500 / 1k / 2k\\
+Q2 analogue: recognition $-$ chance at 2{,}000 & $+0.33$ [$+0.20,+0.46$] & $+0.41$ [$+0.29,+0.53$] & $+0.50$ [$+0.39,+0.60$]\\
+Q3a analogue: size of the fall in gap reachability & 0.57 [0.33, 0.77] & 0.87 [0.73, 0.97] & 0.47 / 0.27 / 0.07 at 500 / 1k / 2k\\
+Q3b analogue: comb reachability minimum & 0.90 (step 50) & 0.933 (step 50) & ---\\
+gate at 500 / 1{,}000 & 0.72 / 0.83, pass & 0.86 / 1.04, pass & ---\\
+coverage peak at $N=1{,}024$ ($\to$ value at 2{,}000) & step 200 (0.94 $\to$ 0.12) & step 1{,}000 (0.89 $\to$ 0.53) & step 1{,}000 (0.65 $\to$ 0.45)\\
+need ratio at 2{,}000 & 16.8$\times$ & 17.7$\times$ & 3.9$\times$\\
+\bottomrule
+\end{tabular}
+
+\end{table}
+
+\paragraph{Deviations from the pre-registration} (all dated in \texttt{PREREG.md}). The deviations of 25 November, made before any fine-tuned result existed, change estimators and sample sizes but not estimands: the definition scan runs on a token trie (identical outputs up to rounding); the stratified conditional is estimated from 64 forced samples drawn from the model's own distribution over solving lines; combinational forced success uses 16 samples; unforced samples use $N=128$ and the KL Monte Carlo 16 traces. The deviations of 26 November concern memory and batching only (micro-batch 2 with the effective batch unchanged, and one restart of seed 0 from step 0 after an out-of-memory error, before any fine-tuned result was examined). Two further pre-stated threats: the stratified distance is a lower bound, because non-canonical tokenisations of a definition are counted by the verifier but not by $\Pm(\text{DEF})$; and definition probabilities are computed in fp32 while execution is sampled in bf16.
+
+%=====================================================================
+\section{Reproducibility: where each result comes from}\label{app:repro}
+%=====================================================================
+
+Paths are relative to the project's \texttt{experiments/} directory unless they start with \texttt{paper/}. Each experiment directory also has a \texttt{RESULTS.md} with the exact commands. Everything ran on one Apple laptop (24\,GB, MPS/MLX); a synthetic run takes about 1--1.5\,h of training, and counters, truncation and tilt analyses run on CPU in seconds to minutes. No number in this version was recomputed from model checkpoints; the running-example numbers are recomputed from stored per-item files by \texttt{paper/v2/running\_example.py}, whose output is \texttt{paper/v2/running\_example.out}.
+
+{\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.0cm}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{5.4cm}@{}}
+\toprule
+result & script(s) & output file(s)\\\midrule
+\endhead
+\bottomrule
+\endfoot
+Reaction world: worlds, training & \texttt{synthetic2/\allowbreak world2b.py}, \texttt{world2c.py}, \texttt{train2.py}, \texttt{with2c.py} & checkpoints (not committed)\\
+Gate (\cref{sec:gate}, \cref{tab:gate-full}) & \texttt{synthetic2/\allowbreak gate2.py}, \texttt{evaluate2.py} & \texttt{synthetic2/\allowbreak results/\allowbreak gate\_*\_s1000.json}, \texttt{logs/\allowbreak analyze\_v3.out}\\
+Distance, invention, any-new, selection, KL (\cref{tab:main,tab:extra,tab:rw2}, \cref{fig:reaction}; seed-level $\Delta\Sm$ from \texttt{paper/v2/v2\_checks.py}) & \texttt{synthetic2/\allowbreak evaluate2.py}, \texttt{analyze\_v3.py} & \texttt{synthetic2/\allowbreak results/\allowbreak *\_items.csv}, \texttt{v3\_horizon\_*.csv}, \texttt{v3\_summary.json}, \texttt{logs/\allowbreak analyze\_v3.out}\\
+Granular decomposition (\cref{tab:granular}, \cref{fig:granular}) & \texttt{synthetic2/\allowbreak granular\_decomp.py}; \texttt{paper/\allowbreak figures/\allowbreak make\_fig\_granular.py} & \texttt{synthetic2/\allowbreak results/\allowbreak granular\_decomp.csv}\\
+Recognition, two chance levels (\cref{tab:recognition}) & \texttt{synthetic2/\allowbreak recog\_chance.py} & \texttt{synthetic2/\allowbreak results/\allowbreak recog\_chance\_items*.csv}\\
+Rational baselines (\cref{tab:baselines,tab:baselines-full}) & \texttt{synthetic2/\allowbreak ngram\_sweep2.py}, \texttt{analyze\_v3.py} & \texttt{synthetic2/\allowbreak results/\allowbreak ngramv3\_*}, \texttt{v3\_baselines.csv}, \texttt{v3\_transformer\_rates.csv}\\
+Weight decay (\cref{tab:wd}) & \texttt{synthetic2/\allowbreak wd\_eval.py}, \texttt{wd\_analyze.py} & \texttt{synthetic2/\allowbreak WD\_PREREG.md}, \texttt{results/\allowbreak wd\_items\_*.csv}\\
+Inferability & \texttt{synthetic2/\allowbreak infer2.py} & \texttt{synthetic2/\allowbreak results/\allowbreak v3\_inferability.json}, \texttt{logs/\allowbreak infer2\_4seeds.out}\\
+Discovery yield (\cref{fig:yield}, \cref{tab:yield-full}) & \texttt{discovery\_yield.py}, \texttt{synthetic2/\allowbreak analyze\_v3.py}; \texttt{paper/\allowbreak figures/\allowbreak make\_fig\_yield\_v3.py} & \texttt{discovery\_yield.csv}, \texttt{synthetic2/\allowbreak results/\allowbreak v3\_discovery\_yield.csv}\\
+Truncation (\cref{tab:trunc}) & \texttt{synthetic2/\allowbreak trunc\_eval.py}; \texttt{pretrained/\allowbreak trunc\_qwen.py} & \texttt{synthetic2/\allowbreak results/\allowbreak trunc\_*.csv}; \texttt{pretrained/\allowbreak results/\allowbreak trunc\_Q05.csv}\\
+Temperature, R\'enyi check (\cref{sec:temp}, \cref{tab:temp-full}) & \texttt{synthetic2/\allowbreak temp\_eval.py}, \texttt{analyze\_temp.py}, \texttt{renyi\_check.py} & \texttt{synthetic2/\allowbreak results/\allowbreak temp\_summary.csv}, \texttt{synthetic2/\allowbreak DECODING.md}\\
+Novelty tilt and its decomposition (\cref{tab:tilt,tab:tiltdecomp}) & \texttt{synthetic2/\allowbreak novelty\_tilt.py}, \texttt{absent\_tilt.py}, \texttt{tilt\_sample.py}, \texttt{tilt\_decomp.py} & \texttt{synthetic2/\allowbreak results/\allowbreak novelty\_tilt\_eps0.01.csv}, \texttt{absent\_tilt.csv}, \texttt{tilt\_decomp.csv}, \texttt{tilt\_sample\_RW2\_b8.0.csv}, \texttt{DECODING.md}\\
+Propose early, execute late (\cref{tab:hybrid}) & \texttt{synthetic2/\allowbreak hybrid\_sample.py}, \texttt{hybrid\_compare.py} & \texttt{synthetic2/\allowbreak hybrid\_RESULTS.md}, \texttt{results/\allowbreak hybrid\_*}\\
+Running example (\cref{sec:example,sec:example-numbers,sec:example-search}) & \texttt{paper/\allowbreak v2/\allowbreak running\_example.py} (CPU only; no model loaded): RW2 gap item 21 of 40, $s=(4,4,0,4)$, $t=(6,6,1,7)$, world from \texttt{synthetic2/\allowbreak world2b.py} (seed 0) & \texttt{paper/\allowbreak v2/\allowbreak running\_example.out}, computed from columns \texttt{pc\_*}, \texttt{p\_strat}, \texttt{S\_strat}, \texttt{succ} of \texttt{synthetic2/\allowbreak results/\allowbreak RW2\_s*\_items.csv} and \texttt{RW2\_items.csv} (12k), \texttt{trunc\_RW2.csv}, \texttt{novelty\_tilt\_eps0.01.csv}\\
+Pretrained reaction world (\cref{sec:qwen}) & \texttt{pretrained2/\allowbreak train.py}, \texttt{evaluate.py}, \texttt{analyze.py}, \texttt{secondary.py}, \texttt{explore\_500\_2000.py}; \texttt{paper/\allowbreak figures/\allowbreak make\_fig\_qwen.py} & \texttt{pretrained2/\allowbreak PREREG.md}, \texttt{RESULTS.md}, \texttt{RESULTS\_INTERIM.md}, \texttt{logs/\allowbreak analyze.out}, \texttt{secondary\_final.out}, \texttt{explore\_500\_2000.out}, \texttt{analyze\_ext\_QRW\{2,3\}.out}, \texttt{secondary\_ext\_QRW\{2,3\}.out}, \texttt{results/\allowbreak QRW*\_items.csv}\\
+Pythia (\cref{sec:pythia}) & \texttt{pythia/\allowbreak items.py}, \texttt{score.py}, \texttt{analyze.py}; \texttt{paper/\allowbreak figures/\allowbreak make\_fig\_pythia.py} & \texttt{pythia/\allowbreak PREREG.md}, \texttt{RESULTS.md}, \texttt{results/\allowbreak analysis.txt} (all contrasts, including COMB$-$seen and the $P(\text{true}\mid\text{set})$ changes; echoed by \texttt{paper/v2/v2\_checks.py}), \texttt{summary.json}, \texttt{analysis\_norm\_EXPLORATORY.txt}\\
+Graph world (\cref{sec:graph}) & \texttt{synthetic/\allowbreak train.py}, \texttt{evaluate\_macro.py}, \texttt{analyze\_e2\_horizon.py}, \texttt{analyze\_mechanism.py}, \texttt{ngram\_baseline.py}, \texttt{ngram\_order.py} & \texttt{synthetic/\allowbreak results/\allowbreak XM3*\_s1000\_macro\_items.csv} and \texttt{XM3*\_macro\_items.csv} (12k), from which \texttt{paper/v2/v2\_checks.py} recomputes the 1k$\to$12k changes (e.g.\ XM3 $+12.5$ $\ci{+10.0}{+15.0}$; \texttt{synthetic/RESULTS.md}'s table uses an earlier estimator); other graph-world numbers from \texttt{full\_writeup.tex} and \texttt{synthetic/\allowbreak RESULTS.md}\\
+Round-2 checks: seed-level $\Delta\Sm$ $+8.55$, medians, smallest item probability, training passes, need (bits and ratios), tilt recovery from each run's best checkpoint, running-example selection & \texttt{paper/\allowbreak v2/\allowbreak v2\_checks.py} (CPU; no model) & \texttt{paper/\allowbreak v2/\allowbreak v2\_checks.out}, from \texttt{synthetic2/\allowbreak results/\allowbreak RW2*\_items.csv}, \texttt{granular\_decomp.csv}, \texttt{tilt\_decomp.csv}, \texttt{v3\_discovery\_yield.csv}, \texttt{absent\_tilt.csv}\\
+Pretrained graph world (\cref{sec:graph}) & \texttt{pretrained/\allowbreak train.py}, \texttt{evaluate.py}, \texttt{analyze.py} & \texttt{pretrained/\allowbreak RESULTS.md}, \texttt{pretrained/\allowbreak results/}\\
+Figure 1 (\cref{fig:reaction}) & \texttt{paper/\allowbreak figures/\allowbreak make\_fig\_reaction.py} & \texttt{paper/\allowbreak figures/\allowbreak fig\_reaction.pdf}\\
+\end{longtable}}
+
+\end{document}

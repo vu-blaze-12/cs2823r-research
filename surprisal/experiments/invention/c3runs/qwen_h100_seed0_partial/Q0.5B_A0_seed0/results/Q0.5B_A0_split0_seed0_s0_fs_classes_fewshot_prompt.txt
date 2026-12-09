@@ -1,0 +1,29 @@
+Task: from 9314 to 8714 in at most 5 steps.
+Path: 9314, shake 8314, soak 8414, soak 8514, soak 8614, soak 8714.
+
+Task: from 6866 to 5936 in at most 5 steps.
+Path: 6866, rinse 6856, shake 5856, soak 5956, rinse 5946, rinse 5936.
+
+Task: from 3013 to 4218 in at most 5 steps.
+Define beta as: grind, grind, soak.
+Path: 3013, beta: grind 3014 then grind 3015 then soak 3115, beta: grind 3116 then grind 3117 then soak 3217, spin 4217, grind 4218.
+
+Task: from 3464 to 4312 in at most 5 steps.
+Define beta as: rinse, rinse, sift.
+Path: 3464, beta: rinse 3454 then rinse 3444 then sift 3443, beta: rinse 3433 then rinse 3423 then sift 3422, rinse 3412, press 3312, spin 4312.
+
+Task: from 4368 to 4336 in at most 5 steps.
+Path: 4368, rinse 4358, rinse 4348, sift 4347, sift 4346, rinse 4336.
+
+Task: from 8859 to 8808 in at most 5 steps.
+Define gamma as: rinse, rinse, sift.
+Path: 8859, gamma: rinse 8849 then rinse 8839 then sift 8838, rinse 8828, rinse 8818, rinse 8808.
+
+Task: from 5264 to 7142 in at most 5 steps.
+Define delta as: rinse, spin, sift.
+Path: 5264, delta: rinse 5254 then spin 6254 then sift 6253, delta: rinse 6243 then spin 7243 then sift 7242, press 7142.
+
+Task: from 9729 to 3929 in at most 5 steps.
+Define beta as: shake, shake.
+Path: 9729, beta: shake 8729 then shake 7729, beta: shake 6729 then shake 5729, beta: shake 4729 then shake 3729, soak 3829, soak 3929.
+

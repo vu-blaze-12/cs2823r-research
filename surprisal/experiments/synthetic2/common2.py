@@ -20,6 +20,9 @@ from world2 import World2, World2Config  # noqa: E402
 
 
 def make_world(wcfg: dict):
+    if wcfg.get("version") == "v2debut":
+        from world2d import make_world2d
+        return make_world2d(wcfg)
     if wcfg.get("version") == "v2":
         from world2b import World2b, World2bConfig
         wcfg = dict(wcfg); wcfg["new_pair"] = tuple(wcfg["new_pair"])

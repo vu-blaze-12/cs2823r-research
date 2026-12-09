@@ -1,0 +1,18 @@
+base done t=1s
+comb done t=2s
+gap done t=3s
+gapU done t=4s
+gapD1 done t=5s
+gapD2 done t=6s
+gapD3 done t=7s
+gapD4 done t=8s
+done 7.7
+base done t=1s
+comb done t=9s
+gap done t=17s
+gapU done t=26s
+gapD1 done t=35s
+gapD2 done t=43s
+gapD3 done t=50s
+gapD4 done t=57s
+done 56.6

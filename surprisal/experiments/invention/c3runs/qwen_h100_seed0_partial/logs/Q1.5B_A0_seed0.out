@@ -1,0 +1,27 @@
+[2026-12-09T04:21:48Z] run Q1.5B_A0_split0_seed0: size 1.5B arm A0 seed 0 split 0 steps 2000 save_at 50,100,200,500,1000,2000 device cuda
+torch 2.4.0 transformers 4.57.6 cuda True
+NVIDIA H100 80GB HBM3, 81559 MiB
+[2026-12-09T04:22:19Z] SELFTEST PASS (8s)
+[2026-12-09T04:22:19Z] evaluating step 0 (base model, few-shot)
+loaded Qwen/Qwen2.5-1.5B@8faed761 step 0 on cuda in 13s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot True {'cuda_alloc_gb': 5.750784397125244, 'cuda_peak_gb': 5.750784397125244}
+base: 30 items in 307.4s (10.25 s/item)
+comb: 30 items in 329.1s (10.97 s/item)
+gap: 30 items in 329.1s (10.97 s/item)
+gapU: 30 items in 328.9s (10.96 s/item)
+gapD1: 30 items in 330.1s (11.00 s/item)
+gapD2: 30 items in 329.7s (10.99 s/item)
+gapD3: 30 items in 330.1s (11.00 s/item)
+gapD4: 30 items in 329.0s (10.97 s/item)
+{"out": "/artifacts/Q1.5B_A0_seed0/results/Q1.5B_A0_split0_seed0_s0_fs_classes.csv", "step": 0, "n_rows": 240, "s_per_item": 10.888983453313509, "secs": 2626.840663909912, "device": "cuda", "cuda_alloc_gb": 5.782034397125244, "cuda_peak_gb": 8.530113697052002}
+[2026-12-09T05:06:11Z] training
+Qwen/Qwen2.5-1.5B@8faed761: trainable 1310.3M of 1543.7M parameters on cuda, lr 0.0001, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}
+{"step": 0, "heldout_ce": 1.9339072406291962, "args": {"size": "1.5B", "arm": "A0", "split_seed": 0, "name": "Q1.5B_A0_split0_seed0", "out": "/artifacts/Q1.5B_A0_seed0", "steps": 2000, "stop_after": null, "bs": 32, "micro": 4, "lr": 0.0001, "wd": 0.1, "warm": 20, "seed": 0, "save_at": "50,100,200,500,1000,2000", "eval_every": 100, "print_every": 10, "resume_every": 0, "train_embed": false}, "world": {"size": "1.5B", "model_id": "Qwen/Qwen2.5-1.5B", "revision": "8faed761d45a263340a0528343f099c05c9a4323", "world_seed": 0, "split_seed": 0, "arm": "A0", "debut_steps": [150, 300, 700, 1200], "rate": 0.004}, "n_trainable": 1310340608, "device": "cuda"}
+/opt/conda/lib/python3.11/site-packages/torch/utils/checkpoint.py:1399: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with device_autocast_ctx, torch.cpu.amp.autocast(**cpu_autocast_kwargs), recompute_context:  # type: ignore[attr-defined]
+step 10 loss 0.3265 ema 1.5209 s/step 1.43 peak {'cuda_alloc_gb': 20.470749378204346, 'cuda_peak_gb': 21.621178150177002} t=14s
+step 20 loss 0.2360 ema 1.0224 s/step 1.24 peak {'cuda_alloc_gb': 20.471107006072998, 'cuda_peak_gb': 21.621178150177002} t=27s
+step 30 loss 0.2172 ema 0.7003 s/step 1.25 peak {'cuda_alloc_gb': 20.471107006072998, 'cuda_peak_gb': 21.621178150177002} t=39s
+step 40 loss 0.1730 ema 0.4908 s/step 1.27 peak {'cuda_alloc_gb': 20.471107006072998, 'cuda_peak_gb': 21.621178150177002} t=52s
+step 50 loss 0.1786 ema 0.3557 s/step 1.26 peak {'cuda_alloc_gb': 20.471107006072998, 'cuda_peak_gb': 21.621178150177002} t=64s
+/home/job/code/surprisal/experiments/invention/qwen/run_ladder.sh: line 81:   756 Killed                  "$PY" "$HERE/train.py" "${train_args[@]}" 2>&1
+       757 Done                    | tee -a "$OUT/logs/${NAME}_train.out"

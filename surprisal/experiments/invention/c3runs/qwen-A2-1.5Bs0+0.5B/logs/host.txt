@@ -1,0 +1,14 @@
+== host
+Wed Dec  9 11:53:10 UTC 2026
+28
+               total        used        free      shared  buff/cache   available
+Mem:              56           1          38           0          16          55
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         713G   16G  661G   3% /
+overlay         713G   16G  661G   3% /
+overlayroot     713G   16G  661G   3% /workspace
+name, memory.total [MiB]
+NVIDIA L40, 49140 MiB
+Python 3.11.9
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+deps ok 2.4.0 4.57.6 True

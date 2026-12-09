@@ -56,14 +56,23 @@ def main():
     ap.add_argument("--world_seed", type=int, default=0)
     ap.add_argument("--eval_every", type=int, default=1000)
     ap.add_argument("--ckpt_every", type=int, default=500)
-    ap.add_argument("--version", default="v1", choices=["v1", "v2"], help="v2 = world2b (large pool, structural held-out class)")
+    ap.add_argument("--version", default="v1", choices=["v1", "v2", "v2debut"],
+                    help="v2 = world2b (large pool, structural held-out class); v2debut = world2d (invention over time)")
+    ap.add_argument("--arm", default="A1", choices=["A0", "A1", "A2", "A3"], help="v2debut: corpus arm (A3 = A1 schedule at rate 0.008)")
+    ap.add_argument("--split_seed", type=int, default=0, help="v2debut: class split seed")
+    ap.add_argument("--ckdir", default=None, help="checkpoint directory (default ./ckpt)")
+    ap.add_argument("--logdir", default=None, help="log directory (default ./logs)")
     ap.add_argument("--normal_form", action="store_true", help="world-2 v2: compound steps first")
     ap.add_argument("--save_at", type=str, default="500,1000,2000,4000,8000")
     ap.add_argument("--schedule", default="cosine", choices=["cosine", "constant"], help="constant: warmup then flat lr")
     args = ap.parse_args()
 
     torch.manual_seed(args.seed)
-    if args.version == "v2":
+    if args.version == "v2debut":
+        from world2d import Sampler2bDebut, World2bDebut, World2dConfig
+        wcfg = World2dConfig(world_seed=args.world_seed, split_seed=args.split_seed, arm=args.arm)
+        w = World2bDebut(wcfg)
+    elif args.version == "v2":
         from world2b import Sampler2b, World2b, World2bConfig
         wcfg = World2bConfig(seed=args.world_seed)
         w = World2b(wcfg)
@@ -71,9 +80,13 @@ def main():
         wcfg = World2Config(seed=args.world_seed, normal_form=args.normal_form)
         w = World2(wcfg)
     mcfg = GPTConfig(vocab_size=w.vocab_size, d=args.d, n_layer=args.layers, n_head=args.heads)
-    model = GPT2W(mcfg, n_species=wcfg.d).to(DEV)
+    model = GPT2W(mcfg, n_species=w.cfg.d).to(DEV)
     print(f"params={model.n_params():,} train_pairs={len(w.train_pairs)} device={DEV}", flush=True)
-    sampler = (Sampler2b if args.version == "v2" else Sampler2)(w, seed=args.seed + 1000)
+    if args.version == "v2debut":
+        sampler = Sampler2bDebut(w, seed=args.seed + 1000)
+    else:
+        sampler = (Sampler2b if args.version == "v2" else Sampler2)(w, seed=args.seed + 1000)
+    step_aware = args.version == "v2debut"
     decay = [p for n, p in model.named_parameters() if p.dim() >= 2]
     no_decay = [p for n, p in model.named_parameters() if p.dim() < 2]
     opt = torch.optim.AdamW([{"params": decay, "weight_decay": args.wd},
@@ -88,9 +101,9 @@ def main():
         return args.lr * (0.05 + 0.95 * 0.5 * (1 + math.cos(math.pi * (s - warm) / (args.steps - warm))))
 
     save_at = {int(s) for s in args.save_at.split(",") if s}
-    ckdir = os.path.join(HERE, "ckpt"); os.makedirs(ckdir, exist_ok=True)
-    os.makedirs(os.path.join(HERE, "logs"), exist_ok=True)
-    logpath = os.path.join(HERE, "logs", f"{args.name}.jsonl")
+    ckdir = args.ckdir or os.path.join(HERE, "ckpt"); os.makedirs(ckdir, exist_ok=True)
+    logdir = args.logdir or os.path.join(HERE, "logs"); os.makedirs(logdir, exist_ok=True)
+    logpath = os.path.join(logdir, f"{args.name}.jsonl")
     final_path = os.path.join(ckdir, f"{args.name}.pt")
     latest_path = os.path.join(ckdir, f"{args.name}_latest.pt")
     if os.path.exists(final_path):
@@ -115,7 +128,7 @@ def main():
 
     t0 = time.time(); ema = None
     for step in range(start, args.steps + 1):
-        X, M = sampler.batch(args.bs)
+        X, M = sampler.batch(args.bs, step) if step_aware else sampler.batch(args.bs)
         L = int((X != 0).sum(1).max())
         X = torch.from_numpy(X[:, :L]).to(DEV); M = torch.from_numpy(M[:, :L]).to(DEV)
         logits = model(X[:, :-1])

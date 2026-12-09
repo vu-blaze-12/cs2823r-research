@@ -1,0 +1,12 @@
+{"run":"A2_sp1","train_s":4277,"classeval_s":556,"mainEval_s":8}
+{"run":"A1_sp0","train_s":4267,"classeval_s":592,"mainEval_s":60}
+{"run":"A1_sp1","train_s":4221,"classeval_s":617,"mainEval_s":104}
+{"run":"A2_sp3","train_s":4121,"classeval_s":655,"mainEval_s":183}
+{"run":"A1_sp3","train_s":4279,"classeval_s":560,"mainEval_s":185}
+{"run":"A2_sp2","train_s":3936,"classeval_s":796,"mainEval_s":457}
+{"run":"A0_sp3","train_s":3963,"classeval_s":822,"mainEval_s":473}
+{"run":"A2_sp0","train_s":4151,"classeval_s":652,"mainEval_s":458}
+{"run":"A0_sp1","train_s":4039,"classeval_s":797,"mainEval_s":457}
+{"run":"A1_sp2","train_s":4241,"classeval_s":596,"mainEval_s":451}
+{"run":"A0_sp0","train_s":4144,"classeval_s":727,"mainEval_s":444}
+{"run":"A0_sp2","train_s":4333,"classeval_s":595,"mainEval_s":384}

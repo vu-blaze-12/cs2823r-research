@@ -1,0 +1,226 @@
+Qwen/Qwen2.5-1.5B@8faed761: trainable 1310.3M of 1543.7M parameters on cuda, lr 0.0001, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}
+{"step": 0, "heldout_ce": 1.9347538873553276, "args": {"size": "1.5B", "arm": "A0", "split_seed": 0, "name": "Q1.5B_A0_split0_seed0", "out": "/workspace/artifacts/Q1.5B_A0_seed0", "steps": 2000, "stop_after": null, "bs": 32, "micro": 4, "lr": 0.0001, "wd": 0.1, "warm": 20, "seed": 0, "save_at": "50,100,200,500,1000,2000", "eval_every": 100, "print_every": 10, "resume_every": 0, "train_embed": false}, "world": {"size": "1.5B", "model_id": "Qwen/Qwen2.5-1.5B", "revision": "8faed761d45a263340a0528343f099c05c9a4323", "world_seed": 0, "split_seed": 0, "arm": "A0", "debut_steps": [150, 300, 700, 1200], "rate": 0.004}, "n_trainable": 1310340608, "device": "cuda"}
+/opt/conda/lib/python3.11/site-packages/torch/utils/checkpoint.py:1399: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with device_autocast_ctx, torch.cpu.amp.autocast(**cpu_autocast_kwargs), recompute_context:  # type: ignore[attr-defined]
+step 10 loss 0.3156 ema 1.5245 s/step 1.59 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 24.025012493133545} t=16s
+step 20 loss 0.2607 ema 1.0461 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 24.025012493133545} t=36s
+step 30 loss 0.1982 ema 0.7075 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 24.025012493133545} t=55s
+step 40 loss 0.1347 ema 0.4856 s/step 1.89 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 24.025012493133545} t=74s
+step 50 loss 0.1247 ema 0.3440 s/step 1.95 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 24.025012493133545} t=94s
+{"step": 50, "loss": 0.3440055446780737, "last_loss": 0.12466931063681841, "heldout_ce": 0.11395803233608603, "time": 97.88327264785767, "lr": 0.0001, "grad_norm": 0.9612867832183838, "n_debuted": 0, "doc_kinds": {"base": 630, "comb": 970, "debut": 0}, "s_per_step": 1.8738246393203735, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 24.025012493133545, "maxrss_gb": 3.8915939331054688}
+step 60 loss 0.1577 ema 0.2540 s/step 2.03 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=118s
+step 70 loss 0.1274 ema 0.1942 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=138s
+step 80 loss 0.0778 ema 0.1625 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=158s
+step 90 loss 0.0880 ema 0.1378 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=178s
+step 100 loss 0.0736 ema 0.1165 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=198s
+{"step": 100, "loss": 0.11652877800270821, "last_loss": 0.07358870515599847, "heldout_ce": 0.09925605799071491, "time": 201.94058084487915, "lr": 0.0001, "grad_norm": 1.3641047477722168, "n_debuted": 0, "doc_kinds": {"base": 1239, "comb": 1961, "debut": 0}, "s_per_step": 1.9340896129608154, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397191524505615, "maxrss_gb": 3.8915939331054688}
+step 110 loss 0.0711 ema 0.1050 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=222s
+step 120 loss 0.0997 ema 0.1015 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=242s
+step 130 loss 0.0826 ema 0.0920 s/step 2.02 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=262s
+step 140 loss 0.0842 ema 0.0863 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=282s
+step 150 loss 0.0682 ema 0.0833 s/step 1.93 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=301s
+step 160 loss 0.0652 ema 0.0793 s/step 1.92 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=320s
+step 170 loss 0.0809 ema 0.0753 s/step 2.03 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=341s
+step 180 loss 0.0921 ema 0.0763 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=361s
+step 190 loss 0.0689 ema 0.0810 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=380s
+step 200 loss 0.0623 ema 0.0797 s/step 1.92 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=400s
+{"step": 200, "loss": 0.07967890086526179, "last_loss": 0.062347867991775274, "heldout_ce": 0.08654346689581871, "time": 403.93049001693726, "lr": 0.0001, "grad_norm": 0.36365917325019836, "n_debuted": 0, "doc_kinds": {"base": 2519, "comb": 3881, "debut": 0}, "s_per_step": 1.9766996693611145, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397191524505615, "maxrss_gb": 3.8915939331054688}
+step 210 loss 0.0680 ema 0.0773 s/step 1.95 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=423s
+step 220 loss 0.0671 ema 0.0761 s/step 1.98 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=443s
+step 230 loss 0.0746 ema 0.0744 s/step 2.02 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=463s
+step 240 loss 0.0777 ema 0.0753 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=483s
+step 250 loss 0.0603 ema 0.0727 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=503s
+step 260 loss 0.0683 ema 0.0715 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=523s
+step 270 loss 0.0783 ema 0.0697 s/step 1.98 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=542s
+step 280 loss 0.0787 ema 0.0711 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=562s
+step 290 loss 0.1016 ema 0.0779 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=583s
+step 300 loss 0.0714 ema 0.0768 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=602s
+{"step": 300, "loss": 0.07683927101505733, "last_loss": 0.07144081126898527, "heldout_ce": 0.07747867051512003, "time": 603.3921391963959, "lr": 0.0001, "grad_norm": 0.45545685291290283, "n_debuted": 0, "doc_kinds": {"base": 3831, "comb": 5769, "debut": 0}, "s_per_step": 1.9849375200271606, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397191524505615, "maxrss_gb": 3.8915939331054688}
+step 310 loss 0.0720 ema 0.0738 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=623s
+step 320 loss 0.0712 ema 0.0724 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=643s
+step 330 loss 0.0637 ema 0.0700 s/step 1.95 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=662s
+step 340 loss 0.0534 ema 0.0682 s/step 2.03 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=683s
+step 350 loss 0.0654 ema 0.0672 s/step 1.93 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=702s
+step 360 loss 0.0483 ema 0.0650 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=722s
+step 370 loss 0.0665 ema 0.0636 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=742s
+step 380 loss 0.0646 ema 0.0652 s/step 1.94 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=761s
+step 390 loss 0.0655 ema 0.0662 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=781s
+step 400 loss 0.0574 ema 0.0699 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=801s
+{"step": 400, "loss": 0.06994097666204341, "last_loss": 0.057388979475945234, "heldout_ce": 0.07218606723472476, "time": 801.6065647602081, "lr": 0.0001, "grad_norm": 0.30259013175964355, "n_debuted": 0, "doc_kinds": {"base": 5086, "comb": 7714, "debut": 0}, "s_per_step": 1.9715420770645142, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397191524505615, "maxrss_gb": 3.8915939331054688}
+step 410 loss 0.0699 ema 0.0675 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=822s
+step 420 loss 0.0640 ema 0.0664 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=842s
+step 430 loss 0.0723 ema 0.0694 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=862s
+step 440 loss 0.0801 ema 0.0703 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=882s
+step 450 loss 0.0642 ema 0.0835 s/step 2.03 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=902s
+step 460 loss 0.0560 ema 0.0729 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=922s
+step 470 loss 0.0507 ema 0.0671 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=942s
+step 480 loss 0.0642 ema 0.0633 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=962s
+step 490 loss 0.0521 ema 0.0648 s/step 2.03 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=982s
+step 500 loss 0.0605 ema 0.0636 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397191524505615} t=1002s
+{"step": 500, "loss": 0.06358319269313739, "last_loss": 0.06051197834312916, "heldout_ce": 0.06311729270964861, "time": 1006.3708550930023, "lr": 0.0001, "grad_norm": 0.4388929009437561, "n_debuted": 0, "doc_kinds": {"base": 6320, "comb": 9680, "debut": 0}, "s_per_step": 2.0047240591049196, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397191524505615, "maxrss_gb": 3.8915939331054688}
+step 510 loss 0.0642 ema 0.0616 s/step 1.95 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1026s
+step 520 loss 0.0601 ema 0.0614 s/step 2.03 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1046s
+step 530 loss 0.0606 ema 0.0614 s/step 2.05 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1067s
+step 540 loss 0.0583 ema 0.0606 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1086s
+step 550 loss 0.0659 ema 0.0615 s/step 1.94 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1106s
+step 560 loss 0.0663 ema 0.0609 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1126s
+step 570 loss 0.0531 ema 0.0599 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1146s
+step 580 loss 0.0723 ema 0.0587 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1166s
+step 590 loss 0.0667 ema 0.0580 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1186s
+step 600 loss 0.0623 ema 0.0585 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1206s
+{"step": 600, "loss": 0.05845002437712553, "last_loss": 0.06226996472105384, "heldout_ce": 0.06698113935999572, "time": 1206.8601698875427, "lr": 0.0001, "grad_norm": 0.35813745856285095, "n_debuted": 0, "doc_kinds": {"base": 7615, "comb": 11585, "debut": 0}, "s_per_step": 1.99418612241745, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 610 loss 0.0815 ema 0.0620 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1227s
+step 620 loss 0.0675 ema 0.0620 s/step 1.94 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1246s
+step 630 loss 0.0554 ema 0.0722 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1266s
+step 640 loss 0.0561 ema 0.0675 s/step 2.04 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1287s
+step 650 loss 0.0599 ema 0.0628 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1307s
+step 660 loss 0.0617 ema 0.0621 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1326s
+step 670 loss 0.0556 ema 0.0614 s/step 1.91 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1345s
+step 680 loss 0.0589 ema 0.0612 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1365s
+step 690 loss 0.0627 ema 0.0617 s/step 2.05 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1386s
+step 700 loss 0.0553 ema 0.0602 s/step 2.04 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1406s
+{"step": 700, "loss": 0.06020869269068776, "last_loss": 0.055281059350818396, "heldout_ce": 0.06252196920104325, "time": 1407.1669480800629, "lr": 0.0001, "grad_norm": 0.26718810200691223, "n_debuted": 0, "doc_kinds": {"base": 8928, "comb": 13472, "debut": 0}, "s_per_step": 1.992147364616394, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 710 loss 0.0499 ema 0.0574 s/step 2.06 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1428s
+step 720 loss 0.0609 ema 0.0590 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1448s
+step 730 loss 0.0577 ema 0.0584 s/step 2.05 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1468s
+step 740 loss 0.0533 ema 0.0580 s/step 2.07 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1489s
+step 750 loss 0.0657 ema 0.0580 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1509s
+step 760 loss 0.0712 ema 0.0589 s/step 1.94 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1528s
+step 770 loss 0.0514 ema 0.0586 s/step 1.98 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1548s
+step 780 loss 0.0510 ema 0.0579 s/step 1.98 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1568s
+step 790 loss 0.0482 ema 0.0572 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1588s
+step 800 loss 0.0579 ema 0.0570 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1608s
+{"step": 800, "loss": 0.05699882926907343, "last_loss": 0.0579221248626709, "heldout_ce": 0.06268438277766109, "time": 1608.6148076057434, "lr": 0.0001, "grad_norm": 0.37964534759521484, "n_debuted": 0, "doc_kinds": {"base": 10218, "comb": 15382, "debut": 0}, "s_per_step": 2.004519536495209, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 810 loss 0.0562 ema 0.0575 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1628s
+step 820 loss 0.0555 ema 0.0578 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1648s
+step 830 loss 0.0538 ema 0.0582 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1668s
+step 840 loss 0.0597 ema 0.0589 s/step 2.02 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1688s
+step 850 loss 0.0623 ema 0.0582 s/step 2.05 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1709s
+step 860 loss 0.0587 ema 0.0587 s/step 2.04 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1729s
+step 870 loss 0.0509 ema 0.0577 s/step 1.94 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1749s
+step 880 loss 0.0658 ema 0.0572 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1769s
+step 890 loss 0.0544 ema 0.0580 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1788s
+step 900 loss 0.0616 ema 0.0592 s/step 2.07 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1809s
+{"step": 900, "loss": 0.05921152144539088, "last_loss": 0.06158114457502961, "heldout_ce": 0.06321616936475039, "time": 1810.1859192848206, "lr": 0.0001, "grad_norm": 0.3352375030517578, "n_debuted": 0, "doc_kinds": {"base": 11478, "comb": 17322, "debut": 0}, "s_per_step": 2.005182330608368, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 910 loss 0.0629 ema 0.0592 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1830s
+step 920 loss 0.0489 ema 0.0585 s/step 2.03 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1850s
+step 930 loss 0.0472 ema 0.0570 s/step 1.98 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1870s
+step 940 loss 0.0590 ema 0.0564 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1890s
+step 950 loss 0.0490 ema 0.0561 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1910s
+step 960 loss 0.0528 ema 0.0559 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1930s
+step 970 loss 0.0606 ema 0.0556 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1950s
+step 980 loss 0.0540 ema 0.0563 s/step 1.99 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1970s
+step 990 loss 0.0661 ema 0.0561 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=1990s
+step 1000 loss 0.0649 ema 0.0573 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2010s
+{"step": 1000, "loss": 0.05732570245664068, "last_loss": 0.06490762950852513, "heldout_ce": 0.060136593878269196, "time": 2014.8564565181732, "lr": 0.0001, "grad_norm": 0.5923388004302979, "n_debuted": 0, "doc_kinds": {"base": 12769, "comb": 19231, "debut": 0}, "s_per_step": 2.0017674803733825, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1010 loss 0.0472 ema 0.0568 s/step 2.03 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2035s
+step 1020 loss 0.0558 ema 0.0559 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2055s
+step 1030 loss 0.0516 ema 0.0554 s/step 1.92 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2074s
+step 1040 loss 0.0477 ema 0.0548 s/step 2.06 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2095s
+step 1050 loss 0.0589 ema 0.0557 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2114s
+step 1060 loss 0.0469 ema 0.0553 s/step 1.91 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2133s
+step 1070 loss 0.0533 ema 0.0550 s/step 1.87 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2152s
+step 1080 loss 0.0484 ema 0.0548 s/step 1.93 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2171s
+step 1090 loss 0.0515 ema 0.0553 s/step 1.85 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2190s
+step 1100 loss 0.0741 ema 0.0572 s/step 1.87 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2208s
+{"step": 1100, "loss": 0.05719648039500583, "last_loss": 0.07407324807718396, "heldout_ce": 0.061379251535981894, "time": 2209.344334125519, "lr": 0.0001, "grad_norm": 0.4677395224571228, "n_debuted": 0, "doc_kinds": {"base": 14103, "comb": 21097, "debut": 0}, "s_per_step": 1.9347809886932372, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1110 loss 0.0532 ema 0.0571 s/step 1.90 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2228s
+step 1120 loss 0.0535 ema 0.0549 s/step 1.94 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2248s
+step 1130 loss 0.0599 ema 0.0556 s/step 1.92 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2267s
+step 1140 loss 0.0645 ema 0.0559 s/step 1.91 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2286s
+step 1150 loss 0.0544 ema 0.0544 s/step 1.92 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2305s
+step 1160 loss 0.0472 ema 0.0537 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2325s
+step 1170 loss 0.0484 ema 0.0545 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2345s
+step 1180 loss 0.0488 ema 0.0529 s/step 1.90 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2364s
+step 1190 loss 0.0562 ema 0.0526 s/step 1.95 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2383s
+step 1200 loss 0.0446 ema 0.0522 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2403s
+{"step": 1200, "loss": 0.052249882100537076, "last_loss": 0.04459702083840966, "heldout_ce": 0.059806544333696365, "time": 2403.673197031021, "lr": 0.0001, "grad_norm": 0.16752253472805023, "n_debuted": 0, "doc_kinds": {"base": 15355, "comb": 23045, "debut": 0}, "s_per_step": 1.9330216240882874, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1210 loss 0.0571 ema 0.0520 s/step 1.93 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2423s
+step 1220 loss 0.0529 ema 0.0525 s/step 1.93 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2442s
+step 1230 loss 0.0727 ema 0.0546 s/step 1.92 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2461s
+step 1240 loss 0.0528 ema 0.0547 s/step 1.90 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2480s
+step 1250 loss 0.0477 ema 0.0534 s/step 1.93 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2500s
+step 1260 loss 0.0454 ema 0.0527 s/step 1.95 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2519s
+step 1270 loss 0.0663 ema 0.0525 s/step 1.88 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2538s
+step 1280 loss 0.0521 ema 0.0543 s/step 1.90 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2557s
+step 1290 loss 0.0488 ema 0.0534 s/step 1.89 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2576s
+step 1300 loss 0.0681 ema 0.0545 s/step 1.92 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2595s
+{"step": 1300, "loss": 0.05449340960091048, "last_loss": 0.06812813691794872, "heldout_ce": 0.05908099305815995, "time": 2596.125748872757, "lr": 0.0001, "grad_norm": 2.2375128269195557, "n_debuted": 0, "doc_kinds": {"base": 16653, "comb": 24947, "debut": 0}, "s_per_step": 1.9149098801612854, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1310 loss 0.0593 ema 0.0557 s/step 1.90 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2615s
+step 1320 loss 0.0633 ema 0.0558 s/step 1.98 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2635s
+step 1330 loss 0.0499 ema 0.0566 s/step 1.94 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2654s
+step 1340 loss 0.0491 ema 0.0569 s/step 1.94 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2674s
+step 1350 loss 0.0611 ema 0.0552 s/step 1.98 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2693s
+step 1360 loss 0.0479 ema 0.0538 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2713s
+step 1370 loss 0.0574 ema 0.0541 s/step 2.01 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2733s
+step 1380 loss 0.0645 ema 0.0536 s/step 1.89 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2752s
+step 1390 loss 0.0502 ema 0.0537 s/step 1.97 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2772s
+step 1400 loss 0.0509 ema 0.0533 s/step 1.96 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2791s
+{"step": 1400, "loss": 0.05334748750108522, "last_loss": 0.0508520333096385, "heldout_ce": 0.05677495081909001, "time": 2792.442982673645, "lr": 0.0001, "grad_norm": 0.23040451109409332, "n_debuted": 0, "doc_kinds": {"base": 17951, "comb": 26849, "debut": 0}, "s_per_step": 1.9527172946929932, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1410 loss 0.0440 ema 0.0527 s/step 1.90 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2811s
+step 1420 loss 0.0527 ema 0.0532 s/step 1.94 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2831s
+step 1430 loss 0.0497 ema 0.0532 s/step 2.03 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2851s
+step 1440 loss 0.0542 ema 0.0538 s/step 2.08 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2872s
+step 1450 loss 0.0502 ema 0.0534 s/step 2.04 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2892s
+step 1460 loss 0.0550 ema 0.0541 s/step 2.00 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2912s
+step 1470 loss 0.0643 ema 0.0540 s/step 1.90 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2931s
+step 1480 loss 0.0679 ema 0.0606 s/step 1.93 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2951s
+step 1490 loss 0.0546 ema 0.0570 s/step 1.95 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2970s
+step 1500 loss 0.0587 ema 0.0559 s/step 1.95 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=2990s
+{"step": 1500, "loss": 0.055851464805203185, "last_loss": 0.05868420423939824, "heldout_ce": 0.05911632161587477, "time": 2990.6217687129974, "lr": 0.0001, "grad_norm": 0.27701741456985474, "n_debuted": 0, "doc_kinds": {"base": 19251, "comb": 28749, "debut": 0}, "s_per_step": 1.9717384243011475, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1510 loss 0.0434 ema 0.0597 s/step 1.91 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3010s
+step 1520 loss 0.0520 ema 0.0569 s/step 1.90 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3029s
+step 1530 loss 0.0490 ema 0.0540 s/step 2.30 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3052s
+step 1540 loss 0.0434 ema 0.0513 s/step 2.31 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3075s
+step 1550 loss 0.0489 ema 0.0522 s/step 2.21 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3097s
+step 1560 loss 0.0550 ema 0.0524 s/step 2.21 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3119s
+step 1570 loss 0.0524 ema 0.0506 s/step 2.21 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3141s
+step 1580 loss 0.0577 ema 0.0511 s/step 2.28 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3164s
+step 1590 loss 0.0500 ema 0.0506 s/step 2.17 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3186s
+step 1600 loss 0.0678 ema 0.0508 s/step 2.21 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3208s
+{"step": 1600, "loss": 0.05079646768506886, "last_loss": 0.06777926255017519, "heldout_ce": 0.055602653650566936, "time": 3208.744956970215, "lr": 0.0001, "grad_norm": 0.37478107213974, "n_debuted": 0, "doc_kinds": {"base": 20493, "comb": 30707, "debut": 0}, "s_per_step": 2.1702691102027893, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1610 loss 0.0573 ema 0.0516 s/step 2.15 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3230s
+step 1620 loss 0.0448 ema 0.0513 s/step 2.14 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3252s
+step 1630 loss 0.0433 ema 0.0505 s/step 2.18 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3273s
+step 1640 loss 0.0469 ema 0.0508 s/step 2.65 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3300s
+step 1650 loss 0.0497 ema 0.0505 s/step 2.59 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3326s
+step 1660 loss 0.0549 ema 0.0518 s/step 2.62 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3352s
+step 1670 loss 0.0477 ema 0.0514 s/step 2.63 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3378s
+step 1680 loss 0.0499 ema 0.0503 s/step 2.62 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3405s
+step 1690 loss 0.0512 ema 0.0516 s/step 2.65 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3431s
+step 1700 loss 0.0487 ema 0.0519 s/step 2.63 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3457s
+{"step": 1700, "loss": 0.051865371134330124, "last_loss": 0.04874871461652219, "heldout_ce": 0.05707818968221545, "time": 3458.5686480998993, "lr": 0.0001, "grad_norm": 0.19787760078907013, "n_debuted": 0, "doc_kinds": {"base": 21812, "comb": 32588, "debut": 0}, "s_per_step": 2.487051794528961, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1710 loss 0.0506 ema 0.0538 s/step 2.59 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3484s
+step 1720 loss 0.0712 ema 0.0555 s/step 2.58 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3510s
+step 1730 loss 0.0606 ema 0.0557 s/step 2.55 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3536s
+step 1740 loss 0.0568 ema 0.0548 s/step 2.57 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3561s
+step 1750 loss 0.0609 ema 0.0545 s/step 2.05 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3582s
+step 1760 loss 0.0543 ema 0.0531 s/step 2.18 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3604s
+step 1770 loss 0.0524 ema 0.0526 s/step 2.10 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3625s
+step 1780 loss 0.0635 ema 0.0516 s/step 2.21 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3647s
+step 1790 loss 0.0439 ema 0.0506 s/step 2.12 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3668s
+step 1800 loss 0.0530 ema 0.0518 s/step 2.23 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3690s
+{"step": 1800, "loss": 0.051837633660383346, "last_loss": 0.05297923646867275, "heldout_ce": 0.06120290164835751, "time": 3691.3717019557953, "lr": 0.0001, "grad_norm": 0.39211034774780273, "n_debuted": 0, "doc_kinds": {"base": 23114, "comb": 34486, "debut": 0}, "s_per_step": 2.3181180596351623, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1810 loss 0.0583 ema 0.0520 s/step 2.30 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3714s
+step 1820 loss 0.0463 ema 0.0508 s/step 2.25 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3737s
+step 1830 loss 0.0496 ema 0.0514 s/step 2.23 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3759s
+step 1840 loss 0.0505 ema 0.0531 s/step 2.24 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3782s
+step 1850 loss 0.0487 ema 0.0535 s/step 2.32 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3805s
+step 1860 loss 0.0467 ema 0.0545 s/step 1.95 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3824s
+step 1870 loss 0.0519 ema 0.0536 s/step 2.22 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3847s
+step 1880 loss 0.0505 ema 0.0527 s/step 2.19 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3868s
+step 1890 loss 0.0677 ema 0.0536 s/step 2.20 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3890s
+step 1900 loss 0.0518 ema 0.0531 s/step 2.26 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3913s
+{"step": 1900, "loss": 0.05313417904300256, "last_loss": 0.05178115563467145, "heldout_ce": 0.05923132807947695, "time": 3914.0622248649597, "lr": 0.0001, "grad_norm": 0.22503671050071716, "n_debuted": 0, "doc_kinds": {"base": 24453, "comb": 36347, "debut": 0}, "s_per_step": 2.2163319063186644, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+step 1910 loss 0.0566 ema 0.0529 s/step 2.16 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3936s
+step 1920 loss 0.0506 ema 0.0534 s/step 2.18 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3957s
+step 1930 loss 0.0535 ema 0.0534 s/step 2.14 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=3979s
+step 1940 loss 0.0531 ema 0.0515 s/step 2.18 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=4001s
+step 1950 loss 0.0541 ema 0.0516 s/step 2.23 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=4023s
+step 1960 loss 0.0496 ema 0.0497 s/step 2.24 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=4045s
+step 1970 loss 0.0533 ema 0.0514 s/step 2.05 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=4066s
+step 1980 loss 0.0506 ema 0.0519 s/step 2.06 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=4086s
+step 1990 loss 0.0530 ema 0.0513 s/step 2.18 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=4108s
+step 2000 loss 0.0581 ema 0.0509 s/step 2.22 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615} t=4130s
+{"step": 2000, "loss": 0.05090533026520843, "last_loss": 0.058138004736974835, "heldout_ce": 0.05152898537926376, "time": 4134.962036371231, "lr": 0.0001, "grad_norm": 0.26850077509880066, "n_debuted": 0, "doc_kinds": {"base": 25722, "comb": 38278, "debut": 0}, "s_per_step": 2.1634741735458376, "peak_cuda_alloc_gb": 22.87660551071167, "peak_cuda_peak_gb": 25.397923946380615, "maxrss_gb": 3.8915939331054688}
+done 4134.962357997894 peak {'cuda_alloc_gb': 22.87660551071167, 'cuda_peak_gb': 25.397923946380615}

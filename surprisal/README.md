@@ -50,10 +50,15 @@ We then ask what imitation training (next-token prediction on a fixed snapshot o
    - P4 novelty tilt: +0.32 coverage; +0.21–0.22 label-free.
    - Discovery coverage peaks at step 500 and collapses by step 2000 in both seeds.
    - Three more non-pre-registered seeds (one partial) agree in direction. The label-free rescue is about +0.21 at N = 1024 in four of five seeds (+0.06 in the one with the deepest collapse).
-6. **Real models with known training data** (Pythia × findings verified absent from the Pile via infini-gram; pre-registered; [`experiments/pythia/`](experiments/pythia/)).
+6. **Real models with known training data** (Pythia × findings with zero count in context in the Pile via infini-gram; pre-registered; [`experiments/pythia/`](experiments/pythia/)).
    - Findings in the data get closer with training (−7.2 bits [−10.6, −4.3]) and with scale (−1.6 bits per doubling of parameters).
-   - 2021–2025 findings that are absent from the data stay at a constant, below-chance distance across 143× more training and 17× more parameters.
+   - 2021–2025 findings absent from the data come closer more slowly on summed surprisal. For combinational findings the late-training change is −0.53 bits [−0.89, −0.18], roughly half the seen rate; concept-requiring findings show no significant change.
+   - Models never come to prefer the true absent finding over matched distractors: P(true | set) stays at 0.10–0.17, against 0.20 chance, across 143× more training and 17× more parameters.
    - The seen/unseen gap widens.
+7. **A corpus that keeps inventing** (pre-registered, with three pre-registered addenda; toy transformers and Qwen2.5 0.5B/1.5B/3B; [`experiments/invention/RESULTS.md`](experiments/invention/RESULTS.md)). 28 of 120 concepts debut during training.
+   - Toy (T1–T3 all supported, all replicate at a second model seed): cohorts still recede before their debut (+1.18 bits per doubling [+1.00, +1.36]); the held-out class still recedes, less (+1.10 [+0.39, +1.82] from 1k to 12k); variety protects it beyond a trigram (−2.80 bits [−3.56, −2.05]).
+   - The protection comes from variety, not arrival: using the same concepts from step 0 protects equally, and doubling the invention rate adds nothing.
+   - Qwen: protection (L2, −3.6 to −5.2 bits) and held-out recession (L3) at every size; pre-debut recession (L1) not supported at any size, although the same concepts recede in a never-inventing corpus. Static variety protects at least as much as arrival (C1, C2).
 
 ## Theory (see [`notes/theorems.md`](notes/theorems.md) and [`notes/theory.md`](notes/theory.md))
 
@@ -74,7 +79,7 @@ Each of these was tested and is reported in the paper.
 - **Artefact: "recognition erodes".** It came from a chance level that ignored direction. Within-filter selection holds through the main runs. It erodes only slowly where suppression keeps growing (constant LR, no weight decay).
 - **Withdrawn: a model-size trend.** The ordering reverses between seeds.
 - **Replaced: "temperature slows recession by exactly 1/T".** The exact identity adds a Rényi-entropy term, and measured ratios are below 1/T.
-- **Failed, Pythia: the pre-registered late-recession prediction.** Absent findings plateau rather than recede.
+- **Failed, Pythia: the pre-registered late-recession prediction.** Absent findings do not recede. On summed surprisal, combinational ones approach slowly; on preference over distractors, none improves.
 - **Recorded, interim seed 0 of the pretrained arm: Q3 was "not supported"** (its comb control was 0.933 vs 0.95). On two seeds, the pre-registered test is met exactly at threshold.
 
 ## Limitations
@@ -84,7 +89,7 @@ Each of these was tested and is reported in the paper.
 - Graph world: 2–4 runs.
 - The novelty tilt is shown where "corpus-absent" is a small set. In real corpora it is vast, so the gain will be diluted.
 - The theorem explains which class of discoveries recedes, not the transformers' rate.
-- Real-model evidence shows that absent findings are not approached; it does not show a recession.
+- Real-model evidence shows that absent findings are approached more slowly than seen ones and never preferred over distractors; it does not show a recession.
 
 ## Repository map
 
@@ -99,6 +104,7 @@ Each of these was tested and is reported in the paper.
 | `experiments/synthetic/` | Graph world, controls, counting baselines (`ngram_order.py`) |
 | `experiments/discovery_yield.py` | Search-yield analysis across both worlds |
 | `experiments/pythia/` | Known-data cutoff study: `PREREG.md`, `RESULTS.md` |
+| `experiments/invention/` | Corpus that keeps inventing (toy + Qwen ladder, run on C3): `PREREG.md`, `RESULTS.md`, `RESULTS_TOY.md`; raw CSVs packed in `data/` (`data/unpack.sh`) |
 | `experiments/theory/` | Numerical checks of the theorems; concept-world log-linear model |
 | `experiments/pretrained/` | Qwen2.5-0.5B fine-tuned on the graph world |
 | `experiments/chrono/`, `experiments/countdown/` | Supporting validation: yearly-cutoff ChronoGPT; hint measurements on Qwen |

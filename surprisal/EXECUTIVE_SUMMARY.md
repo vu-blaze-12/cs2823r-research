@@ -9,7 +9,7 @@ Aaron Li and Viraj Singh; supervised by Zi Wang. Harvard CS 2823r. Status as of 
 
 Benchmarks for "AI for science" ask whether a model reaches a discovery, not how far away it was. We define the **distance** to a discovery as the bits the model is missing, −log₂ P(discovery), measured with a verifier. We then ask what ordinary language-model training, which is imitation of a fixed snapshot of text, does to that distance for three kinds of discovery: ones the snapshot contains, ones that **recombine** what it contains, and ones that need an idea the snapshot **never uses**. The last kind is what discovery usually requires.
 
-## Six findings
+## Seven findings
 
 **1. Imitation moves models away from never-used ideas, while recombinations become trivial.**
 - **Setting.** Synthetic "reaction worlds" where the training process is known exactly, so distances can be computed exactly.
@@ -48,8 +48,14 @@ Benchmarks for "AI for science" ask whether a model reaches a discovery, not how
 
 **6. Real models with known training data agree** (Pythia 160M–2.8B; 2021–2025 findings with zero count in context in the training data; pre-registered).
 - **Findings the data contain** come closer with training (−7.2 bits) and scale (−1.6 bits per doubling).
-- **Absent findings** are not approached late in training or with scale, and are never preferred over distractors (0.10–0.17 against 0.20 chance).
-- **Caveat.** This is a plateau, not a recession. Our pre-registered late-recession prediction failed, and the paper says so.
+- **Absent findings** come closer more slowly: combinational ones at roughly half the seen rate late in training (−0.53 bits [−0.89, −0.18]), concept-requiring ones not significantly. They are never preferred over distractors (0.10–0.17 against 0.20 chance).
+- **Caveat.** This is slow approach without preference, not a recession. Our pre-registered late-recession prediction failed, and the paper says so.
+
+**7. A corpus that keeps inventing slows the recession but does not stop it** (pre-registered; toy transformers and Qwen2.5 0.5B–3B).
+- **Setup.** 28 of 120 concepts debut during training, so the model watches new ideas appear while a held-out class is never invented.
+- **Toy models.** Ideas not yet invented still recede before their debut, and the held-out class still recedes, though less. All three tests replicate at a second model seed.
+- **Variety, not arrival.** The corpus's variety protects the held-out class by about 3 bits beyond a counting model. Using the same concepts from the start protects equally, and doubling the invention rate adds nothing.
+- **Qwen2.5.** The protection and the held-out recession hold at 0.5B, 1.5B and 3B. Ideas not yet invented do *not* recede before their debut, although the same concepts do recede in a corpus that never invents.
 
 ## The theory
 

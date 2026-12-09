@@ -1,0 +1,19 @@
+[2026-12-09T11:53:34Z] run Q0.5B_A2_split0_seed0: size 0.5B arm A2 seed 0 split 0 steps 2000 save_at 50,100,200,500,1000,2000 device cuda
+torch 2.4.0 transformers 4.57.6 cuda True
+NVIDIA L40, 49140 MiB
+[2026-12-09T11:53:48Z] SELFTEST PASS (8s)
+[2026-12-09T11:53:48Z] training
+[2026-12-09T12:39:19Z] training done
+[2026-12-09T12:39:19Z] evaluating step 50
+[2026-12-09T12:42:57Z] removed /workspace/artifacts/Q0.5B_A2_seed0/ckpt/Q0.5B_A2_split0_seed0_s50.pt
+[2026-12-09T12:42:57Z] evaluating step 100
+[2026-12-09T12:46:33Z] removed /workspace/artifacts/Q0.5B_A2_seed0/ckpt/Q0.5B_A2_split0_seed0_s100.pt
+[2026-12-09T12:46:33Z] evaluating step 200
+[2026-12-09T12:50:10Z] removed /workspace/artifacts/Q0.5B_A2_seed0/ckpt/Q0.5B_A2_split0_seed0_s200.pt
+[2026-12-09T12:50:10Z] evaluating step 500
+[2026-12-09T12:54:12Z] removed /workspace/artifacts/Q0.5B_A2_seed0/ckpt/Q0.5B_A2_split0_seed0_s500.pt
+[2026-12-09T12:54:12Z] evaluating step 1000
+[2026-12-09T12:59:05Z] removed /workspace/artifacts/Q0.5B_A2_seed0/ckpt/Q0.5B_A2_split0_seed0_s1000.pt
+[2026-12-09T12:59:05Z] evaluating step 2000
+[2026-12-09T13:02:46Z] removed /workspace/artifacts/Q0.5B_A2_seed0/ckpt/Q0.5B_A2_split0_seed0_s2000.pt
+[2026-12-09T13:02:46Z] done: 6 result files in /workspace/artifacts/Q0.5B_A2_seed0/results

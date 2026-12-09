@@ -1,0 +1,40 @@
+loaded Qwen/Qwen2.5-0.5B@060db649 step 0 on cuda in 16s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot True {'cuda_alloc_gb': 1.8404159545898438, 'cuda_peak_gb': 1.8404159545898438}
+base: 30 items in 82.0s (2.73 s/item)
+comb: 30 items in 80.5s (2.68 s/item)
+gap: 30 items in 80.2s (2.67 s/item)
+gapU: 30 items in 46.0s (1.53 s/item)
+gapD1: 30 items in 91.4s (3.05 s/item)
+gapD2: 30 items in 45.6s (1.52 s/item)
+gapD3: 30 items in 45.2s (1.51 s/item)
+gapD4: 30 items in 78.6s (2.62 s/item)
+{"out": "/artifacts/Q0.5B_A0_seed0/results/Q0.5B_A0_split0_seed0_s0_fs_classes.csv", "step": 0, "n_rows": 240, "s_per_item": 2.289726573228836, "secs": 565.7533981800079, "device": "cuda", "cuda_alloc_gb": 1.8716659545898438, "cuda_peak_gb": 5.493390083312988}
+loaded Qwen/Qwen2.5-0.5B@060db649 step 50 on cuda in 9s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'cuda_alloc_gb': 1.8404159545898438, 'cuda_peak_gb': 1.8647689819335938}
+base: 30 items in 12.8s (0.43 s/item)
+comb: 30 items in 12.1s (0.40 s/item)
+gap: 30 items in 12.2s (0.41 s/item)
+gapU: 30 items in 12.1s (0.40 s/item)
+gapD1: 30 items in 12.1s (0.40 s/item)
+gapD2: 30 items in 12.2s (0.41 s/item)
+gapD3: 30 items in 12.1s (0.40 s/item)
+gapD4: 30 items in 12.2s (0.41 s/item)
+{"out": "/artifacts/Q0.5B_A0_seed0/results/Q0.5B_A0_split0_seed0_s50_classes.csv", "step": 50, "n_rows": 240, "s_per_item": 0.4077113707860311, "secs": 107.1644835472107, "device": "cuda", "cuda_alloc_gb": 1.8716659545898438, "cuda_peak_gb": 6.100198268890381}
+loaded Qwen/Qwen2.5-0.5B@060db649 step 100 on cuda in 7s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'cuda_alloc_gb': 1.8404159545898438, 'cuda_peak_gb': 1.8647689819335938}
+base: 30 items in 12.3s (0.41 s/item)
+comb: 30 items in 12.1s (0.40 s/item)
+gap: 30 items in 12.1s (0.40 s/item)
+gapU: 30 items in 12.2s (0.41 s/item)
+gapD1: 30 items in 12.1s (0.40 s/item)
+gapD2: 30 items in 12.2s (0.41 s/item)
+gapD3: 30 items in 12.1s (0.40 s/item)
+gapD4: 30 items in 12.2s (0.41 s/item)
+{"out": "/artifacts/Q0.5B_A0_seed0/results/Q0.5B_A0_split0_seed0_s100_classes.csv", "step": 100, "n_rows": 240, "s_per_item": 0.405557256937027, "secs": 104.06542754173279, "device": "cuda", "cuda_alloc_gb": 1.8716659545898438, "cuda_peak_gb": 6.100198268890381}
+loaded Qwen/Qwen2.5-0.5B@060db649 step 200 on cuda in 7s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'cuda_alloc_gb': 1.8404159545898438, 'cuda_peak_gb': 1.8647689819335938}
+base: 30 items in 12.4s (0.41 s/item)
+comb: 30 items in 12.1s (0.40 s/item)
+gap: 30 items in 12.2s (0.41 s/item)
+gapU: 30 items in 12.1s (0.40 s/item)
+gapD1: 30 items in 12.1s (0.40 s/item)
+gapD2: 30 items in 12.2s (0.41 s/item)
+gapD3: 30 items in 12.1s (0.40 s/item)
+gapD4: 30 items in 12.2s (0.41 s/item)
+{"out": "/artifacts/Q0.5B_A0_seed0/results/Q0.5B_A0_split0_seed0_s200_classes.csv", "step": 200, "n_rows": 240, "s_per_item": 0.405542986591657, "secs": 104.0608925819397, "device": "cuda", "cuda_alloc_gb": 1.8716659545898438, "cuda_peak_gb": 6.100198268890381}

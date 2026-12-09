@@ -1,0 +1,43 @@
+Traceback (most recent call last):
+  File "/home/job/code/surprisal/experiments/synthetic2/evaluate2.py", line 142, in <module>
+    main()
+  File "/home/job/code/surprisal/experiments/synthetic2/evaluate2.py", line 63, in main
+    G = generate(model, torch.tensor([q]).repeat(args.N, 1), MN)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/job/code/surprisal/experiments/synthetic2/../synthetic/measure.py", line 38, in generate
+    logits, cache = model.prefill(x)
+                    ^^^^^^^^^^^^^^^^
+  File "/home/job/code/surprisal/experiments/synthetic2/../synthetic/model.py", line 111, in prefill
+    x, c = blk(x)
+           ^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/job/code/surprisal/experiments/synthetic2/../synthetic/model.py", line 62, in forward
+    return x + self.mlp(self.ln2(x)), {"k": k, "v": v, "last_h": h[:, -1]}
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/container.py", line 219, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/linear.py", line 117, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 22.00 MiB. GPU 0 has a total capacity of 44.32 GiB of which 8.88 MiB is free. Process 10011 has 1.76 GiB memory in use. Process 10096 has 13.03 GiB memory in use. Process 10183 has 3.09 GiB memory in use. Process 10268 has 2.78 GiB memory in use. Process 10353 has 5.69 GiB memory in use. Process 10409 has 4.74 GiB memory in use. Process 10523 has 1.51 GiB memory in use. Process 10608 has 3.24 GiB memory in use. Process 10664 has 5.30 GiB memory in use. Process 10778 has 1.26 GiB memory in use. Process 10834 has 1.26 GiB memory in use. Process 10919 has 594.00 MiB memory in use. Of the allocated memory 77.80 MiB is allocated by PyTorch, and 14.20 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

@@ -1,0 +1,16 @@
+[05:30:56] start Q1.5B_A0_seed0
+[05:31:16] start Q0.5B_A0_seed1
+[06:47:32] end Q0.5B_A0_seed1 exit 0
+memory.used [MiB]
+13346 MiB
+[06:47:32] start Q0.5B_A1_seed1
+[07:15:28] end Q1.5B_A0_seed0 exit 0
+memory.used [MiB]
+9606 MiB
+[07:15:28] start Q1.5B_A1_seed0
+[07:59:47] end Q0.5B_A1_seed1 exit 0
+memory.used [MiB]
+27774 MiB
+[08:45:56] end Q1.5B_A1_seed0 exit 0
+memory.used [MiB]
+0 MiB

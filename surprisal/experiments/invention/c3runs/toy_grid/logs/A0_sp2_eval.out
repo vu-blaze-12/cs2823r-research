@@ -1,0 +1,54 @@
+base done t=11s
+comb done t=21s
+gap done t=31s
+gapU done t=40s
+gapD1 done t=48s
+gapD2 done t=57s
+gapD3 done t=65s
+gapD4 done t=72s
+done 72.3
+base done t=9s
+comb done t=18s
+gap done t=26s
+gapU done t=35s
+gapD1 done t=41s
+gapD2 done t=49s
+gapD3 done t=56s
+gapD4 done t=62s
+done 62.3
+base done t=9s
+comb done t=17s
+gap done t=25s
+gapU done t=32s
+gapD1 done t=39s
+gapD2 done t=44s
+gapD3 done t=50s
+gapD4 done t=56s
+done 56.0
+base done t=7s
+comb done t=13s
+gap done t=20s
+gapU done t=26s
+gapD1 done t=32s
+gapD2 done t=36s
+gapD3 done t=40s
+gapD4 done t=45s
+done 44.7
+base done t=5s
+comb done t=9s
+gap done t=13s
+gapU done t=17s
+gapD1 done t=21s
+gapD2 done t=23s
+gapD3 done t=25s
+gapD4 done t=28s
+done 28.0
+base done t=3s
+comb done t=32s
+gap done t=74s
+gapU done t=114s
+gapD1 done t=153s
+gapD2 done t=190s
+gapD3 done t=236s
+gapD4 done t=288s
+done 288.7

@@ -1,0 +1,42 @@
+W1208 22:22:05.589000 11363 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<04:11,  1.15it/s]Loading weights:  92%|█████████▏| 268/290 [00:00<00:00, 375.56it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 287.72it/s]
+loaded Qwen/Qwen2.5-0.5B@060db649 step 0 on mps in 5s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A1', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot True {'mps_alloc_gb': 1.8752670288085938, 'mps_driver_gb': 2.57073974609375}
+/Users/aaron/Desktop/CS 2823r/surprisal/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+base: 3 items in 20.9s (6.96 s/item)
+comb: 3 items in 20.5s (6.82 s/item)
+gap: 3 items in 21.2s (7.05 s/item)
+gapU: 3 items in 23.6s (7.88 s/item)
+gapD1: 3 items in 22.9s (7.64 s/item)
+gapD2: 3 items in 25.0s (8.33 s/item)
+gapD3: 3 items in 27.1s (9.05 s/item)
+gapD4: 3 items in 24.8s (8.26 s/item)
+{"out": "/Users/aaron/Desktop/CS 2823r/surprisal/experiments/invention/qwen/smoke_mac/results/Q0.5B_A1_split0_seed0_s0_fs_classes.csv", "step": 0, "n_rows": 24, "s_per_item": 7.74808211127917, "secs": 191.05153703689575, "device": "mps", "mps_alloc_gb": 1.8752670288085938, "mps_driver_gb": 7.67254638671875}
+W1208 22:27:16.750000 11969 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:15,  3.82it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1030.26it/s]
+loaded Qwen/Qwen2.5-0.5B@060db649 step 10 on mps in 3s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A1', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'mps_alloc_gb': 1.8752670288085938, 'mps_driver_gb': 2.57073974609375}
+/Users/aaron/Desktop/CS 2823r/surprisal/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+base: 3 items in 8.5s (2.82 s/item)
+comb: 3 items in 8.0s (2.66 s/item)
+gap: 3 items in 7.9s (2.64 s/item)
+gapU: 3 items in 8.0s (2.68 s/item)
+gapD1: 3 items in 7.9s (2.62 s/item)
+gapD2: 3 items in 8.0s (2.67 s/item)
+gapD3: 3 items in 8.0s (2.66 s/item)
+gapD4: 3 items in 7.9s (2.64 s/item)
+{"out": "/Users/aaron/Desktop/CS 2823r/surprisal/experiments/invention/qwen/smoke_mac/results/Q0.5B_A1_split0_seed0_s10_classes.csv", "step": 10, "n_rows": 24, "s_per_item": 2.6741618613402047, "secs": 67.24059128761292, "device": "mps", "mps_alloc_gb": 1.8752670288085938, "mps_driver_gb": 8.12371826171875}
+W1208 22:28:25.923000 12082 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:12,  3.99it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1037.53it/s]
+loaded Qwen/Qwen2.5-0.5B@060db649 step 20 on mps in 3s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A1', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'mps_alloc_gb': 1.8752670288085938, 'mps_driver_gb': 2.57073974609375}
+/Users/aaron/Desktop/CS 2823r/surprisal/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+base: 3 items in 8.8s (2.92 s/item)
+comb: 3 items in 7.9s (2.62 s/item)
+gap: 3 items in 8.1s (2.70 s/item)
+gapU: 3 items in 8.0s (2.66 s/item)
+gapD1: 3 items in 8.0s (2.66 s/item)
+gapD2: 3 items in 7.9s (2.64 s/item)
+gapD3: 3 items in 8.3s (2.77 s/item)
+gapD4: 3 items in 8.0s (2.67 s/item)
+{"out": "/Users/aaron/Desktop/CS 2823r/surprisal/experiments/invention/qwen/smoke_mac/results/Q0.5B_A1_split0_seed0_s20_classes.csv", "step": 20, "n_rows": 24, "s_per_item": 2.7034763793150582, "secs": 67.72618699073792, "device": "mps", "mps_alloc_gb": 1.8752670288085938, "mps_driver_gb": 8.11590576171875}

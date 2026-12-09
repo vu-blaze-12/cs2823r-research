@@ -1,0 +1,101 @@
+{'split': 0, 'split_draws': 2, 'pair_types': {'comb': 3039, 'gapU': 580, 'gapD1': 137, 'gapD2': 158, 'gapD3': 132, 'gapD4': 148}, 'segments': {'A0': {0: {'D_share': 0.0, 'target': 0.0, 'base': 0.3976}, 1500: {'D_share': 0.0, 'target': 0.0, 'base': 0.3996}, 3000: {'D_share': 0.0, 'target': 0.0, 'base': 0.4006}, 6000: {'D_share': 0.0, 'target': 0.0, 'base': 0.4016}, 10000: {'D_share': 0.0, 'target': 0.0, 'base': 0.4014}}, 'A1': {0: {'D_share': 0.0, 'target': 0.0, 'base': 0.3976}, 1500: {'D_share': 0.0282, 'target': 0.028, 'base': 0.3997}, 3000: {'D_share': 0.056, 'target': 0.056, 'base': 0.399}, 6000: {'D_share': 0.0832, 'target': 0.084, 'base': 0.4006}, 10000: {'D_share': 0.1119, 'target': 0.112, 'base': 0.4015}}, 'A2': {0: {'D_share': 0.1112, 'target': 0.112, 'base': 0.3991}, 1500: {'D_share': 0.1132, 'target': 0.112, 'base': 0.3996}, 3000: {'D_share': 0.1114, 'target': 0.112, 'base': 0.4006}, 6000: {'D_share': 0.1115, 'target': 0.112, 'base': 0.4008}, 10000: {'D_share': 0.1121, 'target': 0.112, 'base': 0.402}}}, 'min_pool': 14, 'secs': 130.9}
+ALL CHECKS PASSED
+[
+ {
+  "split": 0,
+  "split_draws": 2,
+  "pair_types": {
+   "comb": 3039,
+   "gapU": 580,
+   "gapD1": 137,
+   "gapD2": 158,
+   "gapD3": 132,
+   "gapD4": 148
+  },
+  "segments": {
+   "A0": {
+    "0": {
+     "D_share": 0.0,
+     "target": 0.0,
+     "base": 0.3976
+    },
+    "1500": {
+     "D_share": 0.0,
+     "target": 0.0,
+     "base": 0.3996
+    },
+    "3000": {
+     "D_share": 0.0,
+     "target": 0.0,
+     "base": 0.4006
+    },
+    "6000": {
+     "D_share": 0.0,
+     "target": 0.0,
+     "base": 0.4016
+    },
+    "10000": {
+     "D_share": 0.0,
+     "target": 0.0,
+     "base": 0.4014
+    }
+   },
+   "A1": {
+    "0": {
+     "D_share": 0.0,
+     "target": 0.0,
+     "base": 0.3976
+    },
+    "1500": {
+     "D_share": 0.0282,
+     "target": 0.028,
+     "base": 0.3997
+    },
+    "3000": {
+     "D_share": 0.056,
+     "target": 0.056,
+     "base": 0.399
+    },
+    "6000": {
+     "D_share": 0.0832,
+     "target": 0.084,
+     "base": 0.4006
+    },
+    "10000": {
+     "D_share": 0.1119,
+     "target": 0.112,
+     "base": 0.4015
+    }
+   },
+   "A2": {
+    "0": {
+     "D_share": 0.1112,
+     "target": 0.112,
+     "base": 0.3991
+    },
+    "1500": {
+     "D_share": 0.1132,
+     "target": 0.112,
+     "base": 0.3996
+    },
+    "3000": {
+     "D_share": 0.1114,
+     "target": 0.112,
+     "base": 0.4006
+    },
+    "6000": {
+     "D_share": 0.1115,
+     "target": 0.112,
+     "base": 0.4008
+    },
+    "10000": {
+     "D_share": 0.1121,
+     "target": 0.112,
+     "base": 0.402
+    }
+   }
+  },
+  "min_pool": 14,
+  "secs": 130.9
+ }
+]

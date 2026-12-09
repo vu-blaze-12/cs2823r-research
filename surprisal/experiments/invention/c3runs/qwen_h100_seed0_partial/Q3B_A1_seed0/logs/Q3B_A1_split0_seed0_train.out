@@ -1,0 +1,2 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:36<00:36, 36.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:57<00:00, 27.46s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:57<00:00, 28.88s/it]
+Qwen/Qwen2.5-3B@3aab1f19: trainable 2774.8M of 3085.9M parameters on cuda, lr 3e-05, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A1', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}

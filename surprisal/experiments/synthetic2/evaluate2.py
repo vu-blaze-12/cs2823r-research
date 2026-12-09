@@ -38,11 +38,14 @@ def main():
     ap.add_argument("--matrix", action="store_true")
     ap.add_argument("--max_items", type=int, default=None)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--types", default=None, help="comma list of item types to evaluate (default: all)")
+    ap.add_argument("--out_dir", default=None, help="results directory (default ./results)")
     args = ap.parse_args()
     tag = os.path.splitext(os.path.basename(args.ckpt))[0]
     torch.manual_seed(args.seed)
     rng = np.random.default_rng(args.seed)
-    model, w, ck = load(os.path.join(HERE, args.ckpt))
+    model, w, ck = load(args.ckpt if os.path.isabs(args.ckpt) else os.path.join(HERE, args.ckpt))
+    types = set(args.types.split(",")) if args.types else None
     t0 = time.time()
     param_norm = float(torch.sqrt(sum((p.float() ** 2).sum() for p in model.parameters())).item())
     ds = def_strings(w)
@@ -52,6 +55,8 @@ def main():
     MN = max_new(w)
     rows, mat = [], []
     for typ, prs in w.test.items():
+        if types is not None and typ not in types:
+            continue
         for (s, t) in prs[:args.max_items]:
             q = w.query(s, t)
             dl = np.array(t) - np.array(s)
@@ -126,7 +131,7 @@ def main():
         sub = [r for r in rows if r["type"] == typ]
         print(f"{typ} done t={time.time() - t0:.0f}s meanS={np.mean([r['S'] for r in sub]):.2f} "
               f"P(D)={np.mean([r['succ'] / r['N'] for r in sub]):.3f}", flush=True)
-    od = os.path.join(HERE, "results")
+    od = args.out_dir or os.path.join(HERE, "results"); os.makedirs(od, exist_ok=True)
     pd.DataFrame(rows).to_csv(os.path.join(od, f"{tag}_items.csv"), index=False)
     if mat:
         pd.DataFrame(mat).to_csv(os.path.join(od, f"{tag}_matrix.csv"), index=False)
