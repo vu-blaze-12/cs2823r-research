@@ -51,11 +51,11 @@ Benchmarks for "AI for science" ask whether a model reaches a discovery, not how
 - **Absent findings** come closer more slowly: combinational ones at roughly half the seen rate late in training (−0.53 bits [−0.89, −0.18]), concept-requiring ones not significantly. They are never preferred over distractors (0.10–0.17 against 0.20 chance).
 - **Caveat.** This is slow approach without preference, not a recession. Our pre-registered late-recession prediction failed, and the paper says so.
 
-**7. A corpus that keeps inventing slows the recession but does not stop it** (pre-registered; toy transformers and Qwen2.5 0.5B–3B).
+**7. A corpus that keeps inventing slows the recession but does not stop it** (pre-registered; toy transformers and Qwen2.5 0.5B–7B).
 - **Setup.** 28 of 120 concepts debut during training, so the model watches new ideas appear while a held-out class is never invented.
 - **Toy models.** Ideas not yet invented still recede before their debut, and the held-out class still recedes, though less. All three tests replicate at a second model seed.
 - **Variety, not arrival.** The corpus's variety protects the held-out class by about 3 bits beyond a counting model. Using the same concepts from the start protects equally, and doubling the invention rate adds nothing.
-- **Qwen2.5.** The protection and the held-out recession hold at 0.5B, 1.5B and 3B. Ideas not yet invented do *not* recede before their debut, although the same concepts do recede in a corpus that never invents.
+- **Qwen2.5.** The protection and the held-out recession hold at 0.5B, 1.5B, 3B and 7B (7B: one seed per arm). Ideas not yet invented do *not* recede before their debut, although the same concepts do recede in a corpus that never invents.
 
 ## The theory
 

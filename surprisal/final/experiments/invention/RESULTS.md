@@ -4,7 +4,7 @@
 **Pre-registration:** `PREREG.md`, with frozen hashes in `PREREG_FROZEN.sha256` and `prereg_frozen/`.
 **Compute:** Cambridge Compute Co. (C3) L40 and H100 GPUs, 2026-12-09.
 
-Toy-grid detail is in `RESULTS_TOY.md`. The raw per-checkpoint and per-item CSVs (432 files) are packed in `data/`; run `data/unpack.sh` before re-running the analyses. The paper text is in `paper_section.tex`, inserted into `paper/main.tex` (§6 paragraph, App. `app:invention` in `paper/appendix_invention.tex`) and `paper/v2/discovery_distance.tex` (§`sec:invention`). Analysis outputs are in `results/analysis.json` (toy) and `results/ladder_analysis.json` (ladder). Figures: `figures/fig_invention_classbits` and `figures/fig_ladder_classbits` (trajectories, from `analyze.py` / `analyze_ladder.py`); `figures/fig_invention_{design,variety,window,runs}` (corpus design, variety vs arrival, window control, run-level robustness; from `make_fig_invention_extra.py`).
+Toy-grid detail is in `RESULTS_TOY.md`. The raw per-checkpoint and per-item CSVs (432 files) are packed in `data/`; run `data/unpack.sh` before re-running the analyses. The paper text is in `paper_section.tex`, inserted into `paper/main.tex` (§7 `sec:invention`, App. `app:invention` in `paper/appendix_invention.tex`) and `paper/v2/discovery_distance.tex` (§`sec:invention`). Analysis outputs are in `results/analysis.json` (toy) and `results/ladder_analysis.json` (ladder). Figures: `figures/fig_invention_classbits` and `figures/fig_ladder_classbits` (trajectories, from `analyze.py` / `analyze_ladder.py`); `figures/fig_invention_{design,variety,window,runs,qwen_classbits}` (corpus design, variety vs arrival, window control, run-level robustness, every Qwen run class by class; from `make_fig_invention_extra.py`).
 
 ## What was run
 
@@ -19,7 +19,7 @@ Toy-grid detail is in `RESULTS_TOY.md`. The raw per-checkpoint and per-item CSVs
 | Qwen2.5 ladder 0.5B/1.5B/3B × A0/A1 × seeds 0/1 | 12 | done |
 | Addendum C: Qwen A2 at 0.5B/1.5B × seeds 0/1 | 4 | done |
 | Addendum D: Qwen2.5-7B A1, seed 0 (H200) | 1 | done (second attempt; the first was killed while downloading the model) |
-| Addendum E: Qwen2.5-7B A0, seed 0 (H200) | 1 | pending (waiting for H200 capacity) |
+| Addendum E: Qwen2.5-7B A0, seed 0 (H200) | 1 | done |
 
 Nothing in the spec's cut order was cut. The optional fourth arm also ran.
 
@@ -89,7 +89,7 @@ On the toy grid, A1 − A0 on the same statistic is −0.41 [−0.62, −0.19] a
 
 So in both model families, watching invention **slows** the drift away from ideas not yet invented, relative to a corpus that never invents. The residual drift under invention is positive in the toy models (T1) and about zero in Qwen within 2,000 fine-tuning steps (L1). The L1 null is therefore not a lack of drift in the setup: in A0, the same concepts recede over the same windows at 0.5B and 3B.
 
-**Trajectories** (figure): in A0, every never-used class (H, U, D3, D4) jumps 3.5–6 bits between steps 1k and 2k at every size. In A1 the jump is smaller for H (0.3–2.9 bits) and nearly absent for U.
+**Trajectories** (figure; every class with intervals in §5): in A0, every never-used class rises from step 50 to 2k at every size. At 0.5B most of the rise falls between 1k and 2k; at 3B it is spread over training; at 7B, U, D1, D2 and D3 have stopped rising by 1k. In A1 the rise is smaller for H and for U.
 
 ## 3. Addendum C: Qwen A2 (static variety) at 0.5B and 1.5B
 
@@ -120,21 +120,55 @@ B_H at 2k, averaged over seeds:
 - At 0.5B, static variety protects *more*. This is consistent with A2's larger cumulative exposure to D documents: 11.2% of documents from step 0, against a ramp in A1.
 - As on the toy grid (A1 − A2 = −0.08 [−0.74, 0.57]), the active ingredient is variety in the corpus, not the arrival of new ideas.
 
-## 4. Addendum D: Qwen2.5-7B, arm A1, one seed
+## 4. Addenda D and E: Qwen2.5-7B, one seed per arm
 
 Budget allowed one 7B run (A1, split 0, model seed 0; learning rate 3e-5 carried over from 3B; input and output embeddings frozen, so 6.53B parameters train; one H200).
 - **Training:** 1.38 s per step, peak GPU memory 126.5 GB, held-out cross-entropy 1.81 → 0.052 nats.
 - **Cost:** £11.52, plus £0.52 for a first attempt killed while downloading the model.
-- **Holm family:** L1 and L3 only. L2 needs A0, pre-registered as Addendum E (pending).
+- **Addendum E** added A0 at 7B (same protocol; £11.5; run 2026-12-10 after a night waiting for H200 capacity), so Holm is over L1–L3 as at the smaller sizes. A0 and A1 agree exactly at steps 50 and 100, as they must: same seed, same data before the first debut at step 150.
 
 | Test | Estimate | 95% CI | Holm p | Verdict |
 |---|---|---|---|---|
 | L1: A1 pre-debut slope, D3+D4 (bits per doubling) | −0.22 | [−0.45, +0.01] | 0.97 | not supported |
-| L3: A1 B_H 2k − 50 | +2.21 | [+1.15, +3.19] | <0.001 | **supported** |
+| L2: B_H(A1) − B_H(A0) at 2k | −2.92 | [−4.06, −1.76] | <0.001 | **supported** |
+| L3: A1 B_H 2k − 50 | +2.21 | [+1.17, +3.21] | <0.001 | **supported** |
 
-- **L1:** D3 −0.17, D4 −0.27. The trigram's slope on the same stream is −0.23, so 7B tracks counting exactly (excess +0.01 [−0.23, +0.23]). As at 0.5B–3B, not-yet-invented concepts do not recede before their debut. The window control (A0 at 7B) awaits Addendum E.
+With L1 and L3 alone (Addendum D, before A0 existed) the L3 interval was [+1.15, +3.19]. It moved because the bootstrap now draws L2 first; the three-test family is the one reported.
+
+- **L2:** B_H at step 2,000 is 12.13 bits in A0 against 9.21 in A1. Beyond the trigram: −2.87 [−4.01, −1.70]. The protection of the held-out class now holds at every size from 0.5B to 7B.
+- **Window control (exploratory):** in A0 the D3/D4 concepts recede over their pre-debut windows at +1.11 [+0.89, +1.33] bits per doubling, the fastest of any size, and A1 − A0 is −1.33 [−1.62, −1.06]. So the 7B L1 null is a removal of drift, as at 0.5B–3B, not an insensitive measurement.
+
+- **L1:** D3 −0.17, D4 −0.27. The trigram's slope on the same stream is −0.23, so 7B tracks counting exactly (excess +0.01 [−0.23, +0.23]). As at 0.5B–3B, not-yet-invented concepts do not recede before their debut. The window control (A0 at 7B, Addendum E, below) shows the drift is otherwise present.
 - **L3:** B_H on gap-H items goes 7.01 (step 50), 7.10, 7.76, 6.81, 10.96, 9.21 (step 2,000). The held-out class recedes at 7B too. The rise is smaller than the seed-0 values at 0.5B–3B (+6.59, +4.12, +6.18) but inside the range of all ladder cells (+1.51 to +6.59).
 - **Debuts:** after their debuts D3 and D4 collapse to about 1 bit, as at every size. The never-invented class U rises from 4.99 to 9.13 bits.
+
+## 5. Every Qwen run, class by class (exploratory)
+
+Figure: `figures/fig_invention_qwen_classbits` (`python make_fig_invention_extra.py classbits`). It shows class bits on each class's own gap items at every checkpoint, rows = size, columns = arm. Seeds are averaged per item (first 30 items), with 95% item-bootstrap bands. Step 0 (few-shot base-model evaluation) is left out. Nothing here was pre-registered.
+
+**A0: everything unseen recedes together.** H, U and D1–D4 each rise 4.4–9.8 bits from step 50 to 2,000.
+
+| Size | Mean cohort rise, 50→2k | Share of each class's rise in 1k→2k |
+|---|---|---|
+| 0.5B | +7.8 | 0.53–0.94 |
+| 1.5B | +7.0 | 0.29–0.72 |
+| 3B | +7.6 | 0.09–0.53 |
+| 7B | +5.7 | U, D1–D3 ≤ 0 (finished by 1k); H 0.32, D4 0.44 |
+
+**A1: a debut is absorbed at once.** Each cohort is 5.9–8.5 bits away at its last checkpoint before its debut. It is 0.7–3.3 bits away at the first checkpoint after (50, 200, 300 and 800 steps after the D1–D4 debuts). By step 2k every cohort is at most 1.3 bits away at every size. Before its debut a cohort stays level (L1). In A2 the cohorts fall together, from 5.8 (0.5B) and 6.4 (1.5B) bits at step 50 to 0.9 and 1.1 bits at 2k.
+
+**Variety protects U too.** Item bootstrap, seeds averaged:
+
+| Size | B_U(A1) − B_U(A0), 2k | A1: B_U 2k − 50 | B_U(A2) − B_U(A1), 2k |
+|---|---|---|---|
+| 0.5B | −6.82 [−8.00, −5.59] | +1.36 [0.29, 2.52] | −0.50 [−1.64, 0.61] |
+| 1.5B | −6.61 [−8.41, −4.75] | +1.47 [0.62, 2.39] | +0.72 [−0.37, 1.72] |
+| 3B | −6.10 [−7.40, −4.82] | +2.88 [2.09, 3.69] | not run |
+| 7B | −1.86 [−3.27, −0.57] | +4.15 [3.17, 5.14] | not run |
+
+So the protection is not specific to the A+B class: a varied corpus keeps the whole never-invented region closer, and static variety (A2) does as well as arrival. U still recedes under invention, more at larger sizes. At 0.5B–3B, U's protection is larger than H's (L2: −3.85, −3.56, −5.24); at 7B it is smaller (−1.86 against −2.92).
+
+**7B A1 H at 1k.** B_H in 7B A1 reads 6.81, 10.96 and 9.21 bits at 500, 1k and 2k. With one seed a transient cannot be told from noise. The pre-registered tests use only steps 50 and 2k.
 
 ## Reading
 
@@ -144,7 +178,7 @@ Budget allowed one 7B run (A1, split 0, model seed 0; learning rate 3e-5 carried
    - Across both families, the consistent effect is that invention in the data *slows* the recession of future ideas. Whether a residual recession remains depends on the model and training regime.
    - The paper should state the toy result and the Qwen null side by side and not generalise T1 to pretrained LMs.
 2. **Does watching invention protect the never-invented A+B class beyond what a counting model predicts?**
-   - **Yes, in both families, at every size.** T2 gives −2.8 bits (toy). L2 beyond counting gives −3.5 to −5.2 bits (Qwen).
+   - **Yes, in both families, at every size.** T2 gives −2.8 bits (toy). L2 beyond counting gives −2.9 to −5.2 bits (Qwen 0.5B–7B).
    - The protection comes from variety in the corpus, not from new ideas arriving.
    - Toy: A1 ≈ A2, and doubling the invention rate adds nothing (A3 ≈ A1).
    - Qwen (Addendum C): static variety alone protects A+B at 0.5B and 1.5B, at least as much as arrival, and more at 0.5B.

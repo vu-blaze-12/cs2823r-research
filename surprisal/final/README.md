@@ -27,12 +27,12 @@ Benchmarks for AI-driven science report whether a model reaches a discovery, not
    - **Setup.** 28 of 120 concepts debut during training.
    - **Toy models.** The held-out class still recedes, though less, and ideas not yet invented recede before their debut.
    - **Variety, not arrival.** The corpus's concept variety protects the held-out class by about 3 bits beyond a counting model. Using the same concepts from step 0 protects equally, and doubling the invention rate adds nothing.
-   - **Qwen2.5 (0.5B–3B, and one 7B run).** Protection (0.5B–3B) and held-out recession (0.5B–7B) replicate. Ideas not yet invented do *not* recede before their debut.
+   - **Qwen2.5 (0.5B–7B; 7B at one seed per arm).** Protection and held-out recession replicate at every size. Ideas not yet invented do *not* recede before their debut.
 
 ## Layout
 
 ```
-paper/                LaTeX source, compiled PDF, the 31 figures it includes, and 6 figure scripts
+paper/                LaTeX source, compiled PDF, the 32 figures it includes, and 6 figure scripts
 experiments/          one directory per experiment (names kept as the paper cites them)
 gpulock.py            local GPU-slot lock used by the run scripts (python gpulock.py -- CMD)
 requirements.txt

@@ -55,10 +55,10 @@ We then ask what imitation training (next-token prediction on a fixed snapshot o
    - 2021–2025 findings absent from the data come closer more slowly on summed surprisal. For combinational findings the late-training change is −0.53 bits [−0.89, −0.18], roughly half the seen rate; concept-requiring findings show no significant change.
    - Models never come to prefer the true absent finding over matched distractors: P(true | set) stays at 0.10–0.17, against 0.20 chance, across 143× more training and 17× more parameters.
    - The seen/unseen gap widens.
-7. **A corpus that keeps inventing** (pre-registered, with three pre-registered addenda; toy transformers and Qwen2.5 0.5B/1.5B/3B; [`experiments/invention/RESULTS.md`](experiments/invention/RESULTS.md)). 28 of 120 concepts debut during training.
+7. **A corpus that keeps inventing** (pre-registered, with five pre-registered addenda; toy transformers and Qwen2.5 0.5B/1.5B/3B/7B; [`experiments/invention/RESULTS.md`](experiments/invention/RESULTS.md)). 28 of 120 concepts debut during training.
    - Toy (T1–T3 all supported, all replicate at a second model seed): cohorts still recede before their debut (+1.18 bits per doubling [+1.00, +1.36]); the held-out class still recedes, less (+1.10 [+0.39, +1.82] from 1k to 12k); variety protects it beyond a trigram (−2.80 bits [−3.56, −2.05]).
    - The protection comes from variety, not arrival: using the same concepts from step 0 protects equally, and doubling the invention rate adds nothing.
-   - Qwen: protection (L2, −3.6 to −5.2 bits) and held-out recession (L3) at every size; pre-debut recession (L1) not supported at any size, although the same concepts recede in a never-inventing corpus. Static variety protects at least as much as arrival (C1, C2).
+   - Qwen: protection (L2, −2.9 to −5.2 bits) and held-out recession (L3) at every size from 0.5B to 7B (7B: one seed per arm); pre-debut recession (L1) not supported at any size, although the same concepts recede in a never-inventing corpus. Static variety protects at least as much as arrival (C1, C2).
 
 ## Theory (see [`notes/theorems.md`](notes/theorems.md) and [`notes/theory.md`](notes/theory.md))
 

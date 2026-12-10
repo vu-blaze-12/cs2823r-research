@@ -16,6 +16,7 @@
   "3B_A0_seed1: steps [50, 100, 200, 500, 1000, 2000]",
   "3B_A1_seed0: steps [50, 100, 200, 500, 1000, 2000]",
   "3B_A1_seed1: steps [50, 100, 200, 500, 1000, 2000]",
+  "7B_A0_seed0: steps [50, 100, 200, 500, 1000, 2000]",
   "7B_A1_seed0: steps [50, 100, 200, 500, 1000, 2000]"
  ],
  "tests": {
@@ -326,11 +327,23 @@
     "supported": false,
     "complete": true
    },
+   "L2": {
+    "estimate": -2.915586414924894,
+    "ci95": [
+     -4.062550165065435,
+     -1.7561771700840116
+    ],
+    "p_one_sided": 0.0,
+    "seeds": 1,
+    "p_holm": 0.0,
+    "supported": true,
+    "complete": true
+   },
    "L3": {
     "estimate": 2.206625223607588,
     "ci95": [
-     1.1463876870463947,
-     3.1861038162635724
+     1.1673460268422426,
+     3.2055232556047994
     ],
     "p_one_sided": 0.0,
     "seeds": 1,
@@ -342,9 +355,10 @@
     "seeds": 1,
     "holm_family": [
      "L1",
+     "L2",
      "L3"
     ],
-    "note": "A1 seed 0 only; no A0, so no L2 or window control"
+    "note": "one seed per arm (Addendum D: A1; Addendum E: A0)"
    },
    "secondary": {
     "L1_counting": {
@@ -355,13 +369,35 @@
     "L1_excess_over_counting": {
      "estimate": 0.005699712735082202,
      "ci95": [
-      -0.22811674033318122,
-      0.23011905902838012
+      -0.22719872148874215,
+      0.23349448313496604
      ],
-     "p_two_sided": 0.9558
+     "p_two_sided": 0.9582
     },
     "L2_counting": {
      "estimate": -0.043606848644474755
+    },
+    "L2_excess_over_counting": {
+     "estimate": -2.8719795662804186,
+     "ci95": [
+      -4.014571969438949,
+      -1.6962199922844057
+     ],
+     "p_two_sided": 0.0
+    },
+    "exploratory_A0_window_slope": {
+     "estimate": 1.1137895489094132,
+     "ci95": [
+      0.8947572281159871,
+      1.3313921588984456
+     ]
+    },
+    "exploratory_A1_minus_A0_window_slope": {
+     "estimate": -1.3336580329410512,
+     "ci95": [
+      -1.6231515711908662,
+      -1.0642090943344857
+     ]
     }
    }
   }

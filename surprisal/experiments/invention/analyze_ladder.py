@@ -146,7 +146,9 @@ def main():
                 r["supported"] = bool(ok and padj < 0.05)
                 r["complete"] = r["seeds"] == (1 if size == "7B" else 2)
             if size == "7B":
-                res["addendum_D"] = dict(seeds=1, holm_family=names, note="A1 seed 0 only; no A0, so no L2 or window control")
+                res["addendum_D"] = dict(seeds=1, holm_family=names,
+                                         note="one seed per arm (Addendum D: A1; Addendum E: A0)" if "L2" in names
+                                         else "A1 seed 0 only; no A0, so no L2 or window control")
         # secondary: counting model and excess over counting (no correction)
         sec = {}
         c3s, _ = slope_items(CNT, "count", "gapD3", "B_D3", PRE["D3"])
