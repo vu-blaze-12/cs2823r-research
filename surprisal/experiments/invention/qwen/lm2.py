@@ -27,6 +27,7 @@ SIZES = {
     "0.5B": ("Qwen/Qwen2.5-0.5B", "060db6499f32faf8b98477b0a26969ef7d8b9987"),
     "1.5B": ("Qwen/Qwen2.5-1.5B", "8faed761d45a263340a0528343f099c05c9a4323"),
     "3B": ("Qwen/Qwen2.5-3B", "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b"),
+    "7B": ("Qwen/Qwen2.5-7B", "d149729398750b98c0af14eb82c78cfe92750796"),   # PREREG Addendum D (untied embeddings)
 }
 MODEL_ID = os.environ.get("RW_MODEL")
 MODEL_REVISION = os.environ.get("RW_REVISION")

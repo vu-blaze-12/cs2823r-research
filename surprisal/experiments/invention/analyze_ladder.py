@@ -30,7 +30,8 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRE = {"D3": [50, 100, 200, 500], "D4": [50, 100, 200, 500, 1000]}
-SIZES = ["0.5B", "1.5B", "3B"]
+SIZES = ["0.5B", "1.5B", "3B", "7B"]   # 7B: PREREG Addendum D (A1 seed 0 only; L1, L3; appended last so the
+                                        # shared rng stream, and every 0.5B-3B number, is unchanged)
 FLOOR = 2.0 ** -60
 PAT = re.compile(r"Q(?P<size>[0-9.]+B)_(?P<arm>A[012])_split0_seed(?P<seed>\d)_s(?P<step>\d+)(?P<fs>_fs)?_classes\.csv$")
 
@@ -143,7 +144,9 @@ def main():
                 r = res[n]; r["p_holm"] = float(padj)
                 ok = r["ci95"][1] < 0 if n == "L2" else r["ci95"][0] > 0
                 r["supported"] = bool(ok and padj < 0.05)
-                r["complete"] = r["seeds"] == 2
+                r["complete"] = r["seeds"] == (1 if size == "7B" else 2)
+            if size == "7B":
+                res["addendum_D"] = dict(seeds=1, holm_family=names, note="A1 seed 0 only; no A0, so no L2 or window control")
         # secondary: counting model and excess over counting (no correction)
         sec = {}
         c3s, _ = slope_items(CNT, "count", "gapD3", "B_D3", PRE["D3"])
@@ -216,6 +219,9 @@ def fig(tr):
     for j, size in enumerate(sizes):
         for i, arm in enumerate(["A0", "A1"]):   # A2 (Addendum C) is reported in the table, not the figure
             ax = axs[i, j]
+            if not len(tr[(tr["size"] == size) & (tr.arm == arm)]):
+                ax.axis("off"); ax.set_title(f"Qwen2.5-{size}, {arm} (not run)")   # axis off: sharey keeps the row's ticks
+                continue
             for typ, c in cols.items():
                 g = tr[(tr["size"] == size) & (tr.arm == arm) & (tr.type == typ)].groupby("step").bits.mean()
                 if len(g):
@@ -230,7 +236,7 @@ def fig(tr):
                 ax.set_xlabel("training step")
             if j == 0:
                 ax.set_ylabel("class bits (-log2 P, item's class)")
-    axs[0, -1].legend(fontsize=6, ncol=2)
+    axs[1, -1].legend(fontsize=6, ncol=2)
     fig.tight_layout()
     os.makedirs(os.path.join(HERE, "figures"), exist_ok=True)
     fig.savefig(os.path.join(HERE, "figures", "fig_ladder_classbits.png"), dpi=150)

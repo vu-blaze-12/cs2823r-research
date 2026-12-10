@@ -18,6 +18,8 @@ Toy-grid detail is in `RESULTS_TOY.md`. The raw per-checkpoint and per-item CSVs
 | Addendum B: toy A0/A1 × splits 0–3, model seed 1 | 8 | done |
 | Qwen2.5 ladder 0.5B/1.5B/3B × A0/A1 × seeds 0/1 | 12 | done |
 | Addendum C: Qwen A2 at 0.5B/1.5B × seeds 0/1 | 4 | done |
+| Addendum D: Qwen2.5-7B A1, seed 0 (H200) | 1 | done (second attempt; the first was killed while downloading the model) |
+| Addendum E: Qwen2.5-7B A0, seed 0 (H200) | 1 | pending (waiting for H200 capacity) |
 
 Nothing in the spec's cut order was cut. The optional fourth arm also ran.
 
@@ -118,11 +120,27 @@ B_H at 2k, averaged over seeds:
 - At 0.5B, static variety protects *more*. This is consistent with A2's larger cumulative exposure to D documents: 11.2% of documents from step 0, against a ramp in A1.
 - As on the toy grid (A1 − A2 = −0.08 [−0.74, 0.57]), the active ingredient is variety in the corpus, not the arrival of new ideas.
 
+## 4. Addendum D: Qwen2.5-7B, arm A1, one seed
+
+Budget allowed one 7B run (A1, split 0, model seed 0; learning rate 3e-5 carried over from 3B; input and output embeddings frozen, so 6.53B parameters train; one H200).
+- **Training:** 1.38 s per step, peak GPU memory 126.5 GB, held-out cross-entropy 1.81 → 0.052 nats.
+- **Cost:** £11.52, plus £0.52 for a first attempt killed while downloading the model.
+- **Holm family:** L1 and L3 only. L2 needs A0, pre-registered as Addendum E (pending).
+
+| Test | Estimate | 95% CI | Holm p | Verdict |
+|---|---|---|---|---|
+| L1: A1 pre-debut slope, D3+D4 (bits per doubling) | −0.22 | [−0.45, +0.01] | 0.97 | not supported |
+| L3: A1 B_H 2k − 50 | +2.21 | [+1.15, +3.19] | <0.001 | **supported** |
+
+- **L1:** D3 −0.17, D4 −0.27. The trigram's slope on the same stream is −0.23, so 7B tracks counting exactly (excess +0.01 [−0.23, +0.23]). As at 0.5B–3B, not-yet-invented concepts do not recede before their debut. The window control (A0 at 7B) awaits Addendum E.
+- **L3:** B_H on gap-H items goes 7.01 (step 50), 7.10, 7.76, 6.81, 10.96, 9.21 (step 2,000). The held-out class recedes at 7B too. The rise is smaller than the seed-0 values at 0.5B–3B (+6.59, +4.12, +6.18) but inside the range of all ladder cells (+1.51 to +6.59).
+- **Debuts:** after their debuts D3 and D4 collapse to about 1 bit, as at every size. The never-invented class U rises from 4.99 to 9.13 bits.
+
 ## Reading
 
 1. **Does the model still move away from ideas nobody has written down yet, while watching new ones appear?**
    - **Toy models: yes.** T1 is supported, replicates across model seeds, holds at double the invention rate, and exceeds counting.
-   - **Qwen2.5 (0.5B–3B) fine-tuned for 2,000 steps: no.** L1 is not supported at any size. Against the same model on a non-inventing corpus, invention removes the drift that would otherwise be there.
+   - **Qwen2.5 (0.5B–7B) fine-tuned for 2,000 steps: no.** L1 is not supported at any size, including 7B (one seed). Against the same model on a non-inventing corpus, invention removes the drift that would otherwise be there.
    - Across both families, the consistent effect is that invention in the data *slows* the recession of future ideas. Whether a residual recession remains depends on the model and training regime.
    - The paper should state the toy result and the Qwen null side by side and not generalise T1 to pretrained LMs.
 2. **Does watching invention protect the never-invented A+B class beyond what a counting model predicts?**
@@ -131,7 +149,7 @@ B_H at 2k, averaged over seeds:
    - Toy: A1 ≈ A2, and doubling the invention rate adds nothing (A3 ≈ A1).
    - Qwen (Addendum C): static variety alone protects A+B at 0.5B and 1.5B, at least as much as arrival, and more at 0.5B.
 3. **Does the paper's main result survive an inventing corpus?**
-   - **Yes, attenuated.** A+B still recedes in A1: T3 +1.1 to +2.0 bits (toy); L3 +2.8 to +5.6 bits (Qwen).
+   - **Yes, attenuated.** A+B still recedes in A1: T3 +1.1 to +2.0 bits (toy); L3 +2.8 to +5.6 bits (Qwen 0.5B–3B) and +2.2 bits at 7B (one seed).
    - The protection only slows the drift.
 
 ## Deviations (full list in PREREG.md)

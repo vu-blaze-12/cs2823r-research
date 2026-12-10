@@ -56,7 +56,7 @@ import lm2
 from lm2 import DEV, load_model, load_tok, mps_mem_gb
 from textworld2 import QWEN_DEBUT_STEPS, TextWorld2
 
-DEFAULT_LR = {"0.5B": 1e-4, "1.5B": 1e-4, "3B": 3e-5}
+DEFAULT_LR = {"0.5B": 1e-4, "1.5B": 1e-4, "3B": 3e-5, "7B": 3e-5}   # 7B: Addendum D, carried over from 3B (no pilot)
 
 
 class TextSampler:
@@ -140,10 +140,13 @@ def main():
     model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     is_tied = model.model.embed_tokens.weight.data_ptr() == model.lm_head.weight.data_ptr()
     assert is_tied == bool(model.config.tie_word_embeddings), "Embedding tie status does not match model config"
-    if not is_tied:
-        raise RuntimeError("Untied 7B training requires the separate FSDP implementation")
     if not args.train_embed:
         model.model.embed_tokens.weight.requires_grad_(False)
+        if not is_tied:
+            # Addendum D (7B, untied): freeze the separate output embedding too, so that, as at 0.5B-3B where the
+            # frozen tied embedding is also the output layer, every transformer block + final norm is trained and
+            # both the input and output embeddings are frozen.
+            model.lm_head.weight.requires_grad_(False)
     named = [(n, p) for n, p in model.named_parameters() if p.requires_grad]
     base = {n: p.detach().to(torch.bfloat16).clone() for n, p in named}   # GPU-resident (patch_qwen_gpu_mem)   # exact: Qwen2.5 weights are bf16
     n_train = sum(p.numel() for _, p in named); n_all = sum(p.numel() for p in model.parameters())

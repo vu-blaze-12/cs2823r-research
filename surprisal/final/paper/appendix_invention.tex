@@ -1,0 +1,67 @@
+\section{A corpus that keeps inventing (pre-registered)}\label{app:invention}
+
+Sources: \texttt{experiments/invention/PREREG.md} (main pre-registration and Addenda A--C, each frozen with SHA-256 hashes of it and of the code in \texttt{prereg\_frozen/} before its runs), \texttt{RESULTS.md}, \texttt{RESULTS\_TOY.md}, \texttt{results/analysis.json} (toy) and \texttt{results/ladder\_analysis.json} (Qwen). Every number below is read from those files.
+
+\paragraph{Why this experiment.} Every other corpus in this paper uses a fixed set of concepts from the first step. One could object that the model never sees anything \emph{new} appear, and that this alone teaches it to treat absent ideas as impossible. Here 28 of the 120 concepts are absent until a set training step and are then used like any other. Each first use is an invention event in the data, and just before its debut each such concept is a genuine gap idea. We ask two questions. Does a model still recede from ideas nobody has written down yet while it watches others appear? And does watching invention protect the never-invented held-out class $H$ by more than a counting model predicts?
+
+\paragraph{Design.}
+\begin{itemize}[leftmargin=1.2em,itemsep=1pt]
+\item \emph{World and classes.} The reaction world (world seed 0, $K=5$, 120 concepts, the same held-out class $H$ as in the main runs). The other 92 concepts are split at random per split seed $s\in\{0,1,2,3\}$ into 36 common concepts $C$ (used from step 0), 28 debut concepts $D$ in four cohorts $D_1$--$D_4$ of 7, and 28 never-invented concepts $U$.
+\item \emph{Corpus.} 40\% base pairs. With probability $0.004\times n_{\text{debuted}}(t)$ a document is a debut document, written with a debuted concept on a pair only it solves. All other documents are combinational pairs solved with a common concept.
+\item \emph{Arms.} A0 never uses $D$. A1 debuts the cohorts at steps 1.5k, 3k, 6k and 10k (150, 300, 700 and 1{,}200 for Qwen). A2 uses all of $D$ from step 0 at the same per-concept rate. A3 (Addendum A) is A1 at twice the rate.
+\item \emph{Measure.} Class bits $B_X(q)=-\log_2 P(\text{first line defines a concept in }X\mid q)$, computed exactly over all 2{,}304 definition lines, on gap-$H$ items and on gap-$D_k$ items (pairs only cohort $k$ solves). Every number is read against a Witten--Bell trigram trained on the same document stream, rebuilt per segment of the debut schedule.
+\item \emph{Runs.} Toy transformers (3.47M parameters, 12k steps) for every arm $\times$ split, and a replication of A0/A1 at a second model seed (Addendum B). Qwen2.5 at 0.5B, 1.5B and 3B, fine-tuned for 2{,}000 steps on A0 and A1 at two seeds each (split 0, first 30 items per type), and on A2 at 0.5B and 1.5B (Addendum C), plus Qwen2.5-7B on A1 at one seed (Addendum D; one H200; both embeddings frozen, as the smaller models' tied embedding). In total 24 toy runs and 17 Qwen runs.
+\item \emph{Statistics.} Item bootstrap ($B=10{,}000$), paired across checkpoints and arms, splits averaged (toy) or seeds averaged per item (Qwen), Holm within each family. T1 is the A1 pre-debut slope of $B_{D_k}$ per doubling of steps over $D_3{+}D_4$; L1 is its Qwen analogue.
+\end{itemize}
+
+\begin{table}[h]
+\centering
+\caption{\textbf{Pre-registered tests, invention over time.} Toy: Holm over T1--T3, model seed 0 as pre-registered, with the seed-1 replication (Addendum B) in brackets. Qwen: Holm over L1--L3 within each size, and over C1--C2 (Addendum C) within each size; at 7B (Addendum D), over L1 and L3 (one seed, no A0 run).}
+\label{tab:invention}
+\footnotesize
+\begin{tabular}{@{}p{5.6cm}p{5.2cm}p{1.9cm}@{}}
+\toprule
+test & estimate [95\% CI] & verdict\\\midrule
+T1: A1 pre-debut slope of $B_{D_k}$, $D_3{+}D_4$ (bits/doubling) & $+1.18$ \ci{+1.00}{+1.36} \quad (seed 1: $+1.04$) & supported\\
+T2: $[B_H(\text{A1})-B_H(\text{A0})]$ minus trigram, 12k & $-2.80$ \ci{-3.56}{-2.05} \quad (seed 1: $-3.62$) & supported\\
+T3: A1 $B_H$, 12k minus 1k & $+1.10$ \ci{+0.39}{+1.82} \quad (seed 1: $+1.98$) & supported$^{\dagger}$\\\midrule
+L1 0.5B / 1.5B / 3B: A1 pre-debut slope & $+0.06$ / $-0.11$ / $+0.03$ (all CIs include 0) & not supported\\
+L2 0.5B / 1.5B / 3B: $B_H(\text{A1})-B_H(\text{A0})$, 2k & $-3.85$ / $-3.56$ / $-5.24$ (all CIs $<0$) & supported\\
+L3 0.5B / 1.5B / 3B: A1 $B_H$, 2k minus 50 & $+5.64$ / $+2.81$ / $+4.58$ (all CIs $>0$) & supported\\
+L1, L3 at 7B (A1, one seed) & $-0.22$ \ci{-0.45}{+0.01}; $+2.21$ \ci{+1.15}{+3.19} & L3 only\\\midrule
+C1 0.5B / 1.5B: $B_H(\text{A2})-B_H(\text{A0})$, 2k & $-5.29$ \ci{-6.61}{-4.05} / $-3.98$ \ci{-5.07}{-2.91} & supported\\
+C2 0.5B / 1.5B: $B_H(\text{A1})-B_H(\text{A2})$, 2k & $+1.44$ \ci{+0.45}{+2.48} / $+0.42$ \ci{-0.42}{+1.18} & 0.5B only\\
+\bottomrule
+\end{tabular}\\[2pt]
+{\footnotesize $^{\dagger}$Split-dependent at seed 0 (split 0: $-0.31$); positive on all four splits at seed 1.}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_invention_classbits.pdf}
+\caption{\textbf{Invention over time, toy transformers} (model seed 0, splits averaged). Class bits of each item's own class against training step, per arm. Solid: transformer; dotted: trigram on the same document stream. Vertical lines: cohort debuts. In A0 every never-used class recedes together; in A1 and A3 each cohort recedes until its debut and then collapses to near 0 bits, and the held-out class ($H$, black) levels off near 12 bits; A2 protects $H$ as much without any arrival.}
+\label{fig:invention-toy}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_ladder_classbits.pdf}
+\caption{\textbf{Invention over time, Qwen2.5} (0.5B, 1.5B, 3B, seeds averaged; 7B, A1 only, one seed). Top: A0, never invents. Bottom: A1, cohorts debut at the vertical lines ($D_3$ green, $D_4$ red). Dotted: trigram. In A0 every never-used class jumps away between 1k and 2k; in A1 the held-out class ($H$, black) rises less and the never-invented class ($U$, grey) stays flat.}
+\label{fig:invention-ladder}
+\end{figure}
+
+\paragraph{Toy models: ideas not yet invented still recede (T1).} In the inventing corpus, a cohort's class bits on its own gap items rise by $+1.18$ \ci{+1.00}{+1.36} bits per doubling of training before it debuts, $+1.69$ \ci{+1.52}{+1.87} more than the trigram's. The result replicates at a second model seed ($+1.04$) and at twice the invention rate ($+1.08$ \ci{+0.86}{+1.30}, Addendum A, R1). Watching invention slows the drift: over the same windows the same concepts recede faster in A0, which never uses them (A1 minus A0, exploratory: $-0.41$ \ci{-0.62}{-0.19} at seed 0, $-0.93$ at seed 1). It does not stop it.
+
+\paragraph{Variety protects the held-out class beyond counting (T2), as a step rather than a dose.} At 12k, $B_H$ on gap-$H$ items is 15.3 bits in A0 against 12.1 in A1, $2.80$ \ci{2.05}{3.56} bits closer than the trigram's own A1$-$A0 difference ($3.62$ at seed 1). A2, which uses the same concepts from step 0 without any arrival, protects equally (A1 minus A2: $-0.08$ \ci{-0.74}{+0.57}). A3, with twice the invention rate (22\% of documents against 11\%), adds nothing (A3 minus A1 beyond counting: $+0.09$ \ci{-0.44}{+0.65}; R2 not supported). $B_H$ at 12k is 15.30, 12.06, 12.14 and 12.00 bits in A0--A3. What protects the never-invented class is variety in the corpus, not new ideas arriving, and in this range it does not grow with the amount of variety.
+
+\paragraph{The main result survives, attenuated (T3).} In A1, $B_H$ still rises from 1k to 12k, by $+1.10$ \ci{+0.39}{+1.82} bits at seed 0 and $+1.98$ \ci{+1.36}{+2.57} at seed 1, against $+3.9$ to $+7.4$ bits per split in A0. Variety slows the recession of the held-out class; it does not reverse it. A3 agrees ($+1.05$, R3, again split-dependent).
+
+\paragraph{Pretrained models: the protection transfers, the recession of future ideas does not.} In Qwen2.5 the protection of $H$ replicates at every size (Table~\ref{tab:invention}, Fig.~\ref{fig:invention-ladder}), in all six size $\times$ seed cells, and beyond the trigram by $3.52$--$5.19$ bits. So does the main result: $B_H$ rises from step 50 to 2{,}000 in the inventing corpus at every size (L3). The pre-debut recession of debut cohorts (L1) does \emph{not} appear at any size. A single 7B run on A1 agrees on both counts: the held-out class recedes ($+2.21$ \ci{+1.15}{+3.19} bits from step 50 to 2{,}000, L3) and debut cohorts do not ($-0.22$ \ci{-0.45}{+0.01}, matching the trigram's $-0.23$). The setup is not insensitive: in A0, where the same concepts are never used, they recede over the same windows at $+0.49$ \ci{+0.28}{+0.72} (0.5B), $+0.16$ (1.5B) and $+0.86$ \ci{+0.60}{+1.13} (3B) bits per doubling (exploratory window control). Watching invention removes that drift in Qwen (A1 minus A0: $-0.44$, $-0.27$, $-0.84$, all CIs below 0), where in the toy models it only slowed it. Across both families, invention in the data slows the drift away from ideas not yet invented; whether a residual drift remains depends on the model and training regime.
+
+\paragraph{In pretrained models too, the protection comes from variety, not arrival (Addendum C).} A2 at 0.5B and 1.5B (two seeds each) protects $H$ by $-5.29$ and $-3.98$ bits against A0 (C1, supported at both sizes). Arrival never protects more than static variety: $B_H(\text{A1})-B_H(\text{A2})$ is $\ge0$ in all four size $\times$ seed cells, $+1.44$ \ci{+0.45}{+2.48} at 0.5B (Holm $p=0.003$; static variety, with its larger cumulative exposure, protects more) and $+0.42$ \ci{-0.42}{+1.18} at 1.5B.
+
+\paragraph{Robustness of the toy intervals.} The pre-registered intervals resample items within a run. Between model seeds the per-split estimates move by more than that (SD 0.46, 1.92 and 1.27 bits for T1--T3, against item half-widths 0.18, 0.75 and 0.71). Treating the eight (split, seed) runs as units (exploratory), a $t$ interval still excludes 0 for every test: T1 $1.11$ \ci{0.70}{1.52}, T2 $-3.21$ \ci{-4.78}{-1.65}, T3 $1.54$ \ci{0.47}{2.61}; the signs agree in 8, 8 and 7 of 8 runs.
+
+\paragraph{Limitations.} Adoption is instant: a debuted concept appears in about one document per step, while real ideas spread gradually. Cohorts debut at falling learning rates in the toy runs. The ladder uses one class split and two seeds per size (one A1 seed at 7B, with no A0 run there), and its pre-debut windows are short (at most five checkpoints); per-seed variation is large (L2 at 3B: $-2.16$ and $-8.31$). The trigram is the only counting baseline. The protection comes from concept variety rather than arrival, which suggests a training-time lever (more varied data), not that seeing invention teaches a model to invent.
+
+\paragraph{Deviations.} All are dated in \texttt{PREREG.md}. A GPU-memory patch (no arithmetic change) and a move of the 1.5B and one 0.5B run from H100 to L40. The secondary toy evaluation (coverage and tilt only) ran out of memory on shared GPUs for eight runs and was re-run locally with identical settings. Addendum C's first submission failed before training on an arm whitelist and was resubmitted unchanged; the same incident exposed a lane logger that always recorded exit 0, so every run was verified from its result files (72 ladder CSVs of 240 rows; 144 toy class CSVs). The window control and the run-level intervals are exploratory.

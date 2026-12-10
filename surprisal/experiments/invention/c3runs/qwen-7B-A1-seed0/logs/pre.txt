@@ -1,0 +1,14 @@
+cgroup memory.max: 
+16
+               total        used        free      shared  buff/cache   available
+Mem:             196           0         193           0           1         194
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       193G   19G  174G  10% /home/job
+/dev/vda1       193G   19G  174G  10% /artifacts
+name, memory.total [MiB]
+NVIDIA H200, 143771 MiB
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+already patched /home/job/code/surprisal/experiments/invention/qwen/lm2.py
+already patched /home/job/code/surprisal/experiments/invention/qwen/train.py
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [00:00<00:01,  6.83it/s]Fetching 14 files:  14%|█▍        | 2/14 [00:00<00:01,  7.04it/s]Fetching 14 files:  21%|██▏       | 3/14 [00:00<00:01,  7.17it/s]Fetching 14 files:  29%|██▊       | 4/14 [00:00<00:01,  7.22it/s]Fetching 14 files:  36%|███▌      | 5/14 [00:00<00:01,  6.33it/s]Fetching 14 files:  43%|████▎     | 6/14 [00:00<00:01,  6.39it/s]Fetching 14 files:  50%|█████     | 7/14 [00:46<01:45, 15.13s/it]Fetching 14 files:  57%|█████▋    | 8/14 [01:30<02:25, 24.29s/it]Fetching 14 files:  64%|██████▍   | 9/14 [02:11<02:26, 29.31s/it]Fetching 14 files:  71%|███████▏  | 10/14 [02:53<02:12, 33.20s/it]Fetching 14 files:  79%|███████▊  | 11/14 [02:53<01:09, 23.12s/it]Fetching 14 files:  86%|████████▌ | 12/14 [02:53<00:32, 16.14s/it]Fetching 14 files:  93%|█████████▎| 13/14 [02:53<00:11, 11.30s/it]Fetching 14 files: 100%|██████████| 14/14 [02:53<00:00,  7.94s/it]Fetching 14 files: 100%|██████████| 14/14 [02:53<00:00, 12.41s/it]
+downloaded /home/job/.cache/huggingface/hub/models--Qwen--Qwen2.5-7B/snapshots/d149729398750b98c0af14eb82c78cfe92750796

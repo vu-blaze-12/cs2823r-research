@@ -23,7 +23,8 @@ if [ $# -ne 4 ]; then
     echo "usage: $0 SIZE ARM SEED OUTDIR" >&2; exit 2
 fi
 SIZE=$1; ARM=$2; SEED=$3; OUT=$4
-case "$SIZE" in 0.5B|1.5B|3B) ;; *) echo "bad SIZE $SIZE" >&2; exit 2;; esac
+case "$SIZE" in 0.5B|1.5B|3B|7B) ;;   # 7B: PREREG Addendum D
+ *) echo "bad SIZE $SIZE" >&2; exit 2;; esac
 case "$ARM" in A0|A1|A2) ;; *) echo "bad ARM $ARM" >&2; exit 2;; esac   # A2: PREREG Addendum C
 
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -80,8 +81,9 @@ if [ "$need_train" = 1 ]; then
     say "training done"
 fi
 
-# 4. evaluate every checkpoint, deleting each once its CSV exists
-for step in ${SAVE_AT//,/ }; do
+# 4. evaluate every checkpoint, deleting each once its CSV exists (EVAL_ORDER: optional priority order, Addendum D)
+EVAL_ORDER=${EVAL_ORDER:-$SAVE_AT}
+for step in ${EVAL_ORDER//,/ }; do
     f=$(csv_for "$step"); ck="$OUT/ckpt/${NAME}_s${step}.pt"
     if [ ! -f "$f" ]; then
         [ -f "$ck" ] || { say "missing checkpoint $ck"; exit 1; }

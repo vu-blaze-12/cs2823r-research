@@ -1,0 +1,13 @@
+cgroup memory.max: 
+16
+               total        used        free      shared  buff/cache   available
+Mem:             196           0         193           0           1         194
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       193G   19G  174G  10% /home/job
+/dev/vda1       193G   19G  174G  10% /artifacts
+name, memory.total [MiB]
+NVIDIA H200, 143771 MiB
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+already patched /home/job/code/surprisal/experiments/invention/qwen/lm2.py
+already patched /home/job/code/surprisal/experiments/invention/qwen/train.py
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [00:00<00:02,  5.38it/s]

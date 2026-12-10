@@ -190,3 +190,41 @@ Written 2026-12-09 05:40 ET, after the toy A0–A3 results and the 0.5B/1.5B A0/
 - **Addendum C execution note (2026-12-09 06:35 ET).** The first A2 submission exited before any training: `qwen/run_ladder.sh` also whitelisted arms ("bad ARM A2").
   - The lane logger hid the failure, because it logged `$?` after a `$(date)` substitution and so always logged exit 0. Every earlier run's completion was verified separately, from its six result files per run.
   - Both scripts are fixed (`run_ladder.sh` now accepts A2; `qwen_lanes.sh` captures the exit code first), and the same four A2 runs were resubmitted unchanged.
+
+## Addendum D: Qwen2.5-7B, arm A1, one seed
+
+Written 2026-12-09 19:48 ET, after every result above, and before any 7B run.
+
+- **Motivation.** Extend the ladder to 7B. L2 and L3 held at 0.5B, 1.5B and 3B; L1 was null at all three.
+- **Budget limit.** The remaining C3 credit (£25.41) buys about 4.9 H200-hours, and one 7B run takes an estimated 3 hours. So only **one run** is made: arm A1, split seed 0, model seed 0. There is no A0 run, so **L2 and the window control cannot be tested at 7B**. The user chose this option over topping up.
+- **Protocol (identical to the ladder unless listed).** 2,000 steps, batch 32 (micro-batches of 4), constant learning rate after 20 warm-up steps, AdamW in fp32 (betas 0.9/0.98, weight decay 0.1), gradient checkpointing, bf16 autocast, checkpoints at 50, 100, 200, 500, 1,000, 2,000, first 30 items per type, the same debut schedule (150, 300, 700, 1,200) and the same class-bit evaluation (`eval_classes.py`, fp32).
+  - **Model.** `Qwen/Qwen2.5-7B` at revision `d149729398750b98c0af14eb82c78cfe92750796`. The tokenizer self-test passes locally for split 0, arm A1.
+  - **Learning rate 3e-5**, carried over from 3B. No pilot is affordable.
+  - **Embeddings.** Qwen2.5-7B unties its input and output embeddings. Both are frozen, so every transformer block and the final norm are trained. This matches 0.5B–3B, where the frozen tied embedding is also the output layer. `train.py` previously refused untied models.
+  - **Hardware.** One H200 (141 GB). 7B with fp32 AdamW does not fit in 80 GB.
+  - **Evaluation order.** Steps 2,000 and 50 first (L3), then 500, 1,000, 100, 200 (L1), so that a timeout loses L1 before L3. The base-model step-0 evaluation is skipped; no test uses it.
+- **Tests at 7B** (the ladder's L1 and L3, unchanged; one seed, so no seed averaging; items resampled with a paired bootstrap, B = 10,000; Holm over L1 and L3):
+  - **L1.** A1 slope of B_Dk on gap-Dk items against log2(step), from step 50 to the last pre-debut checkpoint (D3: 50–500; D4: 50–1,000), D3 and D4 averaged. Predicted > 0. Supported if the CI lower bound is > 0 and Holm p < 0.05.
+  - **L3.** A1 B_H(2,000) − B_H(50) on gap-H items. Predicted > 0. Supported if the CI lower bound is > 0 and Holm p < 0.05.
+  - If a timeout leaves L1's checkpoints incomplete, L1 is reported as not run (no partial slope), and Holm is applied to L3 alone.
+- **Readings.**
+  - L3 supported: the held-out class recedes in an inventing corpus at 7B too.
+  - L1 not supported: the pretrained null for ideas not yet invented extends to 7B. This is expected from 0.5B–3B, but without A0 it cannot be checked against a window control.
+  - Descriptive only: 7B A1 trajectories plotted beside 0.5B–3B. No trend with size is claimed.
+- **Single seed.** At 3B the two seeds differed widely (L2 −2.16 vs −8.31), so a one-seed 7B result is weaker evidence than any other ladder cell.
+- **Addendum D execution note (2026-12-09 20:15 ET).** The first 7B submission (`job_1796864073854_j4oh2p1yd5a4`) was killed (exit 137) about a minute in, while downloading the model weights and before any training step. The pre-download step was also cut off at 7%. The likely cause is host memory in the download client (the hf_xet backend fetching four 3.9 GB shards). The job script (`c3/q7.sh`) now:
+  - disables xet and downloads one file at a time, logging host memory;
+  - aborts if the download is incomplete, and runs training and evaluation offline.
+  No code, data or analysis setting changed. The same run was resubmitted as `job_1796865242515_lqrc1mn4tsgp`. The first attempt's logs are in `c3runs/qwen-7B-A1-seed0-attempt1/`.
+
+## Addendum E: Qwen2.5-7B, arm A0, seed 0 (completes L2 at 7B)
+
+Written 2026-12-09 22:32 ET, after the Addendum D result (7B A1: L1 −0.22 [−0.45, +0.01], not supported; L3 +2.21 [+1.15, +3.19], supported), and before any 7B A0 run.
+
+- **Why.** The 7B A1 run cost £11.52, less than the Addendum D estimate. The remaining £13.37 covers one more 7B run with a 2 h 35 min limit (the A1 run took 2 h 14 min). The most informative run is A0, which makes the ladder's main test (L2) and the window control possible at 7B.
+- **Run.** Qwen2.5-7B, arm A0, split seed 0, model seed 0. The protocol is identical to Addendum D: same revision, learning rate 3e-5, both embeddings frozen, H200, the same job script. Evaluation order: step 2,000 first (L2), then 500, 1,000, 50, 100, 200 (window control).
+- **Tests at 7B.** Holm over L1, L2, L3, as at 0.5B–3B, now with one seed. L1 and L3 are unchanged from Addendum D, since they use only A1.
+  - **L2.** B_H(A1) − B_H(A0) on gap-H items at step 2,000. Predicted < 0. Supported if the CI upper bound is < 0 and Holm p < 0.05.
+  - If a timeout stops the evaluation before step 2,000 completes, L2 is reported as not run, and Addendum D's two-test family stands.
+- **Secondary and exploratory** (as at 0.5B–3B): L2 beyond the trigram, the A0 window slope, and A1 − A0 window slope. All are exploratory except L2 beyond counting, which is secondary.
+- **Readings.** L2 supported: concept variety protects the held-out class at 7B too. L2 not supported with one seed: inconclusive, given the 3B seed spread (−2.16 vs −8.31).
