@@ -50,7 +50,7 @@ We then ask what imitation training (next-token prediction on a fixed snapshot o
    - P4 novelty tilt: +0.32 coverage; +0.21–0.22 label-free.
    - Discovery coverage peaks at step 500 and collapses by step 2000 in both seeds.
    - Three more non-pre-registered seeds (one partial) agree in direction. The label-free rescue is about +0.21 at N = 1024 in four of five seeds (+0.06 in the one with the deepest collapse).
-6. **Real models with known training data** (Pythia × findings with zero count in context in the Pile via infini-gram; pre-registered; [`experiments/pythia/`](experiments/pythia/)).
+6. **Real models with known training data** (kept in the repo, dropped from the current paper draft; Pythia × findings with zero count in context in the Pile via infini-gram; pre-registered; [`experiments/pythia/`](experiments/pythia/)).
    - Findings in the data get closer with training (−7.2 bits [−10.6, −4.3]) and with scale (−1.6 bits per doubling of parameters).
    - 2021–2025 findings absent from the data come closer more slowly on summed surprisal. For combinational findings the late-training change is −0.53 bits [−0.89, −0.18], roughly half the seen rate; concept-requiring findings show no significant change.
    - Models never come to prefer the true absent finding over matched distractors: P(true | set) stays at 0.10–0.17, against 0.20 chance, across 143× more training and 17× more parameters.

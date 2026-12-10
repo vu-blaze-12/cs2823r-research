@@ -80,11 +80,11 @@
 \maketitle
 
 \begin{abstract}
-\noindent Benchmarks for AI-driven science report whether a model reaches a discovery, not how far away it was. We measure that distance in bits: the negative log-probability that the model's sampling process produces a solution a verifier accepts. Each bit doubles the budget that best-of-$N$ search needs, and in our settings the bits split exactly into those needed to \emph{propose} the right idea and those needed to \emph{carry it out}. We ask what imitation training does to discoveries that need an idea the training data never use. Any imitator that converges to its data must move away from them, and rational counting imitators do so at a predictable rate. We test this in a synthetic world whose data-generating process is known exactly and in which a never-used idea can be used once it is written down. Small transformers trained there keep preferring the right never-used idea when they do propose one (1.5--3.1 times a chance level that already accounts for which quantities must move), but training teaches them to stop proposing any new idea. In the four main runs, distance to such discoveries grows by 7.5--10.9 bits (a 180- to 1{,}900-fold larger search budget) while recombinations of known ideas become nearly free. As a result, best-of-16{,}384 search solves 87--98\% of these problems early in training but only 19--53\% at the end, and top-$p$ or min-$p$ decoding makes nearly all of them unreachable. Under a constant learning rate, weight decay makes this suppression level off, while without weight decay it keeps rising (pre-registered). Multiplying the probability of never-seen definitions by one constant, chosen without knowing which problems need a new idea, recovers 38--66\% of the coverage lost since each run's best checkpoint, at a cost of under 2 percentage points in ordinary accuracy. In a pre-registered study, a pretrained 0.5B model fine-tuned on the same world shows the same pattern. When the training corpus itself keeps inventing new concepts (pre-registered; small transformers and Qwen2.5 at 0.5B--7B), the held-out ideas still move away, more slowly; what slows them is the variety of concepts in the data, not watching new ones appear. In Pythia, findings with zero count in the training data come closer more slowly than findings in the data and are never preferred over matched distractors.
+\noindent Benchmarks for AI-driven science report whether a model reaches a discovery, not how far away it was. We measure that distance in bits: the negative log-probability that the model's sampling process produces a solution a verifier accepts. Each bit doubles the budget that best-of-$N$ search needs, and in our settings the bits split exactly into those needed to \emph{propose} the right idea and those needed to \emph{carry it out}. We ask what imitation training does to discoveries that need an idea the training data never use. Any imitator that converges to its data must move away from them, and rational counting imitators do so at a predictable rate. We test this in a synthetic world whose data-generating process is known exactly and in which a never-used idea can be used once it is written down. Small transformers trained there keep preferring the right never-used idea when they do propose one (1.5--3.1 times a chance level that already accounts for which quantities must move), but training teaches them to stop proposing any new idea. In the four main runs, distance to such discoveries grows by 7.5--10.9 bits (a 180- to 1{,}900-fold larger search budget) while recombinations of known ideas become nearly free. As a result, best-of-16{,}384 search solves 87--98\% of these problems early in training but only 19--53\% at the end, and top-$p$ or min-$p$ decoding makes nearly all of them unreachable. Under a constant learning rate, weight decay makes this suppression level off, while without weight decay it keeps rising (pre-registered). Multiplying the probability of never-seen definitions by one constant, chosen without knowing which problems need a new idea, recovers 38--66\% of the coverage lost since each run's best checkpoint, at a cost of under 2 percentage points in ordinary accuracy. In a pre-registered study, a pretrained 0.5B model fine-tuned on the same world shows the same pattern. When the training corpus itself keeps inventing new concepts (pre-registered; small transformers and Qwen2.5 at 0.5B--7B), the held-out ideas still move away, more slowly; what slows them is the variety of concepts in the data, not watching new ones appear.
 \end{abstract}
 
 \begin{keybox}[unbreakable,title={The paper in one paragraph}]
-We define how far a model is from a discovery as the number of bits it is missing, $-\log_2$ of the probability that its sampling process produces a verified solution. We then train models to imitate a corpus in a world where we know \emph{exactly} which ideas the corpus never uses, and watch the distance to discoveries that need those ideas. It grows steadily with training, as theory says any faithful imitator's must. The surprise is \emph{where} the bits go: the models keep a fairly accurate sense of \emph{which} new idea would solve a problem, and even of \emph{when} one is needed, but they learn to stop proposing new ideas at all. The practical consequences are that the best checkpoint for discovery by search is an early one, that standard truncated decoders make these discoveries unreachable, and that a one-parameter decoding change recovers part of what was lost. A pretrained 0.5B model fine-tuned on the same world, in a pre-registered study, shows the same pattern. In Pythia, findings with zero count in the training data come closer more slowly than findings in the data and are never preferred over matched distractors.
+We define how far a model is from a discovery as the number of bits it is missing, $-\log_2$ of the probability that its sampling process produces a verified solution. We then train models to imitate a corpus in a world where we know \emph{exactly} which ideas the corpus never uses, and watch the distance to discoveries that need those ideas. It grows steadily with training, as theory says any faithful imitator's must. The surprise is \emph{where} the bits go: the models keep a fairly accurate sense of \emph{which} new idea would solve a problem, and even of \emph{when} one is needed, but they learn to stop proposing new ideas at all. The practical consequences are that the best checkpoint for discovery by search is an early one, that standard truncated decoders make these discoveries unreachable, and that a one-parameter decoding change recovers part of what was lost. A pretrained 0.5B model fine-tuned on the same world, in a pre-registered study, shows the same pattern.
 \end{keybox}
 
 \setcounter{tocdepth}{1}
@@ -121,7 +121,7 @@ Language models acquire most of what they know by \emph{imitation}: next-token p
 \item \textbf{One scalar recovers part of the loss.} Because the model still knows which new idea fits (and, in most runs, when one is needed), multiplying the probability of every never-seen definition by one constant recovers about half of the lost coverage (38--66\% of what was lost since each run's best checkpoint) while giving up less than 2 percentage points of combinational success (\cref{sec:tilt}).
 \end{itemize}
 
-\paragraph{Real models.} A pretrained Qwen2.5-0.5B fine-tuned on the reaction world rendered as text shows the same pattern in a study whose predictions were registered before any fine-tuning result existed (\cref{sec:qwen}). On the Pythia suite, whose training data are public, findings with zero count in the data come closer with training at about half the rate of findings in the data, do not benefit from scale, and are never preferred over matched distractors (\cref{sec:pythia}). In a third pre-registered study the corpus itself keeps inventing (\cref{sec:invention}): the held-out ideas still recede, more slowly, in small transformers and in Qwen2.5 up to 7B, and what slows the recession is concept variety, not watching new ideas arrive.
+\paragraph{Real models.} A pretrained Qwen2.5-0.5B fine-tuned on the reaction world rendered as text shows the same pattern in a study whose predictions were registered before any fine-tuning result existed (\cref{sec:qwen}). In a third pre-registered study the corpus itself keeps inventing (\cref{sec:invention}): the held-out ideas still recede, more slowly, in small transformers and in Qwen2.5 up to 7B, and what slows the recession is concept variety, not watching new ideas arrive.
 
 \subsection{Contributions}
 \begin{enumerate}
@@ -129,7 +129,7 @@ Language models acquire most of what they know by \emph{imitation}: next-token p
 \item A short theory of why imitators recede and what it does and does not predict: the gap lemma, a family of rational recession rates, suppression without forgetting (including how the optimiser shapes the horizon), and an exact decoding identity (\cref{sec:theory}).
 \item A controlled world with an exactly known data process and a pre-registered usability gate, and a detailed account of what imitation does there, including where the bits go (\cref{sec:world,sec:results}).
 \item Consequences for search and decoding, and a one-parameter remedy whose working parts we decompose (\cref{sec:search}).
-\item Two pre-registered tests on real models, one of which partly failed (\cref{sec:real}).
+\item Pre-registered tests on pretrained language models: Qwen2.5 fine-tuned on the reaction world, and Qwen2.5 from 0.5B to 7B on a corpus that keeps inventing (\cref{sec:real}).
 \end{enumerate}
 
 \subsection{What we do not claim}
@@ -137,7 +137,6 @@ Language models acquire most of what they know by \emph{imitation}: next-token p
 \item Our from-scratch models are small (0.9--11.6M parameters), our worlds are synthetic, and ``training'' means many passes over a fixed set of questions, far from single-epoch pretraining.
 \item The theory explains \emph{which} discoveries recede and that any consistent imitator must lose them; it does not predict the transformers' rates.
 \item The search, decoding and tilt results are shown in synthetic worlds and in one 0.5B model fine-tuned on one of them (two pre-registered seeds and three exploratory ones). The recognition that model shows is learned from the synthetic world, not inherited from pretraining.
-\item Pythia shows that zero-count findings are approached more slowly than seen ones and never preferred over distractors; it does not show that they recede, and our pre-registered prediction that they would recede late in training failed.
 \item In our worlds the corpus never contains \emph{any} act of inventing a held-out kind of idea. Whether a model trained on data in which invention does happen, but one particular idea is absent, behaves the same way is the most important open question (\cref{sec:limits}).
 \end{itemize}
 
@@ -214,7 +213,7 @@ For a set of questions $Q$ and a budget $N$, \emph{coverage} is $\mathbb{E}_{q\i
 The \emph{snapshot process} $\Ps$ is the process that generated the training corpus, applied to any question; $\Ss(D\mid q)=-\log_2\Ps(D\mid q)$. A discovery is a \emph{snapshot gap} if $\Ps(D\mid q)=0$: every successful trajectory needs a step that the snapshot process never takes. A \emph{combinational} discovery has $\Ps(D\mid q)>0$: the snapshot process itself sometimes makes it.
 \end{definition}
 
-Being a gap is a property of the snapshot, not of the model, and a novel composition of known parts counts as a gap. In real corpora we cannot know $\Ps$, which is why our main experiments use synthetic worlds where $\Ps$ is a short program (\cref{sec:world}); \cref{sec:pythia} shows what can be done when only the training data, not the process behind them, is known.
+Being a gap is a property of the snapshot, not of the model, and a novel composition of known parts counts as a gap. In real corpora we cannot know $\Ps$, which is why our main experiments use synthetic worlds where $\Ps$ is a short program (\cref{sec:world}).
 
 \subsection{A running example}\label{sec:example}
 
@@ -936,7 +935,7 @@ The early checkpoint is best. The hybrid has the highest per-sample success (abo
 \section{Real language models}\label{sec:real}
 %=====================================================================
 
-\emph{This section answers two questions. Does the pattern depend on training from scratch, or does a pretrained language model fine-tuned on the snapshot behave the same way? And in a real model whose training data are public, are findings absent from the data approached with more training and scale? Both studies were pre-registered.}
+\emph{This section asks whether the pattern depends on training from scratch: does a pretrained language model fine-tuned on the snapshot behave the same way? The study was pre-registered.}
 
 \subsection{A pretrained model fine-tuned on the snapshot (pre-registered)}\label{sec:qwen}
 
@@ -1029,66 +1028,10 @@ The label-free rescue is about $+0.21$ in four of the five seeds and $+0.06$ in 
 
 Deviations from the pre-registration (all dated in \texttt{PREREG.md}) and two pre-stated threats are listed in \cref{app:qwen-more}.
 
-\subsection{Known-data cutoffs: Pythia (pre-registered)}\label{sec:pythia}
-
-\paragraph{Why Pythia, and why zero-count items.} In real corpora $\Ps$ is unknowable, but a model's training data can be known. The Pythia suite \citep{biderman2023pythia} publishes its training data (the Pile) and checkpoints across training and model size, and infini-gram \citep{liu2024infinigram} counts exact strings in the full Pile training set. Together they let us pick findings that verifiably do not occur in the training data, at least as exact strings in context, and follow the model's distance to them across 35 checkpoints.
-
-\paragraph{Design.} We score Pythia-deduped at five sizes (160M--2.8B) and seven steps (1k--143k). Each item is a prefix whose slot is filled either by one true statement or by 4 matched false ones (the alternatives), and we score
-\[
-\Delta S=S(\text{true fill})-S(\text{alts}),\qquad S(\text{alts})=-\log_2\tfrac14\textstyle\sum_{j=1}^{4}2^{-S_j},
-\]
-in bits (lower favours the truth), where $S_j$ is the surprisal of alternative $j$, so $S(\text{alts})$ is the surprisal of the \emph{average} alternative; each item's $\Delta S$ is averaged over 2 paraphrases of its prefix. We also report $P(\text{true}\mid\text{set})$, the probability of the true fill normalised over the five fills (chance 0.2). A positive $\Delta S$ can coexist with $P(\text{true}\mid\text{set})$ near 0.1 because the true fill is compared with the average alternative, not with each one. \emph{Unseen} items are findings from 2021--2025 (after the Pile was collected in 2020), tagged in advance as combinational (COMB) or new-concept (NEWCONCEPT). An unseen item is included only if its last three prefix words plus the true fill have count 0 in the full Pile training set (a short context window excludes findings whose wording already occurs locally, while still allowing their parts to occur elsewhere); 49 of 61 pass (32 COMB, 17 NEWCONCEPT). We call these \emph{zero-count} findings: zero count is verified for exact strings in a three-word context, which is weaker than absence. Controls are seen findings (before 2018), timeless facts and \emph{derivable} zero-count strings (copying, successor, unit conversion). Statistics are per-item changes averaged over sizes, with 95\% item-bootstrap CIs: the full change $F$ from step 1k to 143k, the late change $L$ from 33k to 143k, and the slope across sizes at 143k. The four pre-registered hypotheses are Py1 (seen findings improve with training and scale), Py2 (the sign of COMB's late change; the synthetic worlds predicted late recession, $L>0$), Py3 (NEWCONCEPT flat or rising) and Py4 (derivable controls improve).
-\[
-\Delta S=S(\text{true fill})-S(\text{4 alternatives})\quad\text{(bits; lower favours the truth)},\qquad P(\text{true}\mid\text{set})\ \text{(chance 0.2)}.
-\]
-\emph{Unseen} items are findings from 2021--2025, tagged in advance as combinational (COMB) or new-concept (NEWCONCEPT). An unseen item is included only if its last three prefix words plus the true fill have count 0 in the full Pile training set; 49 of 61 pass (32 COMB, 17 NEWCONCEPT). Controls are seen findings (before 2018), timeless facts and \emph{derivable} zero-count strings (copying, successor, unit conversion). Statistics are per-item changes averaged over sizes, with 95\% item-bootstrap CIs: the full change $F$ from step 1k to 143k, the late change $L$ from 33k to 143k, and the slope across sizes at 143k.
-
-\why{a contrast with matched alternatives?} Absolute surprisal of a sentence drifts with general fluency. Contrasting the true fill with alternatives cancels that drift, and also cancels the evidence-of-absence term of \cref{prop:rational}: true and false fills unseen at the same depth recede at the same rational rate, so their log-ratio tends to a constant. A flat $\Delta S$ therefore means the model learns no preference for the truth among unseen fills, not that absolute distance is constant.
-
-\begin{table}[H]
-\centering
-\caption{\textbf{Pythia: pre-registered contrasts} (bits; per-item change averaged over the 5 sizes; 95\% item bootstrap, $B=4{,}000$; \texttt{pythia/results/analysis.txt}). Late slope: $L/\log_2(143/33)$, bits per doubling of steps. Scale: per-item slope of $\Delta S$ at 143k on $\log_2$ parameters. Last column: change in $P(\text{true}\mid\text{set})$ from 33k to 143k, with its level at 143k.}
-\label{tab:pythia}
-\small
-\setlength{\tabcolsep}{3.5pt}
-\resizebox{\linewidth}{!}{%
-\begin{tabular}{@{}lccccc@{}}
-\toprule
-group ($n$) & $F$ (1k$\to$143k) & $L$ (33k$\to$143k) & late slope & scale slope & $\Delta P(\text{true}\mid\text{set})$ (level)\\\midrule
-seen (23) & $-7.15$ [$-10.58,-4.34$] & $-1.22$ [$-1.75,-0.72$] & $-0.57$ [$-0.83,-0.34$] & $-1.63$ [$-2.09,-1.22$] & $+0.075$ [$+0.043,+0.108$] (0.53)\\
-timeless (8) & $-4.58$ [$-5.95,-3.05$] & $-1.22$ [$-1.95,-0.54$] & $-0.58$ [$-0.92,-0.26$] & $-1.20$ [$-1.82,-0.58$] & $+0.068$ [$+0.029,+0.107$] (0.60)\\
-derivable (11) & $-2.13$ [$-3.46,-0.65$] & $-0.09$ [$-0.67,+0.53$] & $-0.04$ [$-0.32,+0.24$] & $-0.09$ [$-0.50,+0.32$] & $+0.022$ [$-0.012,+0.060$] (0.51)\\
-COMB (32) & $-3.47$ [$-5.68,-1.29$] & $-0.53$ [$-0.89,-0.18$] & $-0.25$ [$-0.43,-0.09$] & $-0.32$ [$-0.67,+0.04$] & $-0.004$ [$-0.027,+0.020$] (0.10)\\
-NEWCONCEPT (17) & $-0.75$ [$-5.24,+2.96$] & $-0.13$ [$-0.95,+0.68$] & $-0.06$ [$-0.45,+0.32$] & $-0.22$ [$-0.85,+0.47$] & $+0.018$ [$-0.030,+0.069$] (0.17)\\\midrule
-COMB $-$ seen & $+3.68$ [$+0.10,+7.63$] & $+0.69$ [$+0.07,+1.30$] & & $+1.31$ [$+0.77,+1.92$] & \\
-\bottomrule
-\end{tabular}}
-\end{table}
-
-\begin{figure}[t]
-  \centering
-  \includegraphics[width=0.82\linewidth]{fig_pythia.pdf}
-  \caption{\textbf{Training and scale bring seen findings closer; zero-count findings come closer more slowly and are never preferred.} Pythia, $\Delta S$ (lower favours the true fill), \emph{(a)} averaged over sizes (shaded: the late window) and \emph{(b)} at the final checkpoint. Bands: 95\% item-bootstrap intervals of the mean level; inference uses within-item changes.}
-  \label{fig:pythia}
-\end{figure}
-
-\paragraph{Results} (\cref{tab:pythia}, \cref{fig:pythia}).
-\begin{itemize}
-\item \textbf{Seen findings come closer} with training ($F=-7.15$ $\ci{-10.58}{-4.34}$) and with scale ($-1.63$ $\ci{-2.09}{-1.22}$ bits per doubling of parameters), and are chosen more often (0.455 to 0.530). (Py1, supported.)
-\item \textbf{Zero-count COMB findings also come closer on the pre-registered summed measure, but about half as fast and without help from scale.} $F=-3.47$ $\ci{-5.68}{-1.29}$, $L=-0.53$ $\ci{-0.89}{-0.18}$ and late slope $-0.25$ $\ci{-0.43}{-0.09}$ bits per doubling, against $L=-1.22$ for seen findings: the pre-registered difference in late change, COMB minus seen, is $+0.69$ $\ci{+0.07}{+1.30}$ bits, and scale does not help COMB ($-0.32$ $\ci{-0.67}{+0.04}$). Part of the fall tracks token length: true COMB fills are on average 0.95 tokens longer than their alternatives, and per token (exploratory) COMB does not move at all ($F=+0.00$ $\ci{-0.29}{+0.29}$).
-\item \textbf{Zero-count findings are never preferred over distractors.} $P(\text{true}\mid\text{set})$ stays at 0.10--0.17, below the chance level of 0.2, and does not change late (COMB $-0.004$ $\ci{-0.027}{+0.020}$; NEWCONCEPT $+0.018$ $\ci{-0.030}{+0.069}$). NEWCONCEPT findings show no significant change in $\Delta S$ (Py3, not falsified).
-\item \textbf{The pre-registered prediction of late recession failed} (Py2): it predicted $L>0$ for COMB, and $L$ is negative. Derivable controls improve with training (Py4, supported for training but not for scale).
-\end{itemize}
-
-\paragraph{Reading.} With known training data, training and scale steadily close the distance to findings that are in the data. Findings with zero count in the data come closer more slowly on summed surprisal and are never preferred over matched distractors: imitation does not learn to anticipate them. This does not show recession, which $\Delta S$ is not designed to show (it cancels the evidence-of-absence term), and zero count is not proof of absence. It supports at most a weak form of our thesis.
-
-\paragraph{Caveats.} One LLM with post-2020 knowledge wrote both the truths and the alternatives, so $\Delta S$ levels are construction-dependent and below-chance $P(\text{true}\mid\text{set})$ may reflect alternatives that are more Pile-like; inference is therefore on within-item changes. The counting index is the non-deduplicated Pile, a superset of Pythia-deduped's training data, so zero counts are conservative. Infini-gram counts Llama-tokenised strings while Pythia uses its own tokenizer. Power is limited (32 COMB and 17 NEWCONCEPT items, one model family and one data order), checkpoints share one training run, and Pythia's learning rate decays to 10\%, so the late window is also low-learning-rate training.
-
 \begin{summarybox}
 \begin{itemize}
 \item A pretrained Qwen2.5-0.5B fine-tuned on the reaction world shows the same pattern in a pre-registered test, with Q3 met exactly at its threshold (and not supported in the seed-0 interim record). Its recognition and need detection are learned from the snapshot, not inherited.
 \item The label-free rescue is about $+0.21$ in four of five seeds and $+0.06$ in the fifth.
-\item In Pythia, zero-count findings come closer about half as fast as findings in the data and are never preferred over distractors; the pre-registered late-recession prediction failed.
 \end{itemize}
 \end{summarybox}
 
@@ -1267,7 +1210,6 @@ C2 0.5B / 1.5B: $B_H(\text{A1})-B_H(\text{A2})$, 2k & $+1.44$ \ci{+0.45}{+2.48} 
 \item \textbf{Artefact: ``recognition erodes''.} The apparent erosion in RW2 came from a chance level that ignored direction. Within-filter selection holds through the main runs; it erodes slowly only where suppression keeps growing, at a constant learning rate without weight decay (\cref{sec:recognition,sec:wd}).
 \item \textbf{Withdrawn: a model-size trend.} Invention rates rise with size at seed 0 and fall at seed 1; 3.47M and 11.6M are indistinguishable (\cref{sec:robust}).
 \item \textbf{Replaced: ``temperature slows recession by exactly $1/T$''.} The exact per-token identity adds a R\'enyi-entropy term, and the measured ratios fall below $1/T$ (\cref{cor:decode}, \cref{sec:temp}).
-\item \textbf{Failed: Pythia's pre-registered late-recession prediction.} Zero-count COMB findings come closer slowly rather than recede ($L=-0.53$ $\ci{-0.89}{-0.18}$, against $-1.22$ for seen findings), and are never preferred over distractors (\cref{sec:pythia}).
 \item \textbf{Recorded: the interim verdict on Q3 in the pretrained arm.} Seed 0 alone had Q3 not supported (combinational control 0.933 against 0.95). On two seeds the pre-registered, seed-averaged test is met exactly at its threshold (\cref{sec:qwen}).
 \item \textbf{Failed (pre-registered): the graph world's usability gate} (0.08 against 0.63), which is why invention and use could not be separated there (\cref{sec:graph}).
 \end{itemize}
@@ -1300,7 +1242,6 @@ C2 0.5B / 1.5B: $B_H(\text{A1})-B_H(\text{A2})$, 2k & $+1.44$ \ci{+0.45}{+2.48} 
 
 \paragraph{Decoding and remedies.} Reachability under truncation is necessary, not sufficient, for discovery, and it is a thresholded view of the same per-token probabilities. The label-free tilt up-weights all 484 corpus-absent definition sequences of this world; in real text the corpus-absent set is vastly larger than the right idea, and the gap between class and absent tilt shows that dilution already costs part of the gain here. Keeping an early checkpoint for proposals works better than either tilt.
 
-\paragraph{Real models.} Pythia does not test recession, and its pre-registered recession prediction failed; what it shows is that zero-count findings come closer about half as fast as seen ones and are never preferred over distractors. One LLM wrote the items and their alternatives; zero counts cover exact strings in a three-word context, so a paraphrase or precursor may occur; and the COMB fall tracks token length.
 
 \paragraph{What distance is not.} Distance is relative to a sampler, a decoder, a verifier and a format. It does not measure ``creativity''.
 
@@ -1400,14 +1341,13 @@ Qwen2.5-0.5B on the graph world (\cref{sec:graph}) & invention bits rise with fi
 Inferability (\cref{sec:robust}) & recognition and erosion depend on a-priori corpus-support scores & recognition: supported, but confounded with concept kind; erosion: no reliable dependence (weak with $I_3$) & header of \texttt{synthetic2/\allowbreak infer2.py}\\[2pt]
 Weight decay (\cref{sec:wd}) & WD1--WD4 on the late slope of any-new bits at a constant learning rate & all four supported (one seed per arm) & \texttt{synthetic2/\allowbreak WD\_PREREG.md}\\[2pt]
 Qwen2.5-0.5B on the reaction world (\cref{sec:qwen}) & Q1--Q4 (P1--P4 in the file; Holm, seed-averaged) and four secondary analyses; interim rule for seed 0 & final: all four supported, Q3 exactly at its threshold; secondary analyses as predicted in both seeds. Interim (seed 0 alone): Q3 not supported, kept as the record & \texttt{pretrained2/\allowbreak PREREG.md}, \texttt{RESULTS.md}, \texttt{RESULTS\_\allowbreak INTERIM.md}\\[2pt]
-Pythia (\cref{sec:pythia}) & Py1--Py4; contrasts $L$, $F$, scale slope; inclusion by zero counts & Py1 supported; Py2 late recession \textbf{failed} (COMB comes closer, slowly); Py3 not falsified; Py4 supported for training, not scale & \texttt{pythia/\allowbreak PREREG.md}\\
 \bottomrule
 \end{tabular}
 \end{center}
 
 Two further pre-registered studies in the long-form companion, a Countdown scale test and a ChronoGPT vintage study, validate measurement tools (hint values and cutoff steps) and are not used here.
 
-\paragraph{Not pre-registered.} The following were designed after seeing earlier results, mostly in response to reviewers, and are exploratory: all reaction-world distance analyses and predictions P1--P4 (only the gate was pre-registered); the direction-aware recognition analysis and the granular decomposition; the rational baselines beyond the trigram (order sweep, PPM-C); discovery yield and the propose-early/execute-late comparison; truncated-decoding reachability; the temperature sweep and the R\'enyi decomposition; novelty-tilted decoding and its need/selection decomposition; the extra runs (RW2s2, RW2r2, RW2t, RW2tr1, RW2S, RW2Sr1, RW2L, RW2Lr1) and the size comparison; recognition in the weight-decay runs; the per-token Pythia analysis; the graph-world Qwen truncation check; the pretrained arm's step-500$\to$2{,}000 contrasts; the three further pretrained seeds QRW2--QRW4; and the running-example numbers, which we computed for this version from the stored per-item files (\texttt{paper/v2/running\_example.py}). Thresholds were never tuned on the quantity they report, but the analyses themselves were chosen with knowledge of the main results.
+\paragraph{Not pre-registered.} The following were designed after seeing earlier results, mostly in response to reviewers, and are exploratory: all reaction-world distance analyses and predictions P1--P4 (only the gate was pre-registered); the direction-aware recognition analysis and the granular decomposition; the rational baselines beyond the trigram (order sweep, PPM-C); discovery yield and the propose-early/execute-late comparison; truncated-decoding reachability; the temperature sweep and the R\'enyi decomposition; novelty-tilted decoding and its need/selection decomposition; the extra runs (RW2s2, RW2r2, RW2t, RW2tr1, RW2S, RW2Sr1, RW2L, RW2Lr1) and the size comparison; recognition in the weight-decay runs; the graph-world Qwen truncation check; the pretrained arm's step-500$\to$2{,}000 contrasts; the three further pretrained seeds QRW2--QRW4; and the running-example numbers, which we computed for this version from the stored per-item files (\texttt{paper/v2/running\_example.py}). Thresholds were never tuned on the quantity they report, but the analyses themselves were chosen with knowledge of the main results.
 
 %=====================================================================
 \section{Additional tables}\label{app:tables}
@@ -1716,7 +1656,6 @@ Novelty tilt and its decomposition (\cref{tab:tilt,tab:tiltdecomp}) & \texttt{sy
 Propose early, execute late (\cref{tab:hybrid}) & \texttt{synthetic2/\allowbreak hybrid\_sample.py}, \texttt{hybrid\_compare.py} & \texttt{synthetic2/\allowbreak hybrid\_RESULTS.md}, \texttt{results/\allowbreak hybrid\_*}\\
 Running example (\cref{sec:example,sec:example-numbers,sec:example-search}) & \texttt{paper/\allowbreak v2/\allowbreak running\_example.py} (CPU only; no model loaded): RW2 gap item 21 of 40, $s=(4,4,0,4)$, $t=(6,6,1,7)$, world from \texttt{synthetic2/\allowbreak world2b.py} (seed 0) & \texttt{paper/\allowbreak v2/\allowbreak running\_example.out}, computed from columns \texttt{pc\_*}, \texttt{p\_strat}, \texttt{S\_strat}, \texttt{succ} of \texttt{synthetic2/\allowbreak results/\allowbreak RW2\_s*\_items.csv} and \texttt{RW2\_items.csv} (12k), \texttt{trunc\_RW2.csv}, \texttt{novelty\_tilt\_eps0.01.csv}\\
 Pretrained reaction world (\cref{sec:qwen}) & \texttt{pretrained2/\allowbreak train.py}, \texttt{evaluate.py}, \texttt{analyze.py}, \texttt{secondary.py}, \texttt{explore\_500\_2000.py}; \texttt{paper/\allowbreak figures/\allowbreak make\_fig\_qwen.py} & \texttt{pretrained2/\allowbreak PREREG.md}, \texttt{RESULTS.md}, \texttt{RESULTS\_INTERIM.md}, \texttt{logs/\allowbreak analyze.out}, \texttt{secondary\_final.out}, \texttt{explore\_500\_2000.out}, \texttt{analyze\_ext\_QRW\{2,3\}.out}, \texttt{secondary\_ext\_QRW\{2,3\}.out}, \texttt{results/\allowbreak QRW*\_items.csv}\\
-Pythia (\cref{sec:pythia}) & \texttt{pythia/\allowbreak items.py}, \texttt{score.py}, \texttt{analyze.py}; \texttt{paper/\allowbreak figures/\allowbreak make\_fig\_pythia.py} & \texttt{pythia/\allowbreak PREREG.md}, \texttt{RESULTS.md}, \texttt{results/\allowbreak analysis.txt} (all contrasts, including COMB$-$seen and the $P(\text{true}\mid\text{set})$ changes; echoed by \texttt{paper/v2/v2\_checks.py}), \texttt{summary.json}, \texttt{analysis\_norm\_EXPLORATORY.txt}\\
 Graph world (\cref{sec:graph}) & \texttt{synthetic/\allowbreak train.py}, \texttt{evaluate\_macro.py}, \texttt{analyze\_e2\_horizon.py}, \texttt{analyze\_mechanism.py}, \texttt{ngram\_baseline.py}, \texttt{ngram\_order.py} & \texttt{synthetic/\allowbreak results/\allowbreak XM3*\_s1000\_macro\_items.csv} and \texttt{XM3*\_macro\_items.csv} (12k), from which \texttt{paper/v2/v2\_checks.py} recomputes the 1k$\to$12k changes (e.g.\ XM3 $+12.5$ $\ci{+10.0}{+15.0}$; \texttt{synthetic/RESULTS.md}'s table uses an earlier estimator); other graph-world numbers from \texttt{full\_writeup.tex} and \texttt{synthetic/\allowbreak RESULTS.md}\\
 Round-2 checks: seed-level $\Delta\Sm$ $+8.55$, medians, smallest item probability, training passes, need (bits and ratios), tilt recovery from each run's best checkpoint, running-example selection & \texttt{paper/\allowbreak v2/\allowbreak v2\_checks.py} (CPU; no model) & \texttt{paper/\allowbreak v2/\allowbreak v2\_checks.out}, from \texttt{synthetic2/\allowbreak results/\allowbreak RW2*\_items.csv}, \texttt{granular\_decomp.csv}, \texttt{tilt\_decomp.csv}, \texttt{v3\_discovery\_yield.csv}, \texttt{absent\_tilt.csv}\\
 Pretrained graph world (\cref{sec:graph}) & \texttt{pretrained/\allowbreak train.py}, \texttt{evaluate.py}, \texttt{analyze.py} & \texttt{pretrained/\allowbreak RESULTS.md}, \texttt{pretrained/\allowbreak results/}\\

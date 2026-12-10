@@ -46,10 +46,10 @@ Benchmarks for "AI for science" ask whether a model reaches a discovery, not how
 - **Extra seeds (not pre-registered).** Three further seeds (one partial) agree in direction on everything. The label-free rescue is about +0.21 at N = 1024 in four of five seeds, and +0.06 in the seed whose coverage collapsed furthest.
 - **Interim record.** On seed 0 alone, the truncation prediction narrowly missed its control threshold. That interim verdict is kept on record; the pre-registered two-seed test supports it.
 
-**6. Real models with known training data agree** (Pythia 160M–2.8B; 2021–2025 findings with zero count in context in the training data; pre-registered).
+**6. Real models with known training data agree** (Pythia 160M–2.8B; 2021–2025 findings with zero count in context in the training data; pre-registered; kept in the repo but dropped from the current paper draft).
 - **Findings the data contain** come closer with training (−7.2 bits) and scale (−1.6 bits per doubling).
 - **Absent findings** come closer more slowly: combinational ones at roughly half the seen rate late in training (−0.53 bits [−0.89, −0.18]), concept-requiring ones not significantly. They are never preferred over distractors (0.10–0.17 against 0.20 chance).
-- **Caveat.** This is slow approach without preference, not a recession. Our pre-registered late-recession prediction failed, and the paper says so.
+- **Caveat.** This is slow approach without preference, not a recession. Our pre-registered late-recession prediction failed.
 
 **7. A corpus that keeps inventing slows the recession but does not stop it** (pre-registered; toy transformers and Qwen2.5 0.5B–7B).
 - **Setup.** 28 of 120 concepts debut during training, so the model watches new ideas appear while a held-out class is never invented.

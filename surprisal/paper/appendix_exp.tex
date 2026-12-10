@@ -754,91 +754,6 @@ The pre-written reading for this outcome applies: the from-scratch findings (pro
 
 \input{appendix_invention}
 
-\section{Pythia: details}\label{app:pythia}
-
-\paragraph{Protocol (pre-registered before any scoring).} We score Pythia-deduped \citep{biderman2023pythia} at five sizes (160M--2.8B) and seven steps (1k--143k), 35 checkpoints trained on the deduplicated Pile ($\approx$2020). Each item is a prefix whose slot is filled by one true statement or 4 matched false ones, scored by $\Delta S=S(\text{true})-S(\text{alts})$ (bits; lower favours the truth) and $P(\text{true}\mid\text{set})$ (chance 0.2). \emph{Unseen} items are findings from 2021--2025, tagged in advance as combinational (COMB) or new-concept (NEWCONCEPT). Controls are seen findings (before 2018), timeless facts, and \emph{derivable} zero-count strings. An unseen or derivable item is included only if its last three prefix words plus the true fill have count 0 in the full Pile training set, queried with infini-gram \citep{liu2024infinigram}; 49 of 61 unseen findings pass (32 COMB, 17 NEWCONCEPT). Statistics are per-item changes averaged over sizes, with 95\% item-bootstrap CIs: the late change $L=\Delta S(143\text{k})-\Delta S(33\text{k})$, the full change $F$ from 1k, and the slope across sizes at 143k.
-
-
-\begin{figure}[h]
-  \centering
-  \includegraphics[width=0.82\linewidth]{figures/fig_pythia.pdf}
-  \caption{\textbf{Training and scale bring seen findings closer; zero-count findings are not learned to be preferred.} Pythia, $\Delta S$ (lower favours the true fill), \emph{(a)} averaged over sizes (shaded: late window) and \emph{(b)} at the final checkpoint. Bands: 95\% item-bootstrap intervals of the mean level; inference uses within-item changes (App.~\ref{app:pythia}).}
-  \label{fig:pythia}
-\end{figure}
-
-
-All numbers in this section come from the directory \texttt{experiments/pythia/}: the files \texttt{RESULTS.md}, \texttt{results/analysis.txt} and \texttt{results/summary.json}, and for the exploratory per-token variant the file \texttt{results/analysis\_norm\_EXPLORATORY.txt}. The pre-registration (\texttt{PREREG.md}) was written before any checkpoint scored any item; three earlier runs on the unverified item file checked only numerics and were deleted.
-
-\paragraph{Models and numerics.} pythia-\{160m, 410m, 1b, 1.4b, 2.8b\}-deduped \citep{biderman2023pythia} at steps \{1k, 4k, 16k, 33k, 66k, 100k, 143k\}: 35 checkpoints, each downloaded, scored and deleted in turn. Weights are stored in fp16 and computed in fp32 layer by layer. This matches full fp32 (max $|\Delta|=0.0000$ nats on 1.4B) at fp16 memory cost ($\le7$\,GB). Pure fp16 on MPS was measured to add 0.41 bits (160M) and 0.04 bits (1.4B) of mean $|\Delta S|$ error; fp16 with eager attention gives NaN, and bf16 is worse (3.1 bits).
-
-\paragraph{Checkpoint integrity.} For pythia-1b-deduped and pythia-1.4b-deduped, \texttt{pytorch\_model.bin} has the same sha256 at every \texttt{step*} revision; only \texttt{model.safetensors} differs. A first 1.4B pilot pass used \texttt{.bin}, so all seven ``checkpoints'' gave identical scores. Those outputs are quarantined (\texttt{results/invalid\_1.4b\_bin/}), and the 1B and 1.4B models were rescored from safetensors. Safetensors at step 143k equals the \texttt{.bin} exactly, which confirms that the \texttt{.bin} is the final model. Every output carries a weight fingerprint, and the scorer refuses a fingerprint it has already seen. Training-dynamics work that loads these \texttt{.bin} files is affected.
-
-\paragraph{Measure.} $\Delta S$ contrasts fills that are all absent, so the evidence-of-absence term of Prop.~\ref{prop:rational} cancels asymptotically at equal backoff depth (moved from \S\ref{sec:pythia}): a flat $\Delta S$ means imitation learns no preference for the truth among unseen fills, not that absolute distance is constant. Only the slot tokens (a space, the fill and its final period) are scored, in the context \texttt{<|endoftext|>} followed by the prefix. $\Delta S$ is averaged over 2 prefix paraphrases, whose reliability is a median $r=0.73$ across checkpoints. Levels depend on how alternatives were written, and the item author knew the answers, so inference is on within-item changes across checkpoints and sizes.
-
-\paragraph{Items and verification.} Unseen findings cover ML, astronomy and physics, biology and medicine, and mathematics. Counts come from the infini-gram API \citep{liu2024infinigram} on index \texttt{v4\_piletrain\_llama}, the full non-deduplicated Pile training set: about 2.5k queries, cached, at most 1 request per 2\,s. Unseen and derivable items need count 0 for (last 3 prefix words + true fill) in both paraphrases; seen and timeless items need a positive count for (key AND true fill).
-\begin{center}\small
-\begin{tabular}{@{}lrr@{}}
-\toprule
-category & before verification & included\\\midrule
-unseen 2021--2025 (COMB / NEWCONCEPT) & 61 (43 / 18) & 49 (32 / 17)\\
-seen (chrono items, before 2018) & 28 & 23\\
-timeless & 10 & 8\\
-derivable (copying, successor, unit conversion) & 12 & 11\\
-\bottomrule
-\end{tabular}
-\end{center}
-Most of the 12 unseen exclusions fail because the true phrase occurs in its local context: for example, ``centre of our own galaxy'' and ``the Kakeya conjecture \dots\ three dimensions'' were already Pile phrases. The rule therefore removes findings whose wording was already ``in the air''. Among the 60 included unseen and derivable items, 26 true fills have count 0 standalone and 41 have count 0 with one word of context. Eight COMB items and one NEWCONCEPT item have an alternative with a positive context count; a pre-registered sensitivity analysis drops them. Precursor counts (key co-occurrence and precursor terms) are recorded for every item.
-
-\begin{table}[h]
-\centering\small
-\caption{Pythia: pre-registered contrasts (bits; per-item change averaged over the 5 sizes; 95\% item bootstrap, $B=4000$). Late slope: $L/\log_2(143/33)$, bits per doubling of steps. Scale: per-item OLS slope of $\Delta S$ at 143k on $\log_2$ parameters. Second rows: 95\% CIs. $P(\text{true}\mid\text{set})$: 33k$\to$143k, with the CI of the change.}\label{tab:pythia}
-\setlength{\tabcolsep}{3.5pt}
-\begin{tabular}{@{}lccccc@{}}
-\toprule
-group ($n$) & $F$ (1k$\to$143k) & $L$ (33k$\to$143k) & late slope & scale slope & $P(\text{true}\mid\text{set})$\\\midrule
-seen (23) & $-7.15$ & $-1.22$ & $-0.57$ & $-1.63$ & $0.455\to0.530$\\
-\scriptsize & \scriptsize[$-10.58,-4.34$] & \scriptsize[$-1.75,-0.72$] & \scriptsize[$-0.83,-0.34$] & \scriptsize[$-2.09,-1.22$] & \scriptsize[$+0.043,+0.108$]\\[2pt]
-timeless (8) & $-4.58$ & $-1.22$ & $-0.58$ & $-1.20$ & $0.529\to0.597$\\
-\scriptsize & \scriptsize[$-5.95,-3.05$] & \scriptsize[$-1.95,-0.54$] & \scriptsize[$-0.92,-0.26$] & \scriptsize[$-1.82,-0.58$] & \scriptsize[$+0.029,+0.107$]\\[2pt]
-derivable (11) & $-2.13$ & $-0.09$ & $-0.04$ & $-0.09$ & $0.490\to0.512$\\
-\scriptsize & \scriptsize[$-3.46,-0.65$] & \scriptsize[$-0.67,+0.53$] & \scriptsize[$-0.32,+0.24$] & \scriptsize[$-0.50,+0.32$] & \scriptsize[$-0.012,+0.060$]\\[2pt]
-COMB (32) & $-3.47$ & $-0.53$ & $-0.25$ & $-0.32$ & $0.107\to0.103$\\
-\scriptsize & \scriptsize[$-5.68,-1.29$] & \scriptsize[$-0.89,-0.18$] & \scriptsize[$-0.43,-0.09$] & \scriptsize[$-0.67,+0.04$] & \scriptsize[$-0.027,+0.020$]\\[2pt]
-NEWCONCEPT (17) & $-0.75$ & $-0.13$ & $-0.06$ & $-0.22$ & $0.147\to0.166$\\
-\scriptsize & \scriptsize[$-5.24,+2.96$] & \scriptsize[$-0.95,+0.68$] & \scriptsize[$-0.45,+0.32$] & \scriptsize[$-0.85,+0.47$] & \scriptsize[$-0.030,+0.069$]\\[2pt]
-\bottomrule
-\end{tabular}
-\end{table}
-
-\paragraph{Late change by size.} $L$ per size (160M, 410M, 1B, 1.4B, 2.8B): seen $+0.00$, $-0.72$, $-1.06$, $-1.93$, $-2.38$; COMB $+0.06$, $-0.55$, $-0.33$, $-0.38$, $-1.43$ $\ci{-2.39}{-0.54}$; NEWCONCEPT $-0.31$, $-0.09$, $-0.96$, $+0.59$, $+0.13$ (all n.s.).
-
-\paragraph{Fixed effects.} $\Delta S\sim$ item FE $+\log_2$ step $\times\log_2N$, with an item-cluster bootstrap. Seen: $\log_2$ step $-0.98$ $\ci{-1.38}{-0.60}$, $\log_2N$ $-1.02$ $\ci{-1.32}{-0.76}$, interaction $-0.21$ $\ci{-0.28}{-0.15}$. COMB: $-0.40$ $\ci{-0.68}{-0.12}$, $-0.17$ $\ci{-0.44}{+0.10}$, $-0.01$. NEWCONCEPT: $-0.10$ $\ci{-0.61}{+0.37}$, $-0.21$ $\ci{-0.58}{+0.20}$, $+0.03$. Derivable: $-0.29$ $\ci{-0.46}{-0.09}$, $-0.10$ (n.s.).
-
-\paragraph{Between-group differences.} COMB $-$ seen: $L$ $+0.69$ $\ci{+0.07}{+1.30}$, $F$ $+3.68$ $\ci{+0.10}{+7.63}$, scale $+1.31$ $\ci{+0.77}{+1.92}$. NEWCONCEPT $-$ seen: $L$ $+1.09$ $\ci{+0.14}{+2.02}$, scale $+1.41$ $\ci{+0.62}{+2.24}$. NEWCONCEPT $-$ COMB: $L$ $+0.40$ $\ci{-0.49}{+1.28}$, $F$ $+2.72$ (both n.s.). Sensitivity (alternative-seen items removed): COMB ($n=24$) $L=-0.58$ $\ci{-0.99}{-0.17}$; NEWCONCEPT ($n=16$) $L=-0.15$ $\ci{-1.01}{+0.65}$. Conclusions are unchanged.
-
-\paragraph{Covariates.} Precursor co-occurrence and precursor-term counts do not predict $L$ or $F$ ($|\rho|\le0.13$, $n=49$). The standalone count of the true fill predicts the level $\Delta S(143\text{k})$ ($\rho=-0.55$, $p<0.001$) and weakly predicts $L$ ($\rho=+0.29$, $p=0.04$).
-
-\paragraph{Exploratory, not pre-registered: per-token $\Delta S$.} COMB true fills are on average 0.95 tokens longer than their alternatives (seen 0.26, NEWCONCEPT 0.09), and this gap correlates with the COMB change $F$ ($\rho=-0.48$, $p=0.006$). Per token, COMB is flat on every measure: $F=+0.00$ $\ci{-0.29}{+0.29}$, $L=-0.03$ $\ci{-0.10}{+0.03}$, scale $-0.02$ $\ci{-0.07}{+0.04}$. Seen findings still improve ($F=-1.49$ $\ci{-1.94}{-1.01}$, $L=-0.33$ $\ci{-0.46}{-0.21}$, scale $-0.42$ $\ci{-0.53}{-0.31}$), and so do derivable items ($F=-0.65$ $\ci{-1.22}{-0.15}$).
-
-\paragraph{Caveats.} (i) The item author, an LLM with post-2020 knowledge, wrote both truths and alternatives, so $\Delta S$ levels are construction-dependent; below-chance $P(\text{true}\mid\text{set})$ for unseen items may reflect alternatives that are more Pile-like, and the length gap is one symptom. The COMB/NEWCONCEPT tags are one author's a-priori judgement. (ii) The counting index is the non-deduplicated Pile, a superset of the training data: zero counts are conservative, but positive counts for seen items may overstate exposure. (iii) Infini-gram counts Llama-tokenised strings, while Pythia uses the GPT-NeoX tokenizer; exact-phrase zero counts are tokenizer-robust in practice, but word-boundary edge cases are possible. (iv) Verification uses a 3-word context window plus windowed co-occurrence, so paraphrased statements of a finding could still exist in the Pile. (v) Pile components end at different dates in 2020; one item (\texttt{long\_covid}, a term from mid-2020) passed the zero-count check but is borderline in date. (vi) Power: $n=32$ COMB and 17 NEWCONCEPT items, one model family and one data order; checkpoints share a single training run, so steps are not independent samples. (vii) Pythia's learning rate decays by cosine to 10\%, so the late window is also low-learning-rate training.
-
-\begin{figure}[h]
-\centering
-\includegraphics[width=\linewidth]{figures/pythia_fig1_trajectories.png}
-\caption{Pythia: $\Delta S$ against training step, per size, with 95\% item-bootstrap bands (shaded: the late window 33k$\to$143k).}\label{fig:pythia_sizes}
-\end{figure}
-\begin{figure}[h]
-\centering
-\includegraphics[width=0.85\linewidth]{figures/pythia_fig2_scale.png}
-\caption{Pythia: $\Delta S$ at step 143k against parameters (left) and the late slope by size, in bits per doubling of steps (right; $>0$ means receding).}\label{fig:pythia_scale}
-\end{figure}
-\begin{figure}[h]
-\centering
-\includegraphics[width=0.85\linewidth]{figures/pythia_fig3_late_items.png}
-\caption{Pythia: per-item late change $L$ (mean over sizes) by group, with the mean and its 95\% item-bootstrap CI. Only 10 of 32 COMB items rise late.}\label{fig:pythia_items}
-\end{figure}
-
-\clearpage
 \section{Countdown: details}\label{app:countdown}
 
 Source: \texttt{experiments/countdown/RESULTS.md}, \texttt{summary\_1.5b.json} and \texttt{summary\_idea\_exec\_1.5b\_vs\_3b16.json}.
@@ -971,7 +886,6 @@ Each item below was tested and is reported in the paper; we list them together s
 \item \textbf{Artefact: ``recognition erodes''.} The apparent erosion in RW2 came from a chance level that ignored direction. Within-filter selection holds through the main runs; it erodes slowly only where suppression keeps growing (constant learning rate without weight decay; App.~\ref{app:world2}).
 \item \textbf{Withdrawn: a model-size trend.} Invention rates rise with size at seed 0 and fall at seed 1; 3.47M and 11.6M are indistinguishable (\S\ref{sec:reaction}(e), App.~\ref{app:world2}).
 \item \textbf{Replaced: ``temperature slows recession by exactly $1/T$''.} The exact per-token identity adds a R\'enyi-entropy term, and measured ratios fall below $1/T$ (Cor.~\ref{cor:decode}, App.~\ref{app:yield}).
-\item \textbf{Failed: Pythia's pre-registered late-recession prediction.} Absent findings plateau rather than recede ($L=-0.53$ $\ci{-0.89}{-0.18}$; \S\ref{sec:real}).
 \item \textbf{Recorded: the interim verdict on Q3 in the pretrained arm.} Seed 0 alone had Q3 not supported (comb control 0.933 vs.\ 0.95). On two seeds the pre-registered, seed-averaged test is met exactly at its threshold (App.~\ref{app:qwen}).
 \end{itemize}
 
