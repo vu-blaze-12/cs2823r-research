@@ -4,7 +4,7 @@
 **Pre-registration:** `PREREG.md`, with frozen hashes in `PREREG_FROZEN.sha256` and `prereg_frozen/`.
 **Compute:** Cambridge Compute Co. (C3) L40 and H100 GPUs, 2026-12-09.
 
-Toy-grid detail is in `RESULTS_TOY.md`. The raw per-checkpoint and per-item CSVs (432 files) are packed in `data/`; run `data/unpack.sh` before re-running the analyses. The paper text is in `paper_section.tex`, inserted into `paper/main.tex` (§6 paragraph, App. `app:invention` in `paper/appendix_invention.tex`) and `paper/v2/discovery_distance.tex` (§`sec:invention`). Analysis outputs are in `results/analysis.json` (toy) and `results/ladder_analysis.json` (ladder). Figures are `figures/fig_invention_classbits.png` and `figures/fig_ladder_classbits.png`.
+Toy-grid detail is in `RESULTS_TOY.md`. The raw per-checkpoint and per-item CSVs (432 files) are packed in `data/`; run `data/unpack.sh` before re-running the analyses. The paper text is in `paper_section.tex`, inserted into `paper/main.tex` (§6 paragraph, App. `app:invention` in `paper/appendix_invention.tex`) and `paper/v2/discovery_distance.tex` (§`sec:invention`). Analysis outputs are in `results/analysis.json` (toy) and `results/ladder_analysis.json` (ladder). Figures: `figures/fig_invention_classbits` and `figures/fig_ladder_classbits` (trajectories, from `analyze.py` / `analyze_ladder.py`); `figures/fig_invention_{design,variety,window,runs}` (corpus design, variety vs arrival, window control, run-level robustness; from `make_fig_invention_extra.py`).
 
 ## What was run
 

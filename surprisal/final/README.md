@@ -32,7 +32,7 @@ Benchmarks for AI-driven science report whether a model reaches a discovery, not
 ## Layout
 
 ```
-paper/                LaTeX source, compiled PDF, the 27 figures it includes, and 6 figure scripts
+paper/                LaTeX source, compiled PDF, the 31 figures it includes, and 6 figure scripts
 experiments/          one directory per experiment (names kept as the paper cites them)
 gpulock.py            local GPU-slot lock used by the run scripts (python gpulock.py -- CMD)
 requirements.txt
@@ -44,7 +44,7 @@ requirements.txt
 | `experiments/discovery_yield.py` | Discovery yield (best-of-N coverage) across checkpoints, both worlds | §5; App. G | `python discovery_yield.py` |
 | `experiments/synthetic/` | **Graph world** (harder second world): training, measurement, usability gate, counting baselines | §7; App. H | `train.py`, `evaluate_macro.py`, `diagnose_macro.py`, `ngram_order.py`, `analyze_e2_horizon.py`; `run_*.sh` |
 | `experiments/pretrained2/` | **Qwen2.5-0.5B fine-tuned on the reaction world** (pre-registered, `PREREG.md`) | §6; App. I | `train.py`, `evaluate.py`, `analyze.py`, `secondary.py`, `explore_500_2000.py`; `run_all.sh` |
-| `experiments/invention/` | **A corpus that keeps inventing** (pre-registered, `PREREG.md` with Addenda A–E; frozen hashes in `prereg_frozen/`): toy grid and Qwen2.5 ladder 0.5B–7B | §6; App. J | toy: `../synthetic2/world2d.py`, `../synthetic2/train2.py`, `eval_inv.py`, `count_baseline.py`, `analyze.py`; Qwen: `qwen/run_ladder.sh`, `qwen/train.py`, `qwen/eval_classes.py`, `analyze_ladder.py`; cloud job scripts in `c3/` |
+| `experiments/invention/` | **A corpus that keeps inventing** (pre-registered, `PREREG.md` with Addenda A–E; frozen hashes in `prereg_frozen/`): toy grid and Qwen2.5 ladder 0.5B–7B | §6; App. J | toy: `../synthetic2/world2d.py`, `../synthetic2/train2.py`, `eval_inv.py`, `count_baseline.py`, `analyze.py`, `make_fig_invention_extra.py`; Qwen: `qwen/run_ladder.sh`, `qwen/train.py`, `qwen/eval_classes.py`, `analyze_ladder.py`; cloud job scripts in `c3/` |
 | `experiments/pythia/` | **Known-data cutoffs on Pythia** (pre-registered) | §6; App. K | `items.py`, `verify.py`, `score.py`, `analyze.py`, `plots.py` |
 | `experiments/theory/` | Numerical checks of the theorems; log-linear concept world | App. E, O | `concept_loglinear.py`, `ta_*.py`, `tb_*.py` |
 | `experiments/pretrained/` | Qwen2.5-0.5B fine-tuned on the graph world (truncation wall) | App. N | `train.py`, `evaluate.py`, `trunc_qwen.py`; `run_all.sh` |
