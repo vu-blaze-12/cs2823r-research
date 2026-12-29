@@ -38,5 +38,5 @@ Exposed-channel pilots (15–27) and failed or superseded analyses stay in the r
 ## Condensed repository (2026-11-28)
 - `audit/pack_data.py` moved all bulk data into `data/conflict_data.tar.xz`: 841 files, 47 MB → 3.4 MB. A round trip was verified byte for byte. `data/MANIFEST.txt` lists the files and `data/unpack.sh` restores them.
 - The packed files were removed from version control (`git rm --cached`) but kept in the local working copy. They are excluded locally via `.git/info/exclude`.
-- The tree now holds code, pre-registrations, results (`analysis*.json`), notes, the paper and the summary. The pre-condense tree is tagged `conflict-full-2026-11-27`.
+- The tree now holds code, pre-registrations, results (`analysis*.json`), notes, the paper and the summary. The pre-condense tree is tagged `conflict-full-2026-11-27` in the original private repo, not in this copy.
 - Checklist corrected: 113 → 128 tests, channel reference → §protocol, scope line updated for Pilot 38.

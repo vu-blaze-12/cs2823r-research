@@ -100,4 +100,4 @@ Every confirmatory test was pre-registered (128 tests; Holm-corrected table in t
 - Run `sh data/unpack.sh` first. It restores every data file to its original path (3.4 MB archive, 47 MB unpacked), after which every `analyze.py`, `holm.py` and figure script runs unchanged.
 - Long-context archives are not committed; `longctx/make_prompts*.py` regenerates them deterministically from seeds.
 - Subjects ran as audited Claude Code subagents: first turn byte-identical to the prompt, tool audit, strict answer parse. Pilots 28–43 used the clean channel (see above).
-- The full working tree before condensing (data as individual files) is tagged `conflict-full-2026-11-27`.
+- The full working tree before condensing (data as individual files) is tagged `conflict-full-2026-11-27` in the original private repo, not in this copy.
