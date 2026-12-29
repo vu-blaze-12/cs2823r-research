@@ -1,3 +1,15 @@
+# CS 2823R research: discovery distance and granular truthfulness
+
+By Aaron Li and Viraj Singh, supervised by Zi Wang (Harvard, Fall 2026). This is a public copy of the project repo with its full commit history.
+
+| Study | Question | Start here |
+|---|---|---|
+| **Discovery distance** | Does imitation training move a model away from ideas its training data never uses? | [Paper draft](surprisal/paper/main.pdf), [README](surprisal/README.md) |
+| **Conflicting sources** | When documents disagree, do models give the most specific answer the evidence supports? | [Write-up](conflict/paper/latex/main.pdf), [README](conflict/README.md) |
+| **Granular truthfulness benchmark** | How do you score answers that can be exact, coarser or withheld? | The rest of this page |
+
+---
+
 # Learning Granular Truthfulness: benchmark development
 
 CS 2823r project by Aaron Li and Viraj Singh, supervised by Zi Wang. The original proposal is [`CS_2823r_Project.pdf`](CS_2823r_Project.pdf).
