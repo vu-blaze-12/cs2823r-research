@@ -10,7 +10,7 @@ Benchmarks for AI-driven research report *whether* a model reaches a discovery, 
 
 $$S_M(D \mid q) = -\log_2 P_M(D \mid q),$$
 
-the negative log-probability that a model's sampling process produces a verifier-accepted solution $D$ to question $q$. Each extra bit doubles the budget a best-of-$N$ search needs. We then ask what imitation training does to discoveries that need a **shortcut**: a new technique, built from familiar moves, that the training data never use.
+the negative log-probability that a model's sampling process produces a verifier-accepted solution $D$ to question $q$. Each extra bit doubles the budget a best-of-N search needs. We then ask what imitation training does to discoveries that need a **shortcut**: a new technique, built from familiar moves, that the training data never use.
 
 ## Main findings
 
