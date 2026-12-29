@@ -1,19 +1,42 @@
 # Discovery Distance
 
-Code for **"Discovery Distance: Imitation Training Moves Models Away from Ideas Absent from Their Data"**
-(Aaron Li and Viraj Singh, Harvard CS 2823r).
+**Imitation Training Moves Models Away from Ideas Absent from Their Data**
 
-Benchmarks for AI-driven research report *whether* a model reaches a discovery, not *how far away* it was.
-We measure that distance in bits,
+Aaron Li and Viraj Singh. Advisor: Zi Wang. Harvard CS 2823R, Fall 2026.
+
+[**Paper (PDF)**](paper/discovery_distance.pdf) · [Original code release](https://github.com/aaronli28/Discovery-Distance) · [Measurements](measurements/)
+
+Benchmarks for AI-driven research report *whether* a model reaches a discovery, not *how far away* it was. We measure that distance in bits,
 
 $$S_M(D \mid q) = -\log_2 P_M(D \mid q),$$
 
-the negative log-probability that a model's sampling process produces a verifier-accepted solution $D$ to
-question $q$. Each bit doubles the budget of a best-of-$N$ search. We study discoveries that need a
-**shortcut**: a new technique, built from familiar moves, that the training data never use. In synthetic
-worlds whose data-generating program is known exactly, we show that imitation training keeps models able to
-*recognize* the right never-used shortcut but teaches them to stop *proposing* one. We also show that a corpus
-which keeps introducing new shortcuts slows this recession without stopping it.
+the negative log-probability that a model's sampling process produces a verifier-accepted solution $D$ to question $q$. Each extra bit doubles the budget a best-of-$N$ search needs. We then ask what imitation training does to discoveries that need a **shortcut**: a new technique, built from familiar moves, that the training data never use.
+
+## Main findings
+
+- **Models stop proposing new shortcuts, but still recognize the right one.** In a synthetic world where we know exactly what the data contain, distance to these discoveries rises by 7.5 to 10.9 bits during training. Most of the rise is in proposing any new shortcut at all. Recombining known shortcuts becomes nearly free.
+- **Search gets worse as imitation improves.** The share of these questions solved by best-of-16,384 search falls from 0.87–0.98 early in training to 0.19–0.53 at the end.
+- **Pretrained models do the same.** Fine-tuning Qwen2.5 (0.5B, 1.5B, 3B) on this world raises proposal cost by 5 to 8 bits.
+- **Variety in the data helps, but doesn't stop it.** A corpus that keeps introducing new shortcuts ends about 3 to 5 bits closer. Using the same shortcuts from the start helps about as much in the small models.
+
+![Figure 1: proposing a new shortcut gets more expensive while choosing the right one stays below chance](paper/figures/figure1.png)
+*Figure 1. Reaction world. Proposal bits (orange) rise with training while selection bits (blue) stay below picking at random among the new shortcuts.*
+
+![Figure 2: a corpus that keeps introducing shortcuts slows the recession](paper/figures/figure2.png)
+*Figure 2. Bits to propose a never-used shortcut, by training corpus. Lower is closer.*
+
+## Check the numbers yourself
+
+This recomputes the paper's statistics and figures from the saved measurements. It takes about a minute on a CPU.
+
+```bash
+git clone --depth 1 https://github.com/vu-blaze-12/cs2823r-research.git && cd cs2823r-research
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[test]"
+bash scripts/from_measurements.sh
+```
+
+The raw outputs for Qwen2.5-1.5B and 3B in Table 1 are not included. See [`measurements/README.md`](measurements/README.md) for what is there and how it was prepared.
 
 ## Repository layout
 
@@ -27,6 +50,8 @@ discovery_distance/
   paper_figures.py   draws every figure of the paper from the measurements
 scripts/         run recipes reproducing every reported run (reaction.sh, invention.sh, graph.sh, qwen_*.sh)
 prereg/          the pre-registrations, verbatim
+measurements/    per-question outputs of the paper's runs
+paper/           the paper and its figures
 tests/           fast tests of the worlds, verifiers, samplers and statistics
 ```
 
@@ -58,7 +83,7 @@ The device is picked automatically (CUDA, then Apple MPS, then CPU); set `DD_DEV
 script writes to `$DD_RUNS` (default `./runs`), one directory per experiment:
 `runs/<experiment>/{ckpt,results,logs}`.
 
-## Reproducing the paper
+## Retraining from scratch
 
 Each recipe in `scripts/` lists every reported run in order. Steps whose output already exists are skipped,
 so a recipe can be stopped and restarted.
@@ -104,3 +129,7 @@ matches the paper's to within run-to-run noise rather than bit for bit.
 | main runs | `RW2` (world 0, model 0), `RW2r1` (1, 1), `RW2s2` (0, 2), `RW2r2` (2, 2) |
 | Fixed / Inventing / Varied / Inventing 2× corpus | `--corpus fixed / inventing / varied / inventing2x` (pre-registered as A0–A3) |
 | families H, C, D1–D4, U | `InventingWorld.members("H")` etc. |
+
+## History
+
+The code is Aaron Li's clean release of the project code, merged here with its original commit. The full research history, including pilots and earlier studies that are not in the paper, is in this repo's commits: see the [earlier project tree](https://github.com/vu-blaze-12/cs2823r-research/tree/b5c823bd8d93c7a77d1bb16f9837dc655566a756).

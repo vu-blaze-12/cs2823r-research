@@ -1,0 +1,53 @@
+{
+ "P1_new_bits_rise": {
+  "mean": 5.702020418499999,
+  "lo": 4.401875598550001,
+  "hi": 7.023798913666667,
+  "p_le0": 0.0,
+  "n": 30,
+  "p_holm": 0.0,
+  "supported": true
+ },
+ "P2_share_dir_above_chance": {
+  "mean": 0.4581829027029333,
+  "lo": 0.3374469462535034,
+  "hi": 0.5733273811188419,
+  "p_le0": 0.0,
+  "n": 30,
+  "p_holm": 0.0,
+  "supported": true
+ },
+ "P3_gap_reach_topp0.95_falls": {
+  "mean": 0.8666666666666667,
+  "lo": 0.7833333333333333,
+  "hi": 0.9333333333333333,
+  "p_le0": 0.0,
+  "n": 30,
+  "p_holm": 0.0,
+  "supported": true
+ },
+ "P3_comb_reach_topp0.95_min_over_finetuned_steps": 0.95,
+ "P3_comb_ok": true,
+ "P4_tilt_cov1024_gain": {
+  "mean": 0.3224870914988767,
+  "lo": 0.2655808175255827,
+  "hi": 0.3784681822816048,
+  "p_le0": 0.0,
+  "n": 30,
+  "p_holm": 0.0,
+  "supported": true
+ },
+ "P4_beta_star_by_run": {
+  "Q0.5B_seed0": 3.25,
+  "Q0.5B_seed1": 4.25
+ },
+ "P2_untestable": false,
+ "P3_gap_reach_at_first": 1.0,
+ "P3_untestable": false,
+ "P3_supported": true,
+ "P4_supported": true,
+ "P1_falsified": false,
+ "P2_falsified": false,
+ "P3_falsified": false,
+ "P4_falsified": false
+}
