@@ -1,31 +1,0 @@
-W1208 22:25:19.899000 11782 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
-Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:13,  3.95it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1055.19it/s]
-/Users/aaron/Desktop/CS 2823r/surprisal/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
-  warnings.warn(
-Qwen/Qwen2.5-0.5B@060db649: trainable 357.9M of 494.0M parameters on mps, lr 0.0001, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A1', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}
-{"step": 0, "heldout_ce": 2.041282720863819, "args": {"size": "0.5B", "arm": "A1", "split_seed": 0, "name": "Q0.5B_A1_split0_seed0", "out": "/Users/aaron/Desktop/CS 2823r/surprisal/experiments/invention/qwen/smoke_mac", "steps": 2000, "stop_after": 20, "bs": 32, "micro": 4, "lr": 0.0001, "wd": 0.1, "warm": 20, "seed": 0, "save_at": "10,20", "eval_every": 5, "print_every": 1, "resume_every": 0, "train_embed": false}, "world": {"size": "0.5B", "model_id": "Qwen/Qwen2.5-0.5B", "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987", "world_seed": 0, "split_seed": 0, "arm": "A1", "debut_steps": [150, 300, 700, 1200], "rate": 0.004}, "n_trainable": 357898112, "device": "mps"}
-step 1 loss 2.0564 ema 2.0564 s/step 5.33 peak {'mps_alloc_gb': 5.9631028175354, 'mps_driver_gb': 6.64422607421875} t=5s
-step 2 loss 1.9662 ema 2.0519 s/step 5.11 peak {'mps_alloc_gb': 5.97952127456665, 'mps_driver_gb': 7.65203857421875} t=10s
-step 3 loss 1.6771 ema 2.0332 s/step 4.98 peak {'mps_alloc_gb': 5.97952127456665, 'mps_driver_gb': 7.65203857421875} t=15s
-step 4 loss 1.2826 ema 1.9956 s/step 4.87 peak {'mps_alloc_gb': 5.97952127456665, 'mps_driver_gb': 7.65203857421875} t=19s
-step 5 loss 0.8204 ema 1.9369 s/step 4.82 peak {'mps_alloc_gb': 5.97952127456665, 'mps_driver_gb': 7.65203857421875} t=24s
-{"step": 5, "loss": 1.9368683212292377, "last_loss": 0.8203568533062935, "heldout_ce": 0.5563931204378605, "time": 26.734437227249146, "lr": 2.5e-05, "grad_norm": 16.983707427978516, "n_debuted": 0, "doc_kinds": {"base": 59, "comb": 101, "debut": 0}, "s_per_step": 4.823030233383179, "peak_mps_alloc_gb": 5.97952127456665, "peak_mps_driver_gb": 7.65203857421875, "maxrss_gb": 3.2184600830078125}
-step 6 loss 0.5242 ema 1.8662 s/step 4.80 peak {'mps_alloc_gb': 5.98049783706665, 'mps_driver_gb': 8.65203857421875} t=31s
-step 7 loss 0.4418 ema 1.7950 s/step 4.77 peak {'mps_alloc_gb': 5.98171854019165, 'mps_driver_gb': 8.65203857421875} t=36s
-step 8 loss 0.4399 ema 1.7273 s/step 4.79 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=41s
-step 9 loss 0.3898 ema 1.6604 s/step 4.90 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=47s
-step 10 loss 0.3069 ema 1.5927 s/step 4.94 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=52s
-{"step": 10, "loss": 1.5927077207366598, "last_loss": 0.30687381885945797, "heldout_ce": 0.34195670764893293, "time": 57.28051829338074, "lr": 5e-05, "grad_norm": 8.537721633911133, "n_debuted": 0, "doc_kinds": {"base": 128, "comb": 192, "debut": 0}, "s_per_step": 5.066049528121948, "peak_mps_alloc_gb": 5.9826340675354, "peak_mps_driver_gb": 9.65203857421875, "maxrss_gb": 3.2184600830078125}
-step 11 loss 0.3325 ema 1.5297 s/step 4.88 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=62s
-step 12 loss 0.3192 ema 1.4692 s/step 4.82 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=66s
-step 13 loss 0.2831 ema 1.4099 s/step 4.80 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=71s
-step 14 loss 0.3289 ema 1.3558 s/step 4.80 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=75s
-step 15 loss 0.2612 ema 1.3011 s/step 4.79 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=80s
-{"step": 15, "loss": 1.3010924102054329, "last_loss": 0.2612143028527498, "heldout_ce": 0.29065997526049614, "time": 82.54966497421265, "lr": 7.500000000000001e-05, "grad_norm": 3.1167142391204834, "n_debuted": 0, "doc_kinds": {"base": 191, "comb": 289, "debut": 0}, "s_per_step": 4.520873260498047, "peak_mps_alloc_gb": 5.9826340675354, "peak_mps_driver_gb": 9.65203857421875, "maxrss_gb": 3.2184600830078125}
-step 16 loss 0.3014 ema 1.2511 s/step 4.76 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=87s
-step 17 loss 0.2907 ema 1.2031 s/step 4.77 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=92s
-step 18 loss 0.2747 ema 1.1567 s/step 4.74 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=96s
-step 19 loss 0.2816 ema 1.1129 s/step 4.63 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=101s
-step 20 loss 0.2505 ema 1.0698 s/step 4.54 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875} t=105s
-{"step": 20, "loss": 1.069795195269111, "last_loss": 0.2505279928445816, "heldout_ce": 0.22178020887076855, "time": 110.37899422645569, "lr": 0.0001, "grad_norm": 3.6523914337158203, "n_debuted": 0, "doc_kinds": {"base": 262, "comb": 378, "debut": 0}, "s_per_step": 4.556131315231323, "peak_mps_alloc_gb": 5.9826340675354, "peak_mps_driver_gb": 9.65203857421875, "maxrss_gb": 3.2184600830078125}
-done 110.37947416305542 peak {'mps_alloc_gb': 5.9826340675354, 'mps_driver_gb': 9.65203857421875}

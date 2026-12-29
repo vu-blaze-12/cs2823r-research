@@ -1,11 +1,0 @@
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:39<00:39, 39.32s/it]Loading checkpoint shards: 100%|██████████| 2/2 [01:00<00:00, 28.49s/it]Loading checkpoint shards: 100%|██████████| 2/2 [01:00<00:00, 30.11s/it]
-loaded Qwen/Qwen2.5-3B@3aab1f19 step 0 on cuda in 69s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot True {'cuda_alloc_gb': 11.496994495391846, 'cuda_peak_gb': 11.496994495391846}
-base: 30 items in 405.0s (13.50 s/item)
-comb: 30 items in 404.8s (13.49 s/item)
-gap: 30 items in 404.9s (13.50 s/item)
-gapU: 30 items in 405.2s (13.51 s/item)
-gapD1: 30 items in 405.0s (13.50 s/item)
-gapD2: 30 items in 404.2s (13.47 s/item)
-gapD3: 30 items in 336.7s (11.22 s/item)
-gapD4: 30 items in 380.7s (12.69 s/item)
-{"out": "/artifacts/Q3B_A0_seed0/results/Q3B_A0_split0_seed0_s0_fs_classes.csv", "step": 0, "n_rows": 240, "s_per_item": 13.110353696346284, "secs": 3215.975595474243, "device": "cuda", "cuda_alloc_gb": 11.528244495391846, "cuda_peak_gb": 14.375195026397705}

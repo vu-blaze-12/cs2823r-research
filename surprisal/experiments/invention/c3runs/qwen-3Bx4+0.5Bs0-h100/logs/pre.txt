@@ -1,11 +1,0 @@
-cgroup memory.max: 
-16
-WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
-patched /home/job/code/surprisal/experiments/invention/qwen/lm2.py
-patched /home/job/code/surprisal/experiments/invention/qwen/train.py
-Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files:   8%|▊         | 1/12 [00:00<00:01,  6.59it/s]Fetching 12 files:  58%|█████▊    | 7/12 [01:16<00:57, 11.42s/it]Fetching 12 files: 100%|██████████| 12/12 [01:16<00:00,  6.38s/it]
-downloaded /home/job/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B/snapshots/3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
-Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files:  10%|█         | 1/10 [00:00<00:01,  6.96it/s]Fetching 10 files:  70%|███████   | 7/10 [00:41<00:18,  6.24s/it]Fetching 10 files: 100%|██████████| 10/10 [00:41<00:00,  4.19s/it]
-downloaded /home/job/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B/snapshots/8faed761d45a263340a0528343f099c05c9a4323
-Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files:  10%|█         | 1/10 [00:00<00:01,  6.49it/s]Fetching 10 files:  70%|███████   | 7/10 [00:12<00:05,  1.81s/it]Fetching 10 files: 100%|██████████| 10/10 [00:12<00:00,  1.22s/it]
-downloaded /home/job/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B/snapshots/060db6499f32faf8b98477b0a26969ef7d8b9987

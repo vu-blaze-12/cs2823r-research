@@ -1,5 +1,0 @@
-ideal                    regret=0.0000 charitable=0.0000 free=0.0000 | detected: charitable=0.00 free=0.00
-tempered_T3              regret=0.0655 charitable=0.0000 free=0.0000 | detected: charitable=0.00 free=0.00
-coarsen_by_lambda_MAP    regret=0.2059 charitable=0.1003 free=0.0043 | detected: charitable=0.96 free=0.03
-threshold_0.5            regret=0.1424 charitable=0.0070 free=0.0002 | detected: charitable=0.13 free=0.02
-noisy_ideal_0.2          regret=0.0547 charitable=0.0463 free=0.0347 | detected: charitable=0.96 free=0.93

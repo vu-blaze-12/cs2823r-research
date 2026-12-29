@@ -1,8 +1,0 @@
-random check: P-violations=0, I-violations=0; of 2269 changes of S*, 28 move to a node that does NOT contain the old one
-  lam= 0.0: S*=['{0}'] ES=0.3400
-  lam= 0.1: S*=['{0}'] ES=0.2740
-  lam=0.15: S*=['{0}'] ES=0.2410
-  lam=0.16: S*=['{10,11,12,13,14,15,16,17,18,19}'] ES=0.2360
-  lam= 0.2: S*=['{10,11,12,13,14,15,16,17,18,19}'] ES=0.2200
-  lam= 0.5: S*=['{10,11,12,13,14,15,16,17,18,19}'] ES=0.1000
-  lam= 1.0: S*=['ROOT'] ES=0.0000

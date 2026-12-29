@@ -1,9 +1,0 @@
-[2026-12-09T05:17:41Z] run Q3B_A1_split0_seed0: size 3B arm A1 seed 0 split 0 steps 2000 save_at 50,100,200,500,1000,2000 device cuda
-torch 2.4.0 transformers 4.57.6 cuda True
-NVIDIA H100 80GB HBM3, 81559 MiB
-[2026-12-09T05:18:18Z] SELFTEST PASS (7s)
-[2026-12-09T05:18:18Z] training
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:36<00:36, 36.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:57<00:00, 27.46s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:57<00:00, 28.88s/it]
-Qwen/Qwen2.5-3B@3aab1f19: trainable 2774.8M of 3085.9M parameters on cuda, lr 3e-05, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A1', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}
-/home/job/code/surprisal/experiments/invention/qwen/run_ladder.sh: line 81:  1320 Killed                  "$PY" "$HERE/train.py" "${train_args[@]}" 2>&1
-      1321 Done                    | tee -a "$OUT/logs/${NAME}_train.out"

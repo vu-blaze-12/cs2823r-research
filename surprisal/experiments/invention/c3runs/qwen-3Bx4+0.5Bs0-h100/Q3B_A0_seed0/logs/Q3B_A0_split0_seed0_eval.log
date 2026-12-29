@@ -1,66 +1,0 @@
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:36<00:36, 36.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:57<00:00, 27.45s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:57<00:00, 28.86s/it]
-loaded Qwen/Qwen2.5-3B@3aab1f19 step 50 on cuda in 115s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'cuda_alloc_gb': 11.496994495391846, 'cuda_peak_gb': 16.85486650466919}
-base: 30 items in 40.5s (1.35 s/item)
-comb: 30 items in 39.0s (1.30 s/item)
-gap: 30 items in 39.0s (1.30 s/item)
-gapU: 30 items in 39.1s (1.30 s/item)
-gapD1: 30 items in 39.0s (1.30 s/item)
-gapD2: 30 items in 36.9s (1.23 s/item)
-gapD3: 30 items in 38.0s (1.27 s/item)
-gapD4: 30 items in 38.9s (1.30 s/item)
-{"out": "/artifacts/Q3B_A0_seed0/results/Q3B_A0_split0_seed0_s50_classes.csv", "step": 50, "n_rows": 240, "s_per_item": 1.292806829015414, "secs": 425.1825735569, "device": "cuda", "cuda_alloc_gb": 11.528244495391846, "cuda_peak_gb": 16.85486650466919}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:33<00:33, 33.94s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:54<00:00, 26.27s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:54<00:00, 27.42s/it]
-loaded Qwen/Qwen2.5-3B@3aab1f19 step 100 on cuda in 112s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'cuda_alloc_gb': 11.496994495391846, 'cuda_peak_gb': 16.85486650466919}
-base: 30 items in 41.0s (1.37 s/item)
-comb: 30 items in 39.2s (1.31 s/item)
-gap: 30 items in 39.2s (1.31 s/item)
-gapU: 30 items in 39.1s (1.30 s/item)
-gapD1: 30 items in 39.0s (1.30 s/item)
-gapD2: 30 items in 39.2s (1.31 s/item)
-gapD3: 30 items in 39.0s (1.30 s/item)
-gapD4: 30 items in 39.3s (1.31 s/item)
-{"out": "/artifacts/Q3B_A0_seed0/results/Q3B_A0_split0_seed0_s100_classes.csv", "step": 100, "n_rows": 240, "s_per_item": 1.3124480853478113, "secs": 427.55009484291077, "device": "cuda", "cuda_alloc_gb": 11.528244495391846, "cuda_peak_gb": 16.85486650466919}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:36<00:36, 36.84s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:53<00:00, 24.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:53<00:00, 26.62s/it]
-loaded Qwen/Qwen2.5-3B@3aab1f19 step 200 on cuda in 112s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'cuda_alloc_gb': 11.496994495391846, 'cuda_peak_gb': 16.85486650466919}
-base: 30 items in 40.5s (1.35 s/item)
-comb: 30 items in 39.0s (1.30 s/item)
-gap: 30 items in 39.0s (1.30 s/item)
-gapU: 30 items in 39.0s (1.30 s/item)
-gapD1: 30 items in 38.9s (1.30 s/item)
-gapD2: 30 items in 38.9s (1.30 s/item)
-gapD3: 30 items in 38.8s (1.29 s/item)
-gapD4: 30 items in 39.1s (1.30 s/item)
-{"out": "/artifacts/Q3B_A0_seed0/results/Q3B_A0_split0_seed0_s200_classes.csv", "step": 200, "n_rows": 240, "s_per_item": 1.304908067981402, "secs": 425.3039846420288, "device": "cuda", "cuda_alloc_gb": 11.528244495391846, "cuda_peak_gb": 16.85486650466919}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:32<00:32, 32.21s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:48<00:00, 22.78s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:48<00:00, 24.20s/it]
-loaded Qwen/Qwen2.5-3B@3aab1f19 step 500 on cuda in 113s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'cuda_alloc_gb': 11.496994495391846, 'cuda_peak_gb': 16.85486650466919}
-base: 30 items in 33.3s (1.11 s/item)
-comb: 30 items in 38.5s (1.28 s/item)
-gap: 30 items in 38.4s (1.28 s/item)
-gapU: 30 items in 38.4s (1.28 s/item)
-gapD1: 30 items in 32.8s (1.09 s/item)
-gapD2: 30 items in 38.7s (1.29 s/item)
-gapD3: 30 items in 38.3s (1.28 s/item)
-gapD4: 30 items in 38.5s (1.28 s/item)
-{"out": "/artifacts/Q3B_A0_seed0/results/Q3B_A0_split0_seed0_s500_classes.csv", "step": 500, "n_rows": 240, "s_per_item": 1.2375416239102681, "secs": 410.23129200935364, "device": "cuda", "cuda_alloc_gb": 11.528244495391846, "cuda_peak_gb": 16.85486650466919}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:43<00:43, 43.16s/it]Loading checkpoint shards: 100%|██████████| 2/2 [01:04<00:00, 30.07s/it]Loading checkpoint shards: 100%|██████████| 2/2 [01:04<00:00, 32.04s/it]
-loaded Qwen/Qwen2.5-3B@3aab1f19 step 1000 on cuda in 121s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'cuda_alloc_gb': 11.496994495391846, 'cuda_peak_gb': 16.85486650466919}
-base: 30 items in 33.9s (1.13 s/item)
-comb: 30 items in 34.6s (1.15 s/item)
-gap: 30 items in 38.2s (1.27 s/item)
-gapU: 30 items in 38.1s (1.27 s/item)
-gapD1: 30 items in 38.3s (1.28 s/item)
-gapD2: 30 items in 32.4s (1.08 s/item)
-gapD3: 30 items in 38.5s (1.28 s/item)
-gapD4: 30 items in 38.4s (1.28 s/item)
-{"out": "/artifacts/Q3B_A0_seed0/results/Q3B_A0_split0_seed0_s1000_classes.csv", "step": 1000, "n_rows": 240, "s_per_item": 1.218836518128713, "secs": 413.8399064540863, "device": "cuda", "cuda_alloc_gb": 11.528244495391846, "cuda_peak_gb": 16.85486650466919}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:36<00:36, 36.87s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:41<00:00, 18.01s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:41<00:00, 20.84s/it]
-loaded Qwen/Qwen2.5-3B@3aab1f19 step 2000 on cuda in 106s, world {'world_seed': 0, 'split_seed': 0, 'arm': 'A0', 'debut_steps': (150, 300, 700, 1200), 'rate': 0.004}, fewshot False {'cuda_alloc_gb': 11.496994495391846, 'cuda_peak_gb': 16.85486650466919}
-base: 30 items in 36.7s (1.22 s/item)
-comb: 30 items in 38.3s (1.28 s/item)
-gap: 30 items in 38.3s (1.28 s/item)
-gapU: 30 items in 38.4s (1.28 s/item)
-gapD1: 30 items in 27.7s (0.92 s/item)
-gapD2: 30 items in 27.6s (0.92 s/item)
-gapD3: 30 items in 27.5s (0.92 s/item)
-gapD4: 30 items in 27.6s (0.92 s/item)
-{"out": "/artifacts/Q3B_A0_seed0/results/Q3B_A0_split0_seed0_s2000_classes.csv", "step": 2000, "n_rows": 240, "s_per_item": 1.0925130595763524, "secs": 368.12513995170593, "device": "cuda", "cuda_alloc_gb": 11.528244495391846, "cuda_peak_gb": 16.85486650466919}

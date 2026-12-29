@@ -1,12 +1,8 @@
-.DS_Store
+runs/
 __pycache__/
-*.pyc
+*.egg-info/
 .venv/
-*.safetensors
-surprisal/experiments/**/ckpt/
-surprisal/.locks/
-# invention experiment: raw per-checkpoint/per-item CSVs are packed in surprisal/experiments/invention/data/ (unpack.sh)
-surprisal/experiments/invention/results/*_classes.csv
-surprisal/experiments/invention/results/*_items.csv
-surprisal/experiments/invention/c3runs/**/*_classes.csv
-surprisal/experiments/invention/c3runs/**/*_items.csv
+.DS_Store
+*.pt
+.pytest_cache/
+.ruff_cache/
